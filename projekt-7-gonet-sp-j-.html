@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projekt 7 Gonet Sp.j. | Deweloper Dąbrowa Górnicza</title>
+    <meta name="description" content="Projekt 7 Gonet Sp.j. - deweloper realizujący nowoczesne osiedla domów szeregowych i mieszkań w Dąbrowie Górniczej: Enklawa Pogoria, Viridi Park, Zielone Marianki i inne.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        heading: ['"Space Grotesk"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                            950: '#052e16',
+                        },
+                        stone: {
+                            850: '#22201d',
+                            900: '#1c1917',
+                            950: '#0c0a09',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased font-sans selection:bg-brand-700 selection:text-white">
+
+    <!-- Top Contact Bar -->
+    <div class="bg-stone-950 text-stone-300 text-xs sm:text-sm border-b border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap justify-between items-center gap-3">
+            <div class="flex items-center gap-4 text-xs tracking-wide">
+                <span class="inline-flex items-center gap-1.5">
+                    <svg class="w-4 h-4 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    ul. Studzienna 7, 42-530 Dąbrowa Górnicza
+                </span>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="mailto:marcinogrod@gmail.com" class="hover:text-white transition-colors flex items-center gap-1.5">
+                    <svg class="w-4 h-4 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    marcinogrod@gmail.com
+                </a>
+                <a href="tel:+48513531777" class="font-semibold text-white hover:text-brand-600 transition-colors flex items-center gap-1.5">
+                    <svg class="w-4 h-4 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    +48 513 531 777
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-stone-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="#" class="group flex items-center gap-3">
+                    <div class="w-11 h-11 bg-stone-900 text-white flex items-center justify-center font-heading font-bold text-xl rounded border border-stone-800 group-hover:bg-brand-800 transition-colors">
+                        P7
+                    </div>
+                    <div>
+                        <span class="block font-heading font-bold text-lg sm:text-xl text-stone-950 tracking-tight leading-none">PROJEKT 7 GONET</span>
+                        <span class="text-xs text-stone-500 font-medium tracking-wider uppercase">Spółka Jawna • Deweloper</span>
+                    </div>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#o-nas" class="text-stone-600 hover:text-stone-950 font-medium text-sm tracking-wide transition-colors">O nas</a>
+                    <a href="#inwestycje" class="text-stone-600 hover:text-stone-950 font-medium text-sm tracking-wide transition-colors">Inwestycje</a>
+                    <a href="#kontakt" class="text-stone-600 hover:text-stone-950 font-medium text-sm tracking-wide transition-colors">Kontakt</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <a href="tel:+48513531777" class="inline-flex items-center gap-2 bg-stone-900 hover:bg-brand-800 text-white text-sm font-semibold px-5 py-2.5 rounded transition duration-200 shadow-sm">
+                        <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        <span>Zadzwoń do nas</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative bg-stone-900 text-white py-24 lg:py-32 overflow-hidden">
+            <div class="absolute inset-0 opacity-15 pointer-events-none">
+                <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+                    <path d="M0 0h100v100H0z" fill="none"/>
+                    <path d="M0 100L100 0M0 0l100 100" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+                </svg>
+            </div>
+            
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-950/80 border border-brand-700/50 text-emerald-300 text-xs font-semibold tracking-wider uppercase mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Dąbrowa Górnicza i okolice
+                    </div>
+                    
+                    <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-tight mb-6">
+                        Nowoczesne osiedla domów szeregowych i mieszkań.
+                    </h1>
+                    
+                    <p class="text-stone-300 text-lg sm:text-xl font-normal leading-relaxed mb-10">
+                        <strong class="text-white font-semibold">Projekt 7 Gonet Sp.j.</strong> tworzy przestrzenie mieszkalne dopasowane do współczesnych potrzeb. Inwestycje mieszkaniowe realizowane na terenie Dąbrowy Górniczej.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                        <a href="#inwestycje" class="inline-flex justify-center items-center px-7 py-3.5 bg-brand-700 hover:bg-brand-600 text-white font-semibold rounded text-base transition-colors shadow-lg shadow-brand-950/30">
+                            Poznaj nasze inwestycje
+                        </a>
+                        <a href="tel:+48513531777" class="inline-flex justify-center items-center gap-2.5 px-7 py-3.5 bg-stone-800 hover:bg-stone-700 text-stone-100 font-semibold rounded text-base border border-stone-700 transition-colors">
+                            <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            +48 513 531 777
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Brief / Profile -->
+        <section id="o-nas" class="py-20 bg-white border-b border-stone-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-5">
+                        <span class="text-brand-700 font-semibold text-sm tracking-wider uppercase">O deweloperze</span>
+                        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-stone-900 mt-2 mb-6">
+                            Projekt 7 Gonet Sp.j.
+                        </h2>
+                        <div class="space-y-4 text-stone-600 leading-relaxed">
+                            <p>
+                                Jesteśmy deweloperem mieszkaniowym z siedzibą w Dąbrowie Górniczej przy ul. Studziennej 7. 
+                            </p>
+                            <p>
+                                Nasza działalność koncentruje się na budowie nowoczesnych osiedli domów szeregowych oraz budynków wielorodzinnych z funkcjonalnymi mieszkaniami. Tworzymy projekty z myślą o ergonomii, komforcie mieszkańców i trwałej architekturze.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="p-6 rounded-lg bg-stone-50 border border-stone-200">
+                            <div class="w-10 h-10 rounded bg-stone-900 text-brand-600 flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                            </div>
+                            <h3 class="font-heading text-lg font-bold text-stone-900 mb-2">Domy szeregowe</h3>
+                            <p class="text-stone-600 text-sm">
+                                Kameralna zabudowa szeregowa zapewniająca prywatność, optymalne układy przestrzenne oraz własną strefę ogrodu.
+                            </p>
+                        </div>
+
+                        <div class="p-6 rounded-lg bg-stone-50 border border-stone-200">
+                            <div class="w-10 h-10 rounded bg-stone-900 text-brand-600 flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/></svg>
+                            </div>
+                            <h3 class="font-heading text-lg font-bold text-stone-900 mb-2">Nowoczesne mieszkania</h3>
+                            <p class="text-stone-600 text-sm">
+                                Przemyślane lokale mieszkalne w zorganizowanych kompleksach z dogodnym dojazdem i dostępem do infrastruktury miejskiej.
+                            </p>
+                        </div>
+
+                        <div class="p-6 rounded-lg bg-stone-50 border border-stone-200">
+                            <div class="w-10 h-10 rounded bg-stone-900 text-brand-600 flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <h3 class="font-heading text-lg font-bold text-stone-900 mb-2">Dąbrowa Górnicza</h3>
+                            <p class="text-stone-600 text-sm">
+                                Skupiamy się na lokalnym rynku, doskonale znając atuty i specyfikę poszczególnych dzielnic miasta.
+                            </p>
+                        </div>
+
+                        <div class="p-6 rounded-lg bg-stone-50 border border-stone-200">
+                            <div class="w-10 h-10 rounded bg-stone-900 text-brand-600 flex items-center justify-center mb-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                            </div>
+                            <h3 class="font-heading text-lg font-bold text-stone-900 mb-2">Bezpośredni kontakt</h3>
+                            <p class="text-stone-600 text-sm">
+                                Transakcje realizowane bezpośrednio ze spółką deweloperską – bez pośredników i zbędnych formalności.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Real Investments Section -->
+        <section id="inwestycje" class="py-20 bg-stone-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-12">
+                    <span class="text-brand-700 font-semibold text-sm tracking-wider uppercase">Portfolio projektów</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-bold text-stone-900 mt-2">
+                        Nasze realizacje w Dąbrowie Górniczej
+                    </h2>
+                    <p class="text-stone-600 mt-3 text-base">
+                        Poznaj osiedla domów szeregowych oraz budynki mieszkalne realizowane przez firmę Projekt 7 Gonet Sp.j.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Item 1: Enklawa Pogoria -->
+                    <div class="bg-white rounded-xl overflow-hidden border border-stone-200/90 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+                        <div class="p-7">
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-semibold uppercase tracking-wider text-brand-700 bg-brand-50 px-2.5 py-1 rounded border border-brand-100">
+                                    Inwestycja mieszkaniowa
+                                </span>
+                                <span class="text-xs text-stone-400 font-medium">Dąbrowa Górnicza</span>
+                            </div>
+                            <h3 class="font-heading text-2xl font-bold text-stone-900 mb-3">Enklawa Pogoria</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed mb-6">
+                                Nowoczesne założenie mieszkaniowe wpisane w zielone otoczenie okolic zbiorników Pogoria. Projekt zaprojektowany z myślą o osobach ceniących rekreację i spokój.
+                            </p>
+                            <ul class="text-xs text-stone-500 space-y-2 border-t border-stone-100 pt-4">
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+                                    Nowoczesna architektura
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+                                    Dogodny dojazd do centrum
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="p-6 bg-stone-50 border-t border-stone-100">
+                            <a href="#kontakt" class="inline-flex items-center text-sm font-semibold text-stone-900 hover:text-brand-700 transition-colors">
+                                Zapytaj o dostępne lokale
+                                <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Viridi Park -->
+                    <div class="bg-white rounded-xl overflow-hidden border border-stone-200/90 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+                        <div class="p-7">
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-semibold uppercase tracking-wider text-brand-700 bg-brand-50 px-2.5 py-1 rounded border border-brand-100">
+                                    Osiedle domów / mieszkań
+                                </span>
+                                <span class="text-xs text-stone-400 font-medium">Dąbrowa Górnicza</span>
+                            </div>
+                            <h3 class="font-heading text-2xl font-bold text-stone-900 mb-3">Viridi Park</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed mb-6">
+                                Projekt stawiający na naturalne otoczenie, funkcjonalność i nowoczesny design. Ergonomiczne przestrzenie zapewniające wysoki standard codziennego bytowania.
+                            </p>
+                            <ul class="text-xs text-stone-500 space-y-2 border-t border-stone-100 pt-4">
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+                                    Kameralna skala osiedla
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+                                    Ekologiczne i trwałe materiały
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="p-6 bg-stone-50 border-t border-stone-100">
+                            <a href="#kontakt" class="inline-flex items-center text-sm font-semibold text-stone-900 hover:text-brand-700 transition-colors">
+                                Zapytaj o dostępne lokale
+                                <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Zielone Marianki -->
+                    <div class="bg-white rounded-xl overflow-hidden border border-stone-200/90 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+                        <div class="p-7">
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-semibold uppercase tracking-wider text-brand-700 bg-brand-50 px-2.5 py-1 rounded border border-brand-100">
+                                    Domy szeregowe
+                                </span>
+                                <span class="text-xs text-stone-400 font-medium">Dąbrowa Górnicza</span>
+                            </div>
+                            <h3 class="font-heading text-2xl font-bold text-stone-900 mb-3">Zielone Marianki</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed mb-6">
+                                Osiedle w spokojnej części miasta łączące zalety własnego domu z ogrodem z szybkim dostępem do aglomeracyjnych tras przelotowych.
+                            </p>
+                            <ul class="text-xs text-stone-500 space-y-2 border-t border-stone-100 pt-4">
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+                                    Własne strefy ogrodowe
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+                                    Dedykowane miejsca postojowe
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="p-6 bg-stone-50 border-t border-stone-100">
+                            <a href="#kontakt" class="inline-flex items-center text-sm font-semibold text-stone-900 hover:text-brand-700 transition-colors">
+                                Zapytaj o dostępne lokale
+                                <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: Ekomarianki -->
+                    <div class="bg-white rounded-xl overflow-hidden border border-stone-200/90 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+                        <div class="p-7">
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-semibold uppercase tracking-wider text-brand-700 bg-brand-50 px-2.5 py-1 rounded border border-brand-100">
+                                    Domy i mieszkania
+                                </span>
+                                <span class="text-xs text-stone-400 font-medium">Dąbrowa Górnicza</span>
+                            </div>
+                            <h3 class="font-heading text-2xl font-bold text-stone-900 mb-3">Ekomarianki</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed mb-6">
+                                Inwestycja nastawiona na energooszczędność, niskie koszty eksploatacji oraz zrównoważone rozwiązania budowlane dla wymagających rodzin.
+                            </p>
+                            <ul class="text-xs text-stone-500 space-y-2 border-t border-stone-100 pt-4">
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+                                    Wysoka efektywność energetyczna
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+                                    Przemyślany rozkład pomieszczeń
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="p-6 bg-stone-50 border-t border-stone-100">
+                            <a href="#kontakt" class="inline-flex items-center text-sm font-semibold text-stone-900 hover:text-brand-700 transition-colors">
+                                Zapytaj o dostępne lokale
+                                <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Item 5: Apartamenty Kuźnia -->
+                    <div class="bg-white rounded-xl overflow-hidden border border-stone-200/90 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow md:col-span-2 lg:col-span-1">
+                        <div class="p-7">
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-semibold uppercase tracking-wider text-brand-700 bg-brand-50 px-2.5 py-1 rounded border border-brand-100">
+                                    Budownictwo wielorodzinne
+                                </span>
+                                <span class="text-xs text-stone-400 font-medium">Dąbrowa Górnicza</span>
+                            </div>
+                            <h3 class="font-heading text-2xl font-bold text-stone-900 mb-3">Apartamenty Kuźnia</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed mb-6">
+                                Współczesny projekt mieszkaniowy w zwartej bryle architektonicznej. Komfortowe lokale jedno- oraz wielopokojowe z balkonami i tarasami.
+                            </p>
+                            <ul class="text-xs text-stone-500 space-y-2 border-t border-stone-100 pt-4">
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+                                    Balkony i tarasy
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+                                    Komfortowe części wspólne
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="p-6 bg-stone-50 border-t border-stone-100">
+                            <a href="#kontakt" class="inline-flex items-center text-sm font-semibold text-stone-900 hover:text-brand-700 transition-colors">
+                                Zapytaj o dostępne lokale
+                                <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Direct Contact Section -->
+        <section id="kontakt" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                    
+                    <!-- Contact Details -->
+                    <div class="lg:col-span-5">
+                        <span class="text-brand-700 font-semibold text-sm tracking-wider uppercase">Kontakt bezpośredni</span>
+                        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-stone-900 mt-2 mb-6">
+                            Skontaktuj się z biurem sprzedaży
+                        </h2>
+                        <p class="text-stone-600 mb-8 leading-relaxed">
+                            Interesuje Cię konkretna inwestycja, układ pomieszczeń lub warunki rezerwacji? Zadzwoń lub napisz do nas – udzielimy wszelkich rzetelnych informacji.
+                        </p>
+
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-lg bg-stone-100 text-stone-800 flex items-center justify-center shrink-0 border border-stone-200">
+                                    <svg class="w-5 h-5 text-brand-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-400">Adres siedziby</h4>
+                                    <p class="text-base font-medium text-stone-900 mt-1">Projekt 7 Gonet Sp.j.</p>
+                                    <p class="text-sm text-stone-600">ul. Studzienna 7, 42-530 Dąbrowa Górnicza</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-lg bg-stone-100 text-stone-800 flex items-center justify-center shrink-0 border border-stone-200">
+                                    <svg class="w-5 h-5 text-brand-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-400">Telefon</h4>
+                                    <a href="tel:+48513531777" class="text-lg font-bold text-stone-900 hover:text-brand-700 transition-colors block mt-1">
+                                        +48 513 531 777
+                                    </a>
+                                    <span class="text-xs text-stone-500">Zadzwoń w sprawie dostępności</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-lg bg-stone-100 text-stone-800 flex items-center justify-center shrink-0 border border-stone-200">
+                                    <svg class="w-5 h-5 text-brand-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                                </div>
+                                <div>
+                                    <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-400">Poczta elektroniczna</h4>
+                                    <a href="mailto:marcinogrod@gmail.com" class="text-base font-medium text-stone-900 hover:text-brand-700 transition-colors block mt-1">
+                                        marcinogrod@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Direct Call Button -->
+                        <div class="mt-8">
+                            <a href="tel:+48513531777" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-stone-900 hover:bg-brand-800 text-white font-semibold py-3.5 px-8 rounded transition duration-200 shadow-md">
+                                <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                <span>Połącz telefonicznie: +48 513 531 777</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="lg:col-span-7">
+                        <div class="bg-stone-50 border border-stone-200 rounded-2xl p-8 sm:p-10 shadow-sm">
+                            <h3 class="font-heading text-xl font-bold text-stone-900 mb-2">Wyślij wiadomość</h3>
+                            <p class="text-stone-500 text-sm mb-6">Wypełnij formularz – skontaktujemy się z Tobą najszybciej jak to możliwe.</p>
+                            
+                            <form action="#" method="POST" class="space-y-5" onsubmit="event.preventDefault(); alert('Dziękujemy za kontakt. Wiadomość została przygotowana do wysłania.');">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-stone-700 mb-1.5">Imię i nazwisko</label>
+                                        <input type="text" id="name" name="name" required class="w-full px-4 py-2.5 bg-white border border-stone-300 rounded text-stone-900 text-sm focus:outline-none focus:border-brand-600 focus:ring-1 focus:ring-brand-600 transition" placeholder="np. Jan Kowalski">
+                                    </div>
+                                    <div>
+                                        <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-stone-700 mb-1.5">Numer telefonu</label>
+                                        <input type="tel" id="phone" name="phone" required class="w-full px-4 py-2.5 bg-white border border-stone-300 rounded text-stone-900 text-sm focus:outline-none focus:border-brand-600 focus:ring-1 focus:ring-brand-600 transition" placeholder="np. +48 000 000 000">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-stone-700 mb-1.5">Adres e-mail</label>
+                                        <input type="email" id="email" name="email" required class="w-full px-4 py-2.5 bg-white border border-stone-300 rounded text-stone-900 text-sm focus:outline-none focus:border-brand-600 focus:ring-1 focus:ring-brand-600 transition" placeholder="np. jan@example.pl">
+                                    </div>
+                                    <div>
+                                        <label for="investment" class="block text-xs font-semibold uppercase tracking-wider text-stone-700 mb-1.5">Interesująca inwestycja</label>
+                                        <select id="investment" name="investment" class="w-full px-4 py-2.5 bg-white border border-stone-300 rounded text-stone-900 text-sm focus:outline-none focus:border-brand-600 focus:ring-1 focus:ring-brand-600 transition">
+                                            <option value="">Wybierz inwestycję (opcjonalnie)</option>
+                                            <option value="Enklawa Pogoria">Enklawa Pogoria</option>
+                                            <option value="Viridi Park">Viridi Park</option>
+                                            <option value="Zielone Marianki">Zielone Marianki</option>
+                                            <option value="Ekomarianki">Ekomarianki</option>
+                                            <option value="Apartamenty Kuźnia">Apartamenty Kuźnia</option>
+                                            <option value="Inne zapytanie">Inne zapytanie</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-stone-700 mb-1.5">Treść wiadomości</label>
+                                    <textarea id="message" name="message" rows="4" required class="w-full px-4 py-2.5 bg-white border border-stone-300 rounded text-stone-900 text-sm focus:outline-none focus:border-brand-600 focus:ring-1 focus:ring-brand-600 transition" placeholder="W czym możemy pomóc?"></textarea>
+                                </div>
+
+                                <p class="text-xs text-stone-500">
+                                    Wysyłając formularz, wyrażasz zgodę na kontakt w celu odpowiedzi na przesłane zapytanie.
+                                </p>
+
+                                <button type="submit" class="w-full sm:w-auto px-8 py-3.5 bg-brand-700 hover:bg-brand-800 text-white font-semibold rounded text-sm transition-colors shadow">
+                                    Wyślij zapytanie
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-stone-950 text-stone-400 py-12 border-t border-stone-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-10 border-b border-stone-850">
+                <div>
+                    <span class="block font-heading font-bold text-lg text-white mb-2">Projekt 7 Gonet Sp.j.</span>
+                    <p class="text-sm text-stone-400 leading-relaxed max-w-sm">
+                        Deweloper realizujący nowoczesne osiedla domów szeregowych i mieszkań w Dąbrowie Górniczej.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-stone-200 mb-3">Zrealizowane i prowadzone projekty</h4>
+                    <ul class="text-sm space-y-1.5 text-stone-400">
+                        <li>Enklawa Pogoria</li>
+                        <li>Viridi Park</li>
+                        <li>Zielone Marianki</li>
+                        <li>Ekomarianki</li>
+                        <li>Apartamenty Kuźnia</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-stone-200 mb-3">Dane kontaktowe</h4>
+                    <address class="not-italic text-sm text-stone-400 space-y-1.5">
+                        <p>ul. Studzienna 7</p>
+                        <p>42-530 Dąbrowa Górnicza</p>
+                        <p class="pt-1">Tel: <a href="tel:+48513531777" class="text-white hover:underline">+48 513 531 777</a></p>
+                        <p>E-mail: <a href="mailto:marcinogrod@gmail.com" class="text-white hover:underline">marcinogrod@gmail.com</a></p>
+                    </address>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-4">
+                <p>&copy; Projekt 7 Gonet Sp.j. Wszelkie prawa zastrzeżone.</p>
+                <p>Dąbrowa Górnicza • Inwestycje Mieszkaniowe</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
