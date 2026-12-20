@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon Kosmetyczny MEGA Agnieszka Chomicka | Białystok</title>
+    <meta name="description" content="Luksusowy salon kosmetyczny w Białymstoku. Profesjonalna pielęgnacja twarzy, stylizacja paznokci, masaże i medycyna estetyczna. Umów wizytę: 516 575 620.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-dark: #0B1325;
+            --bg-card: #131E36;
+            --bg-light: #F8FAFC;
+            --text-main: #0F172A;
+            --text-muted: #64748B;
+            --text-light: #F1F5F9;
+            --gold-primary: #D4AF37;
+            --gold-gradient: linear-gradient(135deg, #BF953F 0%, #FCF6BA 25%, #B38728 50%, #FBF5B7 75%, #AA771C 100%);
+            --gold-hover: #C59B27;
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+            --shadow-gold: 0 10px 30px -5px rgba(212, 175, 55, 0.3);
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --font-heading: 'Plus Jakarta Sans', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-main);
+            background-color: #FFFFFF;
+            line-height: 1.6;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        h1, h2, h3, h4, .brand-logo {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        @media (min-width: 992px) {
+            .section-padding {
+                padding: 120px 0;
+            }
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 50px auto;
+        }
+
+        .section-subtitle {
+            display: inline-block;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--gold-primary);
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: var(--bg-dark);
+            margin-bottom: 16px;
+        }
+
+        @media (min-width: 768px) {
+            .section-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        .section-description {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 28px;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+            outline: none;
+            text-align: center;
+        }
+
+        .btn-gold {
+            background: var(--gold-gradient);
+            color: var(--bg-dark);
+            box-shadow: var(--shadow-gold);
+            font-weight: 700;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 35px -5px rgba(212, 175, 55, 0.4);
+            filter: brightness(1.05);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--text-light);
+            border: 2px solid rgba(212, 175, 55, 0.5);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--gold-primary);
+            background: rgba(212, 175, 55, 0.1);
+            color: #FFFFFF;
+        }
+
+        .btn-dark {
+            background: var(--bg-dark);
+            color: #FFFFFF;
+        }
+
+        .btn-dark:hover {
+            background: var(--bg-card);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(11, 19, 37, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+            padding: 16px 0;
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-logo {
+            font-size: 1.25rem;
+            color: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            line-height: 1.1;
+        }
+
+        .brand-logo span.gold {
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .brand-logo span.sub {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .nav-menu {
+            display: none;
+        }
+
+        @media (min-width: 992px) {
+            .nav-menu {
+                display: flex;
+                align-items: center;
+                gap: 32px;
+            }
+
+            .nav-link {
+                color: var(--text-light);
+                font-size: 0.95rem;
+                font-weight: 500;
+                position: relative;
+            }
+
+            .nav-link:hover {
+                color: var(--gold-primary);
+            }
+
+            .nav-link::after {
+                content: '';
+                position: absolute;
+                bottom: -4px;
+                left: 0;
+                width: 0;
+                height: 2px;
+                background: var(--gold-primary);
+                transition: width 0.3s ease;
+            }
+
+            .nav-link:hover::after {
+                width: 100%;
+            }
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .phone-btn-nav {
+            padding: 8px 16px;
+            font-size: 0.875rem;
+        }
+
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 28px;
+            height: 20px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 0;
+            z-index: 1001;
+        }
+
+        @media (min-width: 992px) {
+            .hamburger {
+                display: none;
+            }
+        }
+
+        .hamburger span {
+            width: 100%;
+            height: 2px;
+            background-color: var(--gold-primary);
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(9px) rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-9px) rotate(-45deg);
+        }
+
+        /* Mobile Drawer Menu */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 80%;
+            max-width: 320px;
+            height: 100vh;
+            background: var(--bg-dark);
+            box-shadow: -10px 0 30px rgba(0,0,0,0.5);
+            z-index: 999;
+            padding: 100px 30px 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            transition: right 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+            border-left: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .mobile-menu.active {
+            right: 0;
+        }
+
+        .mobile-link {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .mobile-link:hover {
+            color: var(--gold-primary);
+        }
+
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0,0,0,0.6);
+            backdrop-filter: blur(4px);
+            z-index: 998;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background-color: var(--bg-dark);
+            background-image: linear-gradient(180deg, rgba(11, 19, 37, 0.85) 0%, rgba(11, 19, 37, 0.95) 100%), url('https://loremflickr.com/1600/900/modern-local-business,service-professional');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+            padding-bottom: 60px;
+            color: #FFFFFF;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -20%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, rgba(0,0,0,0) 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 750px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 16px;
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 30px;
+            color: var(--gold-primary);
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+        }
+
+        @media (min-width: 768px) {
+            .hero-title {
+                font-size: 3.75rem;
+            }
+        }
+
+        .hero-title span {
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: #94A3B8;
+            margin-bottom: 36px;
+            max-width: 600px;
+        }
+
+        @media (min-width: 768px) {
+            .hero-description {
+                font-size: 1.25rem;
+            }
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        /* Services Section */
+        .services {
+            background-color: var(--bg-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        @media (min-width: 768px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .service-card {
+            background: #FFFFFF;
+            border-radius: var(--radius-md);
+            padding: 40px 30px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            top: 0;
+        }
+
+        .service-card:hover {
+            top: -8px;
+            box-shadow: var(--shadow-md);
+            border-color: rgba(212, 175, 55, 0.4);
+        }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 14px;
+            background: rgba(212, 175, 55, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            font-size: 1.8rem;
+            color: var(--gold-primary);
+        }
+
+        .service-title {
+            font-size: 1.25rem;
+            color: var(--bg-dark);
+            margin-bottom: 12px;
+        }
+
+        .service-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            background: var(--bg-dark);
+            color: #FFFFFF;
+            position: relative;
+        }
+
+        .pricing .section-title {
+            color: #FFFFFF;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 768px) {
+            .pricing-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .pricing-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            border-radius: var(--radius-md);
+            padding: 24px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .pricing-card:hover {
+            border-color: var(--gold-primary);
+            transform: scale(1.02);
+            background: rgba(19, 30, 54, 0.9);
+        }
+
+        .pricing-info h4 {
+            font-size: 1.1rem;
+            margin-bottom: 4px;
+            color: #FFFFFF;
+        }
+
+        .pricing-info p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .pricing-price {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--gold-primary);
+            white-space: nowrap;
+            padding-left: 16px;
+        }
+
+        .pricing-note {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* Why Us Section */
+        .why-us {
+            background: #FFFFFF;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        @media (min-width: 768px) {
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .features-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: var(--radius-md);
+            background: var(--bg-light);
+            border: 1px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: rgba(212, 175, 55, 0.3);
+            background: #FFFFFF;
+            box-shadow: var(--shadow-md);
+        }
+
+        .feature-number {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 12px;
+        }
+
+        .feature-title {
+            font-size: 1.1rem;
+            color: var(--bg-dark);
+            margin-bottom: 8px;
+        }
+
+        .feature-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* Reviews Section */
+        .reviews {
+            background: var(--bg-light);
+        }
+
+        .demo-badge {
+            display: inline-block;
+            background: rgba(100, 116, 139, 0.1);
+            color: var(--text-muted);
+            font-size: 0.75rem;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-top: 8px;
+            font-weight: 500;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        @media (min-width: 768px) {
+            .reviews-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .review-card {
+            background: #FFFFFF;
+            padding: 32px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .review-quote {
+            font-style: italic;
+            color: #334155;
+            font-size: 0.95rem;
+            margin-bottom: 24px;
+            position: relative;
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .avatar-placeholder {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--bg-dark);
+            color: var(--gold-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .author-info h5 {
+            font-size: 0.95rem;
+            color: var(--bg-dark);
+        }
+
+        .author-info p {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* Contact Section */
+        .contact {
+            background: #FFFFFF;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+        @media (min-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--gold-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 1.25rem;
+        }
+
+        .contact-details h4 {
+            font-size: 1.1rem;
+            color: var(--bg-dark);
+            margin-bottom: 4px;
+        }
+
+        .contact-details p, .contact-details a {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .contact-details a:hover {
+            color: var(--gold-primary);
+        }
+
+        .map-wrapper {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .map-iframe {
+            width: 100%;
+            height: 320px;
+            border: 0;
+        }
+
+        .map-action {
+            background: var(--bg-dark);
+            padding: 16px;
+            text-align: center;
+        }
+
+        .map-action .btn {
+            width: 100%;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--bg-dark);
+            color: var(--text-muted);
+            padding: 40px 0 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 0.875rem;
+        }
+
+        .footer-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .footer-container {
+                flex-direction: row;
+                text-align: left;
+            }
+        }
+
+        .footer-gold {
+            color: var(--gold-primary);
+        }
+
+        /* Sticky Call Mobile Button */
+        .sticky-call-mobile {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 990;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--gold-gradient);
+            color: var(--bg-dark);
+            padding: 12px 20px;
+            border-radius: 50px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.5);
+            font-family: var(--font-heading);
+            font-size: 0.9rem;
+        }
+
+        @media (min-width: 768px) {
+            .sticky-call-mobile {
+                display: none;
+            }
+        }
+
+        /* Scroll Animations */
+        .fade-in-element {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .fade-in-element.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo">
+                <span class="gold">MEGA</span>
+                <span class="sub">Salon Kosmetyczny</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+                <li><a href="#cennik" class="nav-link">Cennik</a></li>
+                <li><a href="#dlaczego-my" class="nav-link">O nas</a></li>
+                <li><a href="#opinie" class="nav-link">Opinie</a></li>
+                <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="tel:516575620" class="btn btn-gold phone-btn-nav">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <span>516 575 620</span>
+                </a>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#uslugi" class="mobile-link">Usługi</a>
+        <a href="#cennik" class="mobile-link">Cennik</a>
+        <a href="#dlaczego-my" class="mobile-link">O nas</a>
+        <a href="#opinie" class="mobile-link">Opinie</a>
+        <a href="#kontakt" class="mobile-link">Kontakt</a>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content fade-in-element">
+                <div class="hero-badge">
+                    <span>★ Exclusivité & Beauté</span>
+                </div>
+                <h1 class="hero-title">Odkryj prawdziwe piękno w salonie <span>MEGA</span></h1>
+                <p class="hero-description">Kameralny salon kosmetyczny w Białymstoku. Oferujemy luksusowe zabiegi pielęgnacyjne, nowoczesną kosmetologię i pełne odprężenie w eleganckiej atmosferze.</p>
+                <div class="hero-actions">
+                    <a href="tel:516575620" class="btn btn-gold">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Zadzwoń teraz
+                    </a>
+                    <a href="#uslugi" class="btn btn-outline">Zobacz ofertę</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding" id="uslugi">
+        <div class="container">
+            <div class="section-header fade-in-element">
+                <span class="section-subtitle">Nasza Oferta</span>
+                <h2 class="section-title">Ekskluzywne Zabiegi Pielęgnacyjne</h2>
+                <p class="section-description">Usługi dopasowane indywidualnie do potrzeb Twojej skóry, wykonywane na bazie najwyższej jakości kosmetyków.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card fade-in-element">
+                    <div class="service-icon">✨</div>
+                    <h3 class="service-title">Kosmetologia Twarzy</h3>
+                    <p class="service-desc">Zaawansowane zabiegi odmładzające, nawilżające i oczyszczające. Przywracamy skórze naturalny blask i młodzieńczy wygląd.</p>
+                </div>
+
+                <div class="service-card fade-in-element">
+                    <div class="service-icon">💅</div>
+                    <h3 class="service-title">Manicure & Pedicure</h3>
+                    <p class="service-desc">Kompleksowa pielęgnacja dłoni i stóp. Precyzyjne wykonanie, trwałe stylizacje hybrydowe oraz zabiegi regeneracyjne.</p>
+                </div>
+
+                <div class="service-card fade-in-element">
+                    <div class="service-icon">👁️</div>
+                    <h3 class="service-title">Oprawa Oczu</h3>
+                    <p class="service-desc">Lifting, laminacja rzęs oraz henna pudrowa z geometrią brwi. Podkreśl swoje spojrzenie w naturalny i elegancki sposób.</p>
+                </div>
+
+                <div class="service-card fade-in-element">
+                    <div class="service-icon">🌿</div>
+                    <h3 class="service-title">Masaże Relaksacyjne</h3>
+                    <p class="service-desc">Wyciszające masaże twarzy i ciała, eliminujące napięcie i stres. Chwila głębokiego relaksu, na którą zasługujesz.</p>
+                </div>
+
+                <div class="service-card fade-in-element">
+                    <div class="service-icon">💧</div>
+                    <h3 class="service-title">Mezoterapia & Igłowa</h3>
+                    <p class="service-desc">Głębokie odżywienie i regeneracja skóry na poziomie komórkowym. Skuteczna walka z oznakami starzenia.</p>
+                </div>
+
+                <div class="service-card fade-in-element">
+                    <div class="service-icon">⚡</div>
+                    <h3 class="service-title">Depilacja Laserowa</h3>
+                    <p class="service-desc">Nowoczesna, bezpieczna i bezbolesna metoda trwałego usuwania owłosienia z gwarancją gładkiej skóry.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing section-padding" id="cennik">
+        <div class="container">
+            <div class="section-header fade-in-element">
+                <span class="section-subtitle">Transparentność</span>
+                <h2 class="section-title">Cennik Usług</h2>
+                <p class="section-description">Inwestycja w Twoje piękno i samopoczucie. Sprawdź proponowane ceny naszych najpopularniejszych zabiegów.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card fade-in-element">
+                    <div class="pricing-info">
+                        <h4>Manicure Hybrydowy</h4>
+                        <p>Opracowanie skórek, nadanie kształtu, lakier hybrydowy</p>
+                    </div>
+                    <div class="pricing-price">od 110 zł</div>
+                </div>
+
+                <div class="pricing-card fade-in-element">
+                    <div class="pricing-info">
+                        <h4>Pedicure Spa z Malowaniem</h4>
+                        <p>Kąpiel stóp, peeling, opracowanie podeszwy, hybryda</p>
+                    </div>
+                    <div class="pricing-price">od 160 zł</div>
+                </div>
+
+                <div class="pricing-card fade-in-element">
+                    <div class="pricing-info">
+                        <h4>Zabieg Nawilżająco-Regenerujący</h4>
+                        <p>Peeling, ampułka, masaż twarzy, maska dobrana do skóry</p>
+                    </div>
+                    <div class="pricing-price">od 190 zł</div>
+                </div>
+
+                <div class="pricing-card fade-in-element">
+                    <div class="pricing-info">
+                        <h4>Laminacja Rzęs i Brwi</h4>
+                        <p>Odżywienie, podkręcenie oraz koloryzacja z regulacją</p>
+                    </div>
+                    <div class="pricing-price">od 150 zł</div>
+                </div>
+
+                <div class="pricing-card fade-in-element">
+                    <div class="pricing-info">
+                        <h4>Mezoterapia Mikroigłowa</h4>
+                        <p>Intensywna odbudowa, wygładzenie zmarszczek i blizn</p>
+                    </div>
+                    <div class="pricing-price">od 280 zł</div>
+                </div>
+
+                <div class="pricing-card fade-in-element">
+                    <div class="pricing-info">
+                        <h4>Masaż Twarzy Kobido</h4>
+                        <p>Starożytny rytuał liftingujący i rozluźniający</p>
+                    </div>
+                    <div class="pricing-price">od 200 zł</div>
+                </div>
+            </div>
+
+            <p class="pricing-note fade-in-element">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="why-us section-padding" id="dlaczego-my">
+        <div class="container">
+            <div class="section-header fade-in-element">
+                <span class="section-subtitle">Nasze Atuty</span>
+                <h2 class="section-title">Dlaczego Wybrać Salon MEGA?</h2>
+                <p class="section-description">Agnieszka Chomicka gwarantuje profesjonalizm i dbałość o najwyższy standard każdej wizyty.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card fade-in-element">
+                    <div class="feature-number">01</div>
+                    <h3 class="feature-title">Doświadczenie</h3>
+                    <p class="feature-desc">Lata praktyki i ciągłe podnoszenie kwalifikacji na certyfikowanych szkoleniach.</p>
+                </div>
+
+                <div class="feature-card fade-in-element">
+                    <div class="feature-number">02</div>
+                    <h3 class="feature-title">Sterylność & Bezpieczeństwo</h3>
+                    <p class="feature-desc">Używamy sterylnych narzędzi jednolitej jakości oraz autoklawu medycznego.</p>
+                </div>
+
+                <div class="feature-card fade-in-element">
+                    <div class="feature-number">03</div>
+                    <h3 class="feature-title">Indywidualne Podejście</h3>
+                    <p class="feature-desc">Każdy zabieg poprzedzamy wywiadem i dokładną analizą potrzeb Twojej skóry.</p>
+                </div>
+
+                <div class="feature-card fade-in-element">
+                    <div class="feature-number">04</div>
+                    <h3 class="feature-title">Komfort & Relaks</h3>
+                    <p class="feature-desc">Kameralne wnętrze, kojąca muzyka i pyszna kawa pozwolą Ci na pełną regenerację.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section-padding" id="opinie">
+        <div class="container">
+            <div class="section-header fade-in-element">
+                <span class="section-subtitle">Głos Klientów</span>
+                <h2 class="section-title">Co Mówią o Nas Inni</h2>
+                <span class="demo-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card fade-in-element">
+                    <p class="review-quote">"Pani Agnieszka to prawdziwa profesjonalistka z niezwykłym wyczuciem estetyki. Paznokcie hybrydowe trzymają się idealnie, a atmosfera w salonie sprawia, że zawsze chętnie wracam."</p>
+                    <div class="review-author">
+                        <div class="avatar-placeholder">K</div>
+                        <div class="author-info">
+                            <h5>Karolina W.</h5>
+                            <p>Klientka regularna</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card fade-in-element">
+                    <p class="review-quote">"Zabieg pielęgnacyjny na twarz przeszedł moje najśmielsze oczekiwania. Skóra jest promienna i nawilżona. Bardzo czysto, elegancko i komfortowo. Polecam serdecznie!"</p>
+                    <div class="review-author">
+                        <div class="avatar-placeholder">M</div>
+                        <div class="author-info">
+                            <h5>Magdalena K.</h5>
+                            <p>Klientka</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card fade-in-element">
+                    <p class="review-quote">"Wspaniałe miejsce w Białymstoku na chwile relaksu. Masaż twarzy w wykonaniu Pani Agnieszki to majstersztyk. Wyszłam odprężona jak nigdy."</p>
+                    <div class="review-author">
+                        <div class="avatar-placeholder">E</div>
+                        <div class="author-info">
+                            <h5>Ewa T.</h5>
+                            <p>Klientka</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="kontakt">
+        <div class="container">
+            <div class="section-header fade-in-element">
+                <span class="section-subtitle">Rezerwacja</span>
+                <h2 class="section-title">Skontaktuj się z Nami</h2>
+                <p class="section-description">Zadzwoń i napisz, aby zaplanować swoją wizytę w salonie.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info fade-in-element">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Adres Salonu</h4>
+                            <p>Salon Kosmetyczny MEGA Agnieszka Chomicka</p>
+                            <p>ul. Bolesława Chrobrego 1a/3, Białystok</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>Telefon</h4>
+                            <p><a href="tel:516575620">516 575 620</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-details">
+                            <h4>E-mail</h4>
+                            <p><a href="mailto:rybkainietylko@onet.pl">rybkainietylko@onet.pl</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-wrapper fade-in-element">
+                    <iframe 
+                        class="map-iframe"
+                        src="https://www.google.com/maps?q=ul.%20Boles%C5%82awa%20Chrobrego%201a%2F3%2C%20Bia%C5%82ystok%2C%20Bia%C5%82ystok&output=embed" 
+                        loading="lazy" 
+                        allowfullscreen>
+                    </iframe>
+                    <div class="map-action">
+                        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Boles%C5%82awa%20Chrobrego%201a%2F3%2C%20Bia%C5%82ystok%2C%20Bia%C5%82ystok" target="_blank" rel="noopener" class="btn btn-gold">
+                            Otwórz w Mapach Google
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div>
+                <p>&copy; <span id="year"></span> Salon Kosmetyczny MEGA Agnieszka Chomicka. Wszelkie prawa zastrzeżone.</p>
+            </div>
+            <div>
+                <p>Projekt zrealizowany z klasą & <span class="footer-gold">Luksusem</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile Call Button -->
+    <a href="tel:516575620" class="sticky-call-mobile">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        <span>Zadzwoń teraz</span>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Set dynamic year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile drawer toggle
+        const hamburgerBtn = document.getElementById('hamburgerBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const overlay = document.getElementById('overlay');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            hamburgerBtn.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+        }
+
+        hamburgerBtn.addEventListener('click', toggleMenu);
+        overlay.addEventListener('click', toggleMenu);
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (mobileMenu.classList.contains('active')) {
+                    toggleMenu();
+                }
+            });
+        });
+
+        // Intersection Observer for smooth fade-in animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-element').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
