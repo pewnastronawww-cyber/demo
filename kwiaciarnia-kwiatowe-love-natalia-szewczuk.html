@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kwiaciarnia Kwiatowe Love Natalia Szewczuk | Klenica</title>
+    <meta name="description" content="Wyjątkowe bukiety, florystyka ślubna, okolicznościowa i wieńce w Klenicy. Kwiaciarnia Kwiatowe Love - świeże kwiaty i pasja w każdym detalu. Zamów z dostawą!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-main: #FAFCF9;
+            --bg-card: #FFFFFF;
+            --text-main: #0F172A;
+            --text-muted: #475569;
+            --accent: #BE123C;
+            --accent-hover: #9F1239;
+            --accent-light: #FFE4E6;
+            --accent-soft: #FFF1F2;
+            --navy-dark: #0F172A;
+            --navy-surface: #1E293B;
+            --border: #E2E8F0;
+            --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+            --shadow-md: 0 12px 24px -4px rgba(15, 23, 42, 0.06);
+            --shadow-lg: 0 20px 32px -8px rgba(15, 23, 42, 0.1);
+            --radius-sm: 12px;
+            --radius-md: 20px;
+            --radius-lg: 32px;
+            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--navy-dark);
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Section layout */
+        .section {
+            padding: 96px 0;
+            position: relative;
+        }
+
+        @media (max-width: 768px) {
+            .section {
+                padding: 64px 0;
+            }
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 680px;
+            margin: 0 auto 56px auto;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 6px 16px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+            border: 1px solid rgba(190, 18, 60, 0.1);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 16px;
+        }
+
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 1.875rem;
+            }
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 16px 32px;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            white-space: nowrap;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #FFFFFF;
+            box-shadow: 0 8px 20px rgba(190, 18, 60, 0.25);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 24px rgba(190, 18, 60, 0.35);
+        }
+
+        .btn-secondary {
+            background-color: #FFFFFF;
+            color: var(--navy-dark);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--navy-dark);
+            background-color: var(--navy-dark);
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+
+        /* Header & Nav */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            font-size: 1.25rem;
+            color: var(--navy-dark);
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--accent), #E11D48);
+            color: white;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(190, 18, 60, 0.2);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .nav-link:hover {
+            color: var(--accent);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            color: var(--navy-dark);
+        }
+
+        /* Mobile Nav Drawer */
+        .mobile-menu {
+            position: fixed;
+            top: 80px;
+            left: 0;
+            width: 100%;
+            background: #FFFFFF;
+            border-bottom: 1px solid var(--border);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-150%);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 999;
+        }
+
+        .mobile-menu.active {
+            transform: translateY(0);
+        }
+
+        .mobile-menu .nav-link {
+            font-size: 1.1rem;
+            padding: 8px 0;
+            border-bottom: 1px solid #F1F5F9;
+        }
+
+        /* Sticky Mobile Call Button */
+        .sticky-mobile-call {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 990;
+            background: var(--accent);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 25px rgba(190, 18, 60, 0.4);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(190, 18, 60, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(190, 18, 60, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(190, 18, 60, 0); }
+        }
+
+        @media (max-width: 992px) {
+            .nav-links {
+                display: none;
+            }
+            .hamburger {
+                display: block;
+            }
+            .sticky-mobile-call {
+                display: flex;
+            }
+            .nav-btn-desktop {
+                display: none;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            padding: 100px 0 120px 0;
+            overflow: hidden;
+            background: radial-gradient(circle at 90% 10%, rgba(254, 205, 211, 0.3) 0%, transparent 40%),
+                        radial-gradient(circle at 10% 90%, rgba(226, 232, 240, 0.5) 0%, transparent 40%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            margin-bottom: 24px;
+            color: var(--navy-dark);
+        }
+
+        .hero-title span {
+            color: var(--accent);
+            background: linear-gradient(135deg, var(--accent), #E11D48);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-description {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .hero-card-wrapper {
+            position: relative;
+        }
+
+        .hero-img-container {
+            position: relative;
+            width: 100%;
+            height: 500px;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            background: linear-gradient(135deg, #FFE4E6 0%, #FECDD3 100%);
+        }
+
+        .hero-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            mix-blend-mode: multiply;
+            opacity: 0.85;
+        }
+
+        .hero-floating-badge {
+            position: absolute;
+            bottom: -20px;
+            left: -20px;
+            background: #FFFFFF;
+            padding: 20px 24px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            border: 1px solid var(--border);
+        }
+
+        .hero-floating-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        @media (max-width: 992px) {
+            .hero {
+                padding: 60px 0 80px 0;
+            }
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+            .hero-content {
+                margin: 0 auto;
+            }
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            .hero-img-container {
+                height: 380px;
+            }
+            .hero-floating-badge {
+                left: 50%;
+                transform: translateX(-50%);
+                bottom: -20px;
+                white-space: nowrap;
+            }
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 32px;
+        }
+
+        .service-card {
+            background: var(--bg-card);
+            padding: 40px 32px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(190, 18, 60, 0.2);
+        }
+
+        .service-icon {
+            width: 64px;
+            height: 64px;
+            background: var(--accent-soft);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin-bottom: 24px;
+            color: var(--accent);
+        }
+
+        .service-title {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .service-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Pricing Section */
+        .pricing-section {
+            background: #F8FAFC;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .pricing-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-md);
+            padding: 32px;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition);
+        }
+
+        .pricing-card:hover {
+            border-color: var(--accent);
+            box-shadow: var(--shadow-md);
+        }
+
+        .pricing-header {
+            margin-bottom: 20px;
+        }
+
+        .pricing-name {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+            margin-bottom: 8px;
+        }
+
+        .pricing-price {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--accent);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .pricing-price span {
+            font-size: 0.9rem;
+            font-weight: 400;
+            color: var(--text-muted);
+        }
+
+        .pricing-note {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* Features Section */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 32px;
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 24px;
+        }
+
+        .feature-number {
+            width: 56px;
+            height: 56px;
+            background: var(--navy-dark);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.25rem;
+            margin: 0 auto 20px auto;
+        }
+
+        .feature-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .feature-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Reviews Section */
+        .reviews-section {
+            background: var(--navy-dark);
+            color: white;
+        }
+
+        .reviews-section .section-title,
+        .reviews-section .section-subtitle {
+            color: white;
+        }
+
+        .reviews-section .section-subtitle {
+            opacity: 0.8;
+        }
+
+        .reviews-section .tag {
+            background: rgba(255, 255, 255, 0.1);
+            color: #FFD1D9;
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+        }
+
+        .review-card {
+            background: var(--navy-surface);
+            padding: 32px;
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .review-text {
+            font-size: 1rem;
+            color: #E2E8F0;
+            line-height: 1.7;
+            margin-bottom: 24px;
+            font-style: italic;
+        }
+
+        .review-author {
+            font-weight: 600;
+            color: #FFFFFF;
+        }
+
+        .demo-notice {
+            text-align: center;
+            margin-top: 40px;
+            display: inline-block;
+            width: 100%;
+            font-size: 0.85rem;
+            color: #94A3B8;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: start;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            width: 52px;
+            height: 52px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-details h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .contact-details p, .contact-details a {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        .contact-details a:hover {
+            color: var(--accent);
+        }
+
+        .map-wrapper {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border);
+            background: #E2E8F0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .map-iframe {
+            width: 100%;
+            height: 350px;
+            border: 0;
+        }
+
+        .map-btn-container {
+            padding: 16px;
+            background: #FFFFFF;
+            text-align: center;
+            border-top: 1px solid var(--border);
+        }
+
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Footer */
+        .footer {
+            background: #090D16;
+            color: #94A3B8;
+            padding: 40px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 0.9rem;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        /* Scroll Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                </div>
+                <span>Kwiatowe Love</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#uslugi" class="nav-link">Usługi</a>
+                <a href="#cennik" class="nav-link">Cennik</a>
+                <a href="#dlaczego-my" class="nav-link">Dlaczego my</a>
+                <a href="#opinie" class="nav-link">Opinie</a>
+                <a href="#kontakt" class="nav-link">Kontakt</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="tel:607989473" class="btn btn-primary nav-btn-desktop">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>607 989 473</span>
+                </a>
+                <button class="hamburger" id="hamburger-btn" aria-label="Otwórz menu">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#uslugi" class="nav-link mobile-link">Usługi</a>
+        <a href="#cennik" class="nav-link mobile-link">Cennik</a>
+        <a href="#dlaczego-my" class="nav-link mobile-link">Dlaczego my</a>
+        <a href="#opinie" class="nav-link mobile-link">Opinie</a>
+        <a href="#kontakt" class="nav-link mobile-link">Kontakt</a>
+        <a href="tel:607989473" class="btn btn-primary" style="width: 100%; margin-top: 8px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Zadzwoń teraz</span>
+        </a>
+    </div>
+
+    <!-- Floating Mobile Call Button -->
+    <a href="tel:607989473" class="sticky-mobile-call" aria-label="Zadzwoń">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content fade-in">
+                <span class="tag">Kwiaciarnia w Klenicy</span>
+                <h1 class="hero-title">Tworzymy kompozycje, które <span>wyrażają więcej</span> niż słowa</h1>
+                <p class="hero-description">Kwiaciarnia Kwiatowe Love Natalia Szewczuk to miejsce, gdzie pasja do florystyki łączy się z najwyższą świeżością kwiatów. Przygotowujemy bukiety na każdą okazję.</p>
+                <div class="hero-buttons">
+                    <a href="tel:607989473" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Zadzwoń teraz
+                    </a>
+                    <a href="#uslugi" class="btn btn-secondary">Zobacz ofertę</a>
+                </div>
+            </div>
+            <div class="hero-card-wrapper fade-in">
+                <div class="hero-img-container">
+                    <img src="https://loremflickr.com/1600/900/modern-local-business,service-professional" alt="Florystyka i bukiety Kwiatowe Love" class="hero-img" loading="lazy">
+                </div>
+                <div class="hero-floating-badge">
+                    <div class="hero-floating-icon">🌸</div>
+                    <div>
+                        <strong style="display: block; color: var(--navy-dark); font-size: 1rem;">Zawsze świeże kwiaty</strong>
+                        <span style="color: var(--text-muted); font-size: 0.875rem;">Dostawy od lokalnych dostawców</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="uslugi">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="tag">Nasza oferta</span>
+                <h2 class="section-title">Kwiaty dopasowane do Twoich potrzeb</h2>
+                <p class="section-subtitle">Dbamy o każdy detal, dostarczając wyjątkowe aranżacje kwiatowe na każdą uroczystość.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">💐</div>
+                    <h3 class="service-title">Bukiety Okolicznościowe</h3>
+                    <p class="service-desc">Wyjątkowe kompozycje na urodziny, imieniny, rocznice czy podziękowania. Tworzone z pasją i wyczuciem estetyki.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">💍</div>
+                    <h3 class="service-title">Florystyka Ślubna</h3>
+                    <p class="service-desc">Kompleksowa oprawa kwiatowa ślubu: bukiety ślubne, butonierki, dekoracje kościoła oraz sali weselnej.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">🌿</div>
+                    <h3 class="service-title">Florystyka Pogrzebowa</h3>
+                    <p class="service-desc">Eleganckie wieńce, wiązanki oraz palmy pogrzebowe. Tworzone z należytą powagą i szacunkiem.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">🪴</div>
+                    <h3 class="service-title">Kwiaty Doniczkowe</h3>
+                    <p class="service-desc">Szeroki wybór zdrowych roślin doniczkowych do domu i biura oraz fachowe doradztwo w pielęgnacji.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">🎁</div>
+                    <h3 class="service-title">Kompozycje w Boxach</h3>
+                    <p class="service-desc">Nowoczesne i trwałe boxy kwiatowe – idealny, elegancki prezent, który nie wymaga wazonu.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">🚗</div>
+                    <h3 class="service-title">Dostawa Kwiatów</h3>
+                    <p class="service-desc">Dostarczamy świeże bukiety bezpośrednio pod wskazany adres na terenie Klenicy i okolic.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing-section" id="cennik">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="tag">Transparentność</span>
+                <h2 class="section-title">Orientacyjny cennik</h2>
+                <p class="section-subtitle">Oferujemy najwyższą jakość w uczciwych cenach.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card fade-in">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Bukiet okolicznościowy</div>
+                        <div class="pricing-price">od 60 zł</div>
+                    </div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Świeże kwiaty cięte dobrane według Twoich preferencji.</p>
+                </div>
+                <div class="pricing-card fade-in">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Flowerbox (kwiaty w pudełku)</div>
+                        <div class="pricing-price">od 90 zł</div>
+                    </div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Trwała i elegancka kompozycja w ozdobnym pudełku.</p>
+                </div>
+                <div class="pricing-card fade-in">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Bukiet Ślubny</div>
+                        <div class="pricing-price">od 180 zł</div>
+                    </div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Indywidualnie projektowany bukiet dla Panny Młodej.</p>
+                </div>
+                <div class="pricing-card fade-in">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Wiązanka Pogrzebowa</div>
+                        <div class="pricing-price">od 100 zł</div>
+                    </div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Klasyczna wiązanka z wyselekcjonowanych kwiatów.</p>
+                </div>
+                <div class="pricing-card fade-in">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Wieniec Pogrzebowy</div>
+                        <div class="pricing-price">od 220 zł</div>
+                    </div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Okazały wieniec na naturalnym podkładzie ze świerku.</p>
+                </div>
+                <div class="pricing-card fade-in">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Stroiki i Dekoracje Sezonowe</div>
+                        <div class="pricing-price">od 50 zł</div>
+                    </div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Ręcznie robione stroiki świąteczne i okolicznościowe.</p>
+                </div>
+            </div>
+            <p class="pricing-note fade-in">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="section" id="dlaczego-my">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="tag">Atuty</span>
+                <h2 class="section-title">Dlaczego warto wybrać Kwiatowe Love?</h2>
+                <p class="section-subtitle">Poznaj powody, dla których Klienci z Klenicy i okolic wracają do naszej kwiaciarni.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item fade-in">
+                    <div class="feature-number">1</div>
+                    <h3 class="feature-title">Gwarancja Świeżości</h3>
+                    <p class="feature-desc">Selekcjonujemy kwiaty najwyższej jakości, co gwarantuje ich długą trwałość w wazonie.</p>
+                </div>
+                <div class="feature-item fade-in">
+                    <div class="feature-number">2</div>
+                    <h3 class="feature-title">Indywidualne Podejście</h3>
+                    <p class="feature-desc">Słuchamy Twoich potrzeb i tworzymy kompozycje szyte na miarę każdej okazji.</p>
+                </div>
+                <div class="feature-item fade-in">
+                    <div class="feature-number">3</div>
+                    <h3 class="feature-title">Lokalna Pasja</h3>
+                    <p class="feature-desc">Jako lokalna firma w Klenicy wkładamy całe serce w rozwój naszej pracowni florystycznej.</p>
+                </div>
+                <div class="feature-item fade-in">
+                    <div class="feature-number">4</div>
+                    <h3 class="feature-title">Szybka Realizacja</h3>
+                    <p class="feature-desc">Sprawnie realizujemy zamówienia telefoniczne oraz dostawy pod wybrany adres.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews-section" id="opinie">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="tag">Opinie</span>
+                <h2 class="section-title">Co mówią nasi Klienci</h2>
+                <p class="section-subtitle">Wasza satysfakcja jest dla nas najważniejszą nagrodą.</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card fade-in">
+                    <p class="review-text">"Zamawiałam bukiet na urodziny mamy. Kwiaty były przepiękne, wyjątkowo świeże i stały niemal dwa tygodnie! Gorąco polecam panią Natalię."</p>
+                    <div class="review-author">— Anna M.</div>
+                </div>
+                <div class="review-card fade-in">
+                    <p class="review-text">"Florystyka ślubna wykonana na najwyższym poziomie. Bukiet ślubny przeszedł moje najśmielsze oczekiwania. Dziękujemy bardzo!"</p>
+                    <div class="review-author">— Karolina i Tomasz</div>
+                </div>
+                <div class="review-card fade-in">
+                    <p class="review-text">"Zawsze pełen profesjonalizm, szybki kontakt telefoniczny i piękne kompozycje na miejscu w Klenicy. Najlepsza kwiaciarnia w okolicy."</p>
+                    <div class="review-author">— Piotr K.</div>
+                </div>
+            </div>
+            <span class="demo-notice fade-in">Przykładowe opinie (wersja demonstracyjna)</span>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="kontakt">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="tag">Kontakt</span>
+                <h2 class="section-title">Odwiedź nas lub zadzwoń</h2>
+                <p class="section-subtitle">Jesteśmy do Twojej dyspozycji. Skontaktuj się z nami, aby złożyć zamówienie.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Adres Kwiaciarni</h4>
+                            <p>Kwiaciarnia Kwiatowe Love Natalia Szewczuk</p>
+                            <p>ul. Bolesława Chrobrego 62, Klenica</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefon</h4>
+                            <p><a href="tel:607989473">607 989 473</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4>E-mail</h4>
+                            <p><a href="mailto:monikanowak8312@gmail.com">monikanowak8312@gmail.com</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-wrapper fade-in">
+                    <iframe class="map-iframe" src="https://www.google.com/maps?q=ul.%20Boles%C5%82awa%20Chrobrego%2062%2C%20Klenica%2C%20Klenica&output=embed" loading="lazy" allowfullscreen></iframe>
+                    <div class="map-btn-container">
+                        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Boles%C5%82awa%20Chrobrego%2062%2C%20Klenica%2C%20Klenica" target="_blank" rel="noopener" class="btn btn-secondary" style="width: 100%;">
+                            Otwórz w Mapach Google
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div>
+                <strong>Kwiaciarnia Kwiatowe Love Natalia Szewczuk</strong>
+                <p>Klenica, ul. Bolesława Chrobrego 62</p>
+            </div>
+            <div>
+                <p>&copy; <span id="year"></span> Kwiatowe Love. Wszystkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Set dynamic current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        hamburgerBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+            });
+        });
+
+        // Intersection Observer for Scroll Fade-In Effect
+        const fadeElements = document.querySelectorAll('.fade-in');
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        fadeElements.forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
