@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Małgorzata Tomeczek Gardenia - Kwiaciarnia Zakrzów | Wyjątkowe Kompozycje Kwiatowe</title>
+    <meta name="description" content="Kwiaciarnia Gardenia w Zakrzowie przy ul. Mickiewicza 13. Oferujemy świeże kwiaty, kompozycje okolicznościowe, bukiety ślubne i wieńce. Zadzwoń: 506 112 964.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-main: #0B0F19;
+            --bg-card: #151C2C;
+            --bg-card-hover: #1E293B;
+            --bg-nav: rgba(11, 15, 25, 0.85);
+            --accent: #10B981;
+            --accent-hover: #059669;
+            --accent-glow: rgba(16, 185, 129, 0.15);
+            --text-main: #F8FAFC;
+            --text-muted: #94A3B8;
+            --border: rgba(255, 255, 255, 0.08);
+            --border-hover: rgba(16, 185, 129, 0.3);
+            --font-heading: 'Plus Jakarta Sans', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            color: var(--text-main);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        @media (max-width: 768px) {
+            .section-padding {
+                padding: 60px 0;
+            }
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px;
+        }
+
+        .section-subtitle {
+            display: inline-block;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 12px;
+            background: var(--accent-glow);
+            padding: 6px 16px;
+            border-radius: 50px;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 1.875rem;
+            }
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 28px;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            outline: none;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #042F2E;
+            box-shadow: 0 4px 20px rgba(16, 185, 129, 0.4);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.5);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--text-muted);
+            transform: translateY(-2px);
+        }
+
+        /* Header / Navbar */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: var(--bg-nav);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border);
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-main);
+        }
+
+        .logo-icon {
+            width: 36px;
+            height: 36px;
+            background: var(--accent-glow);
+            border: 1px solid var(--accent);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+        }
+
+        .logo-text span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-muted);
+        }
+
+        .nav-link:hover {
+            color: var(--accent);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-main);
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 120px;
+            padding-bottom: 80px;
+            overflow: hidden;
+            background: linear-gradient(135deg, rgba(11, 15, 25, 0.95) 0%, rgba(21, 28, 44, 0.85) 100%), 
+                        url('https://loremflickr.com/1600/900/modern-local-business,service-professional') center/cover no-repeat;
+        }
+
+        .hero-glow {
+            position: absolute;
+            top: 20%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, rgba(11, 15, 25, 0) 70%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border);
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        .hero-badge-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--accent);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--accent);
+        }
+
+        .hero-title {
+            font-size: 3.75rem;
+            letter-spacing: -0.03em;
+            margin-bottom: 24px;
+            background: linear-gradient(180deg, #FFFFFF 0%, #94A3B8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        .hero-description {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            max-width: 640px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .service-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 32px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--border-hover);
+            background: var(--bg-card-hover);
+            box-shadow: var(--shadow);
+        }
+
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            background: var(--accent-glow);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            color: var(--accent);
+            font-size: 1.75rem;
+        }
+
+        .service-title {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+        }
+
+        .service-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Pricing Section */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .pricing-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition);
+        }
+
+        .pricing-card:hover {
+            border-color: var(--border-hover);
+            transform: translateY(-4px);
+        }
+
+        .pricing-header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+
+        .pricing-name {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+        }
+
+        .pricing-price {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 24px;
+        }
+
+        .pricing-feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+
+        .pricing-note {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        /* Why Us Section */
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+        }
+
+        .why-us-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 32px;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .why-us-card:hover {
+            border-color: var(--border-hover);
+        }
+
+        .why-us-number {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 12px;
+            opacity: 0.8;
+        }
+
+        .why-us-title {
+            font-size: 1.15rem;
+            margin-bottom: 12px;
+        }
+
+        .why-us-desc {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Testimonials Section */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .review-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .review-text {
+            color: var(--text-muted);
+            font-style: italic;
+            margin-bottom: 24px;
+            font-size: 0.95rem;
+        }
+
+        .review-author {
+            font-weight: 600;
+            font-family: var(--font-heading);
+            color: var(--text-main);
+        }
+
+        .demo-tag {
+            text-align: center;
+            display: inline-block;
+            margin: 0 auto 20px;
+            width: 100%;
+            font-size: 0.85rem;
+            color: var(--accent);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .contact-info {
+            display: grid;
+            gap: 24px;
+        }
+
+        .contact-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--accent-glow);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+
+        .contact-label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+
+        .contact-value {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .map-wrapper {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 320px;
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Footer */
+        .footer {
+            background: #070A11;
+            border-top: 1px solid var(--border);
+            padding: 40px 0;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+
+        /* Mobile Sticky CTA */
+        .mobile-sticky-cta {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            z-index: 999;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+
+        @media (max-width: 768px) {
+            .mobile-sticky-cta {
+                display: block;
+            }
+            .mobile-sticky-cta .btn {
+                width: 100%;
+                padding: 16px;
+                font-size: 1.1rem;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: var(--bg-main);
+                border-bottom: 1px solid var(--border);
+                flex-direction: column;
+                padding: 20px;
+                gap: 20px;
+                transform: translateY(-150%);
+                transition: transform 0.3s ease-in-out;
+            }
+
+            .nav-links.active {
+                transform: translateY(0);
+            }
+
+            .mobile-toggle {
+                display: block;
+            }
+
+            .nav-actions .btn-desktop {
+                display: none;
+            }
+        }
+
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">🌸</div>
+                <div class="logo-text">Gardenia <span>Zakrzów</span></div>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+                <li><a href="#cennik" class="nav-link">Cennik</a></li>
+                <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+                <li><a href="#opinie" class="nav-link">Opinie</a></li>
+                <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="tel:506112964" class="btn btn-primary btn-desktop" style="padding: 10px 20px; font-size: 0.9rem;">
+                    📞 506 112 964
+                </a>
+                <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Otwórz menu">
+                    ☰
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-glow"></div>
+        <div class="container">
+            <div class="hero-content fade-in">
+                <div class="hero-badge">
+                    <span class="hero-badge-dot"></span>
+                    Kwiaciarnia w Zakrzowie
+                </div>
+                <h1 class="hero-title">Wyjątkowe kompozycje kwiatowe na każdą okazję</h1>
+                <p class="hero-description">
+                    Tworzymy z pasją niepowtarzalne bukiety, dekoracje ślubne oraz florystykę żałobną. Świeże kwiaty, autorskie projekty i profesjonalne doradztwo Małgorzaty Tomeczek.
+                </p>
+                <div class="hero-buttons">
+                    <a href="tel:506112964" class="btn btn-primary">
+                        📞 Zadzwoń teraz
+                    </a>
+                    <a href="#uslugi" class="btn btn-secondary">
+                        Zobacz ofertę
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="uslugi" class="section-padding">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Oferta</span>
+                <h2 class="section-title">Co dla Ciebie stworzymy?</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">💐</div>
+                    <h3 class="service-title">Bukiety Okolicznościowe</h3>
+                    <p class="service-desc">Wyjątkowe kompozycje na urodziny, imieniny, rocznice czy podziękowania. Zawsze ze świeżych, selekcjonowanych kwiatów.</p>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">💍</div>
+                    <h3 class="service-title">Florystyka Ślubna</h3>
+                    <p class="service-desc">Kompleksowa oprawa kwiatowa ślubów: bukiety ślubne, butonierki, dekoracje kościoła, sali weselnej oraz aut.</p>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">🕊️</div>
+                    <h3 class="service-title">Florystyka Żałobna</h3>
+                    <p class="service-desc">Eleganckie wieńce, wiązanki pogrzebowe oraz stroiki na cmentarz wykonane z należytą powagą i dbałością o detale.</p>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">🪴</div>
+                    <h3 class="service-title">Rośliny Doniczkowe</h3>
+                    <p class="service-desc">Szeroki wybór zdrowych roślin doniczkowych do domu i biura oraz profesjonalne porady dotyczące ich pielęgnacji.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="cennik" class="section-padding" style="background: rgba(255,255,255,0.01);">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Cennik</span>
+                <h2 class="section-title">Orientacyjny cennik usług</h2>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card fade-in">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Bukiet Okolicznościowy</h3>
+                        <div class="pricing-price">od 60 zł</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="pricing-feature">✓ Świeże kwiaty cięte</li>
+                        <li class="pricing-feature">✓ Personalizowana kolorystyka</li>
+                        <li class="pricing-feature">✓ Ozdobne zapakowanie</li>
+                    </ul>
+                    <a href="tel:506112964" class="btn btn-secondary" style="width: 100%;">Zamów bukiet</a>
+                </div>
+
+                <div class="pricing-card fade-in">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Bukiet Ślubny</h3>
+                        <div class="pricing-price">od 180 zł</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="pricing-feature">✓ Indywidualny projekt</li>
+                        <li class="pricing-feature">✓ Dopasowanie do stylizacji</li>
+                        <li class="pricing-feature">✓ Butonierka dla Pana Młodego gratis</li>
+                    </ul>
+                    <a href="tel:506112964" class="btn btn-secondary" style="width: 100%;">Zapytaj o termin</a>
+                </div>
+
+                <div class="pricing-card fade-in">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Wieniec Pogrzebowy</h3>
+                        <div class="pricing-price">od 150 zł</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="pricing-feature">✓ Trwałe podłoże i rośliny</li>
+                        <li class="pricing-feature">✓ Szarfa z dedykacją w cenie</li>
+                        <li class="pricing-feature">✓ Eleganckie wykończenie</li>
+                    </ul>
+                    <a href="tel:506112964" class="btn btn-secondary" style="width: 100%;">Złóż zamówienie</a>
+                </div>
+
+                <div class="pricing-card fade-in">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Kompozycja w Naczyniu</h3>
+                        <div class="pricing-price">od 80 zł</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="pricing-feature">✓ Stroiki w gąbce florystycznej</li>
+                        <li class="pricing-feature">✓ Dłuższa żywotność kwiatów</li>
+                        <li class="pricing-feature">✓ Gotowe do postawienia</li>
+                    </ul>
+                    <a href="tel:506112964" class="btn btn-secondary" style="width: 100%;">Zamów kompozycję</a>
+                </div>
+            </div>
+
+            <p class="pricing-note fade-in">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="dlaczego-my" class="section-padding">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Atuty</span>
+                <h2 class="section-title">Dlaczego warto wybrać Gardenię?</h2>
+            </div>
+
+            <div class="why-us-grid">
+                <div class="why-us-card fade-in">
+                    <div class="why-us-number">01</div>
+                    <h3 class="why-us-title">Zawsze świeże kwiaty</h3>
+                    <p class="why-us-desc">Dbamy o stałe dostawy, co gwarantuje długą żywotność i piękny wygląd naszych bukietów.</p>
+                </div>
+
+                <div class="why-us-card fade-in">
+                    <div class="why-us-number">02</div>
+                    <h3 class="why-us-title">Indywidualne podejście</h3>
+                    <p class="why-us-desc">Każda kompozycja tworzona jest z uwzględnieniem Twoich upodobań i charakteru okazji.</p>
+                </div>
+
+                <div class="why-us-card fade-in">
+                    <div class="why-us-number">03</div>
+                    <h3 class="why-us-title">Wieloletnie doświadczenie</h3>
+                    <p class="why-us-desc">Małgorzata Tomeczek gwarantuje najwyższy poziom florystycznego rzemiosła i doradztwa.</p>
+                </div>
+
+                <div class="why-us-card fade-in">
+                    <div class="why-us-number">04</div>
+                    <h3 class="why-us-title">Lokalna kwiaciarnia</h3>
+                    <p class="why-us-desc">Jesteśmy blisko Ciebie w Zakrzowie przy ul. Mickiewicza 13, zawsze gotowi do pomocy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="opinie" class="section-padding" style="background: rgba(255,255,255,0.01);">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Opinie</span>
+                <h2 class="section-title">Co mówią nasi klienci?</h2>
+            </div>
+
+            <div class="demo-tag fade-in">Przykładowe opinie (wersja demonstracyjna)</div>
+
+            <div class="reviews-grid">
+                <div class="review-card fade-in">
+                    <p class="review-text">"Pani Małgorzata przygotowała piękny bukiet na rocznicę ślubu. Kwiaty wyglądały świeżo i zachwycały jeszcze przez dwa tygodnie! Gorąco polecam tę kwiaciarnię."</p>
+                    <div class="review-author">Anna M.</div>
+                </div>
+
+                <div class="review-card fade-in">
+                    <p class="review-text">"Zamawiałem oprawę kwiatową na uroczystość rodzinną. Wszystko wykonane na czas, z niesamowitym wyczuciem smaku i w bardzo rozsądnej cenie."</p>
+                    <div class="review-author">Piotr K.</div>
+                </div>
+
+                <div class="review-card fade-in">
+                    <p class="review-text">"Najlepsza kwiaciarnia w okolicy. Zawsze można liczyć na profesjonalną poradę i uśmiech. Bukiety ślubne przerosły nasze najśmielsze oczekiwania!"</p>
+                    <div class="review-author">Karolina i Tomasz</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontakt" class="section-padding">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-subtitle">Kontakt</span>
+                <h2 class="section-title">Odwiedź nas lub zadzwoń</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <div class="contact-label">Adres kwiaciarni</div>
+                            <div class="contact-value">ul. Mickiewicza 13, Zakrzów</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <div class="contact-label">Telefon</div>
+                            <div class="contact-value"><a href="tel:506112964" style="color: var(--accent);">506 112 964</a></div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <div class="contact-label">E-mail</div>
+                            <div class="contact-value"><a href="mailto:wanda.piotrowska2@wp.pl">wanda.piotrowska2@wp.pl</a></div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">👤</div>
+                        <div>
+                            <div class="contact-label">Właściciel</div>
+                            <div class="contact-value">Małgorzata Tomeczek</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-wrapper fade-in">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps?q=ul.%20Mickiewicza%2013%2C%20Zakrz%C3%B3w&output=embed" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Mickiewicza%2013%2C%20Zakrz%C3%B3w" target="_blank" rel="noopener" class="btn btn-secondary" style="width: 100%;">
+                        🗺️ Otwórz w Mapach Google
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="logo">
+                <div class="logo-icon">🌸</div>
+                <div class="logo-text">Gardenia <span>Zakrzów</span></div>
+            </div>
+            <p>© 2023 Małgorzata Tomeczek Gardenia. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="mobile-sticky-cta">
+        <a href="tel:506112964" class="btn btn-primary">
+            📞 Zadzwoń: 506 112 964
+        </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.textContent = navLinks.classList.contains('active') ? '✕' : '☰';
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.textContent = '☰';
+            });
+        });
+
+        // Scroll Animation (Intersection Observer)
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
