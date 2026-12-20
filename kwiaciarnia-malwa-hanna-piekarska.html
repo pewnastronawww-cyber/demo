@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kwiaciarnia Malwa Hanna Piekarska - Kwiaty i Bukiety Lubanie</title>
+  <meta name="description" content="Kwiaciarnia Malwa w Lubaniu. Piękne bukiety okolicznościowe, florystyka ślubna i pogrzebowa, aranżacje roślinne. Zadzwoń: 570 974 762.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg-light: #FAFAFC;
+      --bg-white: #FFFFFF;
+      --primary-dark: #0F172A;
+      --navy-card: #1E293B;
+      --accent: #E11D48;
+      --accent-hover: #BE123C;
+      --accent-light: #FFE4E6;
+      --text-main: #334155;
+      --text-muted: #64748B;
+      --border: #E2E8F0;
+      --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 20px 30px -10px rgba(15, 23, 42, 0.12);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-light);
+      overflow-x: hidden;
+    }
+
+    body {
+      overflow-x: hidden;
+      width: 100%;
+      position: relative;
+    }
+
+    h1, h2, h3, h4, .brand-font {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section-padding {
+      padding: 90px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title span {
+      color: var(--accent);
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .section-title h2 {
+      font-size: 2.25rem;
+      color: var(--primary-dark);
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      font-weight: 600;
+      border-radius: 50px;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+      font-size: 1rem;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: white;
+      box-shadow: 0 10px 20px rgba(225, 29, 72, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 24px rgba(225, 29, 72, 0.35);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--primary-dark);
+      border: 2px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary-dark);
+      background-color: var(--primary-dark);
+      color: white;
+    }
+
+    /* HEADER & NAV */
+    .header {
+      position: sticky;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      z-index: 1000;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.35rem;
+      color: var(--primary-dark);
+    }
+
+    .logo-icon {
+      width: 38px;
+      height: 38px;
+      background: var(--accent-light);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-weight: 500;
+      color: var(--text-main);
+      transition: var(--transition);
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .phone-btn-compact {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-light);
+      color: var(--accent);
+      padding: 10px 18px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+
+    .phone-btn-compact:hover {
+      background: var(--accent);
+      color: white;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 5px;
+      z-index: 1001;
+    }
+
+    .hamburger span {
+      width: 24px;
+      height: 2.5px;
+      background-color: var(--primary-dark);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      position: relative;
+      padding: 120px 0 100px;
+      background: radial-gradient(circle at 90% 10%, rgba(225, 29, 72, 0.05) 0%, transparent 40%),
+                  radial-gradient(circle at 10% 90%, rgba(15, 23, 42, 0.03) 0%, transparent 40%),
+                  var(--bg-light);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      font-size: 3.5rem;
+      line-height: 1.1;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 24px;
+      letter-spacing: -1px;
+    }
+
+    .hero-content h1 span {
+      color: var(--accent);
+      display: inline-block;
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      line-height: 1.6;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .hero-image-wrapper {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      background: linear-gradient(135deg, var(--primary-dark), #1e293b);
+      aspect-ratio: 4/3;
+    }
+
+    .hero-img-bg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background-image: linear-gradient(to bottom, rgba(15, 23, 42, 0.2), rgba(15, 23, 42, 0.6)), url('https://loremflickr.com/1600/900/modern-local-business,service-professional');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: flex-end;
+      padding: 30px;
+    }
+
+    .hero-badge {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      padding: 16px 24px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+    }
+
+    .hero-badge p {
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .hero-badge span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* SERVICES */
+    .services {
+      background: var(--bg-white);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .service-card {
+      background: var(--bg-light);
+      padding: 36px 30px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(225, 29, 72, 0.3);
+      background: var(--bg-white);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background: var(--accent-light);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      margin-bottom: 24px;
+      color: var(--accent);
+    }
+
+    .service-card h3 {
+      font-size: 1.3rem;
+      color: var(--primary-dark);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    /* PRICING */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+      margin-bottom: 30px;
+    }
+
+    .pricing-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .pricing-card:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .pricing-info h3 {
+      font-size: 1.15rem;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+    }
+
+    .pricing-info p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .pricing-price {
+      text-align: right;
+    }
+
+    .pricing-price .price {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--accent);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .pricing-disclaimer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* WHY US */
+    .why-us {
+      background: var(--navy-card);
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .why-us .section-title h2 {
+      color: white;
+    }
+
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 30px;
+    }
+
+    .why-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 32px 24px;
+      border-radius: var(--radius-md);
+      transition: var(--transition);
+    }
+
+    .why-card:hover {
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-4px);
+    }
+
+    .why-number {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 16px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1;
+    }
+
+    .why-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .why-card p {
+      color: #94A3B8;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    /* REVIEWS */
+    .reviews-demo-tag {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .review-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      padding: 30px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .review-text {
+      font-style: italic;
+      color: var(--text-main);
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .review-author {
+      font-weight: 700;
+      color: var(--primary-dark);
+      font-size: 0.95rem;
+    }
+
+    /* CONTACT & MAP */
+    .contact {
+      background: var(--bg-white);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .contact-details h4 {
+      font-size: 1.05rem;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+
+    .contact-details p, .contact-details a {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    .contact-details a:hover {
+      color: var(--accent);
+    }
+
+    .map-wrapper {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+      background: var(--bg-light);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-wrapper iframe {
+      width: 100%;
+      height: 320px;
+      border: 0;
+      display: block;
+    }
+
+    .map-btn-container {
+      padding: 16px;
+      background: var(--bg-white);
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+
+    /* FOOTER */
+    .footer {
+      background: var(--primary-dark);
+      color: #94A3B8;
+      padding: 40px 0;
+      font-size: 0.9rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-logo {
+      color: white;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    /* STICKY MOBILE CALL BUTTON */
+    .sticky-mobile-call {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      z-index: 999;
+      background: var(--accent);
+      color: white;
+      text-align: center;
+      padding: 14px 20px;
+      border-radius: 50px;
+      font-weight: 700;
+      box-shadow: 0 10px 25px rgba(225, 29, 72, 0.4);
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    /* RESPONSIVE STYLES */
+    @media (max-width: 992px) {
+      .hero-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .hero-content h1 {
+        font-size: 2.75rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .section-padding {
+        padding: 60px 0;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: var(--bg-white);
+        flex-direction: column;
+        padding: 30px;
+        gap: 20px;
+        box-shadow: var(--shadow-md);
+        transform: translateY(-150%);
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+      }
+
+      .nav-links.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .hero-content h1 {
+        font-size: 2.25rem;
+      }
+
+      .hero-content p {
+        font-size: 1rem;
+      }
+
+      .sticky-mobile-call {
+        display: flex;
+      }
+
+      .footer-container {
+        flex-direction: column;
+        text-align: center;
+      }
+      
+      body {
+        padding-bottom: 70px;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+  <!-- STICKY NAVBAR -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7z"/><path d="M12 22v-4"/></svg>
+        </div>
+        <span>Malwa</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#uslugi" onclick="toggleMenu()">Usługi</a></li>
+        <li><a href="#cennik" onclick="toggleMenu()">Cennik</a></li>
+        <li><a href="#dlaczego-my" onclick="toggleMenu()">O nas</a></li>
+        <li><a href="#opinie" onclick="toggleMenu()">Opinie</a></li>
+        <li><a href="#kontakt" onclick="toggleMenu()">Kontakt</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="tel:570974762" class="phone-btn-compact">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>570 974 762</span>
+        </a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Wyjątkowe kwiaty <span>na każdą okazję</span> w Lubaniu</h1>
+        <p>Kwiaciarnia Malwa tworzy unikalne kompozycje z pasją i dbałością o najmniejszy detal. Świeże kwiaty, profesjonalna obsługa i niepowtarzalny styl.</p>
+        <div class="hero-actions">
+          <a href="tel:570974762" class="btn btn-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-outline">Zobacz ofertę</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-img-bg">
+          <div class="hero-badge">
+            <p>Kwiaciarnia Malwa</p>
+            <span>Hanna Piekarska • Lubanie 17a</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services section-padding" id="uslugi">
+    <div class="container">
+      <div class="section-title">
+        <span>Co oferujemy</span>
+        <h2>Usługi Florystyczne</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">💐</div>
+          <h3>Bukiety Okolicznościowe</h3>
+          <p>Bukiety imieninowe, urodzinowe i rocznicowe. Układane ze świeżych, starannie wyselekcjonowanych kwiatów.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💍</div>
+          <h3>Florystyka Ślubna</h3>
+          <p>Kompleksowa oprawa florystyczna ślubów – od wyjątkowego bukietu ślubnego po dekorację sali i kościoła.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🕊️</div>
+          <h3>Florystyka Pogrzebowa</h3>
+          <p>Eleganckie wieńce, wiązanki oraz stroiki pogrzebowe wykonywane z pełną powagą i szacunkiem.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🪴</div>
+          <h3>Rośliny Doniczkowe</h3>
+          <p>Szeroki wybór zdrowych roślin doniczkowych do domu i biura oraz profesjonalne doradztwo w ich pielęgnacji.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <section class="pricing section-padding" id="cennik">
+    <div class="container">
+      <div class="section-title">
+        <span>Przejrzyste zasady</span>
+        <h2>Orientacyjny Cennik</h2>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-info">
+            <h3>Bukiet klasyczny</h3>
+            <p>Świeże kwiaty cięte z przybraniem</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price">od 60 zł</span>
+          </div>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-info">
+            <h3>Bukiet okazjonalny XL</h3>
+            <p>Bogate kompozycje na wyjątkowe chwile</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price">od 120 zł</span>
+          </div>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-info">
+            <h3>Bukiet ślubny</h3>
+            <p>Dopasowany indywidualnie do Panny Młodej</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price">od 200 zł</span>
+          </div>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-info">
+            <h3>Wiązanka pogrzebowa</h3>
+            <p>Trwałe i estetyczne kompozycje</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price">od 100 zł</span>
+          </div>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-info">
+            <h3>Wieniec pogrzebowy</h3>
+            <p>Klasyczny wieniec na podkładzie z igliwia</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price">od 220 zł</span>
+          </div>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-info">
+            <h3>Stroiki i kompozycje w naczyniach</h3>
+            <p>Nowoczesne aranżacje stołowe</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price">od 80 zł</span>
+          </div>
+        </div>
+      </div>
+      <p class="pricing-disclaimer">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+    </div>
+  </section>
+
+  <!-- WHY US SECTION -->
+  <section class="why-us section-padding" id="dlaczego-my">
+    <div class="container">
+      <div class="section-title">
+        <span>Dlaczego warto nam zaufać</span>
+        <h2>Dlaczego Kwiaciarnia Malwa?</h2>
+      </div>
+      <div class="why-us-grid">
+        <div class="why-card">
+          <div class="why-number">01</div>
+          <h3>Zawsze świeże kwiaty</h3>
+          <p>Dostawy realizujemy regularnie, dbając o to, by trafiały do Państwa wyłącznie trwałe i piękne rośliny.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-number">02</div>
+          <h3>Indywidualne podejście</h3>
+          <p>Słuchamy potrzeb klientów i doradzamy kompozycje idealnie dopasowane do charakteru uroczystości.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-number">03</div>
+          <h3>Lokalna tradycja</h3>
+          <p>Jako lokalna firma z Lubania z pasją tworzymy florystykę bliską sercom naszych mieszkańców.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-number">04</div>
+          <h3>Szybka realizacja</h3>
+          <p>Potrzebujesz bukietu na już? Zadzwoń – przygotujemy piękną wiązankę sprawnie i od ręki.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS SECTION -->
+  <section class="reviews section-padding" id="opinie">
+    <div class="container">
+      <div class="section-title">
+        <span class="reviews-demo-tag">Przykładowe opinie (wersja demonstracyjna)</span>
+        <h2>Co mówią nasi Klienci</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <p class="review-text">"Piękny bukiet ślubny, dokładnie taki, jaki sobie wymarzyłam. Kwiaty trzymały się bardzo długo. Szczerze polecam Kwiaciarnię Malwa!"</p>
+          <div class="review-author">Anna K.</div>
+        </div>
+        <div class="review-card">
+          <p class="review-text">"Zawsze zamawiam tutaj kwiaty na rodzinne uroczystości. Pani Hanna ma wspaniałe wyczucie stylu i potrafi doradzić na każdą okazję."</p>
+          <div class="review-author">Marek W.</div>
+        </div>
+        <div class="review-card">
+          <p class="review-text">"Wiązanka pogrzebowa wykonana bardzo starannie i z klasą. Szybki kontakt telefoniczny i sprawna realizacja w trudnym momencie."</p>
+          <div class="review-author">Katarzyna Z.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & MAP SECTION -->
+  <section class="contact section-padding" id="kontakt">
+    <div class="container">
+      <div class="section-title">
+        <span>Skontaktuj się z nami</span>
+        <h2>Dane Kontaktowe</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Właściciel</h4>
+              <p>Kwiaciarnia Malwa Hanna Piekarska</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Adres</h4>
+              <p>Lubanie 17a, 87-732 Lubanie</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Telefon</h4>
+              <p><a href="tel:570974762">570 974 762</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-details">
+              <h4>E-mail</h4>
+              <p><a href="mailto:monikad8312@onet.pl">monikad8312@onet.pl</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="map-wrapper">
+          <iframe src="https://www.google.com/maps?q=Lubanie%2017a%2C%2087-732%20Lubanie%2C%20Lubanie&output=embed" loading="lazy" allowfullscreen></iframe>
+          <div class="map-btn-container">
+            <a href="https://www.google.com/maps/search/?api=1&query=Lubanie%2017a%2C%2087-732%20Lubanie%2C%20Lubanie" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">Otwórz w Mapach Google</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-logo">Kwiaciarnia Malwa</div>
+      <div>© <span id="year"></span> Kwiaciarnia Malwa Hanna Piekarska. Wszelkie prawa zastrzeżone.</div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE CALL BUTTON -->
+  <a href="tel:570974762" class="sticky-mobile-call">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Zadzwoń teraz
+  </a>
+
+  <!-- JS SCRIPT -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const hamburger = document.getElementById('hamburgerBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    function toggleMenu() {
+      if (window.innerWidth <= 768) {
+        navLinks.classList.remove('active');
+      }
+    }
+  </script>
+</body>
+</html>
