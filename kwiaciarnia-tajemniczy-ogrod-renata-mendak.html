@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kwiaciarnia Tajemniczy Ogród Renata Mendak | Bełchatów</title>
+    <meta name="description" content="Kwiaciarnia Tajemniczy Ogród w Bełchatowie. Oferujemy wyjątkowe bukiety okazyjne, florystykę ślubną i żałobną oraz kompozycje kwiatowe z dostawą. Sprawdź nasz cennik!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS RESET & VARIABLES */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg-main: #FAFAFC;
+            --bg-card: #FFFFFF;
+            --text-dark: #0F172A;
+            --text-muted: #475569;
+            --primary-navy: #0B192C;
+            --accent-emerald: #059669;
+            --accent-light: #ECFDF5;
+            --accent-hover: #047857;
+            --border-color: #E2E8F0;
+            --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+            --shadow-md: 0 12px 24px -6px rgba(15, 23, 42, 0.08);
+            --shadow-lg: 0 20px 32px -8px rgba(15, 23, 42, 0.12);
+            --radius-sm: 12px;
+            --radius-md: 20px;
+            --radius-lg: 32px;
+            --font-heading: 'Plus Jakarta Sans', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img, iframe {
+            max-width: 100%;
+            height: auto;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* CONTAINER */
+        .container {
+            width: 100%;
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* TYPOGRAPHY */
+        h1, h2, h3, .logo-text {
+            font-family: var(--font-heading);
+            color: var(--primary-navy);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--accent-light);
+            color: var(--accent-emerald);
+            font-weight: 600;
+            font-size: 0.875rem;
+            padding: 0.4rem 1rem;
+            border-radius: 99rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .section-title {
+            font-size: 2.25rem;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+
+        @media (min-width: 768px) {
+            .section-title {
+                font-size: 2.75rem;
+            }
+        }
+
+        .section-desc {
+            color: var(--text-muted);
+            font-size: 1.125rem;
+            max-width: 600px;
+            margin: 0 auto 3rem auto;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* BUTTONS */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            padding: 1rem 2rem;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1rem;
+            border-radius: 99rem;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            outline: none;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-emerald);
+            color: #FFFFFF;
+            box-shadow: 0 4px 14px rgba(5, 150, 105, 0.35);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(5, 150, 105, 0.45);
+        }
+
+        .btn-secondary {
+            background-color: #FFFFFF;
+            color: var(--primary-navy);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--bg-main);
+            border-color: #CBD5E1;
+            transform: translateY(-2px);
+        }
+
+        /* NAVBAR */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--accent-light);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-emerald);
+        }
+
+        .logo-text {
+            font-size: 1.25rem;
+            font-weight: 800;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-sub {
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-top: -2px;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            color: var(--text-muted);
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-emerald);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .nav-phone-btn {
+            display: none;
+        }
+
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 30px;
+            height: 20px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 0;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            width: 100%;
+            height: 2px;
+            background-color: var(--primary-navy);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(9px) rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-9px) rotate(-45deg);
+        }
+
+        /* MOBILE MENU OVERLAY */
+        .mobile-menu {
+            position: fixed;
+            top: 80px;
+            left: 0;
+            width: 100%;
+            height: calc(100vh - 80px);
+            background: #FFFFFF;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            transform: translateX(100%);
+            transition: var(--transition);
+            z-index: 999;
+        }
+
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+
+        .mobile-menu ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .mobile-menu a {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--primary-navy);
+        }
+
+        @media (min-width: 992px) {
+            .nav-links {
+                display: flex;
+            }
+            .nav-phone-btn {
+                display: inline-flex;
+            }
+            .hamburger {
+                display: none;
+            }
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 4rem 0 6rem 0;
+            position: relative;
+            overflow: hidden;
+            background: radial-gradient(100% 100% at 50% 0%, rgba(5, 150, 105, 0.05) 0%, rgba(250, 250, 252, 0) 100%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        @media (min-width: 992px) {
+            .hero-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .hero-title {
+            font-size: 2.75rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            margin-bottom: 1.25rem;
+        }
+
+        @media (min-width: 768px) {
+            .hero-title {
+                font-size: 3.5rem;
+            }
+        }
+
+        .hero-title span {
+            color: var(--accent-emerald);
+            background: linear-gradient(135deg, var(--accent-emerald), #10B981);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-desc {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            max-width: 520px;
+        }
+
+        .hero-btns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            width: 100%;
+        }
+
+        .hero-btns .btn {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        @media (min-width: 480px) {
+            .hero-btns .btn {
+                flex: initial;
+            }
+        }
+
+        .hero-card {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            min-height: 380px;
+            background-color: var(--primary-navy);
+            background-image: linear-gradient(135deg, rgba(11, 25, 44, 0.85), rgba(5, 150, 105, 0.7)), url('https://loremflickr.com/1600/900/modern-local-business,service-professional');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: flex-end;
+            padding: 2.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hero-card-content {
+            color: #FFFFFF;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-card-badge {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 0.5rem 1rem;
+            border-radius: 99rem;
+            font-size: 0.875rem;
+            display: inline-block;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        /* SERVICES SECTION */
+        .services {
+            padding: 6rem 0;
+            background: #FFFFFF;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .service-card {
+            background: var(--bg-main);
+            padding: 2.5rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(5, 150, 105, 0.3);
+            background: #FFFFFF;
+        }
+
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            background: var(--accent-light);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            color: var(--accent-emerald);
+        }
+
+        .service-title {
+            font-size: 1.35rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* PRICING SECTION */
+        .pricing {
+            padding: 6rem 0;
+            background: var(--bg-main);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .pricing-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .pricing-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .price-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-md);
+            padding: 2rem;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition);
+        }
+
+        .price-card:hover {
+            box-shadow: var(--shadow-md);
+            border-color: var(--accent-emerald);
+        }
+
+        .price-header h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .price-header p {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .price-val {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--accent-emerald);
+            margin-top: auto;
+        }
+
+        .price-val span {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-muted);
+        }
+
+        .pricing-disclaimer {
+            margin-top: 2.5rem;
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* WHY US SECTION */
+        .why-us {
+            padding: 6rem 0;
+            background: #FFFFFF;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .features-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .feature-item {
+            text-align: left;
+            padding: 1.5rem;
+            border-radius: var(--radius-sm);
+            background: var(--bg-main);
+            border: 1px solid var(--border-color);
+        }
+
+        .feature-number {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent-emerald);
+            line-height: 1;
+            margin-bottom: 1rem;
+        }
+
+        .feature-title {
+            font-size: 1.15rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-desc {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* REVIEWS SECTION */
+        .reviews {
+            padding: 6rem 0;
+            background: var(--bg-main);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .reviews-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .review-card {
+            background: #FFFFFF;
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .review-text {
+            font-style: italic;
+            color: var(--text-dark);
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .review-author {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--primary-navy);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .review-author::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: var(--accent-emerald);
+            border-radius: 50%;
+        }
+
+        /* CONTACT SECTION */
+        .contact {
+            padding: 6rem 0;
+            background: #FFFFFF;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        @media (min-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 1.25rem;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--accent-light);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-emerald);
+            flex-shrink: 0;
+        }
+
+        .contact-details h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-details p, .contact-details a {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .contact-details a:hover {
+            color: var(--accent-emerald);
+        }
+
+        .map-wrapper {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            background: var(--bg-main);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .map-iframe {
+            width: 100%;
+            height: 320px;
+            border: 0;
+        }
+
+        .map-btn-container {
+            padding: 1.25rem;
+            background: #FFFFFF;
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+        }
+
+        /* FOOTER */
+        .footer {
+            background: var(--primary-navy);
+            color: #FFFFFF;
+            padding: 4rem 0 2rem 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        @media (min-width: 768px) {
+            .footer-grid {
+                grid-template-columns: 2fr 1fr;
+            }
+        }
+
+        .footer-logo {
+            color: #FFFFFF;
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-desc {
+            color: #94A3B8;
+            max-width: 400px;
+            font-size: 0.95rem;
+        }
+
+        .footer-links h4 {
+            color: #FFFFFF;
+            font-size: 1.1rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .footer-links a {
+            color: #94A3B8;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: #FFFFFF;
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            color: #64748B;
+            font-size: 0.875rem;
+        }
+
+        /* STICKY PHONE MOBILE */
+        .mobile-sticky-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #FFFFFF;
+            padding: 0.75rem 1.5rem;
+            box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+            z-index: 990;
+            display: flex;
+            justify-content: center;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .mobile-sticky-bar .btn {
+            width: 100%;
+            padding: 0.85rem;
+        }
+
+        @media (min-width: 768px) {
+            .mobile-sticky-bar {
+                display: none;
+            }
+        }
+
+        /* ANIMATION CLASSES */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+                </div>
+                <div class="logo-text">
+                    Tajemniczy Ogród
+                    <span class="logo-sub">Renata Mendak</span>
+                </div>
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#uslugi">Usługi</a></li>
+                    <li><a href="#cennik">Cennik</a></li>
+                    <li><a href="#dlaczego-my">O nas</a></li>
+                    <li><a href="#opinie">Opinie</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="tel:799058098" class="btn btn-primary nav-phone-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>799 058 098</span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Otwórz menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#uslugi" class="mobile-link">Usługi</a></li>
+            <li><a href="#cennik" class="mobile-link">Cennik</a></li>
+            <li><a href="#dlaczego-my" class="mobile-link">Dlaczego my</a></li>
+            <li><a href="#opinie" class="mobile-link">Opinie</a></li>
+            <li><a href="#kontakt" class="mobile-link">Kontakt</a></li>
+        </ul>
+        <a href="tel:799058098" class="btn btn-primary" style="margin-top: auto; width: 100%;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Zadzwoń teraz
+        </a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content fade-in">
+                <span class="section-tag">Kwiaciarnia w Bełchatowie</span>
+                <h1 class="hero-title">Wyjątkowe kwiaty na <span>każdą okazję</span></h1>
+                <p class="hero-desc">Tworzymy autorskie bukiety i kompozycje z najświeższych kwiatów. Pasja, elegancja i profesjonalizm, które zachwycą Twoich bliskich.</p>
+                <div class="hero-btns">
+                    <a href="tel:799058098" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Zadzwoń teraz
+                    </a>
+                    <a href="#cennik" class="btn btn-secondary">Zobacz cennik</a>
+                </div>
+            </div>
+            <div class="hero-card fade-in">
+                <div class="hero-card-content">
+                    <span class="hero-card-badge">Świeże dostawy codziennie</span>
+                    <h3 style="font-size: 1.75rem; margin-bottom: 0.5rem; color: #fff;">Tajemniczy Ogród</h3>
+                    <p style="color: rgba(255, 255, 255, 0.85); font-size: 0.95rem;">Odwiedź nasz salon przy al. ks. kard. Stefana Wyszyńskiego 7f w Bełchatowie.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="uslugi">
+        <div class="container">
+            <div class="text-center fade-in">
+                <span class="section-tag">Nasza oferta</span>
+                <h2 class="section-title">Co dla Ciebie stworzymy?</h2>
+                <p class="section-desc">Oferujemy pełen zakres usług florystycznych z dbałością o najmniejszy detal.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M12 12L2.5 7.5"/><path d="m12 12 8.5 4.5"/></svg>
+                    </div>
+                    <h3 class="service-title">Bukiety Okolicznościowe</h3>
+                    <p class="service-desc">Unikalne kompozycje na urodziny, imieniny, rocznice i podziękowania. Zaprojektowane, by wywołać uśmiech.</p>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.72-8.72 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    </div>
+                    <h3 class="service-title">Florystyka Ślubna</h3>
+                    <p class="service-desc">Kompleksowa oprawa florystyczna ślubów – bukiety ślubne, butonierki, dekoracje kościołów i sal weselnych.</p>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3 class="service-title">Florystyka Żałobna</h3>
+                    <p class="service-desc">Wieńce, wiązanki pogrzebowe oraz stroiki na cmentarz tworzone z powagą, szacunkiem i wyczuciem estetyki.</p>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                    </div>
+                    <h3 class="service-title">Rośliny Doniczkowe</h3>
+                    <p class="service-desc">Szeroki wybór zdrowych zielonych roślin doniczkowych do domu i biura oraz profesjonalne doradztwo w ich pielęgnacji.</p>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <h3 class="service-title">Kompozycje Węglane & Las w Szkle</h3>
+                    <p class="service-desc">Nowoczesne dekoracje roślinne w naczyniach szklanych oraz unikalne lasy w słoiku, idealne na wyjątkowy prezent.</p>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                    </div>
+                    <h3 class="service-title">Dostawa Kwiatów</h3>
+                    <p class="service-desc">Szybki i bezpieczny dowóz zamówionych kwiatów na terenie Bełchatowa i okolic pod wskazany adres.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing" id="cennik">
+        <div class="container">
+            <div class="text-center fade-in">
+                <span class="section-tag">Orientacyjny cennik</span>
+                <h2 class="section-title">Przejrzyste ceny</h2>
+                <p class="section-desc">Każdą kompozycję możemy dostosować do Twojego budżetu.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="price-card fade-in">
+                    <div class="price-header">
+                        <h3>Bukiet okolicznościowy</h3>
+                        <p>Świeże kwiaty cięte, dedykowane przybranie i bilecik.</p>
+                    </div>
+                    <div class="price-val"><span>od</span> 60 zł</div>
+                </div>
+
+                <div class="price-card fade-in">
+                    <div class="price-header">
+                        <h3>Bukiet ślubny</h3>
+                        <p>Spersonalizowana wiązanka dla Panny Młodej z wyselekcjonowanych kwiatów.</p>
+                    </div>
+                    <div class="price-val"><span>od</span> 180 zł</div>
+                </div>
+
+                <div class="price-card fade-in">
+                    <div class="price-header">
+                        <h3>Wiązanka pogrzebowa</h3>
+                        <p>Tradycyjna lub nowoczesna kompozycja żałobna z szarfą.</p>
+                    </div>
+                    <div class="price-val"><span>od</span> 100 zł</div>
+                </div>
+
+                <div class="price-card fade-in">
+                    <div class="price-header">
+                        <h3>Wieniec pogrzebowy</h3>
+                        <p>Duży wieniec na podkładzie z naturalnego igliwia z wypisaną szarfą.</p>
+                    </div>
+                    <div class="price-val"><span>od</span> 220 zł</div>
+                </div>
+
+                <div class="price-card fade-in">
+                    <div class="price-header">
+                        <h3>Flower Box / Box Kwiatowy</h3>
+                        <p>Eleganckie pudełko wypełnione żywymi kwiatami na gąbce florystycznej.</p>
+                    </div>
+                    <div class="price-val"><span>od</span> 90 zł</div>
+                </div>
+
+                <div class="price-card fade-in">
+                    <div class="price-header">
+                        <h3>Las w szkle</h3>
+                        <p>Trwały, samowystarczalny ekosystem roślinny w szklanym naczyniu.</p>
+                    </div>
+                    <div class="price-val"><span>od</span> 110 zł</div>
+                </div>
+            </div>
+
+            <p class="pricing-disclaimer fade-in">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+        </div>
+    </section>
+
+    <!-- WHY US SECTION -->
+    <section class="why-us" id="dlaczego-my">
+        <div class="container">
+            <div class="text-center fade-in">
+                <span class="section-tag">Dlaczego my</span>
+                <h2 class="section-title">Co nas wyróżnia?</h2>
+                <p class="section-desc">Stawiamy na najwyższą jakość, świeżość i indywidualne podejście do każdego klienta.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item fade-in">
+                    <div class="feature-number">01</div>
+                    <h3 class="feature-title">Gwarancja świeżości</h3>
+                    <p class="feature-desc">Kwiaty sprowadzamy od sprawdzonych dostawców, co gwarantuje ich długą trwałość w wazonie.</p>
+                </div>
+
+                <div class="feature-item fade-in">
+                    <div class="feature-number">02</div>
+                    <h3 class="feature-title">Unikalne projekty</h3>
+                    <p class="feature-desc">Nie korzystamy ze sztywnych schematów. Każdy bukiet to autorskie dzieło naszej florystki.</p>
+                </div>
+
+                <div class="feature-item fade-in">
+                    <div class="feature-number">03</div>
+                    <h3 class="feature-title">Lokalna firma</h3>
+                    <p class="feature-desc">Jesteśmy z Bełchatowa. Znamy potrzeby naszych klientów i dbamy o świetną atmosferę.</p>
+                </div>
+
+                <div class="feature-item fade-in">
+                    <div class="feature-number">04</div>
+                    <h3 class="feature-title">Szybka realizacja</h3>
+                    <p class="feature-desc">Potrzebujesz kwiatów "na już"? Zadzwoń – przygotujemy piękny bukiet od ręki.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS SECTION -->
+    <section class="reviews" id="opinie">
+        <div class="container">
+            <div class="text-center fade-in">
+                <span class="section-tag">Przykładowe opinie (wersja demonstracyjna)</span>
+                <h2 class="section-title">Co mówią nasi klienci?</h2>
+                <p class="section-desc">Zadowolenie osób, które nas odwiedzają, jest dla nas najważniejsze.</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card fade-in">
+                    <p class="review-text">"Zamawiałem bukiet na rocznicę ślubu. Żona była zachwycona! Kwiaty stały niezwykle długo i pięknie pachniały. Bardzo miła obsługa."</p>
+                    <div class="review-author">Marek K.</div>
+                </div>
+
+                <div class="review-card fade-in">
+                    <p class="review-text">"Pani Renata stworzyła najpiękniejszy bukiet ślubny, jaki mogłam sobie wymarzyć. Idealnie trafiła w mój gust i styl przyjęcia. Polecam z całego serca!"</p>
+                    <div class="review-author">Anna W.</div>
+                </div>
+
+                <div class="review-card fade-in">
+                    <p class="review-text">"Świetny kontakt telefoniczny, szybka realizacja i dostawa na czas pod wskazany adres w Bełchatowie. Bardzo profesjonalna kwiaciarnia."</p>
+                    <div class="review-author">Piotr R.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="kontakt">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <div>
+                        <span class="section-tag">Kontakt</span>
+                        <h2 class="section-title" style="text-align: left;">Odwiedź nas lub zadzwoń</h2>
+                        <p style="color: var(--text-muted); margin-bottom: 2rem;">Chętnie doradzimy w wyborze odpowiednich kwiatów i przygotujemy wycenę.</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Adres</h4>
+                            <p>al. ks. kard. Stefana Wyszyńskiego 7f<br>97-400 Bełchatów</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefon</h4>
+                            <p><a href="tel:799058098">799 058 098</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4>E-mail</h4>
+                            <p><a href="mailto:grzesiek_ender@poczta.fm">grzesiek_ender@poczta.fm</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-wrapper fade-in">
+                    <iframe 
+                        class="map-iframe"
+                        src="https://www.google.com/maps?q=al.%20ks.%20kard.%20Stefana%20Wyszy%C5%84skiego%207f%2C%20Be%C5%82chat%C3%B3w&output=embed" 
+                        loading="lazy" 
+                        allowfullscreen>
+                    </iframe>
+                    <div class="map-btn-container">
+                        <a href="https://www.google.com/maps/search/?api=1&query=al.%20ks.%20kard.%20Stefana%20Wyszy%C5%84skiego%207f%2C%20Be%C5%82chat%C3%B3w" target="_blank" rel="noopener" class="btn btn-secondary" style="width: 100%;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            Otwórz w Mapach Google
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+                        Tajemniczy Ogród
+                    </div>
+                    <p class="footer-desc">Kwiaciarnia Renata Mendak w Bełchatowie. Profesjonalna florystyka ślubna, okolicznościowa i pogrzebowa. Piękne kompozycje dopasowane do Twoich potrzeb.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Szybkie linki</h4>
+                    <ul>
+                        <li><a href="#uslugi">Usługi</a></li>
+                        <li><a href="#cennik">Cennik</a></li>
+                        <li><a href="#dlaczego-my">O nas</a></li>
+                        <li><a href="#opinie">Opinie</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Kwiaciarnia Tajemniczy Ogród Renata Mendak. Wszelkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE STICKY PHONE BAR -->
+    <div class="mobile-sticky-bar">
+        <a href="tel:799058098" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Zadzwoń: 799 058 098
+        </a>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            hamburger.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+        }
+
+        hamburger.addEventListener('click', toggleMenu);
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (mobileMenu.classList.contains('active')) {
+                    toggleMenu();
+                }
+            });
+        });
+
+        // Intersection Observer for Scroll Animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
