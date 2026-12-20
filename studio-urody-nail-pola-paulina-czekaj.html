@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio urody Nail Pola Paulina Czekaj | Manicure i Kursy | Wieliczka</title>
+  <meta name="description" content="Profsejonalne studio urody w Wieliczce. Oferujemy profesjonalny manicure, pielęgnację dłoni oraz certyfikowane kursy kosmetyczne. Umów się już dziś!">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* CSS RESET & VARIABLES */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg-main: #FAFAFC;
+      --bg-card: #FFFFFF;
+      --text-dark: #0F172A;
+      --text-muted: #475569;
+      --text-light: #64748B;
+      --primary-navy: #0F172A;
+      --accent-rose: #E11D48;
+      --accent-rose-hover: #BE123C;
+      --accent-soft: #FFE4E6;
+      --border-color: #E2E8F0;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 0 8px 10px -6px rgba(15, 23, 42, 0.03);
+      --shadow-lg: 0 20px 30px -10px rgba(15, 23, 42, 0.08);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-full: 9999px;
+      --font-heading: 'Plus Jakarta Sans', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-dark);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-heading);
+      color: var(--text-dark);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    img, iframe {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .section-padding {
+      padding: 5rem 0;
+    }
+
+    @media (min-width: 992px) {
+      .section-padding {
+        padding: 7rem 0;
+      }
+    }
+
+    /* BADGE & TITLE STYLES */
+    .section-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: var(--accent-soft);
+      color: var(--accent-rose);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 0.875rem;
+      padding: 0.375rem 1rem;
+      border-radius: var(--radius-full);
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1.125rem;
+      max-width: 650px;
+      margin-bottom: 3rem;
+    }
+
+    @media (min-width: 768px) {
+      .section-title {
+        font-size: 2.5rem;
+      }
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.625rem;
+      padding: 0.875rem 1.75rem;
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 1rem;
+      border-radius: var(--radius-full);
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-rose);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(225, 29, 72, 0.3);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-rose-hover);
+      box-shadow: 0 6px 20px rgba(225, 29, 72, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-card);
+      color: var(--text-dark);
+      border-color: var(--border-color);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--text-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* HEADER & NAVIGATION */
+    .header {
+      position: sticky;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      z-index: 1000;
+      border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+      transition: var(--transition);
+    }
+
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-title {
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--primary-navy);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    .logo-title span {
+      color: var(--accent-rose);
+    }
+
+    .logo-subtitle {
+      font-size: 0.75rem;
+      color: var(--text-light);
+      font-weight: 500;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      color: var(--text-muted);
+    }
+
+    .nav-link:hover {
+      color: var(--accent-rose);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .mobile-call-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      background-color: var(--accent-soft);
+      color: var(--accent-rose);
+      border-radius: var(--radius-full);
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 24px;
+      height: 18px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      z-index: 1001;
+    }
+
+    .hamburger span {
+      width: 100%;
+      height: 2px;
+      background-color: var(--text-dark);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* Mobile Menu Drawer */
+    @media (max-width: 991px) {
+      .hamburger {
+        display: flex;
+      }
+
+      .mobile-call-btn {
+        display: flex;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: var(--bg-card);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 2rem 1.5rem;
+        gap: 1.5rem;
+        box-shadow: var(--shadow-lg);
+        border-bottom: 1px solid var(--border-color);
+        transform: translateY(-150%);
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+      }
+
+      .nav-links.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .nav-links li {
+        width: 100%;
+      }
+
+      .nav-links a {
+        display: block;
+        font-size: 1.125rem;
+        width: 100%;
+        padding: 0.5rem 0;
+      }
+
+      .desktop-only {
+        display: none !important;
+      }
+
+      /* Hamburger animation */
+      .hamburger.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+      }
+      .hamburger.active span:nth-child(2) {
+        opacity: 0;
+      }
+      .hamburger.active span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+      }
+    }
+
+    @media (min-width: 992px) {
+      .mobile-call-btn {
+        display: none;
+      }
+    }
+
+    /* HERO SECTION */
+    .hero {
+      position: relative;
+      padding: 4rem 0 6rem 0;
+      overflow: hidden;
+      background: radial-gradient(circle at 90% 10%, rgba(225, 29, 72, 0.05) 0%, transparent 40%),
+                  radial-gradient(circle at 10% 90%, rgba(15, 23, 42, 0.03) 0%, transparent 40%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 4rem;
+      }
+      .hero {
+        padding: 6rem 0 8rem 0;
+      }
+    }
+
+    .hero-content {
+      max-width: 600px;
+    }
+
+    .hero-title {
+      font-size: 2.5rem;
+      line-height: 1.15;
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-title span {
+      color: var(--accent-rose);
+      position: relative;
+      display: inline-block;
+    }
+
+    @media (min-width: 768px) {
+      .hero-title {
+        font-size: 3.5rem;
+      }
+    }
+
+    .hero-description {
+      font-size: 1.125rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+      line-height: 1.7;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .hero-image-wrapper {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      background-color: var(--border-color);
+      aspect-ratio: 4/3;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background-image: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+    }
+
+    .hero-image-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0) 50%, rgba(15, 23, 42, 0.4) 100%);
+    }
+
+    .hero-card-tag {
+      position: absolute;
+      bottom: 1.5rem;
+      left: 1.5rem;
+      right: 1.5rem;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(8px);
+      padding: 1rem 1.25rem;
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+    }
+
+    .hero-card-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-full);
+      background-color: var(--accent-soft);
+      color: var(--accent-rose);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    .hero-card-text {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.9375rem;
+      color: var(--text-dark);
+    }
+
+    .hero-card-sub {
+      font-size: 0.75rem;
+      color: var(--text-light);
+      font-family: var(--font-body);
+      font-weight: 400;
+    }
+
+    /* SERVICES SECTION */
+    .services {
+      background-color: var(--bg-card);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 992px) {
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .service-card {
+      background-color: var(--bg-main);
+      padding: 2.5rem 2rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(225, 29, 72, 0.3);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: var(--radius-md);
+      background-color: #FFFFFF;
+      color: var(--accent-rose);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.75rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-color);
+    }
+
+    .service-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+      line-height: 1.6;
+    }
+
+    /* PRICING SECTION */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .pricing-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.75rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pricing-card:hover {
+      border-color: var(--accent-rose);
+      transform: translateX(4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .pricing-info h3 {
+      font-size: 1.125rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .pricing-info p {
+      color: var(--text-light);
+      font-size: 0.875rem;
+    }
+
+    .pricing-price {
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--accent-rose);
+      white-space: nowrap;
+      padding-left: 1rem;
+    }
+
+    .pricing-disclaimer {
+      margin-top: 2.5rem;
+      text-align: center;
+      color: var(--text-light);
+      font-size: 0.875rem;
+      font-style: italic;
+    }
+
+    /* WHY US SECTION */
+    .why-us {
+      background-color: var(--primary-navy);
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .why-us .section-title {
+      color: #FFFFFF;
+    }
+
+    .why-us .section-subtitle {
+      color: #94A3B8;
+    }
+
+    .why-us .section-badge {
+      background-color: rgba(225, 29, 72, 0.15);
+      color: #FB7185;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 992px) {
+      .why-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .why-card {
+      background-color: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 2rem;
+      border-radius: var(--radius-md);
+      transition: var(--transition);
+    }
+
+    .why-card:hover {
+      background-color: rgba(255, 255, 255, 0.06);
+      transform: translateY(-5px);
+      border-color: rgba(225, 29, 72, 0.4);
+    }
+
+    .why-number {
+      font-family: var(--font-heading);
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--accent-rose);
+      margin-bottom: 1rem;
+      line-height: 1;
+    }
+
+    .why-card h3 {
+      color: #FFFFFF;
+      font-size: 1.125rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .why-card p {
+      color: #94A3B8;
+      font-size: 0.9375rem;
+    }
+
+    /* REVIEWS SECTION */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .review-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .review-text {
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+      font-style: italic;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .review-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-full);
+      background-color: var(--accent-soft);
+      color: var(--accent-rose);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+    }
+
+    .review-name {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.9375rem;
+      color: var(--text-dark);
+    }
+
+    .review-role {
+      font-size: 0.75rem;
+      color: var(--text-light);
+    }
+
+    /* CONTACT SECTION */
+    .contact {
+      background-color: var(--bg-card);
+      border-top: 1px solid var(--border-color);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    @media (min-width: 992px) {
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+      }
+    }
+
+    .contact-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-md);
+      background-color: var(--bg-main);
+      border: 1px solid var(--border-color);
+      color: var(--accent-rose);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    .contact-details h4 {
+      font-size: 1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-details p, .contact-details a {
+      color: var(--text-muted);
+      font-size: 0.9375rem;
+    }
+
+    .contact-details a:hover {
+      color: var(--accent-rose);
+    }
+
+    .map-wrapper {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      background-color: var(--bg-main);
+    }
+
+    .map-iframe {
+      width: 100%;
+      height: 350px;
+      border: none;
+    }
+
+    .map-action {
+      padding: 1.25rem;
+      background-color: var(--bg-card);
+      border-top: 1px solid var(--border-color);
+      text-align: center;
+    }
+
+    /* FOOTER */
+    .footer {
+      background-color: var(--primary-navy);
+      color: #94A3B8;
+      padding: 3rem 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.875rem;
+    }
+
+    .footer-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .footer-container {
+        flex-direction: row;
+        text-align: left;
+      }
+    }
+
+    .footer-logo {
+      color: #FFFFFF;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.125rem;
+    }
+
+    .footer-logo span {
+      color: var(--accent-rose);
+    }
+
+    /* MOBILE STICKY CALL BUTTON */
+    .sticky-call-mobile {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: var(--accent-rose);
+      color: #FFFFFF;
+      padding: 0.875rem 1.25rem;
+      border-radius: var(--radius-full);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.9375rem;
+      box-shadow: 0 10px 25px rgba(225, 29, 72, 0.4);
+      transition: var(--transition);
+    }
+
+    .sticky-call-mobile:hover {
+      transform: scale(1.05);
+      background-color: var(--accent-rose-hover);
+    }
+
+    @media (min-width: 768px) {
+      .sticky-call-mobile {
+        display: none;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-title">Nail Pola <span>.</span></span>
+        <span class="logo-subtitle">PAULINA CZEKAJ</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+        <li><a href="#cennik" class="nav-link">Cennik</a></li>
+        <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+        <li><a href="#opinie" class="nav-link">Opinie</a></li>
+        <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:794026936" class="btn btn-primary desktop-only">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          794 026 936
+        </a>
+
+        <a href="tel:794026936" class="mobile-call-btn" aria-label="Zadzwoń">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        </a>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="section-badge">Studio Urody Wieliczka</div>
+          <h1 class="hero-title">Perfekcyjny manicure i profesjonalne <span>szkolenia</span></h1>
+          <p class="hero-description">Odkryj miejsce w sercu Wieliczki, gdzie pasja łączy się z najwyższą precyzją. Oferujemy kompleksową pielęgnację paznokci oraz certyfikowane kursy kosmetyczne dla przyszłych stylistek.</p>
+          <div class="hero-buttons">
+            <a href="tel:794026936" class="btn btn-primary">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">Zobacz ofertę</a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <img src="https://loremflickr.com/1600/900/modern-local-business,service-professional" alt="Studio urody Nail Pola Wieliczka" class="hero-image" loading="eager">
+          <div class="hero-image-overlay"></div>
+          <div class="hero-card-tag">
+            <div class="hero-card-icon">💅</div>
+            <div>
+              <div class="hero-card-text">Nail Pola Paulina Czekaj</div>
+              <div class="hero-card-sub">ul. Słowackiego 32, Wieliczka</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services section-padding" id="uslugi">
+      <div class="container">
+        <div class="section-badge">Oferta</div>
+        <h2 class="section-title">W czym się specjalizujemy?</h2>
+        <p class="section-subtitle">Dbamy o piękno Twoich dłoni oraz edukację w branży beauty. Wybierz usługę dopasowaną do Twoich potrzeb.</p>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">✨</div>
+            <h3>Manicure Hybrydowy</h3>
+            <p>Trwała i estetyczna stylizacja z wykorzystaniem najwyższej jakości lakierów hybrydowych. Bezpieczne opracowanie skórek i płytki.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">💎</div>
+            <h3>Stylizacja Żelowa</h3>
+            <p>Przedłużanie i utwardzanie naturalnej płytki żelem. Idealne rozwiązanie dla wymagających i łamliwych paznokci.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🎓</div>
+            <h3>Kursy Kosmetyczne</h3>
+            <p>Indywidualne i grupowe szkolenia ze stylizacji paznokci od podstaw oraz warsztaty doszkalające z certyfikatem.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🌸</div>
+            <h3>Manicure Japoński</h3>
+            <p>Intensywnie regenerujący zabieg z wykorzystaniem naturalnej pasty i pyłku. Przywraca zdrowy blask i siłę paznokciom.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🎨</div>
+            <h3>Zdobnictwo Nail Art</h3>
+            <p>Ręcznie malowane wzory, zdobienia ślubne, ombre oraz najnowsze trendy w stylizacji paznokci tworzone z artystyczną pasją.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🌿</div>
+            <h3>Regeneracja i Pielęgnacja</h3>
+            <p>Zabiegi odżywcze i nawilżające na skórę dłoni oraz paznokcie z użyciem profesjonalnych kosmetyków pielęgnacyjnych.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing section-padding" id="cennik">
+      <div class="container">
+        <div class="section-badge">Cennik</div>
+        <h2 class="section-title">Przejrzyste ceny usług</h2>
+        <p class="section-subtitle">Oferujemy konkurencyjne ceny przy zachowaniu najwyższych standardów higieny i jakości produktów.</p>
+
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="pricing-info">
+              <h3>Manicure Hybrydowy</h3>
+              <p>Opracowanie skórek, nadanie kształtu + jednolity kolor</p>
+            </div>
+            <div class="pricing-price">od 110 zł</div>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-info">
+              <h3>Przedłużanie Paznokci (Żel)</h3>
+              <p>Przedłużenie na szablonie z opracowaniem i kolorem</p>
+            </div>
+            <div class="pricing-price">od 160 zł</div>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-info">
+              <h3>Uzupełnienie Żelowe</h3>
+              <p>Odnowienie stylizacji żelowej po 3-4 tygodniach</p>
+            </div>
+            <div class="pricing-price">od 130 zł</div>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-info">
+              <h3>Manicure Japoński</h3>
+              <p>Nawilżający zabieg regenerujący naturalną płytkę</p>
+            </div>
+            <div class="pricing-price">od 90 zł</div>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-info">
+              <h3>Kurs Stylizacji Paznokci (1 dzień)</h3>
+              <p>Szkolenie techniczne z certyfikatem i materiałami</p>
+            </div>
+            <div class="pricing-price">od 800 zł</div>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-info">
+              <h3>Zdjęcie Stylizacji + Pielęgnacja</h3>
+              <p>Bezpieczne usunięcie masy hybrydowej/żelowej i odżywka</p>
+            </div>
+            <div class="pricing-price">od 60 zł</div>
+          </div>
+        </div>
+
+        <p class="pricing-disclaimer">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+      </div>
+    </section>
+
+    <!-- WHY US SECTION -->
+    <section class="why-us section-padding" id="dlaczego-my">
+      <div class="container">
+        <div class="section-badge">Atuty</div>
+        <h2 class="section-title">Dlaczego warto wybrać nasz salon?</h2>
+        <p class="section-subtitle">Stawiamy na profesjonalizm, nowoczesne techniki i indywidualne podejście do każdego klienta.</p>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-number">01</div>
+            <h3>Doświadczenie i Pasja</h3>
+            <p>Lata praktyki w branży beauty pozwalają nam tworzyć stylizacje, które zachwycają trwałością i estetyką.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-number">02</div>
+            <h3>Sterylność i Bezpieczeństwo</h3>
+            <p>Używamy autoklawu najwyższej klasy oraz pakietów jednorazowych. Twoje bezpieczeństwo jest dla nas kluczowe.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-number">03</div>
+            <h3>Certyfikowane Szkolenia</h3>
+            <p>Przekazujemy aktualną wiedzę popartą praktyką. Po kursie otrzymujesz oficjalne zaświadczenia i wsparcie.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-number">04</div>
+            <h3>Lokalizacja w Wieliczce</h3>
+            <p>Komfortowy salon przy ul. Słowackiego 32 z dogodnym dojazdem i przyjazną, kameralną atmosferą.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS SECTION -->
+    <section class="reviews section-padding" id="opinie">
+      <div class="container">
+        <div class="section-badge">Przykładowe opinie (wersja demonstracyjna)</div>
+        <h2 class="section-title">Co mówią o nas klientki?</h2>
+        <p class="section-subtitle">Zaufanie i zadowolenie osób odwiedzających nasze studio jest dla nas najlepszą rekomendacją.</p>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <p class="review-text">"Najlepszy manicure w Wieliczce! Paznokcie trzymają się idealnie przez ponad miesiąc. Pani Paulina ma niezwykłą precyzję i ogromne wyczucie stylu."</p>
+            <div class="review-author">
+              <div class="review-avatar">AK</div>
+              <div>
+                <div class="review-name">Anna K.</div>
+                <div class="review-role">Klientka salonu</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <p class="review-text">"Ukończyłam kurs ze stylizacji hybrydowej u Pauliny. Ogrom wiedzy, cierpliwości i mnóstwo praktycznych wskazówek. Serdecznie polecam każdemu!"</p>
+            <div class="review-author">
+              <div class="review-avatar">MŻ</div>
+              <div>
+                <div class="review-name">Monika Ż.</div>
+                <div class="review-role">Uczestniczka kursu</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <p class="review-text">"Czystość, profesjonalizm i miła atmosfera. Studio przy Słowackiego to moje ulubione miejsce na relaks i piękne paznokcie. Zawsze wychodzę zachwycona."</p>
+            <div class="review-author">
+              <div class="review-avatar">KN</div>
+              <div>
+                <div class="review-name">Karolina N.</div>
+                <div class="review-role">Klientka salonu</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section-padding" id="kontakt">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <div class="section-badge">Kontakt</div>
+            <h2 class="section-title">Odwiedź nasz salon lub skontaktuj się z nami</h2>
+            <p class="section-subtitle" style="margin-bottom: 2rem;">Masz pytania dotyczące zabiegów lub terminów kursów? Chętnie odpowiemy!</p>
+
+            <div class="contact-info-list">
+              <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div class="contact-details">
+                  <h4>Adres</h4>
+                  <p>Studio urody Nail Pola Paulina Czekaj<br>ul. Słowackiego 32, 32-020 Wieliczka</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">📞</div>
+                <div class="contact-details">
+                  <h4>Telefon</h4>
+                  <p><a href="tel:794026936">794 026 936</a></p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">✉️</div>
+                <div class="contact-details">
+                  <h4>E-mail</h4>
+                  <p><a href="mailto:grzesiek_s1791@wp.pl">grzesiek_s1791@wp.pl</a></p>
+                </div>
+              </div>
+            </div>
+
+            <a href="tel:794026936" class="btn btn-primary" style="width: 100%; max-width: 300px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              Zadzwoń i umów wizytę
+            </a>
+          </div>
+
+          <div class="map-wrapper">
+            <iframe 
+              src="https://www.google.com/maps?q=ul.%20S%C5%82owackiego%2032%2C%2032-020%20Wieliczka%2C%20Wieliczka&output=embed" 
+              class="map-iframe" 
+              loading="lazy" 
+              allowfullscreen>
+            </iframe>
+            <div class="map-action">
+              <a href="https://www.google.com/maps/search/?api=1&query=ul.%20S%C5%82owackiego%2032%2C%2032-020%20Wieliczka%2C%20Wieliczka" target="_blank" rel="noopener" class="btn btn-secondary" style="width: 100%;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 15 22 22 18 22 2 15 6 8 2 1 6"></polygon><line x1="8" y1="2" x2="8" y2="18"></line><line x1="15" y1="6" x2="15" y2="22"></line></svg>
+                Otwórz w Mapach Google
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-logo">Nail Pola <span>Paulina Czekaj</span></div>
+      <div>Studio urody, manicure i kursy kosmetyczne — Wieliczka</div>
+      <div>&copy; <span id="year"></span> Wszystkie prawa zastrzeżone.</div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE CALL BUTTON -->
+  <a href="tel:794026936" class="sticky-call-mobile" aria-label="Zadzwoń teraz">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+    <span>Zadzwoń</span>
+  </a>
+
+  <!-- SCRIPTS -->
+  <script>
+    // Dynamic Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Navigation Toggle
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburgerBtn.addEventListener('click', () => {
+      hamburgerBtn.classList.toggle('active');
+      navLinks.classList.toggle('active');
+    });
+
+    // Close menu when clicking a link
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburgerBtn.classList.remove('active');
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
