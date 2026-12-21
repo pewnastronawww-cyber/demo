@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kwiaciarnia Raviola Wioletta Martyna | Grodziec – Florystyka i Bukiety</title>
+    <meta name="description" content="Kwiaciarnia Raviola w miejscowości Grodziec. Bukiety okolicznościowe, ślubne, komunijne, dekoracje kościołów i samochodów oraz wieńce pogrzebowe z dostawą. Zapraszamy!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #121815;
+            --bg-card: #1a231e;
+            --bg-card-hover: #222e28;
+            --accent-burgundy: #5c2c36;
+            --accent-green: #3a4d40;
+            --sage: #8fa394;
+            --peach: #d9b3a3;
+            --rose: #d6a2a8;
+            --cream: #f4f0ea;
+            --cream-muted: #c9c3b8;
+            --border-color: rgba(217, 179, 163, 0.15);
+            
+            --font-heading: 'Cormorant', serif;
+            --font-body: 'Jost', sans-serif;
+            
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--cream);
+            font-family: var(--font-body);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Utility classes */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        section {
+            padding: 6rem 0;
+            position: relative;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--sage);
+            margin-bottom: 0.75rem;
+            display: block;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            text-align: center;
+            margin-bottom: 3.5rem;
+            color: var(--cream);
+        }
+
+        .section-title em {
+            font-style: italic;
+            color: var(--rose);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            padding: 1rem 2.2rem;
+            background-color: var(--accent-burgundy);
+            color: var(--cream);
+            font-family: var(--font-body);
+            font-weight: 500;
+            font-size: 0.95rem;
+            letter-spacing: 0.05em;
+            text-decoration: none;
+            border-radius: 50px;
+            border: 1px solid rgba(214, 162, 168, 0.3);
+            transition: var(--transition);
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .btn:hover {
+            background-color: #6b3441;
+            transform: translateY(-3px);
+            border-color: var(--rose);
+            box-shadow: 0 15px 35px rgba(92, 44, 54, 0.4);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid var(--sage);
+            color: var(--cream);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--sage);
+            color: var(--bg-dark);
+            border-color: var(--sage);
+        }
+
+        /* SVG Backgrounds & Dividers */
+        .svg-divider {
+            width: 100%;
+            height: 60px;
+            display: block;
+            overflow: visible;
+            opacity: 0.4;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: sticky;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(18, 24, 21, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            color: var(--cream);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo span {
+            color: var(--rose);
+            font-style: italic;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-link {
+            color: var(--cream-muted);
+            text-decoration: none;
+            font-size: 0.95rem;
+            letter-spacing: 0.03em;
+            transition: var(--transition);
+        }
+
+        .nav-link:hover {
+            color: var(--rose);
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            width: 30px;
+            height: 24px;
+            position: relative;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            display: block;
+            position: absolute;
+            height: 2px;
+            width: 100%;
+            background: var(--cream);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        .hamburger span:nth-child(1) { top: 0; }
+        .hamburger span:nth-child(2) { top: 11px; }
+        .hamburger span:nth-child(3) { top: 22px; }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg);
+            top: 11px;
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg);
+            top: 11px;
+        }
+
+        .mobile-phone-btn {
+            display: none;
+            background: var(--accent-burgundy);
+            color: var(--cream);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            align-items: center;
+            gap: 0.4rem;
+            border: 1px solid rgba(214, 162, 168, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: calc(100vh - 80px);
+            display: flex;
+            align-items: center;
+            position: relative;
+            padding: 4rem 0;
+            overflow: hidden;
+        }
+
+        .hero-bg-svg {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 500px;
+            height: 500px;
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2.6rem, 7vw, 5rem);
+            margin-bottom: 1.5rem;
+            color: var(--cream);
+        }
+
+        .hero-content h1 em {
+            font-style: italic;
+            color: var(--rose);
+        }
+
+        .hero-content p {
+            font-size: 1.15rem;
+            color: var(--cream-muted);
+            margin-bottom: 2.5rem;
+            max-width: 540px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        /* Image Placeholder Box */
+        .img-placeholder {
+            width: 100%;
+            aspect-ratio: 4/5;
+            background: linear-gradient(135deg, var(--bg-card), var(--bg-dark));
+            border-radius: 20px;
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            transition: var(--transition);
+        }
+
+        .img-placeholder:hover {
+            border-color: var(--sage);
+            transform: translateY(-5px);
+        }
+
+        .img-placeholder svg.cam-icon {
+            width: 48px;
+            height: 48px;
+            stroke: var(--sage);
+            stroke-width: 1.5;
+            fill: none;
+            opacity: 0.7;
+        }
+
+        .img-placeholder span {
+            font-size: 0.9rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--sage);
+            font-family: var(--font-body);
+        }
+
+        .placeholder-pattern {
+            position: absolute;
+            inset: 0;
+            background-image: radial-gradient(var(--border-color) 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.5;
+            pointer-events: none;
+        }
+
+        /* Services Section */
+        .services {
+            background-color: var(--bg-dark);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.5rem;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-7px);
+            background-color: var(--bg-card-hover);
+            border-color: var(--rose);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+            background: rgba(214, 162, 168, 0.1);
+            width: 70px;
+            height: 70px;
+            line-height: 70px;
+            text-align: center;
+            border-radius: 14px;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--cream);
+        }
+
+        .service-card p {
+            color: var(--cream-muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            background-color: #151d19;
+            position: relative;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .price-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .price-card:hover {
+            border-color: var(--sage);
+            transform: translateY(-5px);
+        }
+
+        .price-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--cream);
+        }
+
+        .price-card .desc {
+            color: var(--cream-muted);
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+        }
+
+        .price-card .amount {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            color: var(--rose);
+            font-weight: 600;
+        }
+
+        .price-card .amount span {
+            font-size: 1rem;
+            font-family: var(--font-body);
+            color: var(--cream-muted);
+            margin-left: 0.3rem;
+        }
+
+        .pricing-note {
+            text-align: center;
+            color: var(--sage);
+            font-size: 0.95rem;
+            font-style: italic;
+        }
+
+        /* Why Us Section */
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .why-features {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+        }
+
+        .feature-icon {
+            flex-shrink: 0;
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background-color: var(--accent-green);
+            color: var(--cream);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            border: 1px solid rgba(143, 163, 148, 0.3);
+        }
+
+        .feature-text h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: var(--cream);
+        }
+
+        .feature-text p {
+            color: var(--cream-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: #151d19;
+        }
+
+        .demo-tag {
+            text-align: center;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--sage);
+            background: rgba(143, 163, 148, 0.1);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 0 auto 2rem auto;
+            border: 1px solid rgba(143, 163, 148, 0.2);
+        }
+
+        .demo-tag-wrapper {
+            text-align: center;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.5rem;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .testimonial-card p {
+            color: var(--cream);
+            font-style: italic;
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 2rem;
+            font-family: var(--font-heading);
+        }
+
+        .client-info h4 {
+            font-size: 1.1rem;
+            color: var(--rose);
+            font-family: var(--font-body);
+            font-weight: 500;
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 3rem;
+            align-items: stretch;
+        }
+
+        .contact-info-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .contact-info-card h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--cream);
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            color: var(--cream-muted);
+            font-size: 1.05rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        a.contact-item:hover {
+            color: var(--rose);
+        }
+
+        .contact-item svg {
+            flex-shrink: 0;
+            width: 24px;
+            height: 24px;
+            stroke: var(--rose);
+            fill: none;
+            stroke-width: 2;
+            margin-top: 2px;
+        }
+
+        .map-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            height: 100%;
+        }
+
+        .map-container {
+            flex-grow: 1;
+            min-height: 350px;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            background-color: var(--bg-card);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            filter: grayscale(20%) contrast(110%);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0d1210;
+            border-top: 1px solid var(--border-color);
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        footer p {
+            color: var(--cream-muted);
+            font-size: 0.9rem;
+        }
+
+        footer p span {
+            color: var(--rose);
+        }
+
+        /* Sticky Mobile Phone CTA */
+        .mobile-sticky-cta {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(18, 24, 21, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem;
+            border-top: 1px solid var(--border-color);
+            z-index: 999;
+            text-align: center;
+        }
+
+        .mobile-sticky-cta .btn {
+            width: 100%;
+            padding: 0.9rem;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 968px) {
+            .hero-grid, .why-us-grid, .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 3rem 0;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: var(--bg-dark);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                transition: var(--transition);
+                border-top: 1px solid var(--border-color);
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu .nav-link {
+                font-size: 1.25rem;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .desktop-phone {
+                display: none;
+            }
+
+            .mobile-phone-btn {
+                display: inline-flex;
+            }
+
+            .mobile-sticky-cta {
+                display: block;
+            }
+
+            body {
+                padding-bottom: 70px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            section {
+                padding: 4rem 0;
+            }
+            
+            .contact-info-card {
+                padding: 2rem 1.5rem;
+            }
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                Raviola<span>.</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+                    <li><a href="#cennik" class="nav-link">Cennik</a></li>
+                    <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+                    <li><a href="#opinie" class="nav-link">Opinie</a></li>
+                    <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <a href="tel:695817428" class="mobile-phone-btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    Zadzwoń
+                </a>
+                <a href="tel:695817428" class="btn desktop-phone" style="padding: 0.6rem 1.4rem; font-size: 0.85rem;">
+                    Zadzwoń teraz
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <svg class="hero-bg-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#d9b3a3" d="M44.7,-76.4C58.8,-69.3,71.8,-59.1,79.9,-45.4C88,-31.8,91.2,-15.9,89.5,-0.9C87.8,14.1,81.2,28.2,72.1,40.1C63,52,51.4,61.7,38.1,69.5C24.8,77.2,9.9,83,-3.8,88.4C-17.5,93.8,-35,98.8,-48.5,92.5C-62,86.3,-71.5,68.8,-79.1,52.2C-86.7,35.6,-92.4,19.8,-91.9,4.3C-91.4,-11.2,-84.7,-26.4,-75.4,-39.2C-66.1,-52.1,-54.2,-62.6,-40.7,-70.2C-27.2,-77.8,-12.1,-82.5,2.4,-86.3C16.9,-90.1,30.6,-83.5,44.7,-76.4Z" transform="translate(100 100)" />
+        </svg>
+
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="section-subtitle">Kwiaciarnia & Florystyka • Grodziec</span>
+                <h1>Wyjątkowe kompozycje z <em>pasją</em> i naturą</h1>
+                <p>Tworzymy niepowtarzalne bukiety okolicznościowe, ślubne i komunijne oraz profesjonalne dekoracje, które nadają wyjątkowy charakter każdemu momentowi.</p>
+                <div class="hero-actions">
+                    <a href="tel:695817428" class="btn">
+                        Zadzwoń teraz
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    </a>
+                    <a href="#uslugi" class="btn btn-outline">Poznaj oferty</a>
+                </div>
+            </div>
+            <div>
+                <div class="img-placeholder">
+                    <div class="placeholder-pattern"></div>
+                    <svg class="cam-icon" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    <span>Miejsce na Twoje zdjęcie</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <svg class="svg-divider" viewBox="0 0 1200 60" preserveAspectRatio="none">
+        <path d="M0,0 Q300,60 600,30 T1200,10 L1200,60 L0,60 Z" fill="#151d19" />
+    </svg>
+
+    <!-- Services Section -->
+    <section class="services" id="uslugi">
+        <div class="container">
+            <span class="section-subtitle">Co robimy</span>
+            <h2 class="section-title">Nasze <em>usługi</em> florystyczne</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💐</div>
+                    <h3>Bukiety okolicznościowe</h3>
+                    <p>Kompozycje na urodziny, imieniny, rocznice oraz wszelkie wyjątkowe chwile w życiu, przygotowywane ze świeżych kwiatów najwyższej jakości.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🕊️</div>
+                    <h3>Florystyka ślubna i komunijna</h3>
+                    <p>Eleganckie bukiety panny młodej, butonierki, dekoracje stołów oraz delikatne ozdoby komunijne dopasowane do stylu uroczystości.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3>Dekoracje kościołów i samochodów</h3>
+                    <p>Profesjonalna oprawa florystyczna świątyń oraz pojazdów do ślubu, tworząca niezapomnianą, romantyczną atmosferę tego dnia.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🌿</div>
+                    <h3>Wiązanki i wieńce pogrzebowe</h3>
+                    <p>Godne i pełne szacunku kompozycje żałobne wraz z usługą dostarczenia na miejsce uroczystości lub cmentarz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="cennik">
+        <div class="container">
+            <span class="section-subtitle">Inwestycja w piękno</span>
+            <h2 class="section-title">Orientacyjny <em>cennik</em></h2>
+
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <div>
+                        <h3>Bukiet okolicznościowy</h3>
+                        <p class="desc">Starannie dobrana kompozycja ze świeżych kwiatów sezonowych.</p>
+                    </div>
+                    <div class="amount">od 70 zł</div>
+                </div>
+
+                <div class="price-card">
+                    <div>
+                        <h3>Bukiet ślubny</h3>
+                        <p class="desc">Wyjątkowy bukiet dla Panny Młodej wraz z butonierką.</p>
+                    </div>
+                    <div class="amount">od 200 zł</div>
+                </div>
+
+                <div class="price-card">
+                    <div>
+                        <h3>Dekoracja samochodu</h3>
+                        <p class="desc">Kompletna kompozycja florystyczna na auto ślubne.</p>
+                    </div>
+                    <div class="amount">from od 150 zł</div>
+                </div>
+
+                <div class="price-card">
+                    <div>
+                        <h3>Wiązanka / Wieniec pogrzebowy</h3>
+                        <p class="desc">Godna kompozycja żałobna z szarfą i dostawą.</p>
+                    </div>
+                    <div class="amount">od 180 zł</div>
+                </div>
+            </div>
+
+            <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="why-us" id="dlaczego-my">
+        <div class="container">
+            <span class="section-subtitle">Dlaczego my</span>
+            <h2 class="section-title">Tworzone z <em>sercem</em> i dbałością o detale</h2>
+
+            <div class="why-us-grid">
+                <div class="why-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">✨</div>
+                        <div class="feature-text">
+                            <h3>Indywidualne podejście</h3>
+                        <p>Każdy projekt traktujemy unikalnie, wsłuchując się w potrzeby i wizję klienta, aby stworzyć idealną kompozycję.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">🌸</div>
+                        <div class="feature-text">
+                            <h3>Zawsze świeże kwiaty</h3>
+                        <p>Współpracujemy ze sprawdzonymi dostawcami, co gwarantuje najwyższą trwałość i piękny wygląd każdego bukietu.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">🚚</div>
+                        <div class="feature-text">
+                            <h3>Wygodna dostawa</h3>
+                        <p>Oferujemy terminową dostawę wiązanek pogrzebowych oraz kompozycji pod wskazany adres na terenie okolicy.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="img-placeholder">
+                        <div class="placeholder-pattern"></div>
+                        <svg class="cam-icon" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                        <span>Miejsce na Twoje zdjęcie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="opinie">
+        <div class="container">
+            <div class="demo-tag-wrapper">
+                <span class="demo-tag">Przykładowe opinie (wersja demonstracyjna)</span>
+            </div>
+            <h2 class="section-title">Co mówią nasi <em>klienci</em></h2>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Zamówiony bukiet ślubny przekroczył moje najśmielsze oczekiwania. Był świeży, elegancki i idealnie trzymał się przez całą uroczystość. Polecam z całego serca!"</p>
+                    <div class="client-info">
+                        <h4>Karolina S.</h4>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p>"Piękna wiązanka pogrzebowa przygotowana terminowo i z niezwykłą starannością. Dziękuję za profesjonalizm i empatię w trudnym momencie."</p>
+                    <div class="client-info">
+                        <h4>Marek W.</h4>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p>"Dekoracje kościoła oraz samochodu ślubnego wyglądały bajkowo. Wszyscy goście byli zachwyceni florystyką. Profesjonalna i miła obsługa."</p>
+                    <div class="client-info">
+                        <h4>Magdalena i Tomasz</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="kontakt">
+        <div class="container">
+            <span class="section-subtitle">Skontaktuj się z nami</span>
+            <h2 class="section-title">Odwiedź nas lub <em>zadzwoń</em></h2>
+
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <div>
+                        <h3>Kwiaciarnia Raviola</h3>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                <div>
+                                    <strong>Adres:</strong><br>
+                                    ul. Główna 9a<br>
+                                    Grodziec
+                                </div>
+                            </div>
+
+                            <a href="tel:695817428" class="contact-item">
+                                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                <div>
+                                    <strong>Telefon:</strong><br>
+                                    695 817 428
+                                </div>
+                            </a>
+
+                            <a href="mailto:aleksandra1974@wp.pl" class="contact-item">
+                                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                <div>
+                                    <strong>E-mail:</strong><br>
+                                    aleksandra1974@wp.pl
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <a href="tel:695817428" class="btn" style="width: 100%;">Zadzwoń teraz</a>
+                </div>
+
+                <div class="map-wrapper">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps?q=ul.%20G%C5%82%C3%B3wna%209a%2C%20Grodziec%2C%20Grodziec&output=embed" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=ul.%20G%C5%82%C3%B3wna%209a%2C%20Grodziec%2C%20Grodziec" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">Otwórz w Mapach Google</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Kwiaciarnia Raviola Wioletta Martyna. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Call CTA -->
+    <div class="mobile-sticky-cta">
+        <a href="tel:695817428" class="btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Zadzwoń: 695 817 428
+        </a>
+    </div>
+
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
