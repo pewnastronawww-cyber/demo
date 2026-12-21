@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"Gold" Biuro Rachunkowe Katarzyna Długosz | Ostrowiec Świętokrzyski</title>
+    <meta name="description" content="Kompleksowe usługi rachunkowo-księgowe, rozliczenia podatkowe oraz doradztwo dla firm w Ostrowcu Świętokrzyskim. Profesjonalizm i bezpieczeństwo finansowe.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0B192C;
+            --emerald: #00A86B;
+            --emerald-dark: #008554;
+            --cool-grey: #F4F6F9;
+            --grey-text: #5A6A85;
+            --border-color: #E2E8F0;
+            --white: #FFFFFF;
+            --shadow-sm: 0 4px 6px -1px rgba(11, 25, 44, 0.05), 0 2px 4px -1px rgba(11, 25, 44, 0.03);
+            --shadow-md: 0 10px 25px -5px rgba(11, 25, 44, 0.08), 0 8px 10px -6px rgba(11, 25, 44, 0.05);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Source Sans 3', sans-serif;
+            color: var(--navy);
+            background-color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Sora', sans-serif;
+            color: var(--navy);
+            font-weight: 700;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* HEADER & NAVIGATION */
+        .header {
+            position: sticky;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo {
+            font-family: 'Sora', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--navy);
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo span {
+            font-size: 0.75rem;
+            font-weight: 400;
+            color: var(--emerald);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--navy);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: var(--emerald);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--emerald);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--emerald);
+            color: var(--white);
+            box-shadow: 0 4px 14px rgba(0, 168, 107, 0.35);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--emerald-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 168, 107, 0.45);
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            width: 30px;
+            height: 24px;
+            position: relative;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            display: block;
+            position: absolute;
+            height: 2px;
+            width: 100%;
+            background: var(--navy);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        .hamburger span:nth-child(1) { top: 0; }
+        .hamburger span:nth-child(2) { top: 11px; }
+        .hamburger span:nth-child(3) { top: 22px; }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg);
+            top: 11px;
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg);
+            top: 11px;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 6rem 0 5rem;
+            background: linear-gradient(135deg, var(--cool-grey) 0%, var(--white) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2.6rem, 7vw, 5rem);
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-content h1 span {
+            color: var(--emerald);
+        }
+
+        .hero-content p {
+            font-size: 1.15rem;
+            color: var(--grey-text);
+            margin-bottom: 2.5rem;
+            max-width: 540px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        /* MOCKUP / PLACEHOLDER STYLING */
+        .img-placeholder {
+            width: 100%;
+            aspect-ratio: 4/3;
+            background: linear-gradient(135deg, rgba(11, 25, 44, 0.03) 0%, rgba(0, 168, 107, 0.06) 100%);
+            border: 2px dashed var(--border-color);
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            color: var(--grey-text);
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .img-placeholder:hover {
+            border-color: var(--emerald);
+            transform: scale(1.01);
+        }
+
+        .img-placeholder svg.camera-icon {
+            width: 48px;
+            height: 48px;
+            stroke: var(--emerald);
+            fill: none;
+            stroke-width: 1.5;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .img-placeholder span {
+            font-family: 'Sora', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        /* BACKGROUND GRID PATTERN */
+        .accounting-grid-bg {
+            background-image: 
+                linear-gradient(to right, rgba(226, 232, 240, 0.4) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(226, 232, 240, 0.4) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        /* SECTION HEADER STYLE */
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4rem;
+        }
+
+        .section-tag {
+            font-family: 'Sora', sans-serif;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--emerald);
+            margin-bottom: 0.75rem;
+            display: inline-block;
+            font-weight: 600;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            letter-spacing: -0.01em;
+        }
+
+        /* SERVICES SECTION */
+        .services {
+            padding: 6rem 0;
+            background-color: var(--white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--cool-grey);
+            border-radius: 12px;
+            padding: 2.5rem;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            background: var(--white);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(0, 168, 107, 0.3);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: var(--grey-text);
+            font-size: 1rem;
+        }
+
+        /* PRICING SECTION */
+        .pricing {
+            padding: 6rem 0;
+            background-color: var(--cool-grey);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .pricing-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 2.5rem 2rem;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .pricing-card.featured {
+            border-color: var(--emerald);
+            position: relative;
+        }
+
+        .pricing-card.featured::before {
+            content: 'Najpopularniejsze';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--emerald);
+            color: var(--white);
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .pricing-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .pricing-desc {
+            color: var(--grey-text);
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+            min-height: 40px;
+        }
+
+        .pricing-price {
+            font-family: 'Sora', sans-serif;
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .pricing-price span {
+            font-size: 0.85rem;
+            font-weight: 400;
+            color: var(--grey-text);
+        }
+
+        .pricing-note {
+            text-align: center;
+            color: var(--grey-text);
+            font-size: 0.95rem;
+            font-style: italic;
+        }
+
+        /* WHY US SECTION */
+        .why-us {
+            padding: 6rem 0;
+            background-color: var(--white);
+        }
+
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .why-us-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .why-us-item {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+        }
+
+        .why-us-icon {
+            flex-shrink: 0;
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: rgba(0, 168, 107, 0.1);
+            color: var(--emerald);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .why-us-item h3 {
+            font-size: 1.15rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .why-us-item p {
+            color: var(--grey-text);
+            font-size: 0.95rem;
+        }
+
+        /* TESTIMONIALS SECTION */
+        .testimonials {
+            padding: 6rem 0;
+            background-color: var(--cool-grey);
+        }
+
+        .demo-tag {
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--grey-text);
+            background: rgba(11, 25, 44, 0.05);
+            padding: 0.35rem 1rem;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 0 auto 2rem;
+            font-weight: 600;
+        }
+
+        .demo-tag-wrapper {
+            text-align: center;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 2.5rem;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .testimonial-text {
+            color: var(--navy);
+            font-size: 1.05rem;
+            font-style: italic;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: var(--cool-grey);
+            color: var(--navy);
+            font-family: 'Sora', sans-serif;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            border: 1px solid var(--border-color);
+        }
+
+        .author-info h4 {
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .author-info p {
+            font-size: 0.85rem;
+            color: var(--grey-text);
+        }
+
+        /* CONTACT SECTION */
+        .contact {
+            padding: 6rem 0;
+            background-color: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: stretch;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .contact-item-icon {
+            font-size: 1.5rem;
+            line-height: 1;
+            margin-top: 0.2rem;
+        }
+
+        .contact-item h3 {
+            font-size: 1rem;
+            color: var(--grey-text);
+            margin-bottom: 0.2rem;
+            font-weight: 400;
+        }
+
+        .contact-item p, .contact-item a {
+            font-size: 1.1rem;
+            color: var(--navy);
+            text-decoration: none;
+            font-weight: 600;
+            font-family: 'Sora', sans-serif;
+        }
+
+        .contact-item a:hover {
+            color: var(--emerald);
+        }
+
+        .map-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            height: 100%;
+            min-height: 400px;
+        }
+
+        .map-container {
+            flex-grow: 1;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            min-height: 350px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: var(--navy);
+            color: var(--white);
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .footer .logo {
+            color: var(--white);
+        }
+
+        .footer p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+
+        /* MOBILE STICKY PHONE BUTTON */
+        .mobile-sticky-phone {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--white);
+            padding: 0.75rem 1rem;
+            box-shadow: 0 -4px 10px rgba(11, 25, 44, 0.1);
+            z-index: 999;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .mobile-sticky-phone .btn {
+            width: 100%;
+        }
+
+        /* MEDIA QUERIES */
+        @media (max-width: 992px) {
+            .hero-grid, .why-us-grid, .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .hero {
+                padding: 4rem 0;
+                text-align: center;
+            }
+            .hero-content p {
+                margin: 0 auto 2rem;
+            }
+            .hero-actions {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: var(--white);
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                padding-top: 3rem;
+                gap: 2rem;
+                transition: var(--transition);
+                border-top: 1px solid var(--border-color);
+                box-shadow: var(--shadow-md);
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu .btn-primary {
+                display: none; /* Ukrywamy standardowy przycisk w menu na mobile, zastępujemy sticky dołem */
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .mobile-sticky-phone {
+                display: block;
+            }
+
+            body {
+                padding-bottom: 70px; /* Miejsce na sticky button na dole */
+            }
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                Gold
+                <span>Biuro Rachunkowe</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+                    <li><a href="#cennik" class="nav-link">Cennik</a></li>
+                    <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+                    <li><a href="#opinie" class="nav-link">Opinie</a></li>
+                    <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+                    <li><a href="tel:784007093" class="btn btn-primary">Zadzwoń teraz</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Menu mobilne">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero accounting-grid-bg">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Bezpieczeństwo finansowe i <span>pewność</span> Twojej firmy</h1>
+                    <p>Kompleksowe usługi rachunkowo-księgowe, rzetelne rozliczenia podatkowe oraz profesjonalne doradztwo dla firm w Ostrowcu Świętokrzyskim.</p>
+                    <div class="hero-actions">
+                        <a href="tel:784007093" class="btn btn-primary">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            Zadzwoń teraz: 784 007 093
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <div class="img-placeholder" style="aspect-ratio: 4/3;">
+                        <svg class="camera-icon" viewBox="0 0 24 24">
+                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                            <circle cx="12" cy="13" r="4"></circle>
+                        </svg>
+                        <span>Miejsce na Twoje zdjęcie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="uslugi" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Zakres usług</span>
+                <h2>Kompleksowe wsparcie księgowe dla Twojego biznesu</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Księgowość i Ewidencje</h3>
+                    <p>Prowadzenie Ksiąg Handlowych (KH), Podatkowej Księgi Przychodów i Rozchodów (PKPiR) oraz ryczałtu ewidencjonowanego zgodnie z aktualnymi przepisami.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">📑</div>
+                    <h3>Rozliczenia Podatkowe</h3>
+                    <p>Sporządzanie i wysyłanie deklaracji podatkowych PIT, CIT, VAT oraz obsługa Jednolitego Pliku Kontrolnego (JPK) do urzędów skarbowych.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">👥</div>
+                    <h3>Kadry i Płace</h3>
+                    <p>Kompleksowa obsługa kadrowo-płacowa pracowników, naliczanie wynagrodzeń, prowadzenie akt osobowych oraz rozliczenia z Zakładem Ubezpieczeń Społecznych (ZUS).</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💡</div>
+                    <h3>Doradztwo dla Firm</h3>
+                    <p>Profesjonalne wsparcie w zakresie optymalizacji podatkowej, wyboru najkorzystniejszej formy opodatkowania oraz bieżące konsultacje biznesowe.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3>Pomoc w Nowych Biznesach</h3>
+                    <p>Wsparcie merytoryczne przy zakładaniu działalności gospodarczej, rejestracji spółek oraz wyborze właściwych kodów PKD.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📁</div>
+                    <h3>Reprezentacja i Audyt</h3>
+                    <p>Reprezentowanie przedsiębiorców przed urzędami skarbowymi i ZUS oraz pomoc w bieżącej kontroli dokumentacji księgowej.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="cennik" class="pricing accounting-grid-bg">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Przejrzyste warunki</span>
+                <h2>Orientacyjny cennik usług</h2>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3 class="pricing-title">Ryczałt ewidencjonowany</h3>
+                    <p class="pricing-desc">Dla jednoosobowych działalności gospodarczych bez VAT.</p>
+                    <div class="pricing-price">od 200 zł <span>/ miesiąc</span></div>
+                    <a href="tel:784007093" class="btn btn-primary" style="width: 100%;">Wybierz plan</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <h3 class="pricing-title">KPiR (Księga Przychodów)</h3>
+                    <p class="pricing-desc">Dla firm rozliczających koszty na zasadach ogólnych.</p>
+                    <div class="pricing-price">od 350 zł <span>/ miesiąc</span></div>
+                    <a href="tel:784007093" class="btn btn-primary" style="width: 100%;">Wybierz plan</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3 class="pricing-title">Księgi Handlowe (Pełne)</h3>
+                    <p class="pricing-desc">Dla spółek z o.o., spółek cywilnych i fundacji.</p>
+                    <div class="pricing-price">od 800 zł <span>/ miesiąc</span></div>
+                    <a href="tel:784007093" class="btn btn-primary" style="width: 100%;">Wybierz plan</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3 class="pricing-title">Obsługa Kadrowo-Płacowa</h3>
+                    <p class="pricing-desc">Rozliczenia pracowników i deklaracje ZUS.</p>
+                    <div class="pricing-price">od 50 zł <span>/ os. miesięcznie</span></div>
+                    <a href="tel:784007093" class="btn btn-primary" style="width: 100%;">Wybierz plan</a>
+                </div>
+            </div>
+
+            <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+        </div>
+    </section>
+
+    <!-- WHY US SECTION -->
+    <section id="dlaczego-my" class="why-us">
+        <div class="container">
+            <div class="why-us-grid">
+                <div>
+                    <div class="section-header" style="text-align: left; margin: 0 0 2rem 0;">
+                        <span class="section-tag">Dlaczego my</span>
+                        <h2>Twój biznes w rękach doświadczonych specjalistów</h2>
+                    </div>
+                    
+                    <div class="why-us-list">
+                        <div class="why-us-item">
+                            <div class="why-us-icon">✓</div>
+                            <div>
+                                <h3>Indywidualne podejście</h3>
+                                <p>Każdego klienta traktujemy priorytetowo, dostosowując rozwiązania księgowe dokładnie do profilu i potrzeb prowadzonej działalności.</p>
+                            </div>
+                        </div>
+
+                        <div class="why-us-item">
+                            <div class="why-us-icon">✓</div>
+                            <div>
+                                <h3>Bezpieczeństwo i rzetelność</h3>
+                                <p>Gwarantujemy skrupulatność w prowadzeniu dokumentacji oraz pełną zgodność z często zmieniającymi się polskimi przepisami podatkowymi.</p>
+                            </div>
+                        </div>
+
+                        <div class="why-us-item">
+                            <div class="why-us-icon">✓</div>
+                            <div>
+                                <h3>Stały kontakt i doradztwo</h3>
+                                <p>Służymy fachową radą na każdym etapie prowadzenia firmy – od momentu jej rejestracji po codzienne decyzje finansowe.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="img-placeholder" style="aspect-ratio: 3/4;">
+                        <svg class="camera-icon" viewBox="0 0 24 24">
+                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                            <circle cx="12" cy="13" r="4"></circle>
+                        </svg>
+                        <span>Miejsce na Twoje zdjęcie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="opinie" class="testimonials">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 2rem;">
+                <span class="section-tag">Rekomendacje</span>
+                <h2>Co mówią nasi klienci</h2>
+            </div>
+            
+            <div class="demo-tag-wrapper">
+                <span class="demo-tag">Przykładowe opinie (wersja demonstracyjna)</span>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Współpraca z biurem Gold to prawdziwa przyjemność. Wszystkie deklaracje zawsze są składane na czas, a wszelkie wątpliwości podatkowe są wyjaśniane w prosty i zrozumiały sposób."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MT</div>
+                        <div class="author-info">
+                            <h4>Mariusz Tomaszczyk</h4>
+                            <p>Właściciel firmy budowlanej</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Polecam Biuro Rachunkowe Katarzyna Długosz każdemu przedsiębiorcy w Ostrowcu. Pełen profesjonalizm, świetny kontakt i ogromne wsparcie przy zakładaniu działalności."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AK</div>
+                        <div class="author-info">
+                            <h4>Anna Kowalska</h4>
+                            <p>Usługi handlowe</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Rzetelność, terminowość i bardzo miła obsługa. Cieszę się, że powierzyłem księgowość mojej spółki właśnie temu biuru. Zero problemów z urzędami."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PN</div>
+                        <div class="author-info">
+                            <h4>Piotr Nowak</h4>
+                            <p>Prezes zarządu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="kontakt" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Skontaktuj się z nami</span>
+                <h2>Jesteśmy do Twojej dyspozycji</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📍</div>
+                            <div>
+                                <h3>Adres biura</h3>
+                                <p>os. Stawki 33<br>27-400 Ostrowiec Świętokrzyski</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📞</div>
+                            <div>
+                                <h3>Telefon kontaktowy</h3>
+                                <p><a href="tel:784007093">784 007 093</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">✉️</div>
+                            <div>
+                                <h3>Adres e-mail</h3>
+                                <p><a href="mailto:biuro.rachunkowe.gold@wp.pl">biuro.rachunkowe.gold@wp.pl</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="background: var(--cool-grey); padding: 1.5rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem;">"Gold" Biuro Rachunkowe Katarzyna Długosz</h3>
+                        <p style="color: var(--grey-text); font-size: 0.95rem;">Zapraszamy do kontaktu telefonicznego lub mailowego w celu omówienia szczegółów współpracy dla Twojego przedsiębiorstwa.</p>
+                    </div>
+                </div>
+
+                <div class="map-wrapper">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps?q=os.%20Stawki%2033%2C%2027-400%20Ostrowiec%20%C5%9Awi%C4%99tokrzyski%2C%20Ostrowiec%20%C5%9Awi%C4%99tokrzyski&output=embed" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=os.%20Stawki%2033%2C%2027-400%20Ostrowiec%20%C5%9Awi%C4%99tokrzyski%2C%20Ostrowiec%20%C5%9Awi%C4%99tokrzyski" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%;">Otwórz w Mapach Google</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#" class="logo">
+                Gold
+                <span>Biuro Rachunkowe</span>
+            </a>
+            <p>&copy; 2024 "Gold" Biuro Rachunkowe Katarzyna Długosz, Ostrowiec Świętokrzyski. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <!-- MOBILE STICKY PHONE -->
+    <div class="mobile-sticky-phone">
+        <a href="tel:784007093" class="btn btn-primary">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            Zadzwoń: 784 007 093
+        </a>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
