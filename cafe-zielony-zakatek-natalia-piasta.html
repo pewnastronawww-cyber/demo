@@ -1,143 +1,2138 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head><meta name="robots" content="noindex, nofollow, noarchive">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cafe Zielony Zakątek - Cukiernia i Kawiarnia w Radomiu</title>
-    <meta name="description" content="Cafe Zielony Zakątek w Radomiu. Oferujemy wypieki bez cukru, glutenu i laktozy, desery keto, wegańskie oraz torty na zamówienie. Zapraszamy!">
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700&family=Karla:wght@400;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --cream: #fdfaf6;
-            --coffee: #4a3728;
-            --caramel: #c89666;
-            --sand: #e6d5c5;
-            --font-head: 'Fraunces', serif;
-            --font-body: 'Karla', sans-serif;
-            --radius: 24px;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cafe Zielony Zakątek Natalia Piasta – Kawiarnia i Cukiernia w Radomiu</title>
+  <meta name="description" content="Cafe Zielony Zakątek Natalia Piasta w Radomiu (ul. Witolda 7/1/2). Rzemieślnicza kawiarnia i cukiernia oferująca wypieki bez cukru, bez glutenu i bez laktozy, desery keto i wegańskie, torty na zamówienie oraz słodkie bufety.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+    :root {
+      --cream: #FAF5EC;
+      --cream-light: #FFFDF8;
+      --sand-light: #F3E9DA;
+      --sand: #E6D5BC;
+      --coffee-dark: #2B1B12;
+      --coffee-mid: #473022;
+      --coffee-muted: #6C5140;
+      --caramel: #9F6230;
+      --caramel-hover: #834F24;
+      --caramel-light: #C68A56;
+      --caramel-soft: #DFBD9A;
+      --border: rgba(43, 27, 18, 0.12);
+      --border-light: rgba(250, 245, 236, 0.16);
+      --shadow-sm: 0 8px 24px rgba(43, 27, 18, 0.06);
+      --shadow-md: 0 18px 44px rgba(43, 27, 18, 0.1);
+      --radius-sm: 14px;
+      --radius-md: 22px;
+      --radius-lg: 32px;
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Karla', sans-serif;
+    }
 
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { background-color: var(--cream); color: var(--coffee); font-family: var(--font-body); line-height: 1.6; overflow-x: hidden; }
-        
-        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
-        h1, h2, h3 { font-family: var(--font-head); color: var(--coffee); }
-        
-        /* Nav */
-        header { position: sticky; top: 0; z-index: 100; background: rgba(253, 250, 246, 0.95); padding: 20px 0; border-bottom: 1px solid var(--sand); }
-        nav { display: flex; justify-content: space-between; align-items: center; }
-        .logo { font-weight: 700; font-size: 1.2rem; }
-        .nav-links { display: none; gap: 20px; }
-        .btn { background: var(--coffee); color: var(--cream); padding: 10px 20px; border-radius: 50px; text-decoration: none; font-weight: 700; transition: 0.3s; }
-        
-        /* Hero */
-        .hero { padding: 80px 0; text-align: center; }
-        .hero h1 { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.1; margin-bottom: 20px; }
-        
-        /* Placeholder */
-        .placeholder { background: linear-gradient(135deg, var(--sand), #dccbbd); border-radius: var(--radius); height: 300px; display: flex; align-items: center; justify-content: center; flex-direction: column; color: var(--coffee); border: 2px dashed var(--caramel); }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
 
-        /* Sections */
-        section { padding: 80px 0; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
-        .card { background: white; padding: 30px; border-radius: var(--radius); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
-        
-        /* Cennik */
-        .price-row { display: flex; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid var(--sand); }
-        
-        /* Footer */
-        footer { background: var(--coffee); color: var(--cream); padding: 40px 0; text-align: center; }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
 
-        @media (min-width: 768px) {
-            .nav-links { display: flex; }
-            .mobile-menu { display: none; }
-        }
-    </style>
-<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--coffee-mid);
+      background-color: var(--cream);
+      background-image: radial-gradient(rgba(159, 98, 48, 0.06) 1px, transparent 1px);
+      background-size: 26px 26px;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      color: var(--coffee-dark);
+      margin: 0;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--caramel);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow::before {
+      content: '';
+      width: 24px;
+      height: 1.5px;
+      background-color: var(--caramel);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin: 0 auto 52px;
+      text-align: center;
+    }
+
+    .section-header .eyebrow {
+      justify-content: center;
+    }
+
+    .section-header .eyebrow::after {
+      content: '';
+      width: 24px;
+      height: 1.5px;
+      background-color: var(--caramel);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4.4vw, 3.2rem);
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+
+    .section-title em {
+      font-style: italic;
+      color: var(--caramel);
+      font-weight: 400;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title em::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 6px;
+      background: rgba(198, 138, 86, 0.28);
+      border-radius: 4px;
+      z-index: -1;
+    }
+
+    .section-lead {
+      font-size: 1.06rem;
+      color: var(--coffee-muted);
+      line-height: 1.7;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.96rem;
+      padding: 15px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      white-space: nowrap;
+      border: 1.5px solid transparent;
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    .btn-primary {
+      background-color: var(--coffee-dark);
+      color: var(--cream-light);
+      box-shadow: 0 10px 24px rgba(43, 27, 18, 0.18);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--caramel);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(159, 98, 48, 0.28);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--coffee-dark);
+      border-color: rgba(43, 27, 18, 0.26);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--sand-light);
+      border-color: var(--coffee-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-caramel {
+      background-color: var(--caramel);
+      color: var(--cream-light);
+      box-shadow: 0 10px 24px rgba(159, 98, 48, 0.25);
+    }
+
+    .btn-caramel:hover {
+      background-color: var(--caramel-hover);
+      transform: translateY(-2px);
+    }
+
+    /* Decorative divider */
+    .ornament-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      color: var(--caramel-light);
+    }
+
+    .ornament-divider::before,
+    .ornament-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(159, 98, 48, 0.32), transparent);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      width: 100%;
+      background: rgba(250, 245, 236, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--coffee-dark);
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--coffee-dark);
+      color: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--coffee-dark);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--caramel);
+      margin-top: 2px;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .main-nav a {
+      text-decoration: none;
+      color: var(--coffee-mid);
+      font-weight: 600;
+      font-size: 0.94rem;
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+
+    .main-nav a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1.5px;
+      background-color: var(--caramel);
+      transition: width 0.22s ease;
+    }
+
+    .main-nav a:hover {
+      color: var(--coffee-dark);
+    }
+
+    .main-nav a:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .header-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--coffee-dark);
+      color: var(--cream-light);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 11px 20px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: background-color 0.22s ease, transform 0.22s ease;
+    }
+
+    .header-phone:hover {
+      background-color: var(--caramel);
+      transform: translateY(-1px);
+    }
+
+    .header-phone-short {
+      display: none;
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border);
+      background: var(--cream-light);
+      color: var(--coffee-dark);
+      cursor: pointer;
+      padding: 0;
+      flex-shrink: 0;
+    }
+
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      background: var(--cream-light);
+      border-top: 1px solid var(--border);
+      padding: 12px 24px 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .mobile-menu.is-open {
+      display: flex;
+    }
+
+    .mobile-menu a {
+      text-decoration: none;
+      color: var(--coffee-dark);
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-menu a:last-child {
+      border-bottom: none;
+    }
+
+    .mobile-menu a:hover {
+      color: var(--caramel);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding-top: 12px;
+      padding-bottom: 24px;
+    }
+
+    .hero-deco-top {
+      position: absolute;
+      top: -40px;
+      right: -30px;
+      width: 280px;
+      height: 280px;
+      color: rgba(198, 138, 86, 0.14);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-deco-bottom {
+      position: absolute;
+      bottom: 20px;
+      left: -40px;
+      width: 190px;
+      height: 190px;
+      color: rgba(71, 48, 34, 0.08);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .hero-content {
+      min-width: 0;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--sand-light);
+      border: 1px solid rgba(159, 98, 48, 0.22);
+      color: var(--coffee-dark);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .hero-badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--caramel);
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      line-height: 1.03;
+      font-weight: 500;
+      letter-spacing: -0.03em;
+      color: var(--coffee-dark);
+      margin-bottom: 24px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--caramel);
+      font-weight: 400;
+    }
+
+    .hero-desc {
+      font-size: 1.12rem;
+      line-height: 1.7;
+      color: var(--coffee-muted);
+      max-width: 520px;
+      margin-bottom: 34px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 36px;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--coffee-mid);
+      font-weight: 600;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-tag svg {
+      color: var(--caramel);
+      flex-shrink: 0;
+    }
+
+    /* Photo placeholders */
+    .hero-visual {
+      position: relative;
+      min-width: 0;
+    }
+
+    .hero-visual-blob {
+      position: absolute;
+      inset: -16px -14px 18px 18px;
+      border-radius: 40% 60% 55% 45% / 45% 42% 58% 55%;
+      background: linear-gradient(145deg, rgba(223, 189, 154, 0.45), rgba(230, 213, 188, 0.28));
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .photo-placeholder {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      border-radius: var(--radius-lg);
+      border: 1.5px dashed rgba(159, 98, 48, 0.42);
+      background:
+        radial-gradient(circle at 22% 18%, rgba(255, 253, 248, 0.72), transparent 52%),
+        radial-gradient(circle at 82% 84%, rgba(198, 138, 86, 0.24), transparent 55%),
+        linear-gradient(155deg, #F5ECDD 0%, #E7D5BA 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 28px;
+      gap: 14px;
+      color: var(--coffee-mid);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 24px 52px rgba(43, 27, 18, 0.14);
+      border-color: var(--caramel);
+    }
+
+    .photo-placeholder::before {
+      content: '';
+      position: absolute;
+      inset: 12px;
+      border: 1px solid rgba(43, 27, 18, 0.08);
+      border-radius: calc(var(--radius-lg) - 10px);
+      pointer-events: none;
+    }
+
+    .photo-placeholder.ratio-3-4 {
+      aspect-ratio: 3 / 4;
+      max-height: 540px;
+    }
+
+    .photo-placeholder.ratio-4-3 {
+      aspect-ratio: 4 / 3;
+    }
+
+    .photo-placeholder.ratio-1-1 {
+      aspect-ratio: 1 / 1;
+    }
+
+    .photo-placeholder.on-dark {
+      background:
+        radial-gradient(circle at 25% 20%, rgba(223, 189, 154, 0.18), transparent 55%),
+        linear-gradient(155deg, #3D281B 0%, #24160E 100%);
+      border-color: rgba(223, 189, 154, 0.38);
+      color: var(--cream);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+    }
+
+    .photo-placeholder.on-dark::before {
+      border-color: rgba(250, 245, 236, 0.08);
+    }
+
+    .photo-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: rgba(255, 253, 248, 0.8);
+      color: var(--caramel);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(43, 27, 18, 0.08);
+      position: relative;
+      z-index: 2;
+      transition: transform 0.35s ease;
+    }
+
+    .photo-placeholder.on-dark .photo-icon {
+      background: rgba(223, 189, 154, 0.15);
+      color: var(--caramel-soft);
+      box-shadow: none;
+    }
+
+    .photo-placeholder:hover .photo-icon {
+      transform: scale(1.08);
+    }
+
+    .photo-label {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 500;
+      position: relative;
+      z-index: 2;
+    }
+
+    .photo-sublabel {
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      opacity: 0.78;
+      position: relative;
+      z-index: 2;
+    }
+
+    .photo-lineart {
+      position: absolute;
+      color: rgba(159, 98, 48, 0.22);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .photo-placeholder.on-dark .photo-lineart {
+      color: rgba(223, 189, 154, 0.16);
+    }
+
+    .hero-floating-card {
+      position: absolute;
+      left: -24px;
+      bottom: 32px;
+      z-index: 3;
+      background: var(--cream-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      max-width: 240px;
+    }
+
+    .hero-floating-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--sand-light);
+      color: var(--caramel);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .hero-floating-card strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.94rem;
+      color: var(--coffee-dark);
+      line-height: 1.2;
+    }
+
+    .hero-floating-card span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--coffee-muted);
+    }
+
+    /* Sections */
+    .section {
+      padding: 88px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .section-sand {
+      background-color: var(--sand-light);
+    }
+
+    .section-coffee {
+      background-color: var(--coffee-dark);
+      color: var(--sand-light);
+    }
+
+    .section-coffee .eyebrow {
+      color: var(--caramel-soft);
+    }
+
+    .section-coffee .eyebrow::before,
+    .section-coffee .eyebrow::after {
+      background-color: var(--caramel-soft);
+    }
+
+    .section-coffee .section-title {
+      color: var(--cream-light);
+    }
+
+    .section-coffee .section-title em {
+      color: var(--caramel-soft);
+    }
+
+    .section-coffee .section-title em::after {
+      background: rgba(223, 189, 154, 0.18);
+    }
+
+    .section-coffee .section-lead {
+      color: rgba(243, 233, 218, 0.8);
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--cream-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 34px 28px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(159, 98, 48, 0.35);
+    }
+
+    .service-card-bg {
+      position: absolute;
+      right: -18px;
+      bottom: -18px;
+      width: 110px;
+      height: 110px;
+      color: rgba(198, 138, 86, 0.12);
+      pointer-events: none;
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 18px;
+      background: var(--sand-light);
+      color: var(--caramel);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+      border: 1px solid rgba(159, 98, 48, 0.18);
+      position: relative;
+      z-index: 1;
+    }
+
+    .service-card h3 {
+      font-size: 1.38rem;
+      line-height: 1.25;
+      margin-bottom: 12px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .service-card p {
+      font-size: 0.96rem;
+      color: var(--coffee-muted);
+      line-height: 1.65;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Pricing */
+    .pricing-wrapper {
+      background: var(--cream-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px 44px;
+      box-shadow: var(--shadow-md);
+      max-width: 920px;
+      margin: 0 auto;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pricing-wrapper::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, var(--coffee-dark), var(--caramel), var(--caramel-soft));
+    }
+
+    .pricing-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 22px 0;
+      border-bottom: 1px dashed rgba(43, 27, 18, 0.16);
+      transition: transform 0.2s ease;
+    }
+
+    .pricing-item:hover {
+      transform: translateX(4px);
+    }
+
+    .pricing-item:last-of-type {
+      border-bottom: none;
+    }
+
+    .pricing-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .pricing-name {
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      font-weight: 500;
+      color: var(--coffee-dark);
+      margin-bottom: 4px;
+    }
+
+    .pricing-desc {
+      font-size: 0.92rem;
+      color: var(--coffee-muted);
+    }
+
+    .pricing-price {
+      font-family: var(--font-display);
+      font-size: 1.38rem;
+      font-weight: 600;
+      color: var(--caramel);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .pricing-note {
+      margin-top: 26px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.9rem;
+      color: var(--coffee-muted);
+      font-style: italic;
+    }
+
+    /* Why us */
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 52px;
+      align-items: center;
+    }
+
+    .why-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .why-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 20px 22px;
+      border-radius: var(--radius-md);
+      background: rgba(250, 245, 236, 0.05);
+      border: 1px solid var(--border-light);
+      transition: background-color 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .why-item:hover {
+      background: rgba(250, 245, 236, 0.09);
+      border-color: rgba(223, 189, 154, 0.35);
+      transform: translateX(4px);
+    }
+
+    .why-num {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-style: italic;
+      color: var(--caramel-soft);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(223, 189, 154, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-item h3 {
+      font-size: 1.2rem;
+      color: var(--cream-light);
+      margin-bottom: 6px;
+    }
+
+    .why-item p {
+      font-size: 0.94rem;
+      color: rgba(243, 233, 218, 0.78);
+      line-height: 1.6;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .gallery-strip {
+      margin-top: 56px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    /* Testimonials */
+    .reviews-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--sand-light);
+      border: 1px solid rgba(159, 98, 48, 0.2);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--coffee-muted);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--cream-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .review-quote-mark {
+      font-family: var(--font-display);
+      font-size: 3.4rem;
+      line-height: 0.8;
+      color: var(--caramel-soft);
+      margin-bottom: 10px;
+    }
+
+    .review-text {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.06rem;
+      line-height: 1.65;
+      color: var(--coffee-dark);
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .review-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--sand-light);
+      color: var(--caramel);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .review-author strong {
+      display: block;
+      font-size: 0.96rem;
+      color: var(--coffee-dark);
+    }
+
+    .review-author span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--coffee-muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 40px;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background: var(--cream-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px 36px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .contact-card h3 {
+      font-size: 1.75rem;
+      margin-bottom: 10px;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: var(--sand-light);
+      color: var(--caramel);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-row-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--caramel);
+      margin-bottom: 2px;
+    }
+
+    .contact-row-value {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--coffee-dark);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .contact-row-value:hover {
+      color: var(--caramel);
+    }
+
+    .map-card {
+      background: var(--cream-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .map-frame-wrap {
+      position: relative;
+      width: 100%;
+      flex: 1;
+      min-height: 340px;
+      border-radius: calc(var(--radius-lg) - 10px);
+      overflow: hidden;
+      background: var(--sand-light);
+    }
+
+    .map-frame-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--coffee-dark);
+      color: rgba(243, 233, 218, 0.78);
+      padding: 56px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .footer-brand-name {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--cream-light);
+      margin-bottom: 10px;
+    }
+
+    .footer-desc {
+      font-size: 0.94rem;
+      line-height: 1.65;
+      max-width: 360px;
+    }
+
+    .footer-title {
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--caramel-soft);
+      margin-bottom: 14px;
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: rgba(243, 233, 218, 0.82);
+      font-size: 0.94rem;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--caramel-soft);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: rgba(243, 233, 218, 0.6);
+    }
+
+    /* Sticky mobile phone CTA */
+    .mobile-sticky-call {
+      display: none;
+      position: fixed;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      z-index: 950;
+      background: var(--coffee-dark);
+      color: var(--cream-light);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 15px 22px;
+      border-radius: 999px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 12px 30px rgba(43, 27, 18, 0.34);
+      border: 1.5px solid rgba(223, 189, 154, 0.35);
+    }
+
+    /* Reveal animation */
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .js .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .main-nav {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .services-grid,
+      .reviews-grid,
+      .gallery-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .why-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero-floating-card {
+        left: 12px;
+        bottom: 16px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding-bottom: 84px;
+      }
+
+      .header-inner {
+        padding: 14px 18px;
+        gap: 10px;
+      }
+
+      .brand-name {
+        font-size: 1rem;
+      }
+
+      .brand-sub {
+        font-size: 0.62rem;
+      }
+
+      .brand-mark {
+        width: 36px;
+        height: 36px;
+      }
+
+      .header-phone {
+        padding: 9px 14px;
+        font-size: 0.84rem;
+      }
+
+      .header-phone-full {
+        display: none;
+      }
+
+      .header-phone-short {
+        display: inline;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 40px 20px 48px;
+      }
+
+      .hero-actions {
+        width: 100%;
+      }
+
+      .hero-actions .btn {
+        flex: 1 1 auto;
+      }
+
+      .photo-placeholder.ratio-3-4 {
+        aspect-ratio: 4 / 3;
+        max-height: none;
+      }
+
+      .hero-floating-card {
+        position: static;
+        margin-top: 16px;
+        max-width: none;
+      }
+
+      .section {
+        padding: 64px 0;
+      }
+
+      .services-grid,
+      .reviews-grid,
+      .gallery-strip,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .pricing-wrapper {
+        padding: 28px 22px;
+      }
+
+      .pricing-item {
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .contact-card {
+        padding: 28px 22px;
+      }
+
+      .map-frame-wrap {
+        min-height: 290px;
+      }
+
+      .mobile-sticky-call {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .brand-sub {
+        display: none;
+      }
+
+      .header-phone {
+        padding: 9px 11px;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
 <body>
 
-<header>
-    <div class="container nav">
-        <div class="logo">Cafe Zielony Zakątek</div>
-        <nav class="nav-links">
-            <a href="#uslugi">Usługi</a>
-            <a href="#cennik">Cennik</a>
-            <a href="#dlaczego">Dlaczego my</a>
-            <a href="#opinie">Opinie</a>
-            <a href="#kontakt">Kontakt</a>
-        </nav>
-        <a href="tel:516420584" class="btn">516 420 584</a>
-    </div>
-</header>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Cafe Zielony Zakątek – strona główna">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+            <path d="M6 2v2M10 2v2M14 2v2"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Cafe Zielony Zakątek</span>
+          <span class="brand-sub">Natalia Piasta · Radom</span>
+        </span>
+      </a>
 
-<section class="hero">
-    <div class="container">
-        <h1>Słodkości w zgodzie z naturą</h1>
-        <p>Wypieki bez cukru, glutenu i laktozy. Tworzymy desery, które kochasz, bez kompromisów.</p>
-        <br>
-        <a href="tel:516420584" class="btn">Zadzwoń teraz</a>
-    </div>
-</section>
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a href="#uslugi">Usługi</a>
+        <a href="#cennik">Cennik</a>
+        <a href="#dlaczego-my">Dlaczego my</a>
+        <a href="#opinie">Opinie</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
 
-<section id="uslugi">
-    <div class="container">
-        <h2 style="text-align: center; margin-bottom: 40px;">Nasza Oferta</h2>
-        <div class="grid">
-            <div class="card"><h3>Torty na zamówienie</h3><p>Indywidualne projekty na każdą okazję.</p></div>
-            <div class="card"><h3>Desery Keto</h3><p>Niskowęglowodanowe słodkości pełne smaku.</p></div>
-            <div class="card"><h3>Słodkie bufety</h3><p>Kompleksowa obsługa przyjęć i eventów.</p></div>
+      <div class="header-actions">
+        <a href="tel:+48516420584" class="header-phone" aria-label="Zadzwoń: 516 420 584">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="header-phone-full">516 420 584</span>
+          <span class="header-phone-short">Zadzwoń</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-label="Menu mobilne">
+      <a href="#uslugi">Usługi</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#dlaczego-my">Dlaczego my</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <!-- Hand-drawn organic circle & coffee bean SVG decor -->
+      <svg class="hero-deco-top" viewBox="0 0 260 260" fill="none" aria-hidden="true">
+        <circle cx="130" cy="130" r="108" stroke="currentColor" stroke-width="1.5" stroke-dasharray="10 12"/>
+        <circle cx="145" cy="120" r="76" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M98 78c18-10 42-2 54 20s8 48-10 58-42 2-54-20-8-48 10-58Z" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M100 84c14 20 8 44 40 68" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+
+      <svg class="hero-deco-bottom" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+        <path d="M22 104c8-38 44-58 84-46 36 11 54 44 42 74-10 26-44 38-82 28-36-9-50-30-44-56Z" fill="currentColor"/>
+      </svg>
+
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            Kawiarnia &amp; Cukiernia · Radom
+          </div>
+
+          <h1 class="hero-title">Słodki <em>zakątek</em> bez cukru</h1>
+
+          <p class="hero-desc">
+            Cafe Zielony Zakątek Natalia Piasta to przytulna kawiarnia i rzemieślnicza cukiernia przy ul. Witolda 7/1/2 w Radomiu. Tworzymy wypieki bez cukru, bez glutenu i bez laktozy, desery keto i wegańskie, torty na zamówienie oraz słodkie bufety.
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:+48516420584" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
+          </div>
+
+          <div class="hero-tags">
+            <span class="hero-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Bez cukru, glutenu i laktozy
+            </span>
+            <span class="hero-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Keto i wegańskie
+            </span>
+            <span class="hero-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Torty na zamówienie
+            </span>
+          </div>
         </div>
-    </div>
-</section>
 
-<section id="cennik">
-    <div class="container">
-        <h2>Cennik</h2>
-        <div class="card">
-            <div class="price-row"><span>Torty okolicznościowe (kg)</span><span>od 120 zł</span></div>
-            <div class="price-row"><span>Desery Keto (szt.)</span><span>od 18 zł</span></div>
-            <div class="price-row"><span>Wypieki bezglutenowe</span><span>od 25 zł</span></div>
-            <div class="price-row"><span>Słodki bufet (osoba)</span><span>od 45 zł</span></div>
+        <div class="hero-visual reveal">
+          <div class="hero-visual-blob" aria-hidden="true"></div>
+          <div class="photo-placeholder ratio-3-4" role="img" aria-label="Miejsce na zdjęcie kawiarni i wypieków">
+            <!-- Line art coffee cup & croissant -->
+            <svg class="photo-lineart" style="top:26px; right:26px; width:74px; height:74px;" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 40h38v16a16 16 0 0 1-16 16H32A16 16 0 0 1 16 56V40Z"/>
+              <path d="M54 44h6a8 8 0 1 1 0 16h-6"/>
+              <path d="M26 28c0-5 5-5 5-10M36 28c0-5 5-5 5-10M46 28c0-5 5-5 5-10"/>
+            </svg>
+            <svg class="photo-lineart" style="bottom:28px; left:24px; width:82px; height:52px;" viewBox="0 0 90 56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 40c2-16 16-28 33-28s31 12 33 28c-6 4-14 4-18-4-4 6-10 8-15 8s-11-2-15-8c-4 8-12 8-18 4Z"/>
+              <path d="M32 15v22M58 15v22M45 12v32"/>
+            </svg>
+
+            <span class="photo-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </span>
+            <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+            <span class="photo-sublabel">Kawiarnia, kawa lub autorskie wypieki (3:4)</span>
+          </div>
+
+          <div class="hero-floating-card">
+            <span class="hero-floating-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </span>
+            <div>
+              <strong>ul. Witolda 7/1/2</strong>
+              <span>Radom · Zamów telefonicznie</span>
+            </div>
+          </div>
         </div>
-        <p style="margin-top: 20px; font-size: 0.9rem; font-style: italic;">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
-    </div>
-</section>
+      </div>
+    </section>
 
-<section id="dlaczego">
-    <div class="container">
-        <h2>Dlaczego my?</h2>
-        <div class="placeholder"><svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>Miejsce na Twoje zdjęcie</div>
-        <ul style="margin-top: 20px;">
-            <li>Pasja do zdrowego cukiernictwa.</li>
-            <li>Najwyższej jakości składniki bez zbędnych dodatków.</li>
-            <li>Indywidualne podejście do każdego zamówienia.</li>
-        </ul>
+    <!-- Divider -->
+    <div class="ornament-divider" aria-hidden="true">
+      <svg width="34" height="24" viewBox="0 0 34 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <ellipse cx="17" cy="12" rx="11" ry="8" transform="rotate(-14 17 12)"/>
+        <path d="M10 15c5-4 9-3 14-6"/>
+      </svg>
     </div>
-</section>
 
-<section id="opinie">
-    <div class="container">
-        <h2>Przykładowe opinie (wersja demonstracyjna)</h2>
-        <div class="grid">
-            <div class="card">"Najlepsze torty bez cukru w Radomiu!"</div>
-            <div class="card">"Profesjonalne podejście i wspaniały smak."</div>
-            <div class="card">"Wegańskie desery to strzał w dziesiątkę."</div>
+    <!-- Services -->
+    <section class="section" id="uslugi">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Nasza oferta</div>
+          <h2 class="section-title">Rzemieślnicze <em>wypieki</em> na każdą potrzebę</h2>
+          <p class="section-lead">
+            Przygotowujemy słodkości z myślą o osobach szukających świadomych składników i pełnego smaku – zarówno do popołudniowej kawy, jak i na wyjątkowe uroczystości.
+          </p>
         </div>
-    </div>
-</section>
 
-<section id="kontakt">
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <article class="service-card reveal">
+            <svg class="service-card-bg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <ellipse cx="52" cy="54" rx="28" ry="20" transform="rotate(-24 52 54)"/>
+              <path d="M30 62c14-12 28-6 42-16"/>
+            </svg>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/>
+                <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/>
+                <path d="M2 21h20"/>
+                <path d="M7 8v2M12 8v2M17 8v2"/>
+                <path d="M7 4h.01M12 4h.01M17 4h.01"/>
+              </svg>
+            </div>
+            <h3>Wypieki bez cukru</h3>
+            <p>Ciasta i słodkości tworzone bez dodatku białego cukru – delikatne, aromatyczne i dopracowane pod względem smaku oraz konsystencji.</p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="service-card reveal">
+            <svg class="service-card-bg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="54" cy="54" r="28" stroke-dasharray="6 8"/>
+              <circle cx="54" cy="54" r="14"/>
+            </svg>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22c4.5-2.5 8-7.5 8-12a8 8 0 0 0-16 0c0 4.5 3.5 9.5 8 12Z"/>
+                <path d="M12 22V8"/>
+                <path d="m8 12 4 3 4-3"/>
+              </svg>
+            </div>
+            <h3>Bez glutenu i bez laktozy</h3>
+            <p>Wypieki dopasowane do potrzeb osób unikających glutenu lub laktozy – idealne na co dzień i do podania gościom o różnych wymaganiach żywieniowych.</p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="service-card reveal">
+            <svg class="service-card-bg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M22 72c4-22 18-38 36-38s32 16 36 38Z"/>
+              <path d="M36 42l8 24M58 34v32"/>
+            </svg>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+              </svg>
+            </div>
+            <h3>Desery keto i wegańskie</h3>
+            <p>Kremowe monoporcje, tartaletki i ciasta w odsłonie ketogenicznej oraz w pełni roślinnej – bogate w smak i pięknie podane.</p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="service-card reveal">
+            <svg class="service-card-bg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="26" y="48" width="54" height="28" rx="6"/>
+              <rect x="36" y="30" width="34" height="18" rx="5"/>
+            </svg>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2c1.5 2 2 3.2 2 4a2 2 0 1 1-4 0c0-.8.5-2 2-4Z"/>
+                <rect x="5" y="10" width="14" height="5" rx="1.5"/>
+                <rect x="3" y="15" width="18" height="6" rx="2"/>
+              </svg>
+            </div>
+            <h3>Torty na zamówienie</h3>
+            <p>Indywidualnie przygotowywane torty okolicznościowe – dopasowane smakowo i wizualnie do uroczystości, również w wariantach bez cukru, glutenu czy laktozy.</p>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="service-card reveal">
+            <svg class="service-card-bg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="38" cy="60" r="14"/>
+              <circle cx="66" cy="54" r="18"/>
+            </svg>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 18h18"/>
+                <path d="M5 18a7 7 0 0 1 14 0"/>
+                <path d="M12 8v3"/>
+                <circle cx="12" cy="6" r="2"/>
+                <path d="M2 21h20"/>
+              </svg>
+            </div>
+            <h3>Słodkie bufety</h3>
+            <p>Estetyczne zestawienia mini deserów, babeczek i porcji ciast na przyjęcia rodzinne oraz spotkania – skomponowane zgodnie z Twoimi preferencjami.</p>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="service-card reveal">
+            <svg class="service-card-bg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M28 46h36v18a16 16 0 0 1-16 16h-4a16 16 0 0 1-16-16V46Z"/>
+              <path d="M64 50h6a7 7 0 1 1 0 14h-6"/>
+            </svg>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                <path d="M6 2v3M10 2v3M14 2v3"/>
+              </svg>
+            </div>
+            <h3>Kawiarnia i chwila spokoju</h3>
+            <p>Przytulne miejsce w Radomiu na filiżankę aromatycznej kawy i kawałek świeżego wypieku – na miejscu lub na wynos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section-sand" id="cennik">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Cennik</div>
+          <h2 class="section-title">Orientacyjne <em>ceny</em> naszych słodkości</h2>
+          <p class="section-lead">
+            Każde zamówienie okolicznościowe oraz słodki bufet wyceniamy z uwzględnieniem smaku, wielkości oraz rodzaju wybranych składników.
+          </p>
+        </div>
+
+        <div class="pricing-wrapper reveal">
+          <div class="pricing-item">
+            <div class="pricing-info">
+              <div class="pricing-name">Porcja ciasta (bez cukru / bez glutenu / bez laktozy)</div>
+              <div class="pricing-desc">Dostępne na miejscu lub na wynos, w zależności od aktualnej oferty witryny.</div>
+            </div>
+            <div class="pricing-price">od 18 zł</div>
+          </div>
+
+          <div class="pricing-item">
+            <div class="pricing-info">
+              <div class="pricing-name">Desery keto i wegańskie (monoporcje)</div>
+              <div class="pricing-desc">Kremowe deserki, tartaletki i musy w wersji roślinnej lub niskowęglowodanowej.</div>
+            </div>
+            <div class="pricing-price">od 22 zł</div>
+          </div>
+
+          <div class="pricing-item">
+            <div class="pricing-info">
+              <div class="pricing-name">Kawa z kawiarni</div>
+              <div class="pricing-desc">Klasyczne napoje kawowe przygotowywane do wypieków na miejscu lub na wynos.</div>
+            </div>
+            <div class="pricing-price">od 14 zł</div>
+          </div>
+
+          <div class="pricing-item">
+            <div class="pricing-info">
+              <div class="pricing-name">Całe ciasto na zamówienie</div>
+              <div class="pricing-desc">Idealne na rodzinne spotkania, święta lub weekendowy stół.</div>
+            </div>
+            <div class="pricing-price">od 120 zł</div>
+          </div>
+
+          <div class="pricing-item">
+            <div class="pricing-info">
+              <div class="pricing-name">Tort okolicznościowy na zamówienie</div>
+              <div class="pricing-desc">Wersje klasyczne i specjalistyczne (bez cukru, bez glutenu, bez laktozy, keto, wege).</div>
+            </div>
+            <div class="pricing-price">od 180 zł</div>
+          </div>
+
+          <div class="pricing-item">
+            <div class="pricing-info">
+              <div class="pricing-name">Słodki bufet</div>
+              <div class="pricing-desc">Zestaw mini deserów i wypieków dopasowany do liczby gości i charakteru przyjęcia.</div>
+            </div>
+            <div class="pricing-price">od 350 zł</div>
+          </div>
+
+          <div class="pricing-note">
+            <span>Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</span>
+            <a href="tel:+48516420584" class="btn btn-primary" style="padding: 11px 22px; font-size: 0.9rem;">Zapytaj o wycenę</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why us -->
+    <section class="section section-coffee" id="dlaczego-my">
+      <div class="container">
+        <div class="why-grid">
+          <div class="reveal">
+            <div class="eyebrow">Dlaczego my</div>
+            <h2 class="section-title" style="margin-bottom: 18px;">Słodko i <em>uważnie</em> na Twoje potrzeby</h2>
+            <p class="section-lead" style="margin-bottom: 34px;">
+              Łączymy rzemieślnicze podejście do cukiernictwa z otwartością na różnorodne potrzeby dietetyczne – tak, aby każdy mógł cieszyć się chwilą przy deserze.
+            </p>
+
+            <div class="why-list">
+              <div class="why-item">
+                <div class="why-num">01</div>
+                <div>
+                  <h3>Szeroki wybór wariantów dietetycznych</h3>
+                  <p>W jednym miejscu znajdziesz wypieki bez cukru, bez glutenu, bez laktozy oraz desery keto i wegańskie.</p>
+                </div>
+              </div>
+
+              <div class="why-item">
+                <div class="why-num">02</div>
+                <div>
+                  <h3>Indywidualne podejście do zamówień</h3>
+                  <p>Torty na zamówienie i słodkie bufety omawiamy bezpośrednio, dopasowując smaki i formę do okazji.</p>
+                </div>
+              </div>
+
+              <div class="why-item">
+                <div class="why-num">03</div>
+                <div>
+                  <h3>Przytulny klimat w sercu Radomia</h3>
+                  <p>Ul. Witolda 7/1/2 to miejsce, w którym można spokojnie wypić kawę i odebrać zamówione wypieki.</p>
+                </div>
+              </div>
+
+              <div class="why-item">
+                <div class="why-num">04</div>
+                <div>
+                  <h3>Smak bez zbędnych kompromisów</h3>
+                  <p>Dbamy o to, by desery o alternatywnym składzie zachwycały wyglądem i przyjemną teksturą.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <div class="photo-placeholder ratio-4-3 on-dark" role="img" aria-label="Miejsce na zdjęcie wnętrza kawiarni">
+              <svg class="photo-lineart" style="top:18px; left:22px; width:64px; height:64px;" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="40" cy="40" r="28" stroke-dasharray="6 8"/>
+                <path d="M24 38c10-12 24-12 34 0-10 12-24 12-34 0Z"/>
+              </svg>
+              <span class="photo-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                  <circle cx="12" cy="13" r="4"/>
+                </svg>
+              </span>
+              <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+              <span class="photo-sublabel">Wnętrze kawiarni lub słodki stół (4:3)</span>
+            </div>
+
+            <div class="gallery-grid">
+              <div class="photo-placeholder ratio-1-1 on-dark" role="img" aria-label="Miejsce na zdjęcie tortu">
+                <span class="photo-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </span>
+                <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+                <span class="photo-sublabel">Torty na zamówienie</span>
+              </div>
+
+              <div class="photo-placeholder ratio-1-1 on-dark" role="img" aria-label="Miejsce na zdjęcie deserów">
+                <span class="photo-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </span>
+                <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+                <span class="photo-sublabel">Desery keto i wegańskie</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Additional showcase strip -->
+        <div class="gallery-strip reveal">
+          <div class="photo-placeholder ratio-4-3 on-dark" role="img" aria-label="Miejsce na zdjęcie wypieków bez cukru">
+            <span class="photo-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </span>
+            <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+            <span class="photo-sublabel">Wypieki bez cukru</span>
+          </div>
+
+          <div class="photo-placeholder ratio-4-3 on-dark" role="img" aria-label="Miejsce na zdjęcie słodkiego bufetu">
+            <span class="photo-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </span>
+            <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+            <span class="photo-sublabel">Słodkie bufety</span>
+          </div>
+
+          <div class="photo-placeholder ratio-4-3 on-dark" role="img" aria-label="Miejsce na zdjęcie kawy">
+            <span class="photo-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </span>
+            <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+            <span class="photo-sublabel">Filiżanka kawy i deser</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="opinie">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Opinie klientów</div>
+          <h2 class="section-title">Co mówią nasi <em>goście</em></h2>
+          <div class="reviews-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" y1="8" x2="12" y2="12"/>
+              <line x1="12" y1="16" x2="12.01" y2="16"/>
+            </svg>
+            Przykładowe opinie (wersja demonstracyjna)
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <div class="review-quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="review-text">
+                Wspaniałe miejsce dla osób unikających cukru i glutenu. Zamawiałam tort na rodzinną uroczystość i wszyscy goście dopytywali, skąd pochodzi.
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="review-avatar" aria-hidden="true">K</div>
+              <div>
+                <strong>Katarzyna M.</strong>
+                <span>Przykładowa opinia</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="review-quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="review-text">
+                Desery keto i wegańskie wyglądają i smakują świetnie. Bardzo miło, że w Radomiu można usiąść przy kawie i mieć tak szeroki wybór bez laktozy.
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="review-avatar" aria-hidden="true">M</div>
+              <div>
+                <strong>Marta W.</strong>
+                <span>Przykładowa opinia</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="review-quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="review-text">
+                Słodki bufet przygotowany z ogromną starannością i bardzo ładnie podany. Kontakt telefoniczny konkretny i pomocny w wyborze smaków.
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="review-avatar" aria-hidden="true">T</div>
+              <div>
+                <strong>Tomasz K.</strong>
+                <span>Przykładowa opinia</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="ornament-divider" aria-hidden="true">
+      <svg width="42" height="24" viewBox="0 0 42 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 10h14v5a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6v-5Z"/>
+        <path d="M26 11h2a3 3 0 1 1 0 6h-2"/>
+        <path d="M16 5c0-1.5 1.5-1.5 1.5-3M22 5c0-1.5 1.5-1.5 1.5-3"/>
+      </svg>
+    </div>
+
+    <!-- Contact -->
+    <section class="section section-sand" id="kontakt">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">Kontakt</div>
+          <h2 class="section-title">Odwiedź nas lub <em>zadzwoń</em></h2>
+          <p class="section-lead">
+            Chcesz zamówić tort, słodki bufet lub zapytać o dostępne wypieki? Skontaktuj się z nami telefonicznie lub mailowo.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div>
+              <h3>Cafe Zielony Zakątek Natalia Piasta</h3>
+              <p style="color: var(--coffee-muted); font-size: 0.96rem;">Kawiarnia / Cukiernia · Radom</p>
+            </div>
+
+            <div class="contact-list">
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-row-label">Telefon</div>
+                  <a href="tel:+48516420584" class="contact-row-value">516 420 584</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-row-label">E-mail</div>
+                  <a href="mailto:nataliapiasta04@gmail.com" class="contact-row-value">nataliapiasta04@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-row-label">Adres</div>
+                  <span class="contact-row-value">ul. Witolda 7/1/2, Radom</span>
+                </div>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <a href="tel:+48516420584" class="btn btn-caramel">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                Zadzwoń teraz
+              </a>
+              <a href="mailto:nataliapiasta04@gmail.com" class="btn btn-secondary">Napisz wiadomość</a>
+            </div>
+          </div>
+
+          <div class="map-card reveal">
+            <div class="map-frame-wrap">
+              <iframe
+                title="Mapa dojazdu do Cafe Zielony Zakątek w Radomiu"
+                src="https://www.google.com/maps?q=ul.%20Witolda%207%2F1%2F2%2C%20Radom%2C%20Radom&output=embed"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=ul.%20Witolda%207%2F1%2F2%2C%20Radom%2C%20Radom"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-secondary"
+              style="width: 100%;">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
     <div class="container">
-        <h2>Kontakt</h2>
-        <p>ul. Witolda 7/1/2, Radom<br>Tel: 516 420 584<br>Email: nataliapiasta04@gmail.com</p>
-        <iframe src="https://www.google.com/maps?q=ul.%20Witolda%207%2F1%2F2%2C%20Radom%2C%20Radom&output=embed" width="100%" height="300" style="border:0; margin: 20px 0; border-radius: var(--radius);" allowfullscreen loading="lazy"></iframe>
-        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Witolda%207%2F1%2F2%2C%20Radom%2C%20Radom" target="_blank" rel="noopener" class="btn">Otwórz w Mapach Google</a>
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">Cafe Zielony Zakątek</div>
+          <p class="footer-desc">
+            Natalia Piasta – kawiarnia i cukiernia w Radomiu. Wypieki bez cukru, bez glutenu i bez laktozy, desery keto i wegańskie, torty na zamówienie oraz słodkie bufety.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-title">Nawigacja</div>
+          <ul class="footer-links">
+            <li><a href="#uslugi">Usługi</a></li>
+            <li><a href="#cennik">Cennik</a></li>
+            <li><a href="#dlaczego-my">Dlaczego my</a></li>
+            <li><a href="#opinie">Opinie</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Kontakt</div>
+          <ul class="footer-links">
+            <li><a href="tel:+48516420584">tel. 516 420 584</a></li>
+            <li><a href="mailto:nataliapiasta04@gmail.com">nataliapiasta04@gmail.com</a></li>
+            <li>ul. Witolda 7/1/2, Radom</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2025 Cafe Zielony Zakątek Natalia Piasta · Radom</span>
+        <span>Kawiarnia / Cukiernia</span>
+      </div>
     </div>
-</section>
+  </footer>
 
-<footer>
-    <div class="container">&copy; 2024 Cafe Zielony Zakątek Natalia Piasta</div>
-</footer>
+  <!-- Sticky mobile CTA -->
+  <a href="tel:+48516420584" class="mobile-sticky-call" aria-label="Zadzwoń do Cafe Zielony Zakątek: 516 420 584">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </svg>
+    Zadzwoń: 516 420 584
+  </a>
 
+  <script>
+    (function () {
+      // Mobile menu toggle
+      var toggle = document.getElementById('menuToggle');
+      var menu = document.getElementById('mobileMenu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isOpen = menu.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          toggle.setAttribute('aria-label', isOpen ? 'Zamknij menu' : 'Otwórz menu');
+        });
+        menu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.setAttribute('aria-label', 'Otwórz menu');
+          });
+        });
+      }
+
+      // Scroll fade-in animation
+      var reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        reveals.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        reveals.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
