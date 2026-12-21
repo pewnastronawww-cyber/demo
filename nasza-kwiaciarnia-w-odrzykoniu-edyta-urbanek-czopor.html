@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nasza Kwiaciarnia w Odrzykoniu | Edyta Urbanek-Czopor</title>
+    <meta name="description" content="Profesjonalna florystyka w Odrzykoniu. Bukiety okolicznościowe, wiązanki pogrzebowe, stroiki i oprawa florystyczna. Zamów kwiaty z dostawą.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink: #f4dada; --peach: #fcece2; --sage: #d6e0d4; --cream: #fffdf9;
+            --bordo: #5a2a2a; --bottle-green: #2d4a3e; --text: #333;
+            --font-head: 'Cormorant', serif; --font-body: 'Jost', sans-serif;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: var(--font-body); background: var(--cream); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+        h1, h2, h3 { font-family: var(--font-head); color: var(--bordo); }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Nav */
+        header { position: sticky; top: 0; background: rgba(255,253,249,0.95); z-index: 1000; padding: 1rem 0; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .nav-links { display: none; }
+        .btn-phone { background: var(--bottle-green); color: white; padding: 0.6rem 1.2rem; border-radius: 30px; text-decoration: none; font-size: 0.9rem; }
+
+        /* Hero */
+        .hero { padding: 4rem 0; text-align: center; position: relative; overflow: hidden; }
+        .hero h1 { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.1; margin-bottom: 1.5rem; }
+        .placeholder { background: var(--pink); border-radius: 20px; display: flex; align-items: center; justify-content: center; min-height: 300px; border: 2px dashed var(--bordo); }
+        
+        /* Sections */
+        section { padding: 5rem 0; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+        .card { background: white; padding: 2rem; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+        
+        /* Utils */
+        .accent-line { width: 50px; height: 2px; background: var(--bordo); margin: 1rem auto; }
+        .price-table { width: 100%; border-collapse: collapse; margin-top: 2rem; }
+        .price-table td { padding: 1rem; border-bottom: 1px solid var(--sage); }
+
+        @media (min-width: 768px) {
+            .nav-links { display: flex; gap: 20px; list-style: none; }
+            .nav-links a { text-decoration: none; color: var(--text); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+<header>
+    <div class="container nav">
+        <div style="font-weight: 600; font-size: 1.2rem;">Kwiaciarnia Odrzykoń</div>
+        <ul class="nav-links">
+            <li><a href="#uslugi">Usługi</a></li>
+            <li><a href="#cennik">Cennik</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+        <a href="tel:691270389" class="btn-phone">691 270 389</a>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Kwiaty, które wyrażają więcej niż słowa</h1>
+        <p style="font-size: 1.2rem; margin-bottom: 2rem;">Edyta Urbanek-Czopor – Florystyka z sercem w Odrzykoniu.</p>
+        <a href="tel:691270389" style="display:inline-block; padding: 1rem 2rem; background: var(--bordo); color: white; text-decoration: none; border-radius: 50px;">Zadzwoń teraz</a>
+    </div>
+</section>
+
+<section id="uslugi">
+    <div class="container">
+        <h2 style="text-align: center;">Nasza oferta</h2>
+        <div class="accent-line"></div>
+        <div class="grid" style="margin-top: 3rem;">
+            <div class="card"><h3>Bukiety na zamówienie</h3><p>Indywidualne kompozycje na każdą okazję.</p></div>
+            <div class="card"><h3>Kwiaty komunijne</h3><p>Delikatne wianki i wiązanki dla dzieci.</p></div>
+            <div class="card"><h3>Kosze kwiatowe</h3><p>Efektowne upominki w eleganckiej oprawie.</p></div>
+            <div class="card"><h3>Wiązanki pogrzebowe</h3><p>Godne pożegnanie bliskich z dostawą.</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="cennik" style="background: var(--peach);">
+    <div class="container">
+        <h2 style="text-align: center;">Cennik</h2>
+        <table class="price-table">
+            <tr><td>Bukiet okolicznościowy</td><td>od 80 zł</td></tr>
+            <tr><td>Wiązanka komunijna</td><td>od 120 zł</td></tr>
+            <tr><td>Kosze kwiatowe</td><td>od 150 zł</td></tr>
+            <tr><td>Wiązanka pogrzebowa</td><td>od 200 zł</td></tr>
+            <tr><td>Stroik świąteczny</td><td>od 90 zł</td></tr>
+        </table>
+        <p style="margin-top: 1rem; font-size: 0.8rem; font-style: italic;">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+    </div>
+</section>
+
+<section id="opinie">
+    <div class="container">
+        <h2 style="text-align: center;">Przykładowe opinie (wersja demonstracyjna)</h2>
+        <div class="grid" style="margin-top: 2rem;">
+            <div class="card"><em>"Przepiękne bukiety, zawsze świeże kwiaty i profesjonalne podejście."</em></div>
+            <div class="card"><em>"Bardzo polecam, pani Edyta tworzy cuda z kwiatów."</em></div>
+            <div class="card"><em>"Solidna firma, terminowa dostawa i piękna estetyka."</em></div>
+        </div>
+    </div>
+</section>
+
+<section id="kontakt">
+    <div class="container">
+        <h2 style="text-align: center;">Kontakt</h2>
+        <p style="text-align: center;">ul. Władysława Jagiełły 1, Odrzykoń<br>Tel: 691 270 389<br>Email: edyta.urbanek1985@gmail.com</p>
+        <div style="margin: 2rem 0;">
+            <iframe src="https://www.google.com/maps?q=ul.%20W%C5%82adys%C5%82awa%20Jagie%C5%82%C5%82y%201%2C%20Odrzyko%C5%84%2C%20Odrzyko%C5%84&output=embed" width="100%" height="300" style="border:0; border-radius: 20px;" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20W%C5%82adys%C5%82awa%20Jagie%C5%82%C5%82y%201%2C%20Odrzyko%C5%84%2C%20Odrzyko%C5%84" target="_blank" rel="noopener" style="display:block; text-align:center; color: var(--bottle-green);">Otwórz w Mapach Google</a>
+    </div>
+</section>
+
+<footer style="padding: 2rem; text-align: center; border-top: 1px solid var(--sage);">
+    &copy; 2024 Edyta Urbanek-Czopor. Wszelkie prawa zastrzeżone.
+</footer>
+
+</body>
+</html>
