@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Studio Fryzur K2 Agnieszka Kwilosz Joanna Korczykowska | Jasło</title>
+    <meta name="description" content="Nowoczesne Studio Fryzur K2 w Jaśle. Strzyżenie damskie, męskie i dziecięce, profesjonalne koloryzacje, upięcia ślubne i wieczorowe oraz zabiegi pielęgnacyjne. Zadzwoń: 538 100 987.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-deep: #0D0C0B;
+            --bg-card: #161412;
+            --bg-card-hover: #1E1B18;
+            --accent-copper: #C28E6F;
+            --accent-copper-light: #E0B498;
+            --text-main: #F4F1EA;
+            --text-muted: #A8A29E;
+            --border-color: rgba(194, 142, 111, 0.2);
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* --- BACKGROUND SVG PATTERNS --- */
+        .svg-pattern-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            opacity: 0.07;
+            z-index: 0;
+        }
+
+        /* --- HEADER & NAV --- */
+        .header {
+            position: sticky;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(13, 12, 11, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 5rem;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo span {
+            color: var(--accent-copper);
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            transition: var(--transition);
+        }
+
+        .nav-link:hover {
+            color: var(--accent-copper);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            padding: 0.85rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            letter-spacing: 0.05em;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 1px solid transparent;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent-copper), var(--accent-copper-light));
+            color: var(--bg-deep);
+            box-shadow: 0 4px 20px rgba(194, 142, 111, 0.25);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(194, 142, 111, 0.4);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border-color: var(--border-color);
+            color: var(--text-main);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent-copper);
+            color: var(--accent-copper);
+        }
+
+        .nav-phone-btn {
+            display: inline-flex;
+            padding: 0.6rem 1.25rem;
+            font-size: 0.85rem;
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            width: 30px;
+            height: 24px;
+            position: relative;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            display: block;
+            position: absolute;
+            height: 2px;
+            width: 100%;
+            background: var(--text-main);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        .hamburger span:nth-child(1) { top: 0; }
+        .hamburger span:nth-child(2) { top: 11px; }
+        .hamburger span:nth-child(3) { top: 22px; }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg);
+            top: 11px;
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg);
+            top: 11px;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            position: relative;
+            padding: 8rem 0 6rem;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2.6rem, 7vw, 5rem);
+            line-height: 1.1;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-content h1 span {
+            color: var(--accent-copper);
+            font-style: italic;
+        }
+
+        .hero-content p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            max-width: 540px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1.25rem;
+            flex-wrap: wrap;
+        }
+
+        /* Placeholder Grafiki */
+        .image-placeholder {
+            width: 100%;
+            aspect-ratio: 4/5;
+            background: linear-gradient(135deg, var(--bg-card), #221E1A);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            transition: var(--transition);
+        }
+
+        .image-placeholder:hover {
+            border-color: var(--accent-copper);
+            transform: scale(1.01);
+        }
+
+        .image-placeholder svg {
+            width: 48px;
+            height: 48px;
+            stroke: var(--accent-copper);
+            margin-bottom: 1rem;
+            opacity: 0.8;
+        }
+
+        .image-placeholder span {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* --- SECTIONS COMMON --- */
+        section {
+            padding: 7rem 0;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 5rem;
+        }
+
+        .section-subtitle {
+            display: block;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--accent-copper);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        /* --- USŁUGI --- */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 2.5rem 2rem;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            background-color: var(--bg-card-hover);
+            border-color: var(--accent-copper);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        .service-card h3 {
+            font-size: 1.35rem;
+            margin-bottom: 1rem;
+            color: var(--text-main);
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* --- CENNIK --- */
+        .pricing-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .pricing-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .pricing-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            gap: 1rem;
+        }
+
+        .pricing-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .pricing-name {
+            font-size: 1.15rem;
+            font-weight: 500;
+            color: var(--text-main);
+        }
+
+        .pricing-desc {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 0.25rem;
+        }
+
+        .pricing-price {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--accent-copper);
+            white-space: nowrap;
+        }
+
+        .pricing-note {
+            text-align: center;
+            margin-top: 2.5rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* --- DLACZEGO MY --- */
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .why-features {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .why-item {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+        }
+
+        .why-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent-copper);
+            line-height: 1;
+        }
+
+        .why-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .why-item p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* --- OPINIE --- */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition);
+        }
+
+        .testimonial-card:hover {
+            border-color: var(--accent-copper);
+            transform: translateY(-5px);
+        }
+
+        .testimonial-text {
+            font-size: 1.05rem;
+            font-style: italic;
+            color: var(--text-main);
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--accent-copper);
+            letter-spacing: 0.05em;
+        }
+
+        .demo-badge {
+            text-align: center;
+            margin-top: 3rem;
+            font-size: 0.85rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            background: rgba(255,255,255,0.03);
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            border: 1px solid var(--border-color);
+            margin-left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* --- KONTAKT --- */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            overflow: hidden;
+        }
+
+        .contact-info {
+            padding: 3.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .contact-info h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .contact-icon {
+            color: var(--accent-copper);
+            font-size: 1.25rem;
+            margin-top: 0.1rem;
+        }
+
+        .contact-text strong {
+            display: block;
+            color: var(--text-main);
+            margin-bottom: 0.2rem;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .contact-text span, .contact-text a {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            transition: var(--transition);
+        }
+
+        .contact-text a:hover {
+            color: var(--accent-copper);
+        }
+
+        .map-container {
+            width: 100%;
+            height: 100%;
+            min-height: 400px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            flex-grow: 1;
+            border: 0;
+            filter: grayscale(1) invert(0.9) contrast(1.2);
+        }
+
+        .map-btn-wrapper {
+            padding: 1rem;
+            background: var(--bg-card);
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+        }
+
+        /* --- STOPKA --- */
+        footer {
+            background-color: #080706;
+            border-top: 1px solid var(--border-color);
+            padding: 4rem 0 2rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .footer-brand span {
+            color: var(--accent-copper);
+        }
+
+        .footer-copy {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 2rem;
+            width: 100%;
+        }
+
+        /* --- MOBILE STICKY PHONE --- */
+        .mobile-sticky-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(13, 12, 11, 0.95);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid var(--border-color);
+            padding: 0.75rem 1.5rem;
+            z-index: 999;
+            box-shadow: 0 -5px 20px rgba(0,0,0,0.5);
+        }
+
+        .mobile-sticky-btn {
+            width: 100%;
+            padding: 0.85rem;
+            font-size: 1rem;
+            justify-content: center;
+        }
+
+        /* --- RESPONSIVENESS --- */
+        @media (max-width: 968px) {
+            .hero-grid, .why-grid, .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .hero {
+                padding: 5rem 0 4rem;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 5rem;
+                left: 0;
+                width: 100%;
+                background: rgba(13, 12, 11, 0.98);
+                flex-direction: column;
+                padding: 2.5rem 0;
+                gap: 1.5rem;
+                border-bottom: 1px solid var(--border-color);
+                clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+                transition: clip-path 0.4s ease-in-out;
+                pointer-events: none;
+            }
+
+            .nav-menu.active {
+                clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+                pointer-events: auto;
+            }
+
+            .nav-desktop-btn {
+                display: none;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .mobile-sticky-bar {
+                display: block;
+            }
+
+            body {
+                padding-bottom: 4.5rem;
+            }
+
+            .contact-info {
+                padding: 2rem 1.5rem;
+            }
+
+            .pricing-wrapper {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+    <!-- Ozdobne SVG w tle (linie organiczne / loki) -->
+    <svg class="svg-pattern-bg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+        <path d="M-100,200 C300,100 400,500 200,800 C0,1100 600,900 900,700 C1200,500 800,200 500,400" fill="none" stroke="url(#copper-grad)" stroke-width="2"/>
+        <path d="M100,-100 C200,400 600,300 800,600 C1000,900 400,1100 200,800" fill="none" stroke="url(#copper-grad)" stroke-width="1.5"/>
+        <defs>
+            <linearGradient id="copper-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#C28E6F" />
+                <stop offset="100%" stop-color="#E0B498" />
+            </linearGradient>
+        </defs>
+    </svg>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                Studio Fryzur <span>K2</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+                    <li><a href="#cennik" class="nav-link">Cennik</a></li>
+                    <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+                    <li><a href="#opinie" class="nav-link">Opinie</a></li>
+                    <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <a href="tel:538100987" class="btn btn-primary btn-outline nav-phone-btn nav-desktop-btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    538 100 987
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <span class="section-subtitle">Agnieszka Kwilosz &middot; Joanna Korczykowska</span>
+                    <h1>Twoje włosy w <span>rękach</span> ekspertów</h1>
+                    <p>Witaj w Studio Fryzur K2 w Jaśle. Tworzymy fryzury z pasją, dbając o zdrowie i piękno Twoich włosów w eleganckiej, odprężającej atmosferze.</p>
+                    <div class="hero-actions">
+                        <a href="tel:538100987" class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            Zadzwoń teraz
+                        </a>
+                        <a href="#uslugi" class="btn btn-outline">Poznaj usługi</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="image-placeholder">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                        <span>Miejsce na Twoje zdjęcie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- USŁUGI -->
+    <section id="uslugi">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Nasza Oferta</span>
+                <h2 class="section-title">Usługi na najwyższym poziomie</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✂️</div>
+                    <h3>Strzyżenie</h3>
+                    <p>Precyzyjne strzyżenia damskie, męskie oraz dziecięcie, dopasowane do kształtu twarzy, struktury włosów i indywidualnego stylu.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Koloryzacje</h3>
+                    <p>Nowoczesne techniki koloryzacji: trójwymiarowe ombre, subtelne sombre, klasyczny balejaż oraz głębokie, jednolite odświeżenie koloru.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Upięcia okazjonalne</h3>
+                    <p>Eleganckie upięcia ślubne oraz wieczorowe, które zachwycają trwałością i kunsztem wykonania w najważniejszych momentach życia.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌿</div>
+                    <h3>Zabiegi pielęgnacyjne</h3>
+                    <p>Intensywna regeneracja, odżywienie i odbudowa struktury włosów przy użyciu najwyższej jakości profesjonalnych kosmetyków.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CENNIK -->
+    <section id="cennik">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Sprawdź koszty</span>
+                <h2 class="section-title">Cennik usług</h2>
+            </div>
+            <div class="pricing-wrapper">
+                <ul class="pricing-list">
+                    <li class="pricing-item">
+                        <div>
+                            <div class="pricing-name">Strzyżenie damskie z modelowaniem</div>
+                            <div class="pricing-desc">Mycie, strzyżenie, profesjonalna stylizacja</div>
+                        </div>
+                        <div class="pricing-price">od 90 zł</div>
+                    </li>
+                    <li class="pricing-item">
+                        <div>
+                            <div class="pricing-name">Strzyżenie męskie</div>
+                            <div class="pricing-desc">Klasyczne lub nowoczesne cięcie z modelowaniem</div>
+                        </div>
+                        <div class="pricing-price">od 50 zł</div>
+                    </li>
+                    <li class="pricing-item">
+                        <div>
+                            <div class="pricing-name">Koloryzacja (ombre / sombre / balejaż)</div>
+                            <div class="pricing-desc">Kompleksowa usługa koloryzacji z modelowaniem</div>
+                        </div>
+                        <div class="pricing-price">od 200 zł</div>
+                    </li>
+                    <li class="pricing-item">
+                        <div>
+                            <div class="pricing-name">Upięcie ślubne / wieczorowe</div>
+                            <div class="pricing-desc">Trwała i elegancka fryzura okolicznościowa</div>
+                        </div>
+                        <div class="pricing-price">od 150 zł</div>
+                    </li>
+                    <li class="pricing-item">
+                        <div>
+                            <div class="pricing-name">Zabieg pielęgnacyjny na włosy</div>
+                            <div class="pricing-desc">Głęboka regeneracja i odżywienie struktury włosa</div>
+                        </div>
+                        <div class="pricing-price">od 100 zł</div>
+                    </li>
+                </ul>
+                <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DLACZEGO MY -->
+    <section id="dlaczego-my">
+        <div class="container">
+            <div class="why-grid">
+                <div class="why-features">
+                    <div>
+                        <span class="section-subtitle">Standard Premium</span>
+                        <h2 class="section-title" style="margin-bottom: 2rem;">Dlaczego warto nam zaufać?</h2>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-number">01</div>
+                        <div>
+                            <h3>Pasja i doświadczenie</h3>
+                            <p>Studio Fryzur K2 tworzą Agnieszka Kwilosz i Joanna Korczykowska – fryzjerki z powołania, które stale podnoszą swoje kwalifikacje.</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-number">02</div>
+                        <div>
+                            <h3>Indywidualne podejście</h3>
+                            <p>Słuchamy Twoich potrzeb i doradzamy rozwiązania idealnie dobrane do Twojej urody oraz kondycji włosów.</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-number">03</div>
+                        <div>
+                            <h3>Najwyższa jakość kosmetyków</h3>
+                            <p>Pracujemy wyłącznie na sprawdzonych, profesjonalnych preparatach fryzjerskich, które gwarantują bezpieczeństwo i olśniewający efekt.</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="image-placeholder" style="aspect-ratio: 1/1;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                        <span>Miejsce na Twoje zdjęcie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OPINIE -->
+    <section id="opinie">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Rekomendacje</span>
+                <h2 class="section-title">Co mówią nasze klientki</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Pani Agnieszka i Pani Joanna to prawdziwe artystki! Moje ombre wygląda naturalnie i świeżo, a włosy są niesamowicie miękkie w dotyku. Polecam z całego serca!"</p>
+                    <div class="testimonial-author">&ndash; Katarzyna M.</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Najlepszy salon fryzjerski w Jaśle. Profesjonalne doradztwo, przemiła atmosfera i efekt przewyższający oczekiwania. Upięcie ślubne trzymało się całą noc!"</p>
+                    <div class="testimonial-author">&ndash; Magdalena W.</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Strzyżenie męskie wykonane z ogromną precyzją. Szybko, profesjonalnie i w świetnym klimacie. Na pewno wrócę ponownie."</p>
+                    <div class="testimonial-author">&ndash; Tomasz P.</div>
+                </div>
+            </div>
+            <div style="text-align: center;">
+                <span class="demo-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Odwiedź nas</span>
+                <h2 class="section-title">Skontaktuj się z nami</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div>
+                        <h2>Studio Fryzur K2</h2>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Agnieszka Kwilosz &middot; Joanna Korczykowska</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="contact-icon">&#128205;</span>
+                                <div class="contact-text">
+                                    <strong>Adres</strong>
+                                    <span>ul. Juliusza Słowackiego 8/2<br>38-200 Jasło</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">&#128222;</span>
+                                <div class="contact-text">
+                                    <strong>Telefon</strong>
+                                    <a href="tel:538100987">538 100 987</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">&#9993;</span>
+                                <div class="contact-text">
+                                    <strong>E-mail</strong>
+                                    <a href="mailto:kwilosz.a@gmail.com">kwilosz.a@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="tel:538100987" class="btn btn-primary" style="margin-top: 2rem;">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Zadzwoń i umów wizytę
+                    </a>
+                </div>
+
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps?q=ul.%20Juliusza%20S%C5%82owackiego%208%2F2%2C%2038-200%20Jas%C5%82o%2C%20Jas%C5%82o&output=embed" loading="lazy" allowfullscreen></iframe>
+                    <div class="map-btn-wrapper">
+                        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Juliusza%20S%C5%82owackiego%208%2F2%2C%2038-200%20Jas%C5%82o%2C%20Jas%C5%82o" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 0.6rem 1.25rem; font-size: 0.85rem;">Otwórz w Mapach Google</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STOPKA -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    Studio Fryzur <span>K2</span>
+                </div>
+                <p style="color: var(--text-muted); font-size: 0.95rem; max-width: 400px;">Agnieszka Kwilosz &middot; Joanna Korczykowska &bull; ul. Juliusza Słowackiego 8/2, 38-200 Jasło</p>
+            </div>
+            <div class="footer-copy">
+                &copy; <span id="current-year"></span> Studio Fryzur K2. Wszelkie prawa zastrzeżone.
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE STICKY PHONE BAR -->
+    <div class="mobile-sticky-bar">
+        <a href="tel:538100987" class="btn btn-primary mobile-sticky-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Zadzwoń: 538 100 987
+        </a>
+    </div>
+
+    <!-- SKRYPTY -->
+    <script>
+        // Obsługa menu mobilnego
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Dynamiczny rok w stopce
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
