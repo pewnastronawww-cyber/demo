@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kwiecisty Zakątek Ilona Górska | Kwiaciarnia i Dekoracje Ślubne Ostrów Wielkopolski</title>
+    <meta name="description" content="Kwiecisty Zakątek w Ostrowie Wielkopolskim – profesjonalne bukiety, dekoracje ślubne, kompozycje nagrobne oraz kwiaty doniczkowe. Zapraszamy do kontaktu!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,600;1,400&family=Jost:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pudrowy-roz: #f4dcd6;
+            --brzoskwinia: #f9dcc4;
+            --szalwia: #a3b18a;
+            --krem: #fdfbf7;
+            --bordo: #5a1820;
+            --butelkowa: #2d4626;
+            --zloto: #c5a059;
+            --text: #333;
+            --font-head: 'Cormorant', serif;
+            --font-body: 'Jost', sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background-color: var(--krem); color: var(--text); font-family: var(--font-body); line-height: 1.6; overflow-x: hidden; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Sticky Header */
+        header { position: sticky; top: 0; background: rgba(253, 251, 247, 0.95); backdrop-filter: blur(10px); z-index: 1000; padding: 15px 0; border-bottom: 1px solid var(--pudrowy-roz); }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: var(--font-head); font-size: 1.5rem; font-weight: 600; color: var(--bordo); }
+        .nav-links { display: none; gap: 20px; }
+        .btn-call { background: var(--butelkowa); color: white; padding: 8px 20px; border-radius: 30px; text-decoration: none; font-size: 0.9rem; transition: 0.3s; }
+        .btn-call:hover { background: var(--bordo); }
+
+        /* Hero */
+        .hero { min-height: 80vh; display: flex; align-items: center; position: relative; overflow: hidden; }
+        .hero h1 { font-family: var(--font-head); font-size: clamp(2.6rem, 7vw, 5rem); color: var(--bordo); line-height: 1.1; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; max-width: 600px; }
+
+        /* Placeholder */
+        .placeholder { background: linear-gradient(135deg, var(--pudrowy-roz), var(--brzoskwinia)); border-radius: 30px; display: flex; align-items: center; justify-content: center; min-height: 300px; border: 2px dashed var(--szalwia); color: var(--butelkowa); flex-direction: column; }
+
+        /* Sections */
+        section { padding: 80px 0; }
+        h2 { font-family: var(--font-head); font-size: 2.5rem; text-align: center; color: var(--bordo); margin-bottom: 50px; text-transform: uppercase; letter-spacing: 2px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .card { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); text-align: center; }
+
+        /* Cennik */
+        .price-table { width: 100%; max-width: 600px; margin: 0 auto; border-collapse: collapse; }
+        .price-table td { padding: 15px; border-bottom: 1px solid var(--pudrowy-roz); }
+
+        /* Footer */
+        footer { background: var(--butelkowa); color: white; text-align: center; padding: 40px 0; }
+
+        @media (min-width: 768px) { .nav-links { display: flex; } }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+<header>
+    <div class="container nav">
+        <div class="logo">Kwiecisty Zakątek</div>
+        <div class="nav-links">
+            <a href="#uslugi">Usługi</a>
+            <a href="#cennik">Cennik</a>
+            <a href="#kontakt">Kontakt</a>
+        </div>
+        <a href="tel:666620840" class="btn-call">666 620 840</a>
+    </div>
+</header>
+
+<section class="hero container">
+    <div>
+        <h1>Naturalne piękno w Twoim domu.</h1>
+        <p>Ilona Górska – tworzymy kompozycje, które celebrują najważniejsze chwile w życiu.</p>
+        <a href="tel:666620840" class="btn-call" style="font-size: 1.2rem; padding: 15px 30px;">Zadzwoń teraz</a>
+    </div>
+</section>
+
+<section id="uslugi" class="container">
+    <h2>Nasze Usługi</h2>
+    <div class="grid">
+        <div class="card"><h3>Kwiaty Cięte</h3><p>Świeże bukiety na każdą okazję.</p></div>
+        <div class="card"><h3>Dekoracje Ślubne</h3><p>Sale, kościoły, samochody.</p></div>
+        <div class="card"><h3>Florystyka Żałobna</h3><p>Godne kompozycje nagrobne.</p></div>
+    </div>
+</section>
+
+<section id="cennik" class="container">
+    <h2>Cennik</h2>
+    <table class="price-table">
+        <tr><td>Bukiet okolicznościowy</td><td>od 80 zł</td></tr>
+        <tr><td>Dekoracja auta ślubnego</td><td>od 250 zł</td></tr>
+        <tr><td>Wiążanka pogrzebowa</td><td>od 150 zł</td></tr>
+        <tr><td>Kompozycja na stół</td><td>od 120 zł</td></tr>
+    </table>
+    <p style="text-align: center; margin-top: 20px; font-size: 0.9rem;">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+</section>
+
+<section id="kontakt" class="container">
+    <h2>Kontakt</h2>
+    <div class="grid">
+        <div class="card">
+            <p>ul. Wańkowicza 22<br>63-400 Ostrów Wielkopolski</p>
+            <p>Tel: 666 620 840</p>
+            <p>Email: ilona2530@wp.pl</p>
+        </div>
+        <div class="card">
+            <iframe src="https://www.google.com/maps?q=ul.%20Wa%C5%84kowicza%2022%2C%2063-400%20Ostr%C3%B3w%20Wielkopolski%2C%20Ostr%C3%B3w%20Wielkopolski&output=embed" width="100%" height="250" loading="lazy" allowfullscreen></iframe>
+            <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Wa%C5%84kowicza%2022%2C%2063-400%20Ostr%C3%B3w%20Wielkopolski%2C%20Ostr%C3%B3w%20Wielkopolski" target="_blank" rel="noopener" style="display:block; margin-top:10px;">Otwórz w Mapach Google</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2023 Kwiecisty Zakątek Ilona Górska</p>
+</footer>
+
+</body>
+</html>
