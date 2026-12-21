@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zakład Zegarmistrzowski Janusz Złociński | Wrocław</title>
+    <meta name="description" content="Profesjonalny zakład zegarmistrzowski we Wrocławiu. Naprawa zegarków, konserwacja, wymiana baterii i pasków, renowacja mechanizmów. Ul. Ładna 7." >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #FDFBF7;
+            --bg-secondary: #F4EFE6;
+            --text-main: #1C2321;
+            --text-muted: #5A6360;
+            --navy: #12222E;
+            --accent: #C5A059;
+            --accent-light: #DFCA9B;
+            --white: #FFFFFF;
+            --shadow: 0 10px 30px -10px rgba(18, 34, 46, 0.08);
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Fraunces', serif;
+            font-weight: 600;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Navigation */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: rgba(253, 251, 247, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--bg-secondary);
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo {
+            font-family: 'Fraunces', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--navy);
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo span {
+            font-size: 0.75rem;
+            font-family: 'Manrope', sans-serif;
+            font-weight: 400;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--navy);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent);
+            color: var(--navy);
+            transform: translateY(-2px);
+        }
+
+        .btn-accent {
+            background-color: var(--accent);
+            color: var(--navy);
+        }
+
+        .btn-accent:hover {
+            background-color: var(--navy);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            width: 30px;
+            height: 24px;
+            position: relative;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 100%;
+            height: 2px;
+            background-color: var(--navy);
+            position: absolute;
+            transition: var(--transition);
+        }
+
+        .hamburger span:nth-child(1) { top: 0; }
+        .hamburger span:nth-child(2) { top: 11px; }
+        .hamburger span:nth-child(3) { top: 22px; }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg);
+            top: 11px;
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg);
+            top: 11px;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 6rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2.6rem, 7vw, 5rem);
+            line-height: 1.1;
+            color: var(--navy);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-content h1 span {
+            color: var(--accent);
+            display: block;
+        }
+
+        .hero-content p {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            max-width: 540px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        /* Image Placeholder */
+        .img-placeholder {
+            width: 100%;
+            aspect-ratio: 4/3;
+            background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--accent-light) 100%);
+            border-radius: 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            box-shadow: var(--shadow);
+            border: 2px dashed rgba(197, 160, 89, 0.4);
+            transition: var(--transition);
+        }
+
+        .img-placeholder:hover {
+            transform: scale(1.02);
+        }
+
+        .img-placeholder svg {
+            width: 48px;
+            height: 48px;
+            stroke: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .img-placeholder span {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--navy);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        /* Section Headings */
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header .tag {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            display: block;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--navy);
+        }
+
+        /* Services */
+        .services {
+            padding: 6rem 0;
+            background-color: var(--bg-secondary);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background-color: var(--bg-primary);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid rgba(197, 160, 89, 0.1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            color: var(--navy);
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Pricing */
+        .pricing {
+            padding: 6rem 0;
+        }
+
+        .pricing-table {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--white);
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            border: 1px solid var(--bg-secondary);
+        }
+
+        .pricing-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 2rem;
+            border-bottom: 1px solid var(--bg-secondary);
+            transition: var(--transition);
+        }
+
+        .pricing-row:last-child {
+            border-bottom: none;
+        }
+
+        .pricing-row:hover {
+            background-color: var(--bg-primary);
+        }
+
+        .pricing-title {
+            font-weight: 600;
+            color: var(--navy);
+            font-size: 1.05rem;
+        }
+
+        .pricing-price {
+            font-family: 'Fraunces', serif;
+            font-weight: 600;
+            color: var(--accent);
+            font-size: 1.2rem;
+        }
+
+        .pricing-note {
+            text-align: center;
+            margin-top: 2rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        /* Why Us */
+        .why-us {
+            padding: 6rem 0;
+            background-color: var(--navy);
+            color: var(--white);
+        }
+
+        .why-us .section-header h2 {
+            color: var(--white);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .why-points {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .why-point h3 {
+            font-size: 1.25rem;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .why-point p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+            padding-left: 2rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 6rem 0;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background-color: var(--white);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            position: relative;
+            border: 1px solid var(--bg-secondary);
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            color: var(--text-main);
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            color: var(--navy);
+            font-size: 0.95rem;
+        }
+
+        .demo-badge {
+            text-align: center;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-muted);
+            margin-top: 2rem;
+        }
+
+        /* Contact */
+        .contact {
+            padding: 6rem 0;
+            background-color: var(--bg-secondary);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-item h3 {
+            font-size: 1.1rem;
+            color: var(--accent);
+            margin-bottom: 0.25rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-size: 0.85rem;
+        }
+
+        .contact-item p, .contact-item a {
+            color: var(--navy);
+            text-decoration: none;
+            font-size: 1.15rem;
+            font-weight: 600;
+        }
+
+        .contact-item a:hover {
+            color: var(--accent);
+        }
+
+        .map-container {
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 350px;
+            border: 0;
+            border-radius: 20px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--navy);
+            color: var(--white);
+            padding: 3rem 0;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .footer p {
+            color: rgba(255,255,255,0.6);
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Sticky Phone */
+        .mobile-sticky-call {
+            display: none;
+            position: fixed;
+            bottom: 1.5rem;
+            right: 1.5rem;
+            z-index: 999;
+            background-color: var(--accent);
+            color: var(--navy);
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .mobile-sticky-call svg {
+            width: 24px;
+            height: 24px;
+            fill: currentColor;
+        }
+
+        /* Media Queries */
+        @media (max-width: 968px) {
+            .hero-grid, .why-grid, .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            
+            .hero {
+                padding: 4rem 0;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: var(--bg-primary);
+                flex-direction: column;
+                padding: 2rem;
+                border-bottom: 1px solid var(--bg-secondary);
+                box-shadow: var(--shadow);
+                transform: translateY(-150%);
+                transition: var(--transition);
+                opacity: 0;
+                pointer-events: none;
+            }
+
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+                pointer-events: auto;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .nav .btn-primary {
+                display: none;
+            }
+
+            .mobile-sticky-call {
+                display: flex;
+            }
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container nav">
+            <a href="#" class="logo">
+                Janusz Złociński
+                <span>Zakład Zegarmistrzowski</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#uslugi">Usługi</a></li>
+                <li><a href="#cennik">Cennik</a></li>
+                <li><a href="#dlaczego-my">Dlaczego my</a></li>
+                <li><a href="#opinie">Opinie</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+            <a href="tel:602521849" class="btn btn-primary">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-0.58-.122l-2.19.547a1.748 1.748 0 0 1-1.657-.959L5.451 8.214a1.748 1.748 0 0 1-.959-1.657l.547-2.19a.678.678 0 0 0-.122-.58L3.654 1.328z"/></svg>
+                602 521 849
+            </a>
+            <button class="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Tradycyjne Rzemiosło i <span>Precyzyjna Naprawa</span></h1>
+                <p>Profesjonalny Zakład Zegarmistrzowski we Wrocławiu. Oferujemy fachową konserwację, serwis oraz renowację zegarków naręcznych i kieszonkowych.</p>
+                <div class="hero-actions">
+                    <a href="tel:602521849" class="btn btn-accent">Zadzwoń teraz</a>
+                    <a href="#uslugi" class="btn btn-primary" style="background: transparent; color: var(--navy); border: 1px solid var(--navy);">Poznaj usługi</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="img-placeholder">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                        <circle cx="12" cy="13" r="4"/>
+                    </svg>
+                    <span>Miejsce na Twoje zdjęcie</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="uslugi" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag">Co robimy</span>
+                <h2>Nasze Usługi Zegarmistrzowskie</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">⌚</div>
+                    <h3>Naprawa i konserwacja</h3>
+                    <p>Kompleksowy serwis zegarków naręcznych oraz kieszonkowych. Usuwanie usterek mechanicznych i przywracanie pełnej sprawności.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔋</div>
+                    <h3>Wymiana baterii</h3>
+                    <p>Szybka i bezpieczna wymiana baterii w zegarkach wszystkich marek, z zachowaniem szczelności koperty.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔗</div>
+                    <h3>Paski i bransolety</h3>
+                    <p>Duży wybór pasków skórzanych i bransolet. Profesjonalne dopasowanie długości oraz montaż na miejscu.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Serwis i renowacja</h3>
+                    <p>Czyszczenie, smarowanie i renowacja skomplikowanych mechanizmów zegarkowych z dbałością o każdy detal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="cennik" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag">Przejrzyste zasady</span>
+                <h2>Orientacyjny Cennik Usług</h2>
+            </div>
+            <div class="pricing-table">
+                <div class="pricing-row">
+                    <span class="pricing-title">Wymiana baterii</span>
+                    <span class="pricing-price">od 30 zł</span>
+                </div>
+                <div class="pricing-row">
+                    <span class="pricing-title">Wymiana paska lub bransolety (z montażem)</span>
+                    <span class="pricing-price">od 25 zł</span>
+                </div>
+                <div class="pricing-row">
+                    <span class="pricing-title">Skracanie bransolety</span>
+                    <span class="pricing-price">od 20 zł</span>
+                </div>
+                <div class="pricing-row">
+                    <span class="pricing-title">Konserwacja i smarowanie mechanizmu</span>
+                    <span class="pricing-price">od 150 zł</span>
+                </div>
+                <div class="pricing-row">
+                    <span class="pricing-title">Kompleksowa renowacja mechanizmu</span>
+                    <span class="pricing-price">od 250 zł</span>
+                </div>
+            </div>
+            <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="dlaczego-my" class="why-us">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag" style="color: var(--accent);">Rzemiosło i pasja</span>
+                <h2>Dlaczego warto nam zaufać?</h2>
+            </div>
+            <div class="why-grid">
+                <div class="why-points">
+                    <div class="why-point">
+                        <h3>
+                            <svg width="20" height="20" fill="none" stroke="var(--accent)" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Wieloletnie doświadczenie
+                        </h3>
+                        <p>Każdy czasomierz traktujemy z należytą starannością, łącząc tradycyjne metody z nowoczesną wiedzą techniczną.</p>
+                    </div>
+                    <div class="why-point">
+                        <h3>
+                            <svg width="20" height="20" fill="none" stroke="var(--accent)" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Indywidualne podejście
+                        </h3>
+                        <p>Zegarki to często pamiątki rodzinne o dużej wartości sentymentalnej. Zapewniamy pełne bezpieczeństwo i dyskrecję.</p>
+                    </div>
+                    <div class="why-point">
+                        <h3>
+                            <svg width="20" height="20" fill="none" stroke="var(--accent)" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                            Lokalna tradycja
+                        </h3>
+                        <p>Nasz zakład mieści się w sercu Wrocławia przy ul. Ładnej 7, gdzie zawsze chętnie doradzimy i pomożemy.</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="img-placeholder" style="background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(197,160,89,0.15) 100%);">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                            <circle cx="12" cy="13" r="4"/>
+                        </svg>
+                        <span style="color: var(--white);">Miejsce na Twoje zdjęcie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="opinie" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag">Zaufanie</span>
+                <h2>Co mówią klienci</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Pan Janusz uratował mój ulubiony zegarek kieszonkowy po upadku. Pełen profesjonalizm i świetny kontakt. Polecam z całego serca!"</p>
+                    <div class="testimonial-author">Marek W.</div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Szybka wymiana baterii i dobranie nowego, skórzanego paska na miejscu. Usługa wykonana sprawnie i w bardzo miłej atmosferze."</p>
+                    <div class="testimonial-author">Katarzyna S.</div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Rzetelny zakład zegarmistrzowski z prawdziwego zdarzenia. Dokładna wycena przed naprawą i terminowa realizacja."</p>
+                    <div class="testimonial-author">Piotr K.</div>
+                </div>
+            </div>
+            <div class="demo-badge">Przykładowe opinie (wersja demonstracyjna)</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontakt" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="tag">Odwiedź nas</span>
+                <h2>Kontakt i Lokalizacja</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Adres zakładu</h3>
+                        <p>ul. Ładna 7<br>50-353 Wrocław</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Telefon</h3>
+                        <p><a href="tel:602521849">602 521 849</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>E-mail</h3>
+                        <p><a href="mailto:jzlocinski@wp.pl">jzlocinski@wp.pl</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Profil działalności</h3>
+                        <p>Zegarmistrzostwo / Naprawa zegarków</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps?q=ul.%20%C5%81adna%207%2C%2050-353%20Wroc%C5%82aw%2C%20Wroc%C5%82aw&output=embed" loading="lazy" allowfullscreen></iframe>
+                    <a href="https://www.google.com/maps/search/?api=1&query=ul.%20%C5%81adna%207%2C%2050-353%20Wroc%C5%82aw%2C%20Wroc%C5%82aw" target="_blank" rel="noopener" class="btn btn-primary" style="margin: 0.5rem 1rem 1rem 1rem;">Otwórz w Mapach Google</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; Zakład Zegarmistrzowski Janusz Złociński, Wrocław, ul. Ładna 7. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Call Button -->
+    <a href="tel:602521849" class="mobile-sticky-call" aria-label="Zadzwoń">
+        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    </a>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
