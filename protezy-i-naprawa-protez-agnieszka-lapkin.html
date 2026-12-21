@@ -1,152 +1,1852 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head><meta name="robots" content="noindex, nofollow, noarchive">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agnieszka Łapkin – Protetyka Stomatologiczna Sulęcin</title>
-    <meta name="description" content="Profesjonalna pracownia protetyczna w Sulęcinie. Oferujemy naprawy protez, protezy na implantach oraz nowoczesne protezy elastyczne bezklamrowe.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --navy: #1e293b;
-            --white: #ffffff;
-            --accent: #b58d68; /* Ciepły, rzemieślniczy akcent */
-            --bg: #f8fafc;
-            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: 'DM Sans', sans-serif; color: var(--navy); background: var(--bg); line-height: 1.6; overflow-x: hidden; }
-        h1, h2, h3 { font-family: 'Outfit', sans-serif; text-transform: uppercase; letter-spacing: -0.02em; }
-        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
-        
-        /* Nav */
-        header { position: sticky; top: 0; background: var(--white); z-index: 1000; padding: 15px 0; border-bottom: 1px solid #e2e8f0; }
-        nav { display: flex; justify-content: space-between; align-items: center; }
-        .logo { font-weight: 700; font-size: 1.2rem; }
-        .nav-links { display: none; }
-        .btn-call { background: var(--navy); color: var(--white); padding: 10px 20px; border-radius: 50px; text-decoration: none; font-size: 0.9rem; transition: var(--transition); }
-        
-        /* Hero */
-        .hero { padding: 80px 0; text-align: center; }
-        .hero h1 { font-size: clamp(2.6rem, 7vw, 5rem); margin-bottom: 20px; line-height: 1.1; }
-        .placeholder { background: linear-gradient(135deg, #e2e8f0, #cbd5e1); border-radius: 24px; display: flex; align-items: center; justify-content: center; height: 300px; border: 2px dashed var(--accent); color: var(--accent); flex-direction: column; }
-        
-        /* Sections */
-        section { padding: 80px 0; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
-        .card { background: var(--white); padding: 30px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); transition: var(--transition); }
-        .card:hover { transform: translateY(-10px); }
-        
-        /* Cennik */
-        .price-table { width: 100%; border-collapse: collapse; margin-top: 30px; }
-        .price-table td { padding: 15px; border-bottom: 1px solid #e2e8f0; }
-        
-        /* Mapa */
-        .map-container { height: 300px; border-radius: 20px; overflow: hidden; margin: 20px 0; }
-        
-        /* Footer */
-        footer { background: var(--navy); color: var(--white); padding: 40px 0; text-align: center; }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Protezy i naprawa protez Agnieszka Łapkin — Sulęcin</title>
+  <meta name="description" content="Pracownia protetyki stomatologicznej w Sulęcinie. Protezy zębowe, protezy na implantach, protezy elastyczne bezklamrowe oraz naprawa protez. ul. Różana 9, tel. 789 042 705.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #080f1c;
+      --bg-elevated: #0d172a;
+      --surface: #111f36;
+      --surface-hover: #152642;
+      --text: #f8fafc;
+      --text-muted: #9fb0c7;
+      --accent: #2dd4bf;
+      --accent-soft: rgba(45, 212, 191, 0.12);
+      --accent-border: rgba(45, 212, 191, 0.28);
+      --border: rgba(248, 250, 252, 0.1);
+      --border-strong: rgba(248, 250, 252, 0.18);
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 28px;
+      --shadow: 0 24px 60px rgba(2, 6, 16, 0.55);
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Manrope', sans-serif;
+      --container: 1200px;
+    }
 
-        @media (min-width: 768px) {
-            .nav-links { display: flex; gap: 20px; list-style: none; }
-            .nav-links a { text-decoration: none; color: var(--navy); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; }
-        }
-    </style>
-<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+    }
+
+    body {
+      overflow-x: clip;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(45, 212, 191, 0.08), transparent 36%),
+        radial-gradient(circle at 88% 22%, rgba(56, 189, 248, 0.06), transparent 34%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* HEADER / NAWIGACJA */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      width: 100%;
+      background: rgba(8, 15, 28, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.25s ease;
+      position: relative;
+      padding: 4px 0;
+      white-space: nowrap;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--text);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a:focus-visible::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .nav-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #062120;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+    }
+
+    .nav-phone:hover {
+      background: #5eead4;
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px rgba(45, 212, 191, 0.25);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .menu-toggle:hover {
+      border-color: var(--accent-border);
+      background: var(--surface-hover);
+    }
+
+    .mobile-menu {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: rgba(8, 15, 28, 0.98);
+      padding: 12px 24px 20px;
+    }
+
+    .mobile-menu.is-open {
+      display: block;
+    }
+
+    .mobile-menu ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 12px 10px;
+      border-radius: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.98rem;
+      border-bottom: 1px solid rgba(248, 250, 252, 0.05);
+    }
+
+    .mobile-menu a:hover {
+      background: var(--surface);
+      color: var(--accent);
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 28px;
+      border-radius: 999px;
+      font-family: var(--font-body);
+      font-size: 0.98rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #05201f;
+      box-shadow: 0 14px 32px rgba(45, 212, 191, 0.22);
+    }
+
+    .btn-primary:hover {
+      background: #5eead4;
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px rgba(45, 212, 191, 0.3);
+    }
+
+    .btn-secondary {
+      background: rgba(248, 250, 252, 0.04);
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--text);
+      transform: translateY(-2px);
+    }
+
+    /* HERO */
+    .hero-wrap {
+      position: relative;
+      overflow: hidden;
+      padding-top: 24px;
+      padding-bottom: 40px;
+    }
+
+    .hero-bg-pattern {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.45;
+      z-index: 0;
+    }
+
+    .hero {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      font-weight: 500;
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+      color: var(--text);
+      margin-bottom: 24px;
+      overflow-wrap: break-word;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent);
+    }
+
+    .hero-desc {
+      font-size: 1.12rem;
+      line-height: 1.72;
+      color: var(--text-muted);
+      max-width: 540px;
+      margin-bottom: 34px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .hero-meta-item svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* ZAŚLEPKI NA ZDJĘCIA */
+    .photo-placeholder {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(45, 212, 191, 0.16), transparent 48%),
+        radial-gradient(circle at 85% 80%, rgba(56, 189, 248, 0.12), transparent 50%),
+        linear-gradient(145deg, #101d33 0%, #0b1424 100%);
+      border: 1px solid rgba(45, 212, 191, 0.22);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 28px;
+      transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .photo-placeholder::before {
+      content: '';
+      position: absolute;
+      inset: 14px;
+      border-radius: calc(var(--radius-lg) - 10px);
+      border: 1px dashed rgba(248, 250, 252, 0.14);
+      pointer-events: none;
+      transition: border-color 0.35s ease;
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-4px);
+      border-color: rgba(45, 212, 191, 0.45);
+      box-shadow: 0 28px 66px rgba(2, 6, 16, 0.7);
+    }
+
+    .photo-placeholder:hover::before {
+      border-color: rgba(45, 212, 191, 0.38);
+    }
+
+    .hero-visual .photo-placeholder {
+      aspect-ratio: 3 / 4;
+      width: 100%;
+      max-width: 440px;
+      margin-left: auto;
+    }
+
+    .placeholder-pattern {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.28;
+      pointer-events: none;
+    }
+
+    .placeholder-inner {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .camera-badge {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(8, 15, 28, 0.72);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      transition: transform 0.35s ease;
+    }
+
+    .photo-placeholder:hover .camera-badge {
+      transform: scale(1.06);
+    }
+
+    .placeholder-label {
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .placeholder-sub {
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    /* DIVIDERY */
+    .section-divider {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+      opacity: 0.7;
+    }
+
+    .section-divider svg {
+      width: 100%;
+      height: 24px;
+    }
+
+    /* SEKCJE OGÓLNE */
+    section {
+      padding: 88px 24px;
+    }
+
+    .container {
+      max-width: var(--container);
+      margin: 0 auto;
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 52px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    .section-title .accent-underline {
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title .accent-underline::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 4px;
+      width: 100%;
+      height: 6px;
+      background: rgba(45, 212, 191, 0.28);
+      border-radius: 4px;
+      z-index: -1;
+    }
+
+    .section-lead {
+      font-size: 1.04rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* USŁUGI */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      position: relative;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 36px 32px;
+      transition: transform 0.3s ease, border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 150px;
+      height: 150px;
+      background: radial-gradient(circle at top right, rgba(45, 212, 191, 0.12), transparent 68%);
+      pointer-events: none;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-border);
+      background: var(--surface-hover);
+      box-shadow: var(--shadow);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.48rem;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      line-height: 1.68;
+    }
+
+    /* CENNIK */
+    .pricing-section {
+      background: linear-gradient(180deg, rgba(13, 23, 42, 0.35), rgba(13, 23, 42, 0.72), rgba(13, 23, 42, 0.35));
+    }
+
+    .pricing-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .pricing-list {
+      list-style: none;
+    }
+
+    .pricing-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 26px 34px;
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.25s ease;
+    }
+
+    .pricing-item:last-child {
+      border-bottom: none;
+    }
+
+    .pricing-item:hover {
+      background: rgba(45, 212, 191, 0.04);
+    }
+
+    .pricing-info h3 {
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .pricing-info p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .pricing-price {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .pricing-note {
+      margin-top: 20px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .pricing-note svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* DLACZEGO MY */
+    .why-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 48px;
+      align-items: center;
+      margin-bottom: 44px;
+    }
+
+    .why-visual .photo-placeholder {
+      aspect-ratio: 4 / 3;
+      width: 100%;
+    }
+
+    .why-points {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 22px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .why-item:hover {
+      border-color: var(--accent-border);
+      transform: translateX(4px);
+    }
+
+    .why-num {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--accent);
+      font-weight: 600;
+      line-height: 1;
+      padding-top: 4px;
+      flex-shrink: 0;
+      min-width: 28px;
+    }
+
+    .why-item h3 {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .why-item p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    .gallery-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .gallery-strip .photo-placeholder {
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .gallery-strip .camera-badge {
+      width: 48px;
+      height: 48px;
+    }
+
+    .gallery-strip .placeholder-label {
+      font-size: 0.98rem;
+    }
+
+    /* OPINIE */
+    .demo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(248, 250, 252, 0.05);
+      border: 1px solid var(--border-strong);
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 500;
+      margin-top: 12px;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .testimonial-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-border);
+    }
+
+    .quote-icon {
+      color: var(--accent);
+      opacity: 0.75;
+    }
+
+    .testimonial-card blockquote {
+      font-size: 0.98rem;
+      line-height: 1.72;
+      color: var(--text);
+      font-weight: 400;
+    }
+
+    .testimonial-author {
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .author-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .author-name {
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .author-role {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* KONTAKT */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 38px 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--text);
+      overflow-wrap: anywhere;
+    }
+
+    .contact-value a {
+      color: var(--text);
+      transition: color 0.2s ease;
+    }
+
+    .contact-value a:hover {
+      color: var(--accent);
+    }
+
+    .contact-cta {
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+
+    .contact-cta .btn {
+      width: 100%;
+    }
+
+    .map-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+      display: block;
+      filter: grayscale(0.2) contrast(1.04);
+    }
+
+    .map-footer {
+      padding: 18px 22px;
+      border-top: 1px solid var(--border);
+      background: var(--bg-elevated);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .map-caption {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* FOOTER */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 44px 24px 36px;
+      background: #060b16;
+    }
+
+    .footer-inner {
+      max-width: var(--container);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .footer-brand strong {
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .footer-brand span {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .footer-links a {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    .footer-copy {
+      max-width: var(--container);
+      margin: 26px auto 0;
+      padding-top: 22px;
+      border-top: 1px solid rgba(248, 250, 252, 0.06);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* STICKY CALL MOBILE */
+    .mobile-sticky-call {
+      display: none;
+    }
+
+    /* REVEAL ANIMATION */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .nav-links {
+        gap: 18px;
+      }
+      .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        display: none;
+      }
+      .menu-toggle {
+        display: inline-flex;
+      }
+      .nav-phone {
+        padding: 9px 14px;
+        font-size: 0.84rem;
+      }
+      .brand-sub {
+        display: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 40px 24px 52px;
+      }
+
+      .hero-visual .photo-placeholder {
+        max-width: 100%;
+        aspect-ratio: 4 / 3;
+        margin: 0 auto;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      section {
+        padding: 64px 24px;
+      }
+
+      .services-grid,
+      .testimonials-grid,
+      .gallery-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .pricing-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 22px 24px;
+      }
+
+      .contact-card {
+        padding: 28px 24px;
+      }
+
+      .map-frame {
+        min-height: 300px;
+      }
+
+      .mobile-sticky-call {
+        display: block;
+        position: fixed;
+        left: 16px;
+        right: 16px;
+        bottom: 16px;
+        z-index: 990;
+      }
+
+      .mobile-sticky-call a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        padding: 15px 20px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #05201f;
+        font-weight: 800;
+        font-size: 0.96rem;
+        box-shadow: 0 14px 34px rgba(2, 6, 16, 0.72), 0 0 0 1px rgba(94, 234, 212, 0.5);
+      }
+
+      .site-footer {
+        padding-bottom: 96px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .header-inner {
+        padding: 14px 16px;
+        gap: 10px;
+      }
+      .brand-name {
+        font-size: 0.95rem;
+      }
+      .nav-phone span {
+        display: none;
+      }
+      .nav-phone {
+        padding: 10px;
+        width: 42px;
+        height: 42px;
+        justify-content: center;
+      }
+      .hero {
+        padding: 32px 18px 44px;
+      }
+      section {
+        padding: 56px 18px;
+      }
+      .service-card,
+      .testimonial-card {
+        padding: 26px 22px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
 <body>
 
-<header>
-    <div class="container nav">
-        <div class="logo">Agnieszka Łapkin</div>
+  <!-- NAWIGACJA -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Protezy i naprawa protez Agnieszka Łapkin — strona główna">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7.5 4.2C5.2 4.2 3.8 6.1 4.2 8.7c.4 2.7 1.3 5 1.8 8.3.3 1.9 1.1 2.9 2.2 2.9 1.1 0 1.4-1.4 1.8-3.4.4-1.8 1-2.5 2-2.5s1.6.7 2 2.5c.4 2 .7 3.4 1.8 3.4 1.1 0 1.9-1 2.2-2.9.5-3.3 1.4-5.6 1.8-8.3.4-2.6-1-4.5-3.3-4.5-1.5 0-2.7.8-4.5.8s-3-.8-4.5-.8Z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Agnieszka Łapkin</span>
+          <span class="brand-sub">Protetyka · Sulęcin</span>
+        </span>
+      </a>
+
+      <nav aria-label="Menu główne">
         <ul class="nav-links">
-            <li><a href="#uslugi">Usługi</a></li>
-            <li><a href="#cennik">Cennik</a></li>
-            <li><a href="#dlaczego">Dlaczego my</a></li>
-            <li><a href="#kontakt">Kontakt</a></li>
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
         </ul>
-        <a href="tel:789042705" class="btn-call">789 042 705</a>
-    </div>
-</header>
+      </nav>
 
-<section class="hero">
-    <div class="container">
-        <h1>Protetyka stomatologiczna z pasją</h1>
-        <p>Profesjonalne wykonawstwo i naprawa protez zębowych w Sulęcinie.</p>
-        <br>
-        <a href="tel:789042705" class="btn-call" style="background: var(--accent);">Zadzwoń teraz</a>
-    </div>
-</section>
+      <div class="header-actions">
+        <a href="tel:+48789042705" class="nav-phone" aria-label="Zadzwoń: 789 042 705">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>789 042 705</span>
+        </a>
 
-<section id="uslugi">
-    <div class="container">
-        <h2 style="text-align: center; margin-bottom: 50px;">Nasze Usługi</h2>
-        <div class="grid">
-            <div class="card"><h3>Protezy klasyczne</h3><p>Indywidualnie dopasowane protezy ruchome.</p></div>
-            <div class="card"><h3>Protezy na implantach</h3><p>Nowoczesne rozwiązania stabilizujące.</p></div>
-            <div class="card"><h3>Protezy elastyczne</h3><p>Bezklamrowe protezy dla większego komfortu.</p></div>
-            <div class="card"><h3>Naprawa protez</h3><p>Szybkie naprawy uszkodzonych elementów.</p></div>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <div class="hero-wrap">
+      <svg class="hero-bg-pattern" viewBox="0 0 1440 720" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g stroke="rgba(45, 212, 191, 0.14)" stroke-width="1">
+          <circle cx="1160" cy="300" r="240"/>
+          <circle cx="1160" cy="300" r="340" stroke-dasharray="6 10"/>
+          <line x1="0" y1="620" x2="1440" y2="120" stroke-opacity="0.35"/>
+          <line x1="80" y1="0" x2="80" y2="720" stroke-opacity="0.22"/>
+          <line x1="1360" y1="0" x2="1360" y2="720" stroke-opacity="0.22"/>
+        </g>
+        <g stroke="rgba(248, 250, 252, 0.08)" stroke-width="1">
+          <path d="M980 80l40 0M1000 60l0 40"/>
+          <path d="M220 140l28 0M234 126l0 28"/>
+        </g>
+      </svg>
+
+      <div class="hero">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Protetyka stomatologiczna · Sulęcin
+          </div>
+          <h1>Precyzyjna <em>protetyka</em> dla naturalnego uśmiechu</h1>
+          <p class="hero-desc">
+            Pracownia protetyczna Agnieszka Łapkin w Sulęcinie. Wykonujemy i naprawiamy protezy zębowe — w tym nowoczesne protezy na implantach oraz protezy elastyczne bezklamrowe dopasowane do indywidualnych potrzeb.
+          </p>
+          <div class="hero-actions">
+            <a href="tel:+48789042705" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">
+              Poznaj ofertę
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span class="hero-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              ul. Różana 9, 69-200 Sulęcin
+            </span>
+            <span class="hero-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              agnieszka.lapkin@wp.pl
+            </span>
+          </div>
         </div>
-    </div>
-</section>
 
-<section id="cennik">
-    <div class="container">
-        <h2 style="text-align: center;">Cennik</h2>
-        <table class="price-table">
-            <tr><td>Proteza całkowita akrylowa</td><td>od 1200 zł</td></tr>
-            <tr><td>Proteza szkieletowa</td><td>od 1800 zł</td></tr>
-            <tr><td>Proteza elastyczna bezklamrowa</td><td>od 1600 zł</td></tr>
-            <tr><td>Naprawa pękniętej protezy</td><td>od 150 zł</td></tr>
-        </table>
-        <p style="margin-top: 20px; font-size: 0.8rem; color: #64748b;">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
-    </div>
-</section>
-
-<section id="dlaczego">
-    <div class="container">
-        <h2 style="text-align: center;">Dlaczego my</h2>
-        <div class="grid" style="margin-top: 40px;">
-            <div class="placeholder"><span>Miejsce na Twoje zdjęcie</span></div>
-            <div>
-                <ul>
-                    <li>Indywidualne podejście do każdego pacjenta.</li>
-                    <li>Wysokiej jakości materiały protetyczne.</li>
-                    <li>Precyzja wykonania i dbałość o estetykę.</li>
-                </ul>
+        <div class="hero-visual">
+          <div class="photo-placeholder" role="img" aria-label="Miejsce na Twoje zdjęcie pracowni protetycznej">
+            <svg class="placeholder-pattern" viewBox="0 0 360 480" fill="none" aria-hidden="true">
+              <path d="M0 120H360M0 240H360M0 360H360M90 0V480M180 0V480M270 0V480" stroke="rgba(45, 212, 191, 0.2)" stroke-width="1"/>
+              <circle cx="180" cy="240" r="110" stroke="rgba(45, 212, 191, 0.3)" stroke-width="1"/>
+            </svg>
+            <div class="placeholder-inner">
+              <div class="camera-badge" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+              <span class="placeholder-sub">Pracownia protetyczna</span>
             </div>
+          </div>
         </div>
+      </div>
     </div>
-</section>
 
-<section id="opinie">
-    <div class="container">
-        <h2 style="text-align: center;">Przykładowe opinie (wersja demonstracyjna)</h2>
-        <div class="grid" style="margin-top: 30px;">
-            <div class="card"><p>"Profesjonalna obsługa i świetne podejście."</p></div>
-            <div class="card"><p>"Moja proteza jest idealnie dopasowana."</p></div>
-            <div class="card"><p>"Bardzo szybka naprawa. Polecam!"</p></div>
+    <div class="section-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 24" fill="none" preserveAspectRatio="none">
+        <line x1="0" y1="12" x2="540" y2="12" stroke="rgba(248,250,252,0.12)" stroke-width="1"/>
+        <polygon points="600,4 612,12 600,20 588,12" stroke="#2dd4bf" stroke-width="1.2" fill="rgba(45,212,191,0.12)"/>
+        <line x1="660" y1="12" x2="1200" y2="12" stroke="rgba(248,250,252,0.12)" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <!-- USŁUGI -->
+    <section id="uslugi">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Zakres prac</span>
+          <h2 class="section-title">Usługi <span class="accent-underline">protetyczne</span></h2>
+          <p class="section-lead">
+            Wykonujemy nowe uzupełnienia protetyczne oraz przywracamy sprawność użytkowanym protezom. Każda praca powstaje z dbałością o estetykę i wygodę noszenia.
+          </p>
         </div>
-    </div>
-</section>
 
-<section id="kontakt">
-    <div class="container">
-        <h2 style="text-align: center;">Kontakt</h2>
-        <p style="text-align: center;">ul. Różana 9, 69-200 Sulęcin<br>Tel: 789 042 705<br>E-mail: agnieszka.lapkin@wp.pl</p>
-        <div class="map-container">
-            <iframe src="https://www.google.com/maps?q=ul.%20R%C3%B3%C5%BCana%209%2C%2069-200%20Sul%C4%99cin%2C%20Sul%C4%99cin&output=embed" width="100%" height="100%" loading="lazy" allowfullscreen></iframe>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7.5 4.2C5.2 4.2 3.8 6.1 4.2 8.7c.4 2.7 1.3 5 1.8 8.3.3 1.9 1.1 2.9 2.2 2.9 1.1 0 1.4-1.4 1.8-3.4.4-1.8 1-2.5 2-2.5s1.6.7 2 2.5c.4 2 .7 3.4 1.8 3.4 1.1 0 1.9-1 2.2-2.9.5-3.3 1.4-5.6 1.8-8.3.4-2.6-1-4.5-3.3-4.5-1.5 0-2.7.8-4.5.8s-3-.8-4.5-.8Z"/>
+              </svg>
+            </div>
+            <h3>Protezy zębowe</h3>
+            <p>Wykonywanie protez całkowitych i częściowych dopasowanych do kształtu łuku zębowego oraz naturalnej estetyki uśmiechu.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v5"/><path d="M8 7h8l-1 6H9L8 7Z"/><path d="M9.5 13h5l-.8 7a1.7 1.7 0 0 1-3.4 0l-.8-7Z"/><path d="M9 16.5h6"/>
+              </svg>
+            </div>
+            <h3>Protezy na implantach</h3>
+            <p>Stabilne uzupełnienia protetyczne oparte na implantach, zapewniające pewne utrzymanie oraz wysoki komfort podczas mówienia i jedzenia.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12c2.2-4.5 5.2-6 8-6s5.8 1.5 8 6c-2.2 4.5-5.2 6-8 6s-5.8-1.5-8-6Z"/>
+                <path d="M8.5 12c1.2-1.6 2.4-2.2 3.5-2.2s2.3.6 3.5 2.2"/>
+              </svg>
+            </div>
+            <h3>Protezy elastyczne bezklamrowe</h3>
+            <p>Lekkie i dyskretne rozwiązania bez widocznych metalowych klamer, zaprojektowane z myślą o naturalnym wyglądzie oraz delikatności dla dziąseł.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3>Naprawa i korekta protez</h3>
+            <p>Sklejanie pękniętych lub złamanych płyt protez, uzupełnianie brakujących zębów oraz podścielenia poprawiające dopasowanie protezy.</p>
+          </article>
         </div>
-        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20R%C3%B3%C5%BCana%209%2C%2069-200%20Sul%C4%99cin%2C%20Sul%C4%99cin" target="_blank" rel="noopener" class="btn-call" style="display: block; width: fit-content; margin: 0 auto;">Otwórz w Mapach Google</a>
-    </div>
-</section>
+      </div>
+    </section>
 
-<footer>
-    <div class="container">
-        <p>&copy; 2024 Agnieszka Łapkin - Protetyka Stomatologiczna</p>
+    <div class="section-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 24" fill="none" preserveAspectRatio="none">
+        <line x1="0" y1="12" x2="540" y2="12" stroke="rgba(248,250,252,0.12)" stroke-width="1"/>
+        <polygon points="600,4 612,12 600,20 588,12" stroke="#2dd4bf" stroke-width="1.2" fill="rgba(45,212,191,0.12)"/>
+        <line x1="660" y1="12" x2="1200" y2="12" stroke="rgba(248,250,252,0.12)" stroke-width="1"/>
+      </svg>
     </div>
-</footer>
 
+    <!-- CENNIK -->
+    <section id="cennik" class="pricing-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Orientacyjne koszty</span>
+          <h2 class="section-title">Przejrzysty <span class="accent-underline">cennik</span></h2>
+          <p class="section-lead">
+            Poniższe kwoty prezentują orientacyjny zakres cenowy prac protetycznych i napraw. Przed rozpoczęciem prac omawiamy zakres oraz ostateczny koszt.
+          </p>
+        </div>
+
+        <div class="pricing-card reveal">
+          <ul class="pricing-list">
+            <li class="pricing-item">
+              <div class="pricing-info">
+                <h3>Naprawa pękniętej lub złamanej protezy</h3>
+                <p>Zespolenie płyty oraz wzmocnienie konstrukcji w zależności od rodzaju uszkodzenia.</p>
+              </div>
+              <div class="pricing-price">od 150 zł</div>
+            </li>
+            <li class="pricing-item">
+              <div class="pricing-info">
+                <h3>Dostawienie zęba do protezy</h3>
+                <p>Uzupełnienie brakującego zęba z dopasowaniem koloru i kształtu.</p>
+              </div>
+              <div class="pricing-price">od 160 zł</div>
+            </li>
+            <li class="pricing-item">
+              <div class="pricing-info">
+                <h3>Podścielenie protezy</h3>
+                <p>Poprawa przylegania i stabilności dotychczas użytkowanej protezy.</p>
+              </div>
+              <div class="pricing-price">od 280 zł</div>
+            </li>
+            <li class="pricing-item">
+              <div class="pricing-info">
+                <h3>Proteza zębowa akrylowa</h3>
+                <p>Wykonanie nowej protezy częściowej lub całkowitej (jeden łuk).</p>
+              </div>
+              <div class="pricing-price">od 1 100 zł</div>
+            </li>
+            <li class="pricing-item">
+              <div class="pricing-info">
+                <h3>Proteza elastyczna bezklamrowa</h3>
+                <p>Dyskretne, lekkie uzupełnienie pozbawione widocznych elementów metalowych.</p>
+              </div>
+              <div class="pricing-price">od 1 800 zł</div>
+            </li>
+            <li class="pricing-item">
+              <div class="pricing-info">
+                <h3>Proteza na implantach</h3>
+                <p>Indywidualnie projektowana praca protetyczna stabilizowana na implantach.</p>
+              </div>
+              <div class="pricing-price">od 4 500 zł</div>
+            </li>
+          </ul>
+        </div>
+
+        <p class="pricing-note reveal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+          Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.
+        </p>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 24" fill="none" preserveAspectRatio="none">
+        <line x1="0" y1="12" x2="540" y2="12" stroke="rgba(248,250,252,0.12)" stroke-width="1"/>
+        <polygon points="600,4 612,12 600,20 588,12" stroke="#2dd4bf" stroke-width="1.2" fill="rgba(45,212,191,0.12)"/>
+        <line x1="660" y1="12" x2="1200" y2="12" stroke="rgba(248,250,252,0.12)" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <!-- DLACZEGO MY -->
+    <section id="dlaczego-my">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Standard pracy</span>
+          <h2 class="section-title">Dlaczego <span class="accent-underline">my</span></h2>
+          <p class="section-lead">
+            Stawiamy na rzetelne wykonanie, czytelną komunikację oraz dopasowanie rozwiązań do codziennych potrzeb pacjenta.
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-visual reveal">
+            <div class="photo-placeholder" role="img" aria-label="Miejsce na Twoje zdjęcie — pracownia i stanowisko pracy">
+              <svg class="placeholder-pattern" viewBox="0 0 400 300" fill="none" aria-hidden="true">
+                <circle cx="200" cy="150" r="105" stroke="rgba(45, 212, 191, 0.28)" stroke-width="1" stroke-dasharray="5 8"/>
+                <line x1="0" y1="150" x2="400" y2="150" stroke="rgba(45, 212, 191, 0.16)" stroke-width="1"/>
+              </svg>
+              <div class="placeholder-inner">
+                <div class="camera-badge" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                    <circle cx="12" cy="13" r="3"/>
+                  </svg>
+                </div>
+                <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+                <span class="placeholder-sub">Wnętrze pracowni</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-points">
+            <div class="why-item reveal">
+              <span class="why-num">01</span>
+              <div>
+                <h3>Indywidualne dopasowanie</h3>
+                <p>Każde uzupełnienie protetyczne opracowujemy pod kątem warunków anatomicznych, wygody oraz oczekiwań estetycznych.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <span class="why-num">02</span>
+              <div>
+                <h3>Nowoczesne typy protez</h3>
+                <p>Obok klasycznych rozwiązań wykonujemy protezy elastyczne bezklamrowe oraz protezy stabilizowane na implantach.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <span class="why-num">03</span>
+              <div>
+                <h3>Staranna naprawa i korekta</h3>
+                <p>Gdy proteza ulegnie uszkodzeniu lub przestaje dobrze leżeć, oceniamy możliwość jej rzetelnej naprawy i przywrócenia pełnej funkcjonalności.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <span class="why-num">04</span>
+              <div>
+                <h3>Bezpośredni kontakt w Sulęcinie</h3>
+                <p>Pracownia mieści się przy ul. Różanej 9. Wszystkie szczegóły wizyty oraz zakres prac można wygodnie omówić telefonicznie lub mailowo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-strip reveal" aria-label="Galeria zdjęć — miejsca na zdjęcia">
+          <div class="photo-placeholder" role="img" aria-label="Miejsce na Twoje zdjęcie — detal pracy">
+            <div class="placeholder-inner">
+              <div class="camera-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+            </div>
+          </div>
+
+          <div class="photo-placeholder" role="img" aria-label="Miejsce na Twoje zdjęcie — stanowisko techniczne">
+            <div class="placeholder-inner">
+              <div class="camera-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+            </div>
+          </div>
+
+          <div class="photo-placeholder" role="img" aria-label="Miejsce na Twoje zdjęcie — materiały protetyczne">
+            <div class="placeholder-inner">
+              <div class="camera-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 24" fill="none" preserveAspectRatio="none">
+        <line x1="0" y1="12" x2="540" y2="12" stroke="rgba(248,250,252,0.12)" stroke-width="1"/>
+        <polygon points="600,4 612,12 600,20 588,12" stroke="#2dd4bf" stroke-width="1.2" fill="rgba(45,212,191,0.12)"/>
+        <line x1="660" y1="12" x2="1200" y2="12" stroke="rgba(248,250,252,0.12)" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <!-- OPINIE -->
+    <section id="opinie">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Rekomendacje</span>
+          <h2 class="section-title">Opinie <span class="accent-underline">klientów</span></h2>
+          <p class="section-lead">
+            Przykładowy układ prezentujący opinie pacjentów korzystających z usług pracowni protetycznej.
+          </p>
+          <span class="demo-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>
+            </svg>
+            Przykładowe opinie (wersja demonstracyjna)
+          </span>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div>
+              <svg class="quote-icon" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M10 11H6a4 4 0 0 1 4-4V5a6 6 0 0 0-6 6v6h6v-6zm10 0h-4a4 4 0 0 1 4-4V5a6 6 0 0 0-6 6v6h6v-6z"/>
+              </svg>
+              <blockquote>
+                „Bardzo dokładna naprawa pękniętej protezy. Wszystko zostało jasno omówione, a po odbiorze proteza leży tak wygodnie jak nowa.”
+              </blockquote>
+            </div>
+            <div class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">M</span>
+              <div>
+                <div class="author-name">Marek K.</div>
+                <div class="author-role">Opinia przykładowa</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div>
+              <svg class="quote-icon" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M10 11H6a4 4 0 0 1 4-4V5a6 6 0 0 0-6 6v6h6v-6zm10 0h-4a4 4 0 0 1 4-4V5a6 6 0 0 0-6 6v6h6v-6z"/>
+              </svg>
+              <blockquote>
+                „Zdecydowałam się na protezę elastyczną bezklamrową. Jest lekka, dyskretna i wygląda niezwykle naturalnie. Duży komfort na co dzień.”
+              </blockquote>
+            </div>
+            <div class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">K</span>
+              <div>
+                <div class="author-name">Krystyna W.</div>
+                <div class="author-role">Opinia przykładowa</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div>
+              <svg class="quote-icon" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M10 11H6a4 4 0 0 1 4-4V5a6 6 0 0 0-6 6v6h6v-6zm10 0h-4a4 4 0 0 1 4-4V5a6 6 0 0 0-6 6v6h6v-6z"/>
+              </svg>
+              <blockquote>
+                „Rzeczowa rozmowa, spokojna atmosfera i precyzyjne wykonanie protezy na implantach. Z pełnym przekonaniem polecam pracownię.”
+              </blockquote>
+            </div>
+            <div class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">T</span>
+              <div>
+                <div class="author-name">Tomasz P.</div>
+                <div class="author-role">Opinia przykładowa</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 24" fill="none" preserveAspectRatio="none">
+        <line x1="0" y1="12" x2="540" y2="12" stroke="rgba(248,250,252,0.12)" stroke-width="1"/>
+        <polygon points="600,4 612,12 600,20 588,12" stroke="#2dd4bf" stroke-width="1.2" fill="rgba(45,212,191,0.12)"/>
+        <line x1="660" y1="12" x2="1200" y2="12" stroke="rgba(248,250,252,0.12)" stroke-width="1"/>
+      </svg>
+    </div>
+
+    <!-- KONTAKT -->
+    <section id="kontakt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Kontakt</span>
+          <h2 class="section-title">Umów się na <span class="accent-underline">rozmowę</span></h2>
+          <p class="section-lead">
+            Zadzwoń lub napisz, aby zapytać o wykonanie nowej protezy albo naprawę dotychczasowej.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-list">
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Telefon</div>
+                  <div class="contact-value"><a href="tel:+48789042705">789 042 705</a></div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">E-mail</div>
+                  <div class="contact-value"><a href="mailto:agnieszka.lapkin@wp.pl">agnieszka.lapkin@wp.pl</a></div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Adres pracowni</div>
+                  <div class="contact-value">ul. Różana 9<br>69-200 Sulęcin</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-cta">
+              <a href="tel:+48789042705" class="btn btn-primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                Zadzwoń: 789 042 705
+              </a>
+            </div>
+          </div>
+
+          <div class="map-card reveal">
+            <iframe
+              class="map-frame"
+              title="Mapa dojazdu: Protezy i naprawa protez Agnieszka Łapkin, ul. Różana 9, Sulęcin"
+              src="https://www.google.com/maps?q=ul.%20R%C3%B3%C5%BCana%209%2C%2069-200%20Sul%C4%99cin%2C%20Sul%C4%99cin&output=embed"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="map-footer">
+              <span class="map-caption">ul. Różana 9, 69-200 Sulęcin</span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=ul.%20R%C3%B3%C5%BCana%209%2C%2069-200%20Sul%C4%99cin%2C%20Sul%C4%99cin"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-secondary"
+                style="padding: 10px 18px; font-size: 0.88rem;">
+                Otwórz w Mapach Google
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STOPKA -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>Protezy i naprawa protez Agnieszka Łapkin</strong>
+        <span>Protetyka stomatologiczna · ul. Różana 9, 69-200 Sulęcin</span>
+      </div>
+      <div class="footer-links">
+        <a href="#uslugi">Usługi</a>
+        <a href="#cennik">Cennik</a>
+        <a href="#dlaczego-my">Dlaczego my</a>
+        <a href="#opinie">Opinie</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <span>© 2025 Protezy i naprawa protez Agnieszka Łapkin</span>
+      <span>Tel. <a href="tel:+48789042705">789 042 705</a> · <a href="mailto:agnieszka.lapkin@wp.pl">agnieszka.lapkin@wp.pl</a></span>
+    </div>
+  </footer>
+
+  <!-- STICKY PRZYCISK TELEFONU NA MOBILE -->
+  <div class="mobile-sticky-call">
+    <a href="tel:+48789042705">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Zadzwoń: 789 042 705
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('menuToggle');
+      var menu = document.getElementById('mobileMenu');
+
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isOpen = menu.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', String(isOpen));
+          toggle.setAttribute('aria-label', isOpen ? 'Zamknij menu' : 'Otwórz menu');
+        });
+
+        menu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.setAttribute('aria-label', 'Otwórz menu');
+          });
+        });
+      }
+
+      var items = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        items.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        items.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
