@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Zielony Zakątek - Cukiernia i Kawiarnia w Radomiu</title>
+    <meta name="description" content="Cafe Zielony Zakątek w Radomiu. Oferujemy wypieki bez cukru, glutenu i laktozy, desery keto, wegańskie oraz torty na zamówienie. Zapraszamy!">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #fdfaf6;
+            --coffee: #4a3728;
+            --caramel: #c89666;
+            --sand: #e6d5c5;
+            --font-head: 'Fraunces', serif;
+            --font-body: 'Karla', sans-serif;
+            --radius: 24px;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background-color: var(--cream); color: var(--coffee); font-family: var(--font-body); line-height: 1.6; overflow-x: hidden; }
+        
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        h1, h2, h3 { font-family: var(--font-head); color: var(--coffee); }
+        
+        /* Nav */
+        header { position: sticky; top: 0; z-index: 100; background: rgba(253, 250, 246, 0.95); padding: 20px 0; border-bottom: 1px solid var(--sand); }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-weight: 700; font-size: 1.2rem; }
+        .nav-links { display: none; gap: 20px; }
+        .btn { background: var(--coffee); color: var(--cream); padding: 10px 20px; border-radius: 50px; text-decoration: none; font-weight: 700; transition: 0.3s; }
+        
+        /* Hero */
+        .hero { padding: 80px 0; text-align: center; }
+        .hero h1 { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.1; margin-bottom: 20px; }
+        
+        /* Placeholder */
+        .placeholder { background: linear-gradient(135deg, var(--sand), #dccbbd); border-radius: var(--radius); height: 300px; display: flex; align-items: center; justify-content: center; flex-direction: column; color: var(--coffee); border: 2px dashed var(--caramel); }
+
+        /* Sections */
+        section { padding: 80px 0; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .card { background: white; padding: 30px; border-radius: var(--radius); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        
+        /* Cennik */
+        .price-row { display: flex; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid var(--sand); }
+        
+        /* Footer */
+        footer { background: var(--coffee); color: var(--cream); padding: 40px 0; text-align: center; }
+
+        @media (min-width: 768px) {
+            .nav-links { display: flex; }
+            .mobile-menu { display: none; }
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%}</style></head>
+<body>
+
+<header>
+    <div class="container nav">
+        <div class="logo">Cafe Zielony Zakątek</div>
+        <nav class="nav-links">
+            <a href="#uslugi">Usługi</a>
+            <a href="#cennik">Cennik</a>
+            <a href="#dlaczego">Dlaczego my</a>
+            <a href="#opinie">Opinie</a>
+            <a href="#kontakt">Kontakt</a>
+        </nav>
+        <a href="tel:516420584" class="btn">516 420 584</a>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Słodkości w zgodzie z naturą</h1>
+        <p>Wypieki bez cukru, glutenu i laktozy. Tworzymy desery, które kochasz, bez kompromisów.</p>
+        <br>
+        <a href="tel:516420584" class="btn">Zadzwoń teraz</a>
+    </div>
+</section>
+
+<section id="uslugi">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 40px;">Nasza Oferta</h2>
+        <div class="grid">
+            <div class="card"><h3>Torty na zamówienie</h3><p>Indywidualne projekty na każdą okazję.</p></div>
+            <div class="card"><h3>Desery Keto</h3><p>Niskowęglowodanowe słodkości pełne smaku.</p></div>
+            <div class="card"><h3>Słodkie bufety</h3><p>Kompleksowa obsługa przyjęć i eventów.</p></div>
+        </div>
+    </div>
+</section>
+
+<section id="cennik">
+    <div class="container">
+        <h2>Cennik</h2>
+        <div class="card">
+            <div class="price-row"><span>Torty okolicznościowe (kg)</span><span>od 120 zł</span></div>
+            <div class="price-row"><span>Desery Keto (szt.)</span><span>od 18 zł</span></div>
+            <div class="price-row"><span>Wypieki bezglutenowe</span><span>od 25 zł</span></div>
+            <div class="price-row"><span>Słodki bufet (osoba)</span><span>od 45 zł</span></div>
+        </div>
+        <p style="margin-top: 20px; font-size: 0.9rem; font-style: italic;">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+    </div>
+</section>
+
+<section id="dlaczego">
+    <div class="container">
+        <h2>Dlaczego my?</h2>
+        <div class="placeholder"><svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>Miejsce na Twoje zdjęcie</div>
+        <ul style="margin-top: 20px;">
+            <li>Pasja do zdrowego cukiernictwa.</li>
+            <li>Najwyższej jakości składniki bez zbędnych dodatków.</li>
+            <li>Indywidualne podejście do każdego zamówienia.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="opinie">
+    <div class="container">
+        <h2>Przykładowe opinie (wersja demonstracyjna)</h2>
+        <div class="grid">
+            <div class="card">"Najlepsze torty bez cukru w Radomiu!"</div>
+            <div class="card">"Profesjonalne podejście i wspaniały smak."</div>
+            <div class="card">"Wegańskie desery to strzał w dziesiątkę."</div>
+        </div>
+    </div>
+</section>
+
+<section id="kontakt">
+    <div class="container">
+        <h2>Kontakt</h2>
+        <p>ul. Witolda 7/1/2, Radom<br>Tel: 516 420 584<br>Email: nataliapiasta04@gmail.com</p>
+        <iframe src="https://www.google.com/maps?q=ul.%20Witolda%207%2F1%2F2%2C%20Radom%2C%20Radom&output=embed" width="100%" height="300" style="border:0; margin: 20px 0; border-radius: var(--radius);" allowfullscreen loading="lazy"></iframe>
+        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Witolda%207%2F1%2F2%2C%20Radom%2C%20Radom" target="_blank" rel="noopener" class="btn">Otwórz w Mapach Google</a>
+    </div>
+</section>
+
+<footer>
+    <div class="container">&copy; 2024 Cafe Zielony Zakątek Natalia Piasta</div>
+</footer>
+
+</body>
+</html>
