@@ -1,0 +1,2059 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KP Stolarstwo — Usługi stolarskie i tapicerskie w Bydgoszczy</title>
+  <meta name="description" content="KP Stolarstwo to usługi stolarskie oraz tapicerskie na terenie Bydgoszczy. ul. Wyrzyska 24, 85-441 Bydgoszcz. Zadzwoń: 609 350 227.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-beige: #F5F0E6;
+      --bg-sand: #ECE3D3;
+      --bg-ivory: #FCF9F4;
+      --forest: #1D3A2F;
+      --forest-dark: #152B23;
+      --forest-light: #2A5243;
+      --oak: #9C6B3C;
+      --oak-light: #C49563;
+      --oak-soft: #DFC7A8;
+      --anthracite: #1E2220;
+      --text-body: #3A3F3C;
+      --text-muted: #5F6662;
+      --border-soft: rgba(30, 34, 32, 0.1);
+      --border-oak: rgba(156, 107, 60, 0.25);
+      --shadow-sm: 0 6px 20px rgba(29, 58, 47, 0.06);
+      --shadow-md: 0 16px 40px rgba(29, 58, 47, 0.1);
+      --shadow-lg: 0 24px 60px rgba(21, 43, 35, 0.16);
+      --radius-sm: 10px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+      --font-display: 'Bitter', Georgia, serif;
+      --font-body: 'Work Sans', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-beige);
+      color: var(--text-body);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+      width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img, svg, iframe {
+      max-width: 100%;
+      display: block;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      color: var(--anthracite);
+      line-height: 1.15;
+    }
+
+    .wood-bg {
+      position: relative;
+      background-color: var(--bg-beige);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='260' viewBox='0 0 420 260'%3E%3Cg fill='none' stroke='%239C6B3C' stroke-opacity='0.075' stroke-width='1.2'%3E%3Cpath d='M0 24c70-18 140 18 210 0s140-18 210 0'/%3E%3Cpath d='M0 54c85 16 145-22 230-4s125 20 190 2'/%3E%3Cpath d='M0 88c65-14 135 20 215 6s140-26 205-8'/%3E%3Cpath d='M0 124c90 12 160-18 245 0s115 16 175-4'/%3E%3Cpath d='M0 160c70-20 130 14 210 4s145-22 210-6'/%3E%3Cpath d='M0 196c85 18 155-16 235-2s120 18 185 0'/%3E%3Cpath d='M0 232c65-12 140 18 220 2s135-20 200-4'/%3E%3Cellipse cx='115' cy='122' rx='36' ry='11'/%3E%3Cellipse cx='115' cy='122' rx='18' ry='5'/%3E%3Cellipse cx='325' cy='194' rx='30' ry='9'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .wood-bg-dark {
+      background-color: var(--forest);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='260' viewBox='0 0 420 260'%3E%3Cg fill='none' stroke='%23DFC7A8' stroke-opacity='0.06' stroke-width='1.1'%3E%3Cpath d='M0 28c70-18 140 18 210 0s140-18 210 0'/%3E%3Cpath d='M0 68c85 16 145-22 230-4s125 20 190 2'/%3E%3Cpath d='M0 108c65-14 135 20 215 6s140-26 205-8'/%3E%3Cpath d='M0 148c90 12 160-18 245 0s115 16 175-4'/%3E%3Cpath d='M0 188c70-20 130 14 210 4s145-22 210-6'/%3E%3Cpath d='M0 228c85 18 155-16 235-2s120 18 185 0'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Dovetail Divider (jaskółczy ogon) */
+    .dovetail-divider {
+      width: 100%;
+      height: 22px;
+      line-height: 0;
+      overflow: hidden;
+      background-repeat: repeat-x;
+      background-size: 96px 22px;
+      background-position: center;
+    }
+
+    .dovetail-to-sand {
+      background-color: var(--bg-beige);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='22' viewBox='0 0 96 22'%3E%3Cpath d='M0 22 L0 22 L14 22 L21 0 L43 0 L50 22 L96 22 Z' fill='%23ECE3D3'/%3E%3C/svg%3E");
+    }
+
+    .dovetail-to-beige {
+      background-color: var(--bg-sand);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='22' viewBox='0 0 96 22'%3E%3Cpath d='M0 22 L14 22 L21 0 L43 0 L50 22 L96 22 Z' fill='%23F5F0E6'/%3E%3C/svg%3E");
+    }
+
+    .dovetail-to-forest {
+      background-color: var(--bg-beige);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='22' viewBox='0 0 96 22'%3E%3Cpath d='M0 22 L14 22 L21 0 L43 0 L50 22 L96 22 Z' fill='%231D3A2F'/%3E%3C/svg%3E");
+    }
+
+    .dovetail-from-forest {
+      background-color: var(--forest);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='22' viewBox='0 0 96 22'%3E%3Cpath d='M0 22 L14 22 L21 0 L43 0 L50 22 L96 22 Z' fill='%23ECE3D3'/%3E%3C/svg%3E");
+    }
+
+    .dovetail-to-footer {
+      background-color: var(--bg-beige);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='22' viewBox='0 0 96 22'%3E%3Cpath d='M0 22 L14 22 L21 0 L43 0 L50 22 L96 22 Z' fill='%23152B23'/%3E%3C/svg%3E");
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      width: 100%;
+      background: rgba(245, 240, 230, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .site-header.scrolled {
+      box-shadow: 0 6px 24px rgba(29, 58, 47, 0.08);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: var(--anthracite);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--forest);
+      color: var(--oak-soft);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(29, 58, 47, 0.22);
+      flex-shrink: 0;
+    }
+
+    .brand span.accent {
+      color: var(--oak);
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .desktop-nav a {
+      text-decoration: none;
+      color: var(--anthracite);
+      font-size: 0.94rem;
+      font-weight: 500;
+      position: relative;
+      white-space: nowrap;
+      transition: color 0.25s ease;
+      padding: 4px 0;
+    }
+
+    .desktop-nav a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--oak);
+      transition: width 0.25s ease;
+    }
+
+    .desktop-nav a:hover {
+      color: var(--forest);
+    }
+
+    .desktop-nav a:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .header-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--forest);
+      color: var(--bg-ivory);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+      box-shadow: 0 6px 16px rgba(29, 58, 47, 0.18);
+    }
+
+    .header-phone:hover {
+      background: var(--forest-light);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 22px rgba(29, 58, 47, 0.24);
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-ivory);
+      color: var(--anthracite);
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .menu-toggle:hover {
+      background: var(--bg-sand);
+      border-color: var(--border-oak);
+    }
+
+    .mobile-menu {
+      display: none;
+      background: var(--bg-ivory);
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-oak);
+      padding: 12px 24px 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 12px 4px;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--anthracite);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(30, 34, 32, 0.07);
+    }
+
+    .mobile-menu a:last-child {
+      border-bottom: none;
+    }
+
+    .mobile-menu a:hover {
+      color: var(--oak);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 28px;
+      border-radius: 999px;
+      font-family: var(--font-body);
+      font-size: 0.98rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--forest);
+      color: var(--bg-ivory);
+      box-shadow: 0 10px 24px rgba(29, 58, 47, 0.22);
+    }
+
+    .btn-primary:hover {
+      background: var(--forest-light);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(29, 58, 47, 0.28);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--anthracite);
+      border-color: var(--oak);
+    }
+
+    .btn-secondary:hover {
+      background: var(--oak);
+      color: var(--bg-ivory);
+      transform: translateY(-2px);
+    }
+
+    .btn-light {
+      background: var(--bg-ivory);
+      color: var(--forest);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+    }
+
+    .btn-light:hover {
+      background: var(--oak-soft);
+      color: var(--forest-dark);
+      transform: translateY(-2px);
+    }
+
+    /* Shared Section Styles */
+    .section {
+      padding: 88px 24px;
+      position: relative;
+      overflow-x: clip;
+    }
+
+    .section-sand {
+      background-color: var(--bg-sand);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 52px;
+    }
+
+    .section-header.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--oak);
+      margin-bottom: 14px;
+    }
+
+    .kicker::before {
+      content: '';
+      width: 24px;
+      height: 2px;
+      background: var(--oak);
+      display: inline-block;
+    }
+
+    .section-header.center .kicker::after {
+      content: '';
+      width: 24px;
+      height: 2px;
+      background: var(--oak);
+      display: inline-block;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .section-title .underline-accent {
+      position: relative;
+      display: inline-block;
+      z-index: 1;
+    }
+
+    .section-title .underline-accent::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 4px;
+      height: 10px;
+      background: rgba(156, 107, 60, 0.24);
+      z-index: -1;
+      border-radius: 4px;
+    }
+
+    .section-subtitle {
+      font-size: 1.06rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* Hero */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-deco-tools {
+      position: absolute;
+      right: -30px;
+      bottom: -24px;
+      width: 340px;
+      max-width: 48%;
+      opacity: 0.08;
+      pointer-events: none;
+      color: var(--forest);
+      z-index: 0;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-oak);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--forest);
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--oak);
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+      color: var(--anthracite);
+      margin-bottom: 24px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--oak);
+      font-weight: 600;
+    }
+
+    .hero-lead {
+      font-size: 1.12rem;
+      line-height: 1.72;
+      color: var(--text-body);
+      max-width: 520px;
+      margin-bottom: 34px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .hero-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 38px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-oak);
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-meta-item svg {
+      color: var(--oak);
+      flex-shrink: 0;
+    }
+
+    /* Photo Placeholder Design System */
+    .photo-placeholder {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 14px;
+      padding: 28px;
+      border-radius: var(--radius-lg);
+      border: 1.5px dashed rgba(156, 107, 60, 0.45);
+      background:
+        radial-gradient(circle at 20% 20%, rgba(196, 149, 99, 0.16), transparent 55%),
+        radial-gradient(circle at 85% 80%, rgba(29, 58, 47, 0.18), transparent 60%),
+        linear-gradient(145deg, #EAE0CE 0%, #DFD1BA 52%, #CFC0A7 100%);
+      color: var(--forest-dark);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .photo-placeholder::before {
+      content: '';
+      position: absolute;
+      inset: 12px;
+      border-radius: calc(var(--radius-lg) - 8px);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      pointer-events: none;
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--oak);
+    }
+
+    .photo-placeholder-hero {
+      aspect-ratio: 3 / 4;
+      width: 100%;
+    }
+
+    .photo-placeholder-43 {
+      aspect-ratio: 4 / 3;
+      width: 100%;
+    }
+
+    .photo-placeholder-11 {
+      aspect-ratio: 1 / 1;
+      width: 100%;
+      border-radius: var(--radius-md);
+    }
+
+    .photo-placeholder-11::before {
+      border-radius: calc(var(--radius-md) - 6px);
+      inset: 8px;
+    }
+
+    .photo-placeholder-dark {
+      background:
+        radial-gradient(circle at 25% 20%, rgba(196, 149, 99, 0.22), transparent 55%),
+        linear-gradient(145deg, #24473A 0%, #1A352B 100%);
+      border-color: rgba(223, 199, 168, 0.38);
+      color: var(--bg-ivory);
+    }
+
+    .photo-placeholder-dark::before {
+      border-color: rgba(223, 199, 168, 0.16);
+    }
+
+    .photo-icon-ring {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: rgba(252, 249, 244, 0.72);
+      border: 1px solid rgba(156, 107, 60, 0.3);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--forest);
+      position: relative;
+      z-index: 1;
+      transition: transform 0.35s ease;
+    }
+
+    .photo-placeholder-dark .photo-icon-ring {
+      background: rgba(223, 199, 168, 0.12);
+      border-color: rgba(223, 199, 168, 0.35);
+      color: var(--oak-soft);
+    }
+
+    .photo-placeholder:hover .photo-icon-ring {
+      transform: scale(1.06);
+    }
+
+    .photo-placeholder-label {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: 0.01em;
+      position: relative;
+      z-index: 1;
+    }
+
+    .photo-placeholder-sub {
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      opacity: 0.72;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-visual-wrap {
+      position: relative;
+    }
+
+    .hero-corner-tag {
+      position: absolute;
+      left: -20px;
+      bottom: 34px;
+      z-index: 2;
+      background: var(--forest);
+      color: var(--bg-ivory);
+      padding: 14px 18px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border: 1px solid rgba(223, 199, 168, 0.25);
+    }
+
+    .hero-corner-tag svg {
+      color: var(--oak-soft);
+      flex-shrink: 0;
+    }
+
+    .hero-corner-tag strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.96rem;
+      font-weight: 600;
+    }
+
+    .hero-corner-tag span {
+      font-size: 0.78rem;
+      color: var(--oak-soft);
+      letter-spacing: 0.04em;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      position: relative;
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 34px 28px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--forest), var(--oak));
+      opacity: 0.85;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-oak);
+    }
+
+    .service-card-bg-svg {
+      position: absolute;
+      right: -12px;
+      bottom: -14px;
+      width: 110px;
+      height: 110px;
+      color: var(--oak);
+      opacity: 0.07;
+      pointer-events: none;
+    }
+
+    .service-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      background: rgba(29, 58, 47, 0.08);
+      border: 1px solid rgba(29, 58, 47, 0.12);
+      color: var(--forest);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .service-card:hover .service-icon {
+      background: var(--forest);
+      color: var(--oak-soft);
+    }
+
+    .service-card h3 {
+      font-size: 1.32rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      line-height: 1.65;
+    }
+
+    /* Tools Line-Art Ribbon */
+    .tools-strip {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      margin-top: 48px;
+      padding: 22px 24px;
+      border-top: 1px solid var(--border-oak);
+      border-bottom: 1px solid var(--border-oak);
+      color: var(--forest);
+    }
+
+    .tool-emblem {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .tool-emblem svg {
+      color: var(--oak);
+      flex-shrink: 0;
+    }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .price-card {
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 26px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .price-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--oak);
+      box-shadow: var(--shadow-md);
+    }
+
+    .price-info h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .price-info p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .price-amount {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--forest);
+      white-space: nowrap;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(156, 107, 60, 0.12);
+      border: 1px solid rgba(156, 107, 60, 0.25);
+      flex-shrink: 0;
+    }
+
+    .pricing-note {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* Why Us (Dark Forest Section) */
+    .why-section {
+      color: var(--bg-ivory);
+    }
+
+    .why-section .section-title,
+    .why-section h3 {
+      color: var(--bg-ivory);
+    }
+
+    .why-section .kicker {
+      color: var(--oak-soft);
+    }
+
+    .why-section .kicker::before {
+      background: var(--oak-soft);
+    }
+
+    .why-section .section-subtitle {
+      color: rgba(245, 240, 230, 0.78);
+    }
+
+    .why-layout {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+      margin-bottom: 52px;
+    }
+
+    .why-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 18px;
+      padding: 22px;
+      border-radius: var(--radius-md);
+      background: rgba(252, 249, 244, 0.06);
+      border: 1px solid rgba(223, 199, 168, 0.18);
+      transition: background 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .why-item:hover {
+      background: rgba(252, 249, 244, 0.1);
+      border-color: rgba(223, 199, 168, 0.4);
+      transform: translateX(4px);
+    }
+
+    .why-num {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--oak-soft);
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(196, 149, 99, 0.14);
+      border: 1px solid rgba(223, 199, 168, 0.25);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-item h3 {
+      font-size: 1.12rem;
+      margin-bottom: 6px;
+    }
+
+    .why-item p {
+      font-size: 0.93rem;
+      color: rgba(245, 240, 230, 0.78);
+      line-height: 1.6;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    /* Reviews */
+    .demo-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(156, 107, 60, 0.12);
+      border: 1px solid var(--border-oak);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--forest);
+      margin-top: 10px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      position: relative;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .quote-mark {
+      color: var(--oak);
+      opacity: 0.45;
+      margin-bottom: 10px;
+    }
+
+    .review-text {
+      font-size: 0.98rem;
+      line-height: 1.72;
+      color: var(--text-body);
+    }
+
+    .review-author {
+      padding-top: 16px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .review-author strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1rem;
+      color: var(--anthracite);
+    }
+
+    .review-author span {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .contact-card {
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 38px 34px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      margin: 28px 0 32px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: rgba(29, 58, 47, 0.08);
+      border: 1px solid rgba(29, 58, 47, 0.14);
+      color: var(--forest);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--oak);
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--anthracite);
+      word-break: break-word;
+    }
+
+    a.contact-value:hover {
+      color: var(--oak);
+    }
+
+    .map-wrapper {
+      background: var(--bg-ivory);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 360px;
+      border: 0;
+      border-radius: calc(var(--radius-lg) - 8px);
+      background: var(--bg-sand);
+    }
+
+    .map-action {
+      margin-top: 16px;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--forest-dark);
+      color: rgba(245, 240, 230, 0.8);
+      padding: 64px 24px 36px;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(223, 199, 168, 0.16);
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: var(--bg-ivory);
+      margin-bottom: 16px;
+    }
+
+    .footer-brand .brand-mark {
+      background: rgba(223, 199, 168, 0.15);
+      border: 1px solid rgba(223, 199, 168, 0.3);
+    }
+
+    .site-footer h4 {
+      color: var(--oak-soft);
+      font-size: 0.84rem;
+      font-family: var(--font-body);
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      margin-bottom: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      color: rgba(245, 240, 230, 0.78);
+      font-size: 0.94rem;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--oak-soft);
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 24px auto 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: rgba(245, 240, 230, 0.6);
+    }
+
+    /* Sticky Mobile Call Bar */
+    .mobile-sticky-call {
+      display: none;
+      position: fixed;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      z-index: 950;
+      padding: 14px 20px;
+      border-radius: 999px;
+      background: var(--forest);
+      color: var(--bg-ivory);
+      font-weight: 600;
+      font-size: 0.98rem;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 12px 30px rgba(21, 43, 35, 0.38);
+      border: 1px solid rgba(223, 199, 168, 0.35);
+      text-decoration: none;
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .desktop-nav {
+        gap: 18px;
+      }
+
+      .services-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .why-layout,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .desktop-nav {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        padding: 14px 18px;
+        gap: 10px;
+      }
+
+      .brand {
+        font-size: 1.06rem;
+      }
+
+      .brand-mark {
+        width: 32px;
+        height: 32px;
+      }
+
+      .header-phone {
+        padding: 8px 13px;
+        font-size: 0.84rem;
+      }
+
+      .header-phone-text {
+        display: none;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 40px 20px 56px;
+      }
+
+      .hero-cta .btn {
+        width: 100%;
+      }
+
+      .hero-corner-tag {
+        left: 14px;
+        bottom: 14px;
+        padding: 10px 14px;
+      }
+
+      .section {
+        padding: 64px 20px;
+      }
+
+      .services-grid,
+      .pricing-grid,
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .price-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+      }
+
+      .tools-strip {
+        flex-direction: column;
+        gap: 16px;
+        align-items: center;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      .contact-card {
+        padding: 28px 22px;
+      }
+
+      .map-frame {
+        height: 290px;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .site-footer {
+        padding-bottom: 96px;
+      }
+
+      .mobile-sticky-call {
+        display: inline-flex;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#start" class="brand" aria-label="KP Stolarstwo — strona główna">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 20h16"/>
+            <path d="M6 20V8l6-4 6 4v12"/>
+            <path d="M9 20v-7l3 2 3-2v7"/>
+          </svg>
+        </span>
+        <span>KP <span class="accent">Stolarstwo</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Nawigacja główna">
+        <a href="#uslugi">Usługi</a>
+        <a href="#cennik">Cennik</a>
+        <a href="#dlaczego-my">Dlaczego my</a>
+        <a href="#opinie">Opinie</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+48609350227" class="header-phone" aria-label="Zadzwoń: 609 350 227">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="header-phone-text">609 350 227</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg id="menuIconOpen" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <svg id="menuIconClose" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" style="display:none;">
+            <line x1="6" y1="6" x2="18" y2="18"/>
+            <line x1="6" y1="18" x2="18" y2="6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobilne">
+      <a href="#uslugi">Usługi</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#dlaczego-my">Dlaczego my</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section id="start" class="hero-section wood-bg">
+      <!-- Subtle Line-Art Hand Saw Decoration -->
+      <svg class="hero-deco-tools" viewBox="0 0 260 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M18 32h44l10 18-10 38H24L12 72l6-40Z"/>
+        <path d="M30 48h16l4 10-4 14H32l-4-12 2-12Z"/>
+        <path d="M72 44l172 10-6 28-14-6-10 7-10-7-10 7-10-7-10 7-10-7-10 7-10-7-10 7-10-7-10 7-10-7-10 7-10-7-10 6"/>
+      </svg>
+
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span>Usługi stolarskie i tapicerskie · Bydgoszcz</span>
+          </div>
+
+          <h1 class="hero-title">Drewno i tapicerka <em>na miarę</em></h1>
+
+          <p class="hero-lead">
+            KP Stolarstwo to solidne usługi stolarskie oraz tapicerskie realizowane na terenie Bydgoszczy. Prace wykonujemy z dbałością o detal, materiał i wygodę codziennego użytkowania.
+          </p>
+
+          <div class="hero-cta">
+            <a href="tel:+48609350227" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <span class="hero-meta-item">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              ul. Wyrzyska 24, 85-441 Bydgoszcz
+            </span>
+            <span class="hero-meta-item">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              kpstolarstwo@gmail.com
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual-wrap">
+          <div class="photo-placeholder photo-placeholder-hero" role="img" aria-label="Miejsce na Twoje zdjęcie realizacji KP Stolarstwo">
+            <div class="photo-icon-ring" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                <circle cx="12" cy="13" r="3"/>
+              </svg>
+            </div>
+            <div class="photo-placeholder-label">Miejsce na Twoje zdjęcie</div>
+            <div class="photo-placeholder-sub">Realizacja stolarska / tapicerska</div>
+          </div>
+
+          <div class="hero-corner-tag" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 16h18l-1-4H4l-1 4Z"/>
+              <path d="M9 12V7l4-2v7"/>
+              <path d="M15 12l3-4"/>
+            </svg>
+            <div>
+              <strong>KP Stolarstwo</strong>
+              <span>Bydgoszcz</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="dovetail-divider dovetail-to-sand" aria-hidden="true"></div>
+
+    <!-- 2. USŁUGI -->
+    <section id="uslugi" class="section section-sand">
+      <div class="container">
+        <div class="section-header center reveal">
+          <div class="kicker">Zakres prac</div>
+          <h2 class="section-title">Usługi <span class="underline-accent">stolarskie i tapicerskie</span></h2>
+          <p class="section-subtitle">
+            Łączymy rzemiosło stolarskie z pracą tapicera — dzięki temu zarówno konstrukcja mebla, jak i jego obicie powstają w jednym miejscu w Bydgoszczy.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+                <line x1="12" y1="10" x2="12" y2="20"/>
+              </svg>
+            </div>
+            <h3>Meble na wymiar</h3>
+            <p>Projektowanie i wykonywanie szaf, zabudów, komód oraz regałów dopasowanych dokładnie do wymiarów wnętrza.</p>
+            <svg class="service-card-bg-svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M8 50h48M16 50V22l16-10 16 10v28"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 11V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3"/>
+                <path d="M2 14a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v3H2v-3Z"/>
+                <path d="M4 17v2M20 17v2"/>
+              </svg>
+            </div>
+            <h3>Tapicerowanie i renowacja</h3>
+            <p>Wymiana tkanin obiciowych, gąbek oraz sprężyn w sofach, narożnikach, fotelach i pufach.</p>
+            <svg class="service-card-bg-svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="32" cy="32" r="20"/>
+              <path d="M20 32h24M32 20v24"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 10h14"/>
+                <path d="M7 10V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v4"/>
+                <path d="M6 10l-1 10M18 10l1 10"/>
+                <path d="M5 15h14"/>
+              </svg>
+            </div>
+            <h3>Renowacja krzeseł i siedzisk</h3>
+            <p>Wzmacnianie drewnianych stelaży, klejenie połączeń oraz nowe obicia krzeseł jadalnianych i gabinetowych.</p>
+            <svg class="service-card-bg-svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="14" y="14" width="36" height="36" rx="4"/>
+              <path d="M22 22l20 20M42 22L22 42"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3>Naprawy stolarskie</h3>
+            <p>Regulacja i wymiana zawiasów, prowadnic, naprawa uszkodzonych frontów, blatów oraz elementów z drewna.</p>
+            <svg class="service-card-bg-svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 52L52 12M18 18h28v28"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M3 10h18M9 10v9M15 10v9"/>
+              </svg>
+            </div>
+            <h3>Panele i wezgłowia tapicerowane</h3>
+            <p>Wykonywanie miękkich wezgłowi łóżek oraz paneli ściennych na wymiar do sypialni i przedpokoju.</p>
+            <svg class="service-card-bg-svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="10" y="18" width="44" height="28" rx="6"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19h16"/>
+                <path d="M6 19v-7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v7"/>
+                <path d="M8 10V6l4-2 4 2v4"/>
+              </svg>
+            </div>
+            <h3>Montaż i dopasowanie mebli</h3>
+            <p>Składanie, docinanie i fachowy montaż mebli oraz elementów wyposażenia w domach i lokalach w Bydgoszczy.</p>
+            <svg class="service-card-bg-svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 44h40M20 44V20h24v24"/>
+            </svg>
+          </article>
+        </div>
+
+        <!-- Craft Tools Line-Art Ribbon -->
+        <div class="tools-strip reveal" aria-hidden="true">
+          <div class="tool-emblem">
+            <svg width="46" height="24" viewBox="0 0 60 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 22h52l-3-7H7l-3 7Z"/>
+              <path d="M22 15L28 4h6l-4 11"/>
+              <path d="M40 15c2-5 6-7 9-5"/>
+            </svg>
+            <span>Heblarka</span>
+          </div>
+          <div class="tool-emblem">
+            <svg width="46" height="24" viewBox="0 0 60 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="10" width="22" height="8" rx="4"/>
+              <path d="M26 12h18l10 2-10 2H26"/>
+            </svg>
+            <span>Dłuto</span>
+          </div>
+          <div class="tool-emblem">
+            <svg width="46" height="24" viewBox="0 0 60 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 6h12l3 5-3 11H6L4 6Z"/>
+              <path d="M19 10h37v6l-4-2-4 3-4-3-4 3-4-3-4 3-4-3-4 3-5-2"/>
+            </svg>
+            <span>Piła</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="dovetail-divider dovetail-to-beige" aria-hidden="true"></div>
+
+    <!-- 3. CENNIK -->
+    <section id="cennik" class="section wood-bg">
+      <div class="container">
+        <div class="section-header center reveal">
+          <div class="kicker">Orientacyjny cennik</div>
+          <h2 class="section-title">Przejrzyste <span class="underline-accent">widełki cenowe</span></h2>
+          <p class="section-subtitle">
+            Ostateczny koszt zależy od rodzaju materiału, tkaniny, wymiarów oraz stopnia skomplikowania zlecenia.
+          </p>
+        </div>
+
+        <div class="pricing-grid reveal">
+          <div class="price-card">
+            <div class="price-info">
+              <h3>Tapicerowanie siedziska krzesła</h3>
+              <p>Demontaż, wymiana tkaniny i podstawowe wzmocnienie siedziska.</p>
+            </div>
+            <div class="price-amount">od 90 zł</div>
+          </div>
+
+          <div class="price-card">
+            <div class="price-info">
+              <h3>Renowacja tapicerki fotela</h3>
+              <p>Wymiana obicia oraz uzupełnienie lub wymiana pianki tapicerskiej.</p>
+            </div>
+            <div class="price-amount">od 450 zł</div>
+          </div>
+
+          <div class="price-card">
+            <div class="price-info">
+              <h3>Tapicerowanie sofy / kanapy</h3>
+              <p>Kompleksowa zmiana tkaniny obiciowej i sprawdzenie konstrukcji.</p>
+            </div>
+            <div class="price-amount">od 1 200 zł</div>
+          </div>
+
+          <div class="price-card">
+            <div class="price-info">
+              <h3>Drobna naprawa stolarska</h3>
+              <p>Regulacja frontów, wymiana zawiasów lub prowadnic szuflad.</p>
+            </div>
+            <div class="price-amount">od 120 zł</div>
+          </div>
+
+          <div class="price-card">
+            <div class="price-info">
+              <h3>Wezgłowie lub panele tapicerowane</h3>
+              <p>Wykonanie miękkiego panelu ściennego w wybranej tkaninie (za m²).</p>
+            </div>
+            <div class="price-amount">od 350 zł</div>
+          </div>
+
+          <div class="price-card">
+            <div class="price-info">
+              <h3>Montaż mebli / zabudowa na wymiar</h3>
+              <p>Składanie, dopasowanie i montaż mebli u klienta w Bydgoszczy.</p>
+            </div>
+            <div class="price-amount">od 200 zł</div>
+          </div>
+        </div>
+
+        <p class="pricing-note">
+          Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.
+        </p>
+      </div>
+    </section>
+
+    <div class="dovetail-divider dovetail-to-forest" aria-hidden="true"></div>
+
+    <!-- 4. DLACZEGO MY -->
+    <section id="dlaczego-my" class="section why-section wood-bg-dark">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="kicker">Dlaczego my</div>
+          <h2 class="section-title">Solidna robota bez zbędnych obietnic</h2>
+          <p class="section-subtitle">
+            Każde zlecenie traktujemy konkretnie — od rozmowy i doboru materiału po dokładne wykończenie.
+          </p>
+        </div>
+
+        <div class="why-layout">
+          <div class="why-list">
+            <div class="why-item reveal">
+              <div class="why-num" aria-hidden="true">01</div>
+              <div>
+                <h3>Stolarstwo i tapicerka w jednym miejscu</h3>
+                <p>Nie musisz szukać osobnego fachowca do naprawy drewnianego stelaża i osobnego do wymiany obicia.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <div class="why-num" aria-hidden="true">02</div>
+              <div>
+                <h3>Indywidualne podejście i wycena</h3>
+                <p>Przed rozpoczęciem prac omawiamy zakres, materiały i koszty, tak aby wszystko było jasne od początku.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <div class="why-num" aria-hidden="true">03</div>
+              <div>
+                <h3>Staranność wykonania</h3>
+                <p>Zwracamy uwagę na równe łączenia, napięcie tkaniny, estetyczne krawędzie i trwałość użytkową.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <div class="why-num" aria-hidden="true">04</div>
+              <div>
+                <h3>Lokalnie na terenie Bydgoszczy</h3>
+                <p>Działamy przy ul. Wyrzyskiej 24 i obsługujemy klientów z Bydgoszczy oraz bliskiej okolicy.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <div class="photo-placeholder photo-placeholder-43 photo-placeholder-dark" role="img" aria-label="Miejsce na Twoje zdjęcie warsztatu KP Stolarstwo">
+              <div class="photo-icon-ring" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <div class="photo-placeholder-label">Miejsce na Twoje zdjęcie</div>
+              <div class="photo-placeholder-sub">Pracownia stolarsko-tapicerska</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery strip of 4 placeholders -->
+        <div class="gallery-grid reveal">
+          <div class="photo-placeholder photo-placeholder-11 photo-placeholder-dark" role="img" aria-label="Miejsce na Twoje zdjęcie 1">
+            <div class="photo-icon-ring" aria-hidden="true" style="width:46px;height:46px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                <circle cx="12" cy="13" r="3"/>
+              </svg>
+            </div>
+            <div class="photo-placeholder-label" style="font-size:0.88rem;">Miejsce na Twoje zdjęcie</div>
+          </div>
+
+          <div class="photo-placeholder photo-placeholder-11 photo-placeholder-dark" role="img" aria-label="Miejsce na Twoje zdjęcie 2">
+            <div class="photo-icon-ring" aria-hidden="true" style="width:46px;height:46px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                <circle cx="12" cy="13" r="3"/>
+              </svg>
+            </div>
+            <div class="photo-placeholder-label" style="font-size:0.88rem;">Miejsce na Twoje zdjęcie</div>
+          </div>
+
+          <div class="photo-placeholder photo-placeholder-11 photo-placeholder-dark" role="img" aria-label="Miejsce na Twoje zdjęcie 3">
+            <div class="photo-icon-ring" aria-hidden="true" style="width:46px;height:46px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                <circle cx="12" cy="13" r="3"/>
+              </svg>
+            </div>
+            <div class="photo-placeholder-label" style="font-size:0.88rem;">Miejsce na Twoje zdjęcie</div>
+          </div>
+
+          <div class="photo-placeholder photo-placeholder-11 photo-placeholder-dark" role="img" aria-label="Miejsce na Twoje zdjęcie 4">
+            <div class="photo-icon-ring" aria-hidden="true" style="width:46px;height:46px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                <circle cx="12" cy="13" r="3"/>
+              </svg>
+            </div>
+            <div class="photo-placeholder-label" style="font-size:0.88rem;">Miejsce na Twoje zdjęcie</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="dovetail-divider dovetail-from-forest" aria-hidden="true"></div>
+
+    <!-- 5. OPINIE KLIENTÓW -->
+    <section id="opinie" class="section section-sand">
+      <div class="container">
+        <div class="section-header center reveal">
+          <div class="kicker">Opinie klientów</div>
+          <h2 class="section-title">Co mówią <span class="underline-accent">klienci</span></h2>
+          <div class="demo-tag">Przykładowe opinie (wersja demonstracyjna)</div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <svg class="quote-mark" width="32" height="24" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true">
+                <path d="M0 14.4C0 6.6 4.8 1.6 12 0l1.4 2.8C9.2 4.2 7.2 7 6.8 10.6H12V24H0v-9.6Zm18 0C18 6.6 22.8 1.6 30 0l1.4 2.8c-4.2 1.4-6.2 4.2-6.6 7.8H30V24H18v-9.6Z"/>
+              </svg>
+              <p class="review-text">
+                „Świetne wykonanie tapicerowania krzeseł i wzmocnienia stelaży. Wszystko równe, stabilne i bardzo starannie obszyte. Dobry kontakt od początku do odbioru.”
+              </p>
+            </div>
+            <div class="review-author">
+              <strong>Marek K.</strong>
+              <span>Bydgoszcz</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <svg class="quote-mark" width="32" height="24" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true">
+                <path d="M0 14.4C0 6.6 4.8 1.6 12 0l1.4 2.8C9.2 4.2 7.2 7 6.8 10.6H12V24H0v-9.6Zm18 0C18 6.6 22.8 1.6 30 0l1.4 2.8c-4.2 1.4-6.2 4.2-6.6 7.8H30V24H18v-9.6Z"/>
+              </svg>
+              <p class="review-text">
+                „Zleciłam renowację starego fotela — nie tylko ma nową tkaninę, ale też solidnie poprawioną drewnianą konstrukcję. Widać dokładną, rzemieślniczą pracę.”
+              </p>
+            </div>
+            <div class="review-author">
+              <strong>Anna W.</strong>
+              <span>Bydgoszcz</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <svg class="quote-mark" width="32" height="24" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true">
+                <path d="M0 14.4C0 6.6 4.8 1.6 12 0l1.4 2.8C9.2 4.2 7.2 7 6.8 10.6H12V24H0v-9.6Zm18 0C18 6.6 22.8 1.6 30 0l1.4 2.8c-4.2 1.4-6.2 4.2-6.6 7.8H30V24H18v-9.6Z"/>
+              </svg>
+              <p class="review-text">
+                „Konkretna rozmowa, jasna wycena i fachowy montaż zabudowy na wymiar. Wszystkie szczeliny równe, drzwiczki działają lekko. Polecam z czystym sumieniem.”
+              </p>
+            </div>
+            <div class="review-author">
+              <strong>Tomasz P.</strong>
+              <span>Bydgoszcz</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="dovetail-divider dovetail-to-beige" aria-hidden="true"></div>
+
+    <!-- 6. KONTAKT -->
+    <section id="kontakt" class="section wood-bg">
+      <div class="container">
+        <div class="section-header center reveal">
+          <div class="kicker">Kontakt</div>
+          <h2 class="section-title">Porozmawiajmy o <span class="underline-accent">Twoim zleceniu</span></h2>
+          <p class="section-subtitle">
+            Zadzwoń lub napisz, aby opisać zakres prac i ustalić indywidualną wycenę.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <h3>KP Stolarstwo</h3>
+            <p style="color:var(--text-muted); margin-top:6px;">Usługi stolarskie oraz tapicerskie na terenie Bydgoszczy.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">Telefon</span>
+                  <a href="tel:+48609350227" class="contact-value">609 350 227</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">E-mail</span>
+                  <a href="mailto:kpstolarstwo@gmail.com" class="contact-value">kpstolarstwo@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">Adres</span>
+                  <span class="contact-value">ul. Wyrzyska 24, 85-441 Bydgoszcz</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="tel:+48609350227" class="btn btn-primary" style="width:100%;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Zadzwoń: 609 350 227
+            </a>
+          </div>
+
+          <div class="map-wrapper reveal">
+            <iframe
+              class="map-frame"
+              title="Mapa dojazdu do KP Stolarstwo, ul. Wyrzyska 24, 85-441 Bydgoszcz"
+              src="https://www.google.com/maps?q=ul.%20Wyrzyska%2024%2C%2085-441%20Bydgoszcz%2C%20Bydgoszcz&output=embed"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="map-action">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=ul.%20Wyrzyska%2024%2C%2085-441%20Bydgoszcz%2C%20Bydgoszcz"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-secondary">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                Otwórz w Mapach Google
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="dovetail-divider dovetail-to-footer" aria-hidden="true"></div>
+
+  <!-- 7. STOPKA -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 20h16"/>
+              <path d="M6 20V8l6-4 6 4v12"/>
+              <path d="M9 20v-7l3 2 3-2v7"/>
+            </svg>
+          </span>
+          <span>KP Stolarstwo</span>
+        </div>
+        <p style="max-width:340px; font-size:0.94rem; line-height:1.68;">
+          Usługi stolarskie oraz tapicerskie na terenie Bydgoszczy.
+        </p>
+      </div>
+
+      <div>
+        <h4>Nawigacja</h4>
+        <div class="footer-links">
+          <a href="#uslugi">Usługi</a>
+          <a href="#cennik">Cennik</a>
+          <a href="#dlaczego-my">Dlaczego my</a>
+          <a href="#opinie">Opinie</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Dane kontaktowe</h4>
+        <div class="footer-links">
+          <span>ul. Wyrzyska 24, 85-441 Bydgoszcz</span>
+          <a href="tel:+48609350227">tel. 609 350 227</a>
+          <a href="mailto:kpstolarstwo@gmail.com">kpstolarstwo@gmail.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span id="currentYear"></span> KP Stolarstwo — Bydgoszcz</span>
+      <span>Usługi stolarskie / Tapicer</span>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Phone Button -->
+  <a href="tel:+48609350227" class="mobile-sticky-call" aria-label="Zadzwoń do KP Stolarstwo: 609 350 227">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </svg>
+    Zadzwoń teraz: 609 350 227
+  </a>
+
+  <script>
+    (function () {
+      var yearEl = document.getElementById('currentYear');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      var header = document.getElementById('siteHeader');
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 12) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      }, { passive: true });
+
+      var menuToggle = document.getElementById('menuToggle');
+      var mobileMenu = document.getElementById('mobileMenu');
+      var iconOpen = document.getElementById('menuIconOpen');
+      var iconClose = document.getElementById('menuIconClose');
+
+      function setMenuOpen(isOpen) {
+        mobileMenu.classList.toggle('open', isOpen);
+        menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        iconOpen.style.display = isOpen ? 'none' : 'block';
+        iconClose.style.display = isOpen ? 'block' : 'none';
+      }
+
+      if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener('click', function () {
+          setMenuOpen(!mobileMenu.classList.contains('open'));
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            setMenuOpen(false);
+          });
+        });
+
+        window.addEventListener('resize', function () {
+          if (window.innerWidth > 900) {
+            setMenuOpen(false);
+          }
+        });
+      }
+
+      var reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        reveals.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        reveals.forEach(function (el) {
+          el.classList.add('visible');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
