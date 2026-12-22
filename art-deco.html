@@ -1,0 +1,2128 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Art-Deco – Usługi tapicerskie i sklep | Bydgoszcz</title>
+  <meta name="description" content="Art-Deco w Bydgoszczy – profesjonalne usługi tapicerskie oraz sklep z artykułami tapicerskimi i dekoracyjnymi. ul. Poznańska 12, 85-129 Bydgoszcz. Tel. (52) 373 31 36.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --surface-alt: #F4F0E8;
+      --navy: #162032;
+      --navy-mid: #223049;
+      --ink: #1A2230;
+      --muted: #566173;
+      --accent: #8F6A27;
+      --accent-hover: #74551C;
+      --accent-line: #B89146;
+      --accent-soft: #F2EBD9;
+      --border: #E4DED1;
+      --radius-sm: 10px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+      --shadow-sm: 0 4px 18px rgba(22, 32, 50, 0.05);
+      --shadow-md: 0 16px 40px rgba(22, 32, 50, 0.08);
+      --shadow-lg: 0 24px 60px rgba(22, 32, 50, 0.12);
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Manrope', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      overflow-x: clip;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      color: var(--navy);
+      margin: 0;
+      line-height: 1.15;
+      font-weight: 600;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      width: 100%;
+      background: rgba(250, 248, 244, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(228, 222, 209, 0.9);
+      transition: box-shadow 0.25s ease, background-color 0.25s ease;
+    }
+
+    .site-header.scrolled {
+      box-shadow: 0 8px 28px rgba(22, 32, 50, 0.06);
+      background: rgba(255, 255, 255, 0.97);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--navy);
+      text-decoration: none;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.28rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--navy);
+    }
+
+    .brand-sub {
+      font-family: var(--font-body);
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--navy);
+      text-decoration: none;
+      white-space: nowrap;
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1.5px;
+      background-color: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn-phone-header {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--navy);
+      color: #FFFFFF;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      white-space: nowrap;
+      border: 1px solid var(--navy);
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-phone-header:hover {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .btn-phone-header svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--navy);
+      cursor: pointer;
+      padding: 0;
+      flex-shrink: 0;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .menu-toggle:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 16px 24px 22px;
+      gap: 4px;
+      box-shadow: 0 18px 36px rgba(22, 32, 50, 0.08);
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 12px 4px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-menu a:last-child {
+      border-bottom: none;
+    }
+
+    .mobile-menu a:hover {
+      color: var(--accent);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+      font-weight: 700;
+      padding: 15px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease;
+      white-space: nowrap;
+    }
+
+    .btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      background-color: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+      box-shadow: 0 10px 26px rgba(22, 32, 50, 0.18);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(143, 106, 39, 0.26);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--navy);
+      border-color: var(--navy);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-accent {
+      background-color: var(--surface);
+      color: var(--navy);
+      border-color: var(--border);
+      padding: 12px 22px;
+      font-size: 0.9rem;
+    }
+
+    .btn-outline-accent:hover {
+      border-color: var(--accent);
+      color: var(--accent-hover);
+      background-color: var(--accent-soft);
+      transform: translateY(-1px);
+    }
+
+    /* Decorative Hero Wrapper */
+    .hero-wrapper {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 86% 18%, rgba(184, 145, 70, 0.12) 0%, transparent 46%),
+        radial-gradient(circle at 12% 85%, rgba(22, 32, 50, 0.04) 0%, transparent 44%),
+        var(--bg);
+    }
+
+    .hero-bg-motif {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 440px;
+      max-width: 55%;
+      height: 440px;
+      pointer-events: none;
+      opacity: 0.35;
+    }
+
+    .hero-section {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    .eyebrow-line {
+      display: inline-block;
+      width: 28px;
+      height: 1.5px;
+      background-color: var(--accent-line);
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      font-weight: 600;
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+      color: var(--navy);
+      margin-bottom: 24px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent);
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero-desc {
+      font-size: 1.08rem;
+      line-height: 1.7;
+      color: var(--muted);
+      max-width: 520px;
+      margin-bottom: 34px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+    }
+
+    .hero-meta-item svg {
+      width: 16px;
+      height: 16px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* Stylish Photo Placeholders */
+    .hero-visual {
+      position: relative;
+      width: 100%;
+    }
+
+    .hero-frame-accent {
+      position: relative;
+      padding: 12px;
+      border-radius: calc(var(--radius-lg) + 8px);
+      border: 1px solid rgba(184, 145, 70, 0.45);
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.75), rgba(242, 235, 217, 0.45));
+      box-shadow: var(--shadow-lg);
+    }
+
+    .photo-placeholder {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      width: 100%;
+      overflow: hidden;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(184, 145, 70, 0.3);
+      background:
+        radial-gradient(circle at 50% 35%, rgba(184, 145, 70, 0.14) 0%, transparent 62%),
+        linear-gradient(160deg, #162032 0%, #202D45 55%, #162032 100%);
+      color: #F6F2E9;
+      padding: 28px 20px;
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .photo-placeholder.light {
+      background:
+        radial-gradient(circle at 50% 35%, rgba(184, 145, 70, 0.15) 0%, transparent 65%),
+        linear-gradient(145deg, #F6F2EA 0%, #ECE4D3 100%);
+      color: var(--navy);
+      border-color: var(--border);
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-4px);
+      border-color: rgba(184, 145, 70, 0.75);
+      box-shadow: var(--shadow-md);
+    }
+
+    .photo-placeholder .ph-pattern {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.22;
+      transition: transform 0.6s ease, opacity 0.4s ease;
+    }
+
+    .photo-placeholder.light .ph-pattern {
+      opacity: 0.32;
+    }
+
+    .photo-placeholder:hover .ph-pattern {
+      transform: scale(1.04);
+      opacity: 0.35;
+    }
+
+    .ph-inner {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .ph-icon-wrap {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(184, 145, 70, 0.55);
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(4px);
+      color: #D8B774;
+    }
+
+    .photo-placeholder.light .ph-icon-wrap {
+      background: rgba(255, 255, 255, 0.75);
+      color: var(--accent);
+      border-color: rgba(143, 106, 39, 0.35);
+    }
+
+    .ph-icon-wrap svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .ph-label {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .ph-caption {
+      font-size: 0.74rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      opacity: 0.75;
+    }
+
+    .ratio-3-4 {
+      aspect-ratio: 3 / 4;
+      border-radius: var(--radius-lg);
+    }
+
+    .ratio-4-3 {
+      aspect-ratio: 4 / 3;
+    }
+
+    .ratio-1-1 {
+      aspect-ratio: 1 / 1;
+    }
+
+    /* Section Divider */
+    .deco-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .deco-divider-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border), var(--accent-line));
+    }
+
+    .deco-divider-line.right {
+      background: linear-gradient(90deg, var(--accent-line), var(--border), transparent);
+    }
+
+    /* General Sections */
+    .section {
+      width: 100%;
+      padding: 88px 24px;
+      position: relative;
+    }
+
+    .section-surface {
+      background-color: var(--surface);
+    }
+
+    .section-dark {
+      background:
+        radial-gradient(circle at 90% 10%, rgba(184, 145, 70, 0.12) 0%, transparent 45%),
+        var(--navy);
+      color: #F3EFE7;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 52px;
+    }
+
+    .section-header.center {
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .section-dark .section-kicker {
+      color: #D8B774;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+      margin-bottom: 16px;
+    }
+
+    .section-title span.accent-underline {
+      position: relative;
+      display: inline-block;
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent);
+    }
+
+    .section-title span.accent-underline::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 2px;
+      width: 100%;
+      height: 2px;
+      background-color: rgba(184, 145, 70, 0.55);
+      border-radius: 2px;
+    }
+
+    .section-dark .section-title {
+      color: #FFFFFF;
+    }
+
+    .section-subtitle {
+      font-size: 1.02rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .section-dark .section-subtitle {
+      color: #CBD2DF;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      position: relative;
+      overflow: hidden;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 84px;
+      height: 84px;
+      background: radial-gradient(circle at top right, rgba(184, 145, 70, 0.14), transparent 72%);
+      pointer-events: none;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent-line);
+      box-shadow: var(--shadow-md);
+      background: var(--surface);
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(184, 145, 70, 0.35);
+      flex-shrink: 0;
+    }
+
+    .service-icon svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .service-card h3 {
+      font-size: 1.32rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .service-card p {
+      font-size: 0.95rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .service-tag {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+    }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .price-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 28px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .price-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-line);
+      box-shadow: var(--shadow-md);
+    }
+
+    .price-info h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+
+    .price-info p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .price-value {
+      flex-shrink: 0;
+      text-align: right;
+      font-family: var(--font-display);
+      font-size: 1.38rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 10px 16px;
+      border-radius: 12px;
+      border: 1px solid rgba(184, 145, 70, 0.28);
+      white-space: nowrap;
+    }
+
+    .pricing-note {
+      margin-top: 28px;
+      padding: 18px 24px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+      border-left: 3px solid var(--accent-line);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .pricing-note strong {
+      color: var(--navy);
+    }
+
+    /* Why Us */
+    .why-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 52px;
+      align-items: center;
+    }
+
+    .why-points {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .why-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 22px 24px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .why-item:hover {
+      transform: translateX(4px);
+      border-color: var(--accent-line);
+    }
+
+    .why-num {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      border: 1px solid rgba(184, 145, 70, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-item h3 {
+      font-size: 1.16rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .why-item p {
+      font-size: 0.93rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .gallery-mosaic {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .gallery-mosaic .span-2 {
+      grid-column: span 2;
+    }
+
+    /* Reviews */
+    .demo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: rgba(216, 183, 116, 0.14);
+      border: 1px solid rgba(216, 183, 116, 0.4);
+      color: #E8CF96;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .review-card {
+      position: relative;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(216, 183, 116, 0.25);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(216, 183, 116, 0.6);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .quote-icon {
+      width: 32px;
+      height: 32px;
+      color: #D8B774;
+      opacity: 0.85;
+    }
+
+    .review-text {
+      font-size: 0.98rem;
+      line-height: 1.72;
+      color: #ECE8DF;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .author-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(216, 183, 116, 0.18);
+      border: 1px solid rgba(216, 183, 116, 0.45);
+      color: #E8CF96;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    .author-name {
+      font-weight: 700;
+      color: #FFFFFF;
+      font-size: 0.95rem;
+    }
+
+    .author-role {
+      font-size: 0.8rem;
+      color: #B8C1D1;
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 36px;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 38px 34px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(184, 145, 70, 0.35);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-icon svg {
+      width: 21px;
+      height: 21px;
+    }
+
+    .contact-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.35;
+      word-break: break-word;
+    }
+
+    .contact-value a {
+      color: var(--navy);
+      transition: color 0.2s ease;
+    }
+
+    .contact-value a:hover {
+      color: var(--accent);
+    }
+
+    .contact-cta-box {
+      padding: 22px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-cta-box p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .map-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .map-frame-wrap {
+      width: 100%;
+      flex: 1;
+      min-height: 360px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+      display: block;
+    }
+
+    .map-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 4px 6px 4px;
+    }
+
+    .map-address-short {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy);
+      color: #D5DBE6;
+      border-top: 2px solid rgba(184, 145, 70, 0.35);
+      padding: 56px 24px 32px;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-brand .brand-name {
+      color: #FFFFFF;
+    }
+
+    .footer-brand .brand-sub {
+      color: #D8B774;
+    }
+
+    .footer-desc {
+      margin-top: 16px;
+      font-size: 0.92rem;
+      line-height: 1.65;
+      color: #AEB8C9;
+      max-width: 340px;
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-body);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #D8B774;
+      margin-bottom: 16px;
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      font-size: 0.92rem;
+      color: #D5DBE6;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: #E8CF96;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: #9AA5B8;
+    }
+
+    /* Sticky Mobile Call Button */
+    .mobile-sticky-call {
+      display: none;
+      position: fixed;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      z-index: 990;
+    }
+
+    .mobile-sticky-call a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      background-color: var(--navy);
+      color: #FFFFFF;
+      border: 1.5px solid #D8B774;
+      border-radius: 999px;
+      padding: 14px 20px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      box-shadow: 0 12px 28px rgba(22, 32, 50, 0.34);
+    }
+
+    .mobile-sticky-call svg {
+      width: 18px;
+      height: 18px;
+      color: #E8CF96;
+    }
+
+    /* Scroll Fade-in Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .reviews-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .why-layout {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .nav-links {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding-bottom: 78px;
+      }
+
+      .header-inner {
+        padding: 14px 18px;
+        gap: 12px;
+      }
+
+      .btn-phone-header span.phone-full {
+        display: none;
+      }
+
+      .btn-phone-header {
+        padding: 10px 14px;
+        font-size: 0.84rem;
+      }
+
+      .hero-section {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 40px 20px 56px;
+      }
+
+      .hero-bg-motif {
+        width: 240px;
+        height: 240px;
+        opacity: 0.22;
+      }
+
+      .hero-desc {
+        font-size: 1rem;
+      }
+
+      .hero-actions {
+        width: 100%;
+      }
+
+      .hero-actions .btn {
+        flex: 1 1 auto;
+        min-width: 150px;
+      }
+
+      .ratio-3-4 {
+        aspect-ratio: 4 / 3;
+      }
+
+      .section {
+        padding: 64px 20px;
+      }
+
+      .section-header {
+        margin-bottom: 36px;
+      }
+
+      .services-grid,
+      .pricing-grid,
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .price-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 22px;
+      }
+
+      .price-value {
+        text-align: left;
+      }
+
+      .contact-card {
+        padding: 26px 22px;
+      }
+
+      .map-frame-wrap,
+      .map-frame-wrap iframe {
+        min-height: 290px;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .mobile-sticky-call {
+        display: block;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .gallery-mosaic {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-mosaic .span-2 {
+        grid-column: span 1;
+      }
+
+      .btn-phone-header span.phone-short {
+        display: none;
+      }
+
+      .btn-phone-header {
+        width: 42px;
+        height: 42px;
+        padding: 0;
+        justify-content: center;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Art-Deco – strona główna">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="8" fill="#162032"/>
+          <path d="M20 7L31 28H9L20 7Z" stroke="#D8B774" stroke-width="1.6"/>
+          <path d="M20 13L26.5 26H13.5L20 13Z" stroke="#D8B774" stroke-width="1.1" opacity="0.7"/>
+          <line x1="12" y1="31.5" x2="28" y2="31.5" stroke="#D8B774" stroke-width="1.5"/>
+          <circle cx="20" cy="20.5" r="2" fill="#D8B774"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Art-Deco</span>
+          <span class="brand-sub">Tapicerstwo &amp; Sklep</span>
+        </span>
+      </a>
+
+      <nav aria-label="Nawigacja główna">
+        <ul class="nav-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+48523733136" class="btn-phone-header" aria-label="Zadzwoń: (52) 373 31 36">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="phone-full">(52) 373 31 36</span>
+          <span class="phone-short" style="display:none;">Zadzwoń</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Menu mobilne">
+      <a href="#uslugi">Usługi</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#dlaczego-my">Dlaczego my</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <div class="hero-wrapper">
+      <svg class="hero-bg-motif" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M400 0C220 0 0 220 0 400" stroke="#B89146" stroke-width="1"/>
+        <path d="M400 60C250 60 60 250 60 400" stroke="#B89146" stroke-width="0.9"/>
+        <path d="M400 120C280 120 120 280 120 400" stroke="#B89146" stroke-width="0.8"/>
+        <line x1="400" y1="0" x2="120" y2="280" stroke="#B89146" stroke-width="0.7" stroke-dasharray="6 8"/>
+        <line x1="400" y1="180" x2="180" y2="400" stroke="#B89146" stroke-width="0.7" stroke-dasharray="4 6"/>
+      </svg>
+
+      <section class="hero-section">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>Usługi tapicerskie i sklep &bull; Bydgoszcz</span>
+          </div>
+
+          <h1 class="hero-title">
+            Drugie życie dla Twoich <em>mebli</em> i wnętrz
+          </h1>
+
+          <p class="hero-desc">
+            W Art-Deco łączymy staranne rzemiosło tapicerskie z ofertą sklepu z artykułami tapicerskimi i dekoracyjnymi. Renowacja sof, foteli i krzeseł oraz bogaty wybór tkanin i dodatków przy ul. Poznańskiej 12 w Bydgoszczy.
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:+48523733136" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">
+              Poznaj ofertę
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              ul. Poznańska 12, 85-129 Bydgoszcz
+            </span>
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              artdeco-sklep@wp.pl
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-frame-accent">
+            <div class="photo-placeholder ratio-3-4">
+              <svg class="ph-pattern" viewBox="0 0 360 480" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="20" y="20" width="320" height="440" rx="14" stroke="#D8B774" stroke-width="1"/>
+                <path d="M180 40L320 240L180 440L40 240L180 40Z" stroke="#D8B774" stroke-width="0.9"/>
+                <circle cx="180" cy="240" r="95" stroke="#D8B774" stroke-width="0.9"/>
+                <path d="M180 40V440" stroke="#D8B774" stroke-width="0.6" stroke-dasharray="5 7"/>
+                <path d="M40 240H320" stroke="#D8B774" stroke-width="0.6" stroke-dasharray="5 7"/>
+                <path d="M20 90H90V20" stroke="#D8B774" stroke-width="1"/>
+                <path d="M340 90H270V20" stroke="#D8B774" stroke-width="1"/>
+                <path d="M20 390H90V460" stroke="#D8B774" stroke-width="1"/>
+                <path d="M340 390H270V460" stroke="#D8B774" stroke-width="1"/>
+              </svg>
+              <div class="ph-inner">
+                <div class="ph-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </div>
+                <div class="ph-label">Miejsce na Twoje zdjęcie</div>
+                <div class="ph-caption">Pracownia lub realizacja</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Services -->
+    <section class="section section-surface" id="uslugi">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-kicker">Nasza oferta</span>
+          <h2 class="section-title">Usługi tapicerskie i <span class="accent-underline">sklep</span></h2>
+          <p class="section-subtitle">
+            Kompleksowa pomoc przy odświeżaniu mebli wypoczynkowych oraz szeroki wybór materiałów tapicerskich i akcesoriów dekoracyjnych w jednym miejscu.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"/>
+                <path d="M2 11a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-5Z"/>
+                <path d="M4 18v2"/><path d="M20 18v2"/>
+              </svg>
+            </div>
+            <h3>Tapicerowanie sof i narożników</h3>
+            <p>Wymiana zużytego obicia, dobór odpowiedniej tkaniny oraz odświeżenie siedzisk i oparć, aby mebel ponownie cieszył estetyką i wygodą.</p>
+            <div class="service-tag">Usługa tapicerska</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 12V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v6"/>
+                <path d="M4 12a2 2 0 0 1 4 0v3h8v-3a2 2 0 0 1 4 0v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-4Z"/>
+                <path d="M7 18v3"/><path d="M17 18v3"/>
+              </svg>
+            </div>
+            <h3>Renowacja foteli i krzeseł</h3>
+            <p>Staranne obszywanie foteli, puf oraz krzeseł jadalnianych i gabinetowych, z dbałością o precyzję przeszyć i wykończenie detali.</p>
+            <div class="service-tag">Usługa tapicerska</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M3 10h18"/>
+                <path d="M8 14h2"/><path d="M14 14h2"/>
+              </svg>
+            </div>
+            <h3>Wymiana gąbek i sprężyn</h3>
+            <p>Przywracamy sprężystość siedzisk i oparć poprzez wymianę pianki tapicerskiej, pasów oraz elementów wypełnienia w wysłużonych meblach.</p>
+            <div class="service-tag">Usługa tapicerska</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2L2 7l10 5 10-5-10-5Z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <h3>Tkaniny obiciowe i dekoracyjne</h3>
+            <p>Sklep stacjonarny oferuje szeroki wybór materiałów tapicerskich i dekoracyjnych w różnych fakturach, kolorach i stylach wykończenia.</p>
+            <div class="service-tag">Sklep stacjonarny</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="6" cy="6" r="3"/>
+                <circle cx="6" cy="18" r="3"/>
+                <line x1="20" y1="4" x2="8.12" y2="15.88"/>
+                <line x1="14.47" y1="14.48" x2="20" y2="20"/>
+                <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+              </svg>
+            </div>
+            <h3>Artykuły i akcesoria tapicerskie</h3>
+            <p>Pianki, owaty, pasy, taśmy, nici oraz niezbędne dodatki wykorzystywane przy pracach tapicerskich i samodzielnych projektach renowacyjnych.</p>
+            <div class="service-tag">Sklep stacjonarny</div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/>
+              </svg>
+            </div>
+            <h3>Elementy dekoracyjne i wezgłowia</h3>
+            <p>Drobne realizacje dekoracyjne, poduszki oraz tapicerowane panele i zagłówki dopasowane kolorystycznie do wystroju Twojego domu.</p>
+            <div class="service-tag">Na zamówienie</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="deco-divider" aria-hidden="true">
+      <div class="deco-divider-line"></div>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path d="M12 2L20 12L12 22L4 12L12 2Z" stroke="#B89146" stroke-width="1.3"/>
+        <circle cx="12" cy="12" r="2.2" fill="#B89146"/>
+      </svg>
+      <div class="deco-divider-line right"></div>
+    </div>
+
+    <!-- Pricing -->
+    <section class="section" id="cennik">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Orientacyjny cennik</span>
+          <h2 class="section-title">Przejrzyste <span class="accent-underline">wyceny</span> usług</h2>
+          <p class="section-subtitle">
+            Ostateczny koszt zależy od wielkości i stanu mebla, zakresu prac przy wypełnieniu oraz wybranej tkaniny obiciowej.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Tapicerowanie siedziska krzesła</h3>
+              <p>Wymiana tkaniny i ewentualnej pianki na siedzisku</p>
+            </div>
+            <div class="price-value">od 90 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Obicie pufy lub taboretu</h3>
+              <p>Dopasowanie nowego materiału i staranne wykończenie</p>
+            </div>
+            <div class="price-value">od 150 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Renowacja fotela wypoczynkowego</h3>
+              <p>Nowe obicie z oceną stanu gąbki i pasów</p>
+            </div>
+            <div class="price-value">od 450 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Tapicerowanie kanapy / sofy</h3>
+              <p>Kompleksowa wymiana poszycia na elementach mebla</p>
+            </div>
+            <div class="price-value">od 1 200 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Tapicerowanie narożnika</h3>
+              <p>Prace na meblach wieloelementowych i modułowych</p>
+            </div>
+            <div class="price-value">od 1 800 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Wymiana pianki w siedzisku</h3>
+              <p>Dobór twardości pianki pod komfort użytkowania</p>
+            </div>
+            <div class="price-value">od 120 zł</div>
+          </div>
+        </div>
+
+        <div class="pricing-note reveal">
+          <span><strong>Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</strong> Koszt tkaniny obiciowej dobierany jest osobno.</span>
+          <a href="tel:+48523733136" class="btn btn-outline-accent">Zapytaj o wycenę</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="section section-surface" id="dlaczego-my">
+      <div class="container">
+        <div class="why-layout">
+          <div>
+            <div class="section-header reveal" style="margin-bottom: 34px;">
+              <span class="section-kicker">Dlaczego Art-Deco</span>
+              <h2 class="section-title">Rzemiosło i <span class="accent-underline">detal</span> w jednym miejscu</h2>
+              <p class="section-subtitle">
+                Dbamy o to, by odnowione meble harmonijnie wpisywały się w charakter Twojego wnętrza i służyły na co dzień.
+              </p>
+            </div>
+
+            <div class="why-points">
+              <div class="why-item reveal">
+                <div class="why-num">01</div>
+                <div>
+                  <h3>Usługi i sklep pod jednym dachem</h3>
+                  <p>W tym samym miejscu przy ul. Poznańskiej 12 zlecisz renowację mebla oraz dobierzesz potrzebne artykuły tapicerskie i dekoracyjne.</p>
+                </div>
+              </div>
+
+              <div class="why-item reveal">
+                <div class="why-num">02</div>
+                <div>
+                  <h3>Indywidualne podejście do każdego mebla</h3>
+                  <p>Każde zlecenie wyceniamy po obejrzeniu mebla lub uzgodnieniu szczegółów, dopasowując rodzaj prac do jego konstrukcji i przeznaczenia.</p>
+                </div>
+              </div>
+
+              <div class="why-item reveal">
+                <div class="why-num">03</div>
+                <div>
+                  <h3>Staranność wykonania i estetyka</h3>
+                  <p>Przywiązujemy wagę do równego naciągu tkaniny, precyzyjnych przeszyć oraz czystego wykończenia narożników i lamówek.</p>
+                </div>
+              </div>
+
+              <div class="why-item reveal">
+                <div class="why-num">04</div>
+                <div>
+                  <h3>Wygodna lokalizacja w Bydgoszczy</h3>
+                  <p>Łatwy dojazd do naszego punktu przy ul. Poznańskiej 12 pozwala sprawnie obejrzeć materiały i skonsultować zlecenie na żywo.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-mosaic reveal">
+            <div class="photo-placeholder light ratio-4-3 span-2">
+              <svg class="ph-pattern" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="16" y="16" width="368" height="268" rx="12" stroke="#8F6A27" stroke-width="1"/>
+                <path d="M200 30L350 150L200 270L50 150L200 30Z" stroke="#8F6A27" stroke-width="0.9"/>
+                <circle cx="200" cy="150" r="64" stroke="#8F6A27" stroke-width="0.8" stroke-dasharray="5 5"/>
+              </svg>
+              <div class="ph-inner">
+                <div class="ph-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </div>
+                <div class="ph-label">Miejsce na Twoje zdjęcie</div>
+                <div class="ph-caption">Wzorniki tkanin i sklep</div>
+              </div>
+            </div>
+
+            <div class="photo-placeholder ratio-1-1">
+              <svg class="ph-pattern" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="14" y="14" width="212" height="212" rx="10" stroke="#D8B774" stroke-width="0.9"/>
+                <circle cx="120" cy="120" r="62" stroke="#D8B774" stroke-width="0.9"/>
+                <line x1="120" y1="26" x2="120" y2="214" stroke="#D8B774" stroke-width="0.6" stroke-dasharray="4 6"/>
+              </svg>
+              <div class="ph-inner">
+                <div class="ph-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </div>
+                <div class="ph-label">Miejsce na Twoje zdjęcie</div>
+                <div class="ph-caption">Detal tapicerski</div>
+              </div>
+            </div>
+
+            <div class="photo-placeholder light ratio-1-1">
+              <svg class="ph-pattern" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="14" y="14" width="212" height="212" rx="10" stroke="#8F6A27" stroke-width="0.9"/>
+                <path d="M120 34L206 120L120 206L34 120L120 34Z" stroke="#8F6A27" stroke-width="0.9"/>
+              </svg>
+              <div class="ph-inner">
+                <div class="ph-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </div>
+                <div class="ph-label">Miejsce na Twoje zdjęcie</div>
+                <div class="ph-caption">Gotowy mebel</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section section-dark" id="opinie">
+      <div class="container">
+        <div class="section-header center reveal">
+          <div class="demo-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+            </svg>
+            Przykładowe opinie (wersja demonstracyjna)
+          </div>
+          <h2 class="section-title">Co mówią <span class="accent-underline" style="color:#E8CF96;">klienci</span></h2>
+          <p class="section-subtitle">
+            Poniższe wypowiedzi mają charakter poglądowy i prezentują docelowy wygląd sekcji opinii na stronie.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <svg class="quote-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+                <path d="M10 8C5.6 8 2 11.6 2 16v8h8v-8H6c0-2.2 1.8-4 4-4V8zm18 0c-4.4 0-8 3.6-8 8v8h8v-8h-4c0-2.2 1.8-4 4-4V8z" opacity="0.85"/>
+              </svg>
+              <p class="review-text" style="margin-top: 14px;">
+                „Stary fotel odzyskał świetny wygląd. Bardzo pomocny dobór tkaniny na miejscu i staranne wykończenie wszystkich przeszyć. Polecam.”
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="author-avatar">AK</div>
+              <div>
+                <div class="author-name">Anna K.</div>
+                <div class="author-role">Klientka indywidualna</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <svg class="quote-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+                <path d="M10 8C5.6 8 2 11.6 2 16v8h8v-8H6c0-2.2 1.8-4 4-4V8zm18 0c-4.4 0-8 3.6-8 8v8h8v-8h-4c0-2.2 1.8-4 4-4V8z" opacity="0.85"/>
+              </svg>
+              <p class="review-text" style="margin-top: 14px;">
+                „Bardzo wygodnie, że w jednym punkcie można od razu kupić piankę, taśmy oraz materiał na krzesła. Rzeczowa rozmowa i miła obsługa.”
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="author-avatar">MP</div>
+              <div>
+                <div class="author-name">Marek P.</div>
+                <div class="author-role">Klient sklepu</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <svg class="quote-icon" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+                <path d="M10 8C5.6 8 2 11.6 2 16v8h8v-8H6c0-2.2 1.8-4 4-4V8zm18 0c-4.4 0-8 3.6-8 8v8h8v-8h-4c0-2.2 1.8-4 4-4V8z" opacity="0.85"/>
+              </svg>
+              <p class="review-text" style="margin-top: 14px;">
+                „Zleciliśmy wymianę obicia na sześciu krzesłach do jadalni. Całość prezentuje się elegancko i jest bardzo wygodna w codziennym użytkowaniu.”
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="author-avatar">KZ</div>
+              <div>
+                <div class="author-name">Katarzyna Z.</div>
+                <div class="author-role">Klientka indywidualna</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="kontakt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Kontakt i dojazd</span>
+          <h2 class="section-title">Odwiedź nas w <span class="accent-underline">Bydgoszczy</span></h2>
+          <p class="section-subtitle">
+            Zadzwoń, napisz wiadomość e-mail lub zajrzyj do naszego lokalu przy ul. Poznańskiej 12, aby porozmawiać o renowacji mebli albo obejrzeć ofertę sklepu.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Telefon</div>
+                  <div class="contact-value"><a href="tel:+48523733136">(52) 373 31 36</a></div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">E-mail</div>
+                  <div class="contact-value"><a href="mailto:artdeco-sklep@wp.pl">artdeco-sklep@wp.pl</a></div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Adres</div>
+                  <div class="contact-value">ul. Poznańska 12<br>85-129 Bydgoszcz</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-cta-box">
+              <p>Chcesz wstępnie skonsultować zakres prac tapicerskich lub zapytać o dostępność artykułów w sklepie?</p>
+              <a href="tel:+48523733136" class="btn btn-primary" style="width:100%;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                Zadzwoń teraz
+              </a>
+            </div>
+          </div>
+
+          <div class="map-card reveal">
+            <div class="map-frame-wrap">
+              <iframe
+                title="Mapa dojazdu do Art-Deco, ul. Poznańska 12, 85-129 Bydgoszcz"
+                src="https://www.google.com/maps?q=ul.%20Pozna%C5%84ska%2012%2C%2085-129%20Bydgoszcz%2C%20Bydgoszcz&output=embed"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <div class="map-footer">
+              <span class="map-address-short">Art-Deco &bull; ul. Poznańska 12, Bydgoszcz</span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=ul.%20Pozna%C5%84ska%2012%2C%2085-129%20Bydgoszcz%2C%20Bydgoszcz"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-outline-accent">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+                Otwórz w Mapach Google
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="Art-Deco">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" rx="8" fill="#223049" stroke="#D8B774" stroke-width="1"/>
+            <path d="M20 7L31 28H9L20 7Z" stroke="#D8B774" stroke-width="1.6"/>
+            <path d="M20 13L26.5 26H13.5L20 13Z" stroke="#D8B774" stroke-width="1.1" opacity="0.7"/>
+            <line x1="12" y1="31.5" x2="28" y2="31.5" stroke="#D8B774" stroke-width="1.5"/>
+            <circle cx="20" cy="20.5" r="2" fill="#D8B774"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Art-Deco</span>
+            <span class="brand-sub">Tapicerstwo &amp; Sklep</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Usługi tapicerskie oraz sklep z artykułami tapicerskimi i dekoracyjnymi w Bydgoszczy.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Nawigacja</h4>
+        <ul class="footer-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Dane kontaktowe</h4>
+        <ul class="footer-links">
+          <li>ul. Poznańska 12, 85-129 Bydgoszcz</li>
+          <li><a href="tel:+48523733136">tel. (52) 373 31 36</a></li>
+          <li><a href="mailto:artdeco-sklep@wp.pl">artdeco-sklep@wp.pl</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Art-Deco &ndash; Usługi tapicerskie / Sklep.</span>
+      <span>Bydgoszcz &bull; ul. Poznańska 12</span>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Phone Button -->
+  <div class="mobile-sticky-call">
+    <a href="tel:+48523733136" aria-label="Zadzwoń do Art-Deco: (52) 373 31 36">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Zadzwoń: (52) 373 31 36
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      const yearEl = document.getElementById('year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      const header = document.getElementById('siteHeader');
+      const onScroll = () => {
+        if (window.scrollY > 16) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (menuToggle && mobileMenu) {
+        const closeMenu = () => {
+          mobileMenu.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Otwórz menu');
+        };
+
+        menuToggle.addEventListener('click', () => {
+          const isOpen = mobileMenu.classList.toggle('open');
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+          menuToggle.setAttribute('aria-label', isOpen ? 'Zamknij menu' : 'Otwórz menu');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', closeMenu);
+        });
+
+        window.addEventListener('resize', () => {
+          if (window.innerWidth > 960) {
+            closeMenu();
+          }
+        });
+      }
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -24px 0px' });
+
+        reveals.forEach((el) => observer.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add('visible'));
+      }
+    })();
+  </script>
+</body>
+</html>
