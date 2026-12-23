@@ -2,912 +2,1450 @@
 <html lang="pl">
 <head><meta name="robots" content="noindex, nofollow, noarchive">
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kwiaciarnia BONZAI Iwona Selega – Kwiaty i Florystyka | Miechów</title>
-  <meta name="description" content="Kwiaciarnia BONZAI Iwona Selega w Miechowie przy ul. Piłsudskiego 1a. Wyjątkowe bukiety okazjonalne, florystyka ślubna, żałobna oraz kwiaty doniczkowe i cięte. Skontaktuj się z nami: 513 039 550.">
-  
-  <!-- Google Fonts -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kwiaciarnia „BONZAI” Iwona Selega – Miechów | Usługi florystyczne i kwiaty</title>
+  <meta name="description" content="Kwiaciarnia „BONZAI” Iwona Selega w Miechowie przy ul. Piłsudskiego 1a. Świeże bukiety, flower boxy, florystyka ślubna i okolicznościowa. Zadzwoń: 513 039 550.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;1,6..12,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
   <style>
-    /* CSS RESET & VARIABLES */
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+    :root {
+      --cream: #FDFBF7;
+      --cream-soft: #F7F2EC;
+      --blush: #F3DFE2;
+      --blush-deep: #E5C2C8;
+      --peach: #F8E6DA;
+      --sage: #E3ECE5;
+      --sage-mid: #B7C9BC;
+      --sage-deep: #5B7566;
+      --green: #1F3D32;
+      --green-hover: #295142;
+      --bordo: #7D3646;
+      --bordo-soft: #9E5262;
+      --text: #27322C;
+      --text-muted: #58655E;
+      --border: rgba(31, 61, 50, 0.10);
+      --border-strong: rgba(31, 61, 50, 0.18);
+      --shadow-sm: 0 8px 24px rgba(31, 61, 50, 0.05);
+      --shadow-md: 0 18px 42px rgba(31, 61, 50, 0.08);
+      --shadow-lg: 0 26px 60px rgba(31, 61, 50, 0.11);
+      --radius-sm: 14px;
+      --radius-md: 22px;
+      --radius-lg: 32px;
+      --radius-pill: 999px;
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Nunito Sans', sans-serif;
     }
 
-    :root {
-      --bg-cream: #faf7f2;
-      --bg-soft: #f4efe6;
-      --bg-card: #ffffff;
-      --accent-burgundy: #6b2d39;
-      --accent-burgundy-hover: #52202a;
-      --accent-sage: #71826d;
-      --accent-sage-light: #e6ebe4;
-      --accent-pink: #f3dcdc;
-      --accent-peach: #fceada;
-      --text-dark: #2c2523;
-      --text-muted: #6e6562;
-      --border-light: rgba(107, 45, 57, 0.12);
-      --shadow-sm: 0 4px 20px rgba(107, 45, 57, 0.05);
-      --shadow-md: 0 12px 32px rgba(107, 45, 57, 0.08);
-      --radius-sm: 12px;
-      --radius-md: 20px;
-      --radius-lg: 32px;
-      --font-title: 'Playfair Display', Georgia, serif;
-      --font-body: 'Nunito Sans', system-ui, sans-serif;
-      --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    *, *::before, *::after {
+      box-sizing: border-box;
     }
 
     html {
       scroll-behavior: smooth;
-      font-size: 16px;
       overflow-x: hidden;
     }
 
     body {
-      background-color: var(--bg-cream);
-      color: var(--text-dark);
+      margin: 0;
+      padding: 0;
       font-family: var(--font-body);
-      line-height: 1.6;
+      color: var(--text);
+      background-color: var(--cream);
+      line-height: 1.65;
       overflow-x: hidden;
-      width: 100%;
+      -webkit-font-smoothing: antialiased;
     }
 
-    /* TYPOGRAPHY UTILITIES */
-    h1, h2, h3, h4 {
-      font-family: var(--font-title);
-      color: var(--text-dark);
-      line-height: 1.2;
+    a {
+      color: inherit;
+      text-decoration: none;
     }
 
-    .section-badge {
-      display: inline-block;
-      font-family: var(--font-body);
-      font-size: 0.8125rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      color: var(--accent-burgundy);
-      background-color: var(--accent-pink);
-      padding: 6px 16px;
-      border-radius: 50px;
-      margin-bottom: 16px;
+    button {
+      font-family: inherit;
     }
 
-    .section-title {
-      font-size: clamp(2rem, 4vw, 3rem);
-      margin-bottom: 16px;
-      position: relative;
-    }
-
-    .section-subtitle {
-      font-size: 1.1rem;
-      color: var(--text-muted);
-      max-width: 620px;
-      margin: 0 auto 48px auto;
-    }
-
-    .text-center {
-      text-align: center;
-    }
-
-    /* NAVIGATION */
-    .header-wrapper {
+    /* ================= HEADER ================= */
+    .site-header {
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(250, 247, 242, 0.92);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-light);
-      transition: var(--transition);
+      width: 100%;
+      background: rgba(253, 251, 247, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.3s ease, background 0.3s ease;
     }
 
-    header {
+    .site-header.scrolled {
+      box-shadow: 0 6px 26px rgba(31, 61, 50, 0.07);
+      background: rgba(253, 251, 247, 0.97);
+    }
+
+    .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
       max-width: 1200px;
       margin: 0 auto;
       padding: 18px 24px;
-      width: 100%;
+      gap: 20px;
     }
 
-    .logo {
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--green);
+      flex-shrink: 0;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
       display: flex;
       flex-direction: column;
-      text-decoration: none;
+      line-height: 1.1;
     }
 
-    .logo-main {
-      font-family: var(--font-title);
-      font-size: 1.8rem;
+    .brand-name {
+      font-family: var(--font-display);
       font-weight: 700;
-      letter-spacing: 0.05em;
-      color: var(--accent-burgundy);
-      line-height: 1;
+      font-size: 1.25rem;
+      letter-spacing: 0.04em;
+      color: var(--green);
     }
 
-    .logo-sub {
-      font-size: 0.75rem;
-      letter-spacing: 0.2em;
+    .brand-sub {
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: var(--accent-sage);
-      margin-top: 3px;
+      color: var(--bordo);
       font-weight: 600;
+      margin-top: 2px;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 32px;
+      gap: 28px;
       list-style: none;
+      margin: 0;
+      padding: 0;
     }
 
     .nav-links a {
       text-decoration: none;
-      color: var(--text-dark);
+      color: var(--green);
+      font-size: 0.94rem;
       font-weight: 600;
-      font-size: 0.95rem;
-      transition: var(--transition);
+      letter-spacing: 0.02em;
+      white-space: nowrap;
       position: relative;
+      padding: 4px 0;
+      transition: color 0.25s ease;
     }
 
     .nav-links a::after {
       content: '';
       position: absolute;
-      bottom: -4px;
       left: 0;
+      bottom: 0;
       width: 0;
-      height: 2px;
-      background-color: var(--accent-burgundy);
-      transition: var(--transition);
+      height: 1.5px;
+      background: var(--bordo);
+      transition: width 0.28s ease;
     }
 
     .nav-links a:hover {
-      color: var(--accent-burgundy);
+      color: var(--bordo);
     }
 
     .nav-links a:hover::after {
       width: 100%;
     }
 
-    .header-cta {
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .header-phone {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background-color: var(--accent-burgundy);
-      color: #ffffff !important;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      background: var(--green);
+      color: var(--cream);
       text-decoration: none;
-      padding: 10px 20px;
-      border-radius: 50px;
-      font-weight: 600;
-      font-size: 0.9rem;
-      transition: var(--transition);
-      box-shadow: 0 4px 14px rgba(107, 45, 57, 0.2);
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+      box-shadow: 0 6px 18px rgba(31, 61, 50, 0.16);
     }
 
-    .header-cta:hover {
-      background-color: var(--accent-burgundy-hover);
-      transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(107, 45, 57, 0.3);
+    .header-phone:hover {
+      background: var(--green-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 22px rgba(31, 61, 50, 0.22);
     }
 
-    .header-cta svg {
-      width: 16px;
-      height: 16px;
-      fill: currentColor;
+    .header-phone svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
     }
 
-    /* HAMBURGER MENU FOR MOBILE */
-    .mobile-nav-toggle {
+    .menu-toggle {
       display: none;
-      background: none;
-      border: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background: var(--cream);
+      color: var(--green);
       cursor: pointer;
-      padding: 8px;
-      z-index: 1001;
+      padding: 0;
+      transition: background 0.2s ease, border-color 0.2s ease;
     }
 
-    .mobile-nav-toggle span {
+    .menu-toggle:hover {
+      background: var(--sage);
+    }
+
+    .menu-toggle svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .mobile-nav {
+      display: none;
+      background: var(--cream);
+      border-top: 1px solid var(--border);
+      padding: 14px 20px 22px;
+      box-shadow: 0 14px 30px rgba(31, 61, 50, 0.08);
+    }
+
+    .mobile-nav.open {
       display: block;
-      width: 25px;
-      height: 2px;
-      background-color: var(--accent-burgundy);
-      margin: 5px 0;
-      transition: var(--transition);
     }
 
-    /* BUTTONS */
+    .mobile-nav a {
+      display: block;
+      padding: 12px 4px;
+      border-bottom: 1px solid var(--border);
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .mobile-nav a:last-child {
+      border-bottom: none;
+    }
+
+    .mobile-nav a:hover {
+      color: var(--bordo);
+    }
+
+    /* ================= HERO ================= */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(243, 223, 226, 0.62) 0%, transparent 44%),
+        radial-gradient(circle at 88% 12%, rgba(227, 236, 229, 0.68) 0%, transparent 42%),
+        radial-gradient(circle at 75% 88%, rgba(248, 230, 218, 0.55) 0%, transparent 46%),
+        var(--cream);
+    }
+
+    .hero-deco {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.55;
+    }
+
+    .hero-deco-tl {
+      top: -18px;
+      left: -28px;
+      width: 240px;
+      max-width: 48%;
+      animation: swaySlow 9s ease-in-out infinite;
+      transform-origin: top left;
+    }
+
+    .hero-deco-br {
+      right: -20px;
+      bottom: -24px;
+      width: 260px;
+      max-width: 50%;
+      animation: swaySlow 11s ease-in-out infinite reverse;
+      transform-origin: bottom right;
+    }
+
+    .falling-petals {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .petal {
+      position: absolute;
+      top: -30px;
+      opacity: 0;
+      animation: petalDrift linear infinite;
+    }
+
+    .petal-1 { left: 10%; width: 18px; animation-duration: 14s; animation-delay: 0s; }
+    .petal-2 { left: 34%; width: 14px; animation-duration: 17s; animation-delay: 3.5s; }
+    .petal-3 { left: 58%; width: 20px; animation-duration: 15s; animation-delay: 1.8s; }
+    .petal-4 { left: 82%; width: 15px; animation-duration: 18s; animation-delay: 5s; }
+
+    @keyframes swaySlow {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(2.5deg); }
+    }
+
+    @keyframes petalDrift {
+      0% { transform: translateY(-20px) rotate(0deg); opacity: 0; }
+      12% { opacity: 0.55; }
+      50% { transform: translateY(280px) rotate(110deg); opacity: 0.4; }
+      88% { opacity: 0.35; }
+      100% { transform: translateY(580px) rotate(220deg); opacity: 0; }
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 16px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(125, 54, 70, 0.16);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--bordo);
+      margin-bottom: 22px;
+      box-shadow: 0 4px 16px rgba(125, 54, 70, 0.05);
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--bordo);
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      line-height: 1.04;
+      font-weight: 600;
+      color: var(--green);
+      margin: 0 0 22px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--bordo);
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero-desc {
+      font-size: 1.08rem;
+      line-height: 1.72;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin: 0 0 32px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
-      padding: 14px 28px;
-      border-radius: 50px;
-      font-size: 1rem;
-      font-weight: 600;
+      padding: 15px 28px;
+      border-radius: var(--radius-pill);
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
       text-decoration: none;
-      transition: var(--transition);
       cursor: pointer;
-      border: 2px solid transparent;
-      white-space: nowrap;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
     }
 
     .btn-primary {
-      background-color: var(--accent-burgundy);
-      color: #ffffff;
-      box-shadow: 0 6px 20px rgba(107, 45, 57, 0.25);
+      background: var(--green);
+      color: var(--cream);
+      border: 1.5px solid var(--green);
+      box-shadow: 0 12px 26px rgba(31, 61, 50, 0.2);
     }
 
     .btn-primary:hover {
-      background-color: var(--accent-burgundy-hover);
+      background: var(--green-hover);
+      border-color: var(--green-hover);
       transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(107, 45, 57, 0.35);
+      box-shadow: 0 16px 32px rgba(31, 61, 50, 0.26);
     }
 
-    .btn-outline {
-      background-color: transparent;
-      border-color: var(--accent-burgundy);
-      color: var(--accent-burgundy);
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--green);
+      border: 1.5px solid rgba(31, 61, 50, 0.22);
     }
 
-    .btn-outline:hover {
-      background-color: var(--accent-burgundy);
-      color: #ffffff;
+    .btn-secondary:hover {
+      background: var(--sage);
+      border-color: var(--green);
       transform: translateY(-2px);
     }
 
-    /* HERO SECTION */
-    .hero-container {
-      position: relative;
-      padding: 64px 24px;
-      max-width: 1200px;
-      margin: 0 auto;
-      overflow: hidden;
+    .btn svg {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
     }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 48px;
-      align-items: center;
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 2;
-    }
-
-    .hero-title {
-      font-size: clamp(2.6rem, 5.5vw, 4.5rem);
-      margin-bottom: 20px;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-    }
-
-    .hero-title i {
-      font-family: var(--font-title);
-      font-style: italic;
-      color: var(--accent-burgundy);
-      font-weight: 400;
-    }
-
-    .hero-description {
-      font-size: 1.125rem;
-      color: var(--text-muted);
-      margin-bottom: 32px;
-      max-width: 520px;
-    }
-
-    .hero-actions {
+    .hero-meta {
       display: flex;
-      gap: 16px;
       flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--text-muted);
     }
 
-    /* PLACEHOLDER IMAGES & Mockups */
-    .img-placeholder {
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-meta-item svg {
+      width: 16px;
+      height: 16px;
+      color: var(--bordo);
+      flex-shrink: 0;
+    }
+
+    /* Hero Photo Placeholder */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .photo-card-frame {
+      position: relative;
       width: 100%;
-      background: linear-gradient(135deg, var(--bg-soft) 0%, var(--accent-pink) 50%, var(--accent-peach) 100%);
-      border: 2px dashed var(--border-light);
-      border-radius: var(--radius-md);
+      max-width: 420px;
+      padding: 12px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(31, 61, 50, 0.12);
+      border-radius: 36px;
+      box-shadow: var(--shadow-lg);
+      transition: transform 0.4s ease;
+    }
+
+    .photo-card-frame:hover {
+      transform: translateY(-4px);
+    }
+
+    .photo-placeholder {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 26px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 22% 18%, rgba(255, 255, 255, 0.85) 0%, transparent 45%),
+        radial-gradient(circle at 80% 82%, rgba(227, 236, 229, 0.9) 0%, transparent 48%),
+        linear-gradient(150deg, var(--blush) 0%, var(--peach) 52%, var(--sage) 100%);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 32px 20px;
       text-align: center;
-      position: relative;
-      overflow: hidden;
-      transition: var(--transition);
-      box-shadow: var(--shadow-sm);
+      padding: 28px;
+      border: 1px dashed rgba(31, 61, 50, 0.22);
+      transition: transform 0.4s ease, border-color 0.3s ease;
     }
 
-    .img-placeholder:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
-      border-color: var(--accent-burgundy);
+    .photo-placeholder:hover {
+      border-color: rgba(125, 54, 70, 0.42);
     }
 
-    .img-placeholder-hero {
-      aspect-ratio: 4 / 5;
-      min-height: 480px;
-      border-radius: var(--radius-lg);
-      border: 1px solid rgba(107, 45, 57, 0.15);
-      background: linear-gradient(145deg, #f7ece8 0%, #ede3d8 100%);
+    .photo-placeholder.ratio-4-3 {
+      aspect-ratio: 4 / 3;
     }
 
-    .placeholder-icon {
-      width: 54px;
-      height: 54px;
-      background: #ffffff;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 14px;
-      box-shadow: 0 6px 16px rgba(0,0,0,0.06);
-      color: var(--accent-burgundy);
+    .photo-placeholder.ratio-1-1 {
+      aspect-ratio: 1 / 1;
     }
 
-    .placeholder-text {
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: var(--accent-burgundy);
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-    }
-
-    .placeholder-subtext {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      margin-top: 4px;
-    }
-
-    /* BOTANICAL SVG OVERLAYS */
-    .botanical-bg-icon {
+    .placeholder-botanical-bg {
       position: absolute;
-      opacity: 0.12;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.38;
       pointer-events: none;
-      z-index: 1;
     }
 
-    .hero-bg-flower {
-      top: -40px;
-      right: -40px;
-      width: 320px;
-      height: 320px;
-      animation: gentleFloat 12s infinite ease-in-out;
-    }
-
-    .hero-bg-leaf {
-      bottom: -30px;
-      left: -30px;
-      width: 240px;
-      height: 240px;
-      animation: gentleSway 10s infinite ease-in-out;
-    }
-
-    @keyframes gentleFloat {
-      0%, 100% { transform: translateY(0) rotate(0deg); }
-      50% { transform: translateY(-15px) rotate(4deg); }
-    }
-
-    @keyframes gentleSway {
-      0%, 100% { transform: rotate(0deg) scale(1); }
-      50% { transform: rotate(-5deg) scale(1.03); }
-    }
-
-    /* SECTION DIVIDER WITH PETALS */
-    .section-divider {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 16px;
-      padding: 24px 0;
-      opacity: 0.6;
-    }
-
-    .divider-line {
-      height: 1px;
-      width: 100px;
-      background: linear-gradient(90deg, transparent, var(--accent-burgundy), transparent);
-    }
-
-    /* USŁUGI (SERVICES) */
-    .services-section {
-      padding: 80px 24px;
-      background-color: var(--bg-soft);
+    .placeholder-content {
       position: relative;
-    }
-
-    .services-grid {
-      max-width: 1200px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 32px;
-    }
-
-    .service-card {
-      background-color: var(--bg-card);
-      padding: 36px 28px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border-light);
-      box-shadow: var(--shadow-sm);
-      transition: var(--transition);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .service-card:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-md);
-      border-color: rgba(107, 45, 57, 0.3);
-    }
-
-    .service-icon-wrapper {
-      width: 60px;
-      height: 60px;
-      border-radius: 16px;
-      background-color: var(--accent-pink);
+      z-index: 2;
       display: flex;
+      flex-direction: column;
       align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-      color: var(--accent-burgundy);
+      gap: 10px;
     }
 
-    .service-title {
-      font-size: 1.4rem;
-      margin-bottom: 12px;
-    }
-
-    .service-desc {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-    }
-
-    /* CENNIK (PRICING) */
-    .pricing-section {
-      padding: 80px 24px;
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-
-    .pricing-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 24px;
-      margin-bottom: 24px;
-    }
-
-    .pricing-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
-      padding: 24px 28px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      box-shadow: var(--shadow-sm);
-      transition: var(--transition);
-    }
-
-    .pricing-card:hover {
-      border-color: var(--accent-burgundy);
-      background-color: #fffdfb;
-      transform: translateX(4px);
-    }
-
-    .pricing-item-name {
-      font-family: var(--font-title);
-      font-size: 1.2rem;
-      font-weight: 600;
-      color: var(--text-dark);
-    }
-
-    .pricing-item-sub {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    .pricing-item-price {
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: var(--accent-burgundy);
-      white-space: nowrap;
-      margin-left: 16px;
-    }
-
-    .pricing-disclaimer {
-      text-align: center;
-      font-size: 0.875rem;
-      color: var(--text-muted);
-      font-style: italic;
-      margin-top: 16px;
-    }
-
-    /* DLACZEGO MY (WHY US) */
-    .why-us-section {
-      padding: 80px 24px;
-      background-color: var(--bg-soft);
-      position: relative;
-    }
-
-    .why-us-container {
-      max-width: 1200px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 56px;
-      align-items: center;
-    }
-
-    .why-us-list {
-      display: grid;
-      gap: 24px;
-    }
-
-    .why-us-item {
-      display: flex;
-      gap: 20px;
-      align-items: flex-start;
-      background-color: var(--bg-card);
-      padding: 20px 24px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border-light);
-    }
-
-    .why-us-number {
-      font-family: var(--font-title);
-      font-size: 1.6rem;
-      font-weight: 700;
-      color: var(--accent-burgundy);
-      background: var(--accent-pink);
-      width: 44px;
-      height: 44px;
+    .camera-badge {
+      width: 58px;
+      height: 58px;
       border-radius: 50%;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(31, 61, 50, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--green);
+      box-shadow: 0 8px 20px rgba(31, 61, 50, 0.08);
+      transition: transform 0.35s ease;
+    }
+
+    .photo-placeholder:hover .camera-badge {
+      transform: scale(1.06);
+    }
+
+    .camera-badge svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .placeholder-title {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--green);
+    }
+
+    .placeholder-sub {
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--bordo);
+      font-weight: 600;
+    }
+
+    .floating-tag {
+      position: absolute;
+      bottom: 28px;
+      left: -18px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: var(--shadow-md);
+      z-index: 3;
+      max-width: 240px;
+    }
+
+    .floating-tag-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--blush);
+      color: var(--bordo);
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
     }
 
-    .why-us-title {
-      font-size: 1.15rem;
-      margin-bottom: 4px;
+    .floating-tag-text strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--green);
+      line-height: 1.2;
     }
 
-    .why-us-text {
-      font-size: 0.925rem;
+    .floating-tag-text span {
+      font-size: 0.76rem;
       color: var(--text-muted);
     }
 
-    .gallery-preview-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
+    /* ================= DIVIDERS & SECTIONS ================= */
+    .botanical-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      background: transparent;
+      overflow: hidden;
     }
 
-    .img-placeholder-square {
-      aspect-ratio: 1 / 1;
+    .botanical-divider svg {
+      width: 100%;
+      max-width: 460px;
+      height: 36px;
+      opacity: 0.75;
     }
 
-    .img-placeholder-tall {
-      aspect-ratio: 3 / 4;
+    section.content-section {
+      padding: 84px 24px;
+      position: relative;
+      overflow: hidden;
     }
 
-    /* OPINIE (REVIEWS) */
-    .reviews-section {
-      padding: 80px 24px;
+    .section-soft {
+      background: var(--cream-soft);
+    }
+
+    .section-sage {
+      background: linear-gradient(180deg, rgba(227, 236, 229, 0.42) 0%, rgba(253, 251, 247, 0.9) 100%);
+    }
+
+    .section-blush {
+      background: linear-gradient(180deg, rgba(243, 223, 226, 0.36) 0%, rgba(248, 230, 218, 0.25) 100%);
+    }
+
+    .container {
       max-width: 1200px;
       margin: 0 auto;
-    }
-
-    .reviews-demo-badge {
-      display: block;
-      text-align: center;
-      font-size: 0.8rem;
-      letter-spacing: 0.05em;
-      color: var(--text-muted);
-      margin-top: -36px;
-      margin-bottom: 44px;
-      text-transform: uppercase;
-    }
-
-    .reviews-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 32px;
-    }
-
-    .review-card {
-      background-color: var(--bg-card);
-      border-radius: var(--radius-md);
-      padding: 32px;
-      border: 1px solid var(--border-light);
-      box-shadow: var(--shadow-sm);
       position: relative;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
+      z-index: 2;
     }
 
-    .review-quote-mark {
-      font-family: var(--font-title);
-      font-size: 4rem;
-      line-height: 1;
-      color: var(--accent-pink);
-      position: absolute;
-      top: 12px;
-      right: 24px;
-      pointer-events: none;
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 54px;
     }
 
-    .review-text {
-      font-size: 0.975rem;
-      color: var(--text-dark);
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--bordo);
+      margin-bottom: 12px;
+      font-variant: small-caps;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.2vw, 3rem);
+      line-height: 1.15;
+      color: var(--green);
+      margin: 0 0 16px;
+      font-weight: 600;
+    }
+
+    .section-title em {
       font-style: italic;
-      margin-bottom: 24px;
+      color: var(--bordo);
+      font-weight: 500;
+      background-image: linear-gradient(transparent 72%, rgba(243, 223, 226, 0.95) 72%);
+      padding: 0 4px;
+    }
+
+    .section-lead {
+      font-size: 1.03rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ================= SERVICES ================= */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      position: relative;
+      overflow: hidden;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(125, 54, 70, 0.25);
+    }
+
+    .card-botanical-corner {
+      position: absolute;
+      right: -12px;
+      bottom: -14px;
+      width: 112px;
+      height: 112px;
+      opacity: 0.14;
+      pointer-events: none;
+      transition: transform 0.45s ease, opacity 0.3s ease;
+    }
+
+    .service-card:hover .card-botanical-corner {
+      transform: scale(1.08) rotate(-4deg);
+      opacity: 0.22;
+    }
+
+    .service-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      color: var(--green);
+      background: var(--sage);
+    }
+
+    .service-card:nth-child(2n) .service-icon {
+      background: var(--blush);
+      color: var(--bordo);
+    }
+
+    .service-card:nth-child(3n) .service-icon {
+      background: var(--peach);
+      color: var(--green);
+    }
+
+    .service-icon svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      color: var(--green);
+      margin: 0 0 10px;
+      font-weight: 600;
+    }
+
+    .service-card p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.96rem;
       position: relative;
       z-index: 1;
     }
 
-    .review-author {
-      font-weight: 700;
-      font-size: 0.95rem;
-      color: var(--accent-burgundy);
+    /* ================= PRICING ================= */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 960px;
+      margin: 0 auto;
     }
 
-    .review-city {
-      font-size: 0.8rem;
+    .price-card {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .price-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(31, 61, 50, 0.24);
+      box-shadow: var(--shadow-md);
+    }
+
+    .price-info h3 {
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      color: var(--green);
+      margin: 0 0 4px;
+      font-weight: 600;
+    }
+
+    .price-info p {
+      margin: 0;
+      font-size: 0.88rem;
       color: var(--text-muted);
     }
 
-    /* KONTAKT & MAPA */
-    .contact-section {
-      padding: 80px 24px;
-      background-color: var(--bg-soft);
-      position: relative;
+    .price-tag {
+      flex-shrink: 0;
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--blush);
+      color: var(--bordo);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.05rem;
+      white-space: nowrap;
     }
 
-    .contact-container {
-      max-width: 1200px;
-      margin: 0 auto;
+    .price-card:nth-child(even) .price-tag {
+      background: var(--sage);
+      color: var(--green);
+    }
+
+    .pricing-note {
+      text-align: center;
+      margin: 30px auto 0;
+      font-size: 0.92rem;
+      font-style: italic;
+      color: var(--text-muted);
+      max-width: 580px;
+    }
+
+    /* ================= WHY US ================= */
+    .why-layout {
       display: grid;
-      grid-template-columns: 1fr 1.1fr;
+      grid-template-columns: 0.95fr 1.05fr;
       gap: 48px;
+      align-items: center;
     }
 
-    .contact-info-card {
-      background: var(--bg-card);
-      padding: 40px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border-light);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .contact-details {
+    .why-points {
       display: grid;
-      gap: 28px;
-      margin-top: 32px;
+      gap: 18px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 22px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .why-item:hover {
+      transform: translateX(4px);
+      border-color: rgba(125, 54, 70, 0.24);
+    }
+
+    .why-num {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--peach);
+      color: var(--bordo);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-style: italic;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-item h3 {
+      font-family: var(--font-display);
+      font-size: 1.16rem;
+      color: var(--green);
+      margin: 0 0 6px;
+      font-weight: 600;
+    }
+
+    .why-item p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    .why-visual-wrap {
+      padding: 12px;
+      background: #FFFFFF;
+      border-radius: 30px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .gallery-strip {
+      margin-top: 52px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-tile {
+      background: #FFFFFF;
+      padding: 8px;
+      border-radius: 22px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-tile:hover {
+      transform: translateY(-4px);
+    }
+
+    .gallery-tile .photo-placeholder {
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .gallery-tile .camera-badge {
+      width: 42px;
+      height: 42px;
+    }
+
+    .gallery-tile .camera-badge svg {
+      width: 19px;
+      height: 19px;
+    }
+
+    .gallery-tile .placeholder-title {
+      font-size: 0.9rem;
+    }
+
+    .gallery-tile .placeholder-sub {
+      font-size: 0.68rem;
+    }
+
+    /* ================= REVIEWS ================= */
+    .demo-badge-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .demo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px dashed rgba(125, 54, 70, 0.35);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--bordo);
+      letter-spacing: 0.04em;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .review-card {
+      position: relative;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 34px 28px 28px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .quote-mark {
+      font-family: var(--font-display);
+      font-size: 3.6rem;
+      line-height: 0.6;
+      color: var(--blush-deep);
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .review-text {
+      font-size: 0.98rem;
+      line-height: 1.72;
+      color: var(--text);
+      font-style: italic;
+      margin: 0 0 22px;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .author-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--sage);
+      color: var(--green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    .review-card:nth-child(2) .author-avatar {
+      background: var(--blush);
+      color: var(--bordo);
+    }
+
+    .review-card:nth-child(3) .author-avatar {
+      background: var(--peach);
+      color: var(--green);
+    }
+
+    .author-name {
+      font-weight: 700;
+      color: var(--green);
+      font-size: 0.95rem;
+    }
+
+    .author-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* ================= CONTACT ================= */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      color: var(--green);
+      margin: 0 0 8px;
+    }
+
+    .contact-sub {
+      color: var(--text-muted);
+      margin: 0 0 26px;
+      font-size: 0.96rem;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 18px;
+      margin-bottom: 28px;
     }
 
     .contact-item {
       display: flex;
       align-items: flex-start;
-      gap: 16px;
+      gap: 14px;
     }
 
     .contact-icon {
       width: 44px;
       height: 44px;
-      border-radius: 50%;
-      background-color: var(--accent-pink);
-      color: var(--accent-burgundy);
+      border-radius: 14px;
+      background: var(--sage);
+      color: var(--green);
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
     }
 
-    .contact-item-title {
-      font-size: 0.8rem;
+    .contact-item:nth-child(2) .contact-icon {
+      background: var(--blush);
+      color: var(--bordo);
+    }
+
+    .contact-item:nth-child(3) .contact-icon {
+      background: var(--peach);
+      color: var(--green);
+    }
+
+    .contact-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .contact-label {
+      font-size: 0.75rem;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--text-muted);
+      letter-spacing: 0.12em;
+      color: var(--bordo);
       font-weight: 700;
-      margin-bottom: 4px;
+      margin-bottom: 2px;
     }
 
-    .contact-item-value {
-      font-size: 1.1rem;
-      font-weight: 600;
-      color: var(--text-dark);
-      text-decoration: none;
-      transition: var(--transition);
+    .contact-value {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--green);
+      word-break: break-word;
     }
 
-    a.contact-item-value:hover {
-      color: var(--accent-burgundy);
+    .contact-value a:hover {
+      color: var(--bordo);
     }
 
-    .map-wrapper {
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .map-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      box-shadow: var(--shadow-md);
       display: flex;
       flex-direction: column;
-      gap: 16px;
-      height: 100%;
+      gap: 14px;
     }
 
-    .map-frame {
+    .map-frame-wrap {
+      width: 100%;
+      flex: 1;
+      min-height: 330px;
+      border-radius: 22px;
+      overflow: hidden;
+      background: var(--sage);
+      border: 1px solid var(--border);
+    }
+
+    .map-frame-wrap iframe {
       width: 100%;
       height: 100%;
-      min-height: 340px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border-light);
-      box-shadow: var(--shadow-sm);
+      min-height: 330px;
+      border: 0;
+      display: block;
+    }
+
+    .map-btn {
+      width: 100%;
+      justify-content: center;
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      background: var(--green);
+      color: rgba(253, 251, 247, 0.88);
+      padding: 52px 24px 32px;
+      position: relative;
       overflow: hidden;
     }
 
-    .map-frame iframe {
-      width: 100%;
-      height: 100%;
-      min-height: 340px;
-      border: 0;
-    }
-
-    /* FOOTER */
-    footer {
-      background-color: #201a19;
-      color: #dfd8d4;
-      padding: 48px 24px 32px 24px;
-      font-size: 0.9rem;
-    }
-
-    .footer-container {
+    .footer-inner {
       max-width: 1200px;
       margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 24px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(253, 251, 247, 0.14);
     }
 
-    .footer-logo {
-      font-family: var(--font-title);
-      font-size: 1.8rem;
-      color: #ffffff;
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin: 0 0 10px;
+    }
+
+    .footer-desc {
+      margin: 0;
+      font-size: 0.92rem;
+      color: rgba(253, 251, 247, 0.74);
+      max-width: 340px;
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: #FFFFFF;
+      margin: 0 0 14px;
+      font-weight: 600;
     }
 
     .footer-links {
-      display: flex;
-      gap: 24px;
-      flex-wrap: wrap;
-      justify-content: center;
       list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 8px;
+      font-size: 0.92rem;
     }
 
     .footer-links a {
-      color: #b8ada8;
-      text-decoration: none;
-      transition: var(--transition);
+      color: rgba(253, 251, 247, 0.8);
+      transition: color 0.2s ease;
     }
 
     .footer-links a:hover {
-      color: #ffffff;
+      color: var(--blush);
     }
 
     .footer-bottom {
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-      width: 100%;
-      padding-top: 24px;
-      margin-top: 16px;
-      font-size: 0.8rem;
-      color: #8c827d;
+      max-width: 1200px;
+      margin: 22px auto 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: rgba(253, 251, 247, 0.65);
     }
 
-    /* MOBILE FLOATING CALL BUTTON */
-    .mobile-float-call {
+    /* ================= STICKY MOBILE CALL ================= */
+    .sticky-call-bar {
       display: none;
       position: fixed;
-      bottom: 20px;
-      right: 20px;
+      left: 0;
+      right: 0;
+      bottom: 0;
       z-index: 999;
-      background-color: var(--accent-burgundy);
-      color: #ffffff;
-      width: 60px;
-      height: 60px;
-      border-radius: 50%;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(253, 251, 247, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -8px 24px rgba(31, 61, 50, 0.08);
+    }
+
+    .sticky-call-bar a {
+      display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 8px 24px rgba(107, 45, 57, 0.4);
+      gap: 10px;
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: var(--radius-pill);
+      background: var(--green);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.96rem;
       text-decoration: none;
-      transition: var(--transition);
+      box-shadow: 0 8px 18px rgba(31, 61, 50, 0.22);
     }
 
-    .mobile-float-call:hover {
-      transform: scale(1.08);
-      background-color: var(--accent-burgundy-hover);
+    .sticky-call-bar svg {
+      width: 18px;
+      height: 18px;
     }
 
-    .mobile-float-call svg {
-      width: 26px;
-      height: 26px;
-      fill: currentColor;
-    }
-
-    /* MEDIA QUERIES (RESPONSIVE DESIGN) */
-    @media (max-width: 992px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-      }
-      
-      .img-placeholder-hero {
-        min-height: 380px;
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 980px) {
+      .nav-links {
+        display: none;
       }
 
-      .why-us-container,
-      .contact-container {
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .services-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .why-layout,
+      .contact-grid {
         grid-template-columns: 1fr;
+      }
+
+      .gallery-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr 1fr;
       }
     }
 
     @media (max-width: 768px) {
-      header {
-        padding: 14px 20px;
+      .header-inner {
+        padding: 14px 16px;
+        gap: 10px;
       }
 
-      .nav-links {
-        position: fixed;
-        top: 68px;
-        left: 0;
-        right: 0;
-        background-color: var(--bg-cream);
-        flex-direction: column;
-        padding: 32px 24px;
-        gap: 20px;
-        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
-        border-bottom: 1px solid var(--border-light);
+      .brand-name {
+        font-size: 1.08rem;
+      }
+
+      .brand-sub {
+        font-size: 0.6rem;
+      }
+
+      .header-phone {
+        padding: 9px 13px;
+        font-size: 0.82rem;
+        gap: 6px;
+      }
+
+      .header-phone .phone-label-desktop {
         display: none;
       }
 
-      .nav-links.active {
-        display: flex;
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 40px 20px 54px;
       }
 
-      .mobile-nav-toggle {
+      .hero-visual {
+        order: 2;
+      }
+
+      .floating-tag {
+        left: 10px;
+        bottom: 16px;
+        padding: 10px 14px;
+      }
+
+      section.content-section {
+        padding: 60px 20px;
+      }
+
+      .section-head {
+        margin-bottom: 38px;
+      }
+
+      .services-grid,
+      .pricing-grid,
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .price-card {
+        padding: 20px 20px;
+        flex-wrap: wrap;
+      }
+
+      .contact-card {
+        padding: 28px 22px;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 26px;
+      }
+
+      .site-footer {
+        padding-bottom: 92px;
+      }
+
+      .sticky-call-bar {
         display: block;
       }
+    }
 
-      .header-cta span {
-        display: none;
-      }
-
-      .header-cta {
-        padding: 10px;
-        border-radius: 50%;
-      }
-
-      .mobile-float-call {
-        display: flex;
-      }
-
-      .hero-actions {
-        flex-direction: column;
+    @media (max-width: 420px) {
+      .hero-buttons .btn {
         width: 100%;
       }
 
-      .hero-actions .btn {
+      .gallery-strip {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .contact-actions .btn {
         width: 100%;
       }
     }
@@ -915,408 +1453,786 @@
 <style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
 <body>
 
-  <!-- BOTANICAL BACKGROUND DECORATIONS -->
-  <svg class="botanical-bg-icon hero-bg-flower" viewBox="0 0 100 100" fill="none" stroke="#6b2d39">
-    <circle cx="50" cy="50" r="18" stroke-width="1.5" />
-    <path d="M50 10 C40 30, 60 30, 50 10" stroke-width="1.2" fill="rgba(243, 220, 220, 0.3)"/>
-    <path d="M50 90 C40 70, 60 70, 50 90" stroke-width="1.2" fill="rgba(243, 220, 220, 0.3)"/>
-    <path d="M10 50 C30 40, 30 60, 10 50" stroke-width="1.2" fill="rgba(243, 220, 220, 0.3)"/>
-    <path d="M90 50 C70 40, 70 60, 90 50" stroke-width="1.2" fill="rgba(243, 220, 220, 0.3)"/>
-    <path d="M22 22 C40 32, 32 40, 22 22" stroke-width="1.2" fill="rgba(252, 234, 218, 0.3)"/>
-    <path d="M78 78 C60 68, 68 60, 78 78" stroke-width="1.2" fill="rgba(252, 234, 218, 0.3)"/>
-    <path d="M22 78 C32 60, 40 68, 22 78" stroke-width="1.2" fill="rgba(252, 234, 218, 0.3)"/>
-    <path d="M78 22 C68 40, 60 32, 78 22" stroke-width="1.2" fill="rgba(252, 234, 218, 0.3)"/>
-  </svg>
-
-  <!-- HEADER / NAVIGATION -->
-  <div class="header-wrapper">
-    <header>
-      <a href="#" class="logo">
-        <span class="logo-main">BONZAI</span>
-        <span class="logo-sub">Kwiaciarnia • Miechów</span>
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Kwiaciarnia BONZAI Iwona Selega">
+        <svg class="brand-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="19" fill="#E3ECE5" stroke="#1F3D32" stroke-width="1.2" stroke-opacity="0.25"/>
+          <path d="M20 31V13" stroke="#1F3D32" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M20 24C14.5 23.5 11.5 19.5 12 15C16.5 15 19.8 18.2 20 24Z" fill="#7D3646" fill-opacity="0.82"/>
+          <path d="M20 21C25 20.5 28 16.8 27.5 12.5C23.5 12.8 20.4 15.8 20 21Z" fill="#1F3D32" fill-opacity="0.88"/>
+          <circle cx="20" cy="11.5" r="3" fill="#E5C2C8" stroke="#7D3646" stroke-width="1"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">„BONZAI”</span>
+          <span class="brand-sub">Kwiaciarnia • Miechów</span>
+        </span>
       </a>
 
-      <button class="mobile-nav-toggle" id="mobileMenuBtn" aria-label="Otwórz menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+      <nav aria-label="Nawigacja główna">
+        <ul class="nav-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
 
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#uslugi">Usługi</a></li>
-        <li><a href="#cennik">Cennik</a></li>
-        <li><a href="#dlaczego-my">Dlaczego my</a></li>
-        <li><a href="#opinie">Opinie</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
-      </ul>
-
-      <a href="tel:513039550" class="header-cta">
-        <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.02-.24c1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        <span>513 039 550</span>
-      </a>
-    </header>
-  </div>
-
-  <!-- HERO SECTION -->
-  <section class="hero-container">
-    <div class="hero-grid">
-      <div class="hero-content">
-        <span class="section-badge">Florystyka & Kwiaty • Miechów</span>
-        <h1 class="hero-title">Wyjątkowe bukiety i <i>florystyka</i> tworzona z pasją</h1>
-        <p class="hero-description">Tworzymy niepowtarzalne kompozycje kwiatowe na każdą okazję. Odwiedź Kwiaciarnię BONZAI w Miechowie przy ul. Piłsudskiego 1a lub zamów telefonicznie.</p>
-        <div class="hero-actions">
-          <a href="tel:513039550" class="btn btn-primary">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.02-.24c1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-            Zadzwoń teraz
-          </a>
-          <a href="#uslugi" class="btn btn-outline">Poznaj ofertę</a>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="img-placeholder img-placeholder-hero">
-          <svg class="botanical-bg-icon hero-bg-leaf" viewBox="0 0 100 100" fill="none" stroke="#6b2d39">
-            <path d="M50 90 Q 20 50 50 10 Q 80 50 50 90 Z" stroke-width="1.2" fill="rgba(113, 130, 109, 0.15)"/>
-            <path d="M50 10 L 50 90" stroke-width="1"/>
+      <div class="header-actions">
+        <a href="tel:+48513039550" class="header-phone" aria-label="Zadzwoń: 513 039 550">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
           </svg>
-          <div class="placeholder-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
-          </div>
-          <span class="placeholder-text">Kwiaciarnia BONZAI</span>
-          <span class="placeholder-subtext">Miejsce na Twoje zdjęcie</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PETAL DIVIDER -->
-  <div class="section-divider">
-    <div class="divider-line"></div>
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="#6b2d39"><path d="M12 2C12 2 14.5 7 17.5 9.5C20.5 12 22 13.5 22 15.5C22 18.5 19.5 21 16.5 21C14 21 12.5 19.5 12 18C11.5 19.5 10 21 7.5 21C4.5 21 2 18.5 2 15.5C2 13.5 3.5 12 6.5 9.5C9.5 7 12 2 12 2Z"/></svg>
-    <div class="divider-line"></div>
-  </div>
-
-  <!-- USŁUGI (SERVICES) SECTION -->
-  <section id="uslugi" class="services-section">
-    <div class="text-center">
-      <span class="section-badge">Nasza Oferta</span>
-      <h2 class="section-title">Usługi Florystyczne</h2>
-      <p class="section-subtitle">Przygotowujemy starannie dobrane kompozycje ze świeżych kwiatów, dbając o każdy szczegół i estetyczny wyraz.</p>
-    </div>
-
-    <div class="services-grid">
-      <!-- Usługa 1 -->
-      <div class="service-card">
-        <div class="service-icon-wrapper">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="3"/></svg>
-        </div>
-        <h3 class="service-title">Bukiety Okazjonalne</h3>
-        <p class="service-desc">Wyjątkowe bukiety na urodziny, imieniny, rocznice, podziękowania i wyjątkowe święta. Kompozycje dopasowane do indywidualnych życzeń.</p>
-      </div>
-
-      <!-- Usługa 2 -->
-      <div class="service-card">
-        <div class="service-icon-wrapper">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-        </div>
-        <h3 class="service-title">Florystyka Ślubna</h3>
-        <p class="service-desc">Kompleksowa oprawa florystyczna ślubu – eleganckie bukiety ślubne, butonierki, stroiki oraz dekoracje na uroczystości.</p>
-      </div>
-
-      <!-- Usługa 3 -->
-      <div class="service-card">
-        <div class="service-icon-wrapper">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg>
-        </div>
-        <h3 class="service-title">Florystyka Żałobna</h3>
-        <p class="service-desc">Gustowne wieńce, wiązanki pogrzebowe oraz stroiki na cmentarz tworzone z należytą powagą i dbałością o estetykę.</p>
-      </div>
-
-      <!-- Usługa 4 -->
-      <div class="service-card">
-        <div class="service-icon-wrapper">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <h3 class="service-title">Rośliny Doniczkowe</h3>
-        <p class="service-desc">Szeroki wybór zdrowych, pięknych roślin doniczkowych do domu, biura i na prezent wraz z poradami dotyczącymi pielęgnacji.</p>
-      </div>
-
-      <!-- Usługa 5 -->
-      <div class="service-card">
-        <div class="service-icon-wrapper">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
-        </div>
-        <h3 class="service-title">Boxy i Kosze Kwiatowe</h3>
-        <p class="service-desc">Nowoczesne flower boxy oraz kosze kwiatowe w różnorodnych aranżacjach kolorystycznych o dużej trwałości.</p>
-      </div>
-
-      <!-- Usługa 6 -->
-      <div class="service-card">
-        <div class="service-icon-wrapper">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
-        </div>
-        <h3 class="service-title">Kwiaty Cięte i Dodatki</h3>
-        <p class="service-desc">Świeże dostawy kwiatów ciętych, ozdobne wazony, doniczki, kartki okolicznościowe oraz artystyczne pakowanie prezentów.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CENNIK (PRICING) SECTION -->
-  <section id="cennik" class="pricing-section">
-    <div class="text-center">
-      <span class="section-badge">Cennik Orientacyjny</span>
-      <h2 class="section-title">Przykładowe Ceny</h2>
-      <p class="section-subtitle">Dbamy o najwyższą jakość przy zachowaniu przystępnych cen w Miechowie.</p>
-    </div>
-
-    <div class="pricing-grid">
-      <div class="pricing-card">
-        <div>
-          <div class="pricing-item-name">Bukiety Okazjonalne</div>
-          <div class="pricing-item-sub">Kompozycje cięte, mix kwiatów</div>
-        </div>
-        <div class="pricing-item-price">od 60 zł</div>
-      </div>
-
-      <div class="pricing-card">
-        <div>
-          <div class="pricing-item-name">Wiązanki Pogrzebowe</div>
-          <div class="pricing-item-sub">Klasyczne i nowoczesne ułożenie</div>
-        </div>
-        <div class="pricing-item-price">od 90 zł</div>
-      </div>
-
-      <div class="pricing-card">
-        <div>
-          <div class="pricing-item-name">Bukiet Ślubny</div>
-          <div class="pricing-item-sub">Indywidualny projekt panny młodej</div>
-        </div>
-        <div class="pricing-item-price">od 200 zł</div>
-      </div>
-
-      <div class="pricing-card">
-        <div>
-          <div class="pricing-item-name">Flower Box / Kosz Kwiatowy</div>
-          <div class="pricing-item-sub">Kwiaty w pudełku z gąbką florystyczną</div>
-        </div>
-        <div class="pricing-item-price">od 120 zł</div>
-      </div>
-
-      <div class="pricing-card">
-        <div>
-          <div class="pricing-item-name">Wieńce Pogrzebowe</div>
-          <div class="pricing-item-sub">Duże kompozycje na podkładzie</div>
-        </div>
-        <div class="pricing-item-price">od 180 zł</div>
-      </div>
-
-      <div class="pricing-card">
-        <div>
-          <div class="pricing-item-name">Rośliny Doniczkowe</div>
-          <div class="pricing-item-sub">Zielone i kwitnące okazy</div>
-        </div>
-        <div class="pricing-item-price">od 35 zł</div>
-      </div>
-    </div>
-
-    <p class="pricing-disclaimer">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
-  </section>
-
-  <!-- DLACZEGO MY (WHY US) SECTION -->
-  <section id="dlaczego-my" class="why-us-section">
-    <div class="why-us-container">
-      <div>
-        <span class="section-badge">Atuty</span>
-        <h2 class="section-title">Dlaczego warto wybrać Kwiaciarnię BONZAI?</h2>
-        <p style="color: var(--text-muted); margin-bottom: 32px;">Oferujemy pasję do roślin, profesjonalną obsługę florystyczną oraz dbałość o najwyższą świeżość proponowanych kwiatów.</p>
-
-        <div class="why-us-list">
-          <div class="why-us-item">
-            <div class="why-us-number">1</div>
-            <div>
-              <h3 class="why-us-title">Zawsze Świeże Kwiaty</h3>
-              <p class="why-us-text">Stawiamy na sprawdzone dostawy, co gwarantuje długą trwałość bukietów w Twoim domu.</p>
-            </div>
-          </div>
-
-          <div class="why-us-item">
-            <div class="why-us-number">2</div>
-            <div>
-              <h3 class="why-us-title">Indywidualne Podejście</h3>
-              <p class="why-us-text">Słuchamy potrzeb klientów i doradzamy w doborze odpowiednich gatunków na każdą okazję.</p>
-            </div>
-          </div>
-
-          <div class="why-us-item">
-            <div class="why-us-number">3</div>
-            <div>
-              <h3 class="why-us-title">Lokalna Firma w Miechowie</h3>
-              <p class="why-us-text">Znajdziesz nas dogodnie w samym sercu Miechowa przy ulicy Piłsudskiego 1a.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="gallery-preview-grid">
-        <div class="img-placeholder img-placeholder-tall">
-          <div class="placeholder-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
-          </div>
-          <span class="placeholder-text">Galeria</span>
-          <span class="placeholder-subtext">Miejsce na zdjęcie</span>
-        </div>
-        
-        <div class="img-placeholder img-placeholder-square">
-          <div class="placeholder-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
-          </div>
-          <span class="placeholder-text">Kompozycje</span>
-          <span class="placeholder-subtext">Miejsce na zdjęcie</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- OPINIE (REVIEWS) SECTION -->
-  <section id="opinie" class="reviews-section">
-    <div class="text-center">
-      <span class="section-badge">Opinie</span>
-      <h2 class="section-title">Co mówią nasi Klienci</h2>
-    </div>
-    <span class="reviews-demo-badge">Przykładowe opinie (wersja demonstracyjna)</span>
-
-    <div class="reviews-grid">
-      <div class="review-card">
-        <span class="review-quote-mark">“</span>
-        <p class="review-text">Przepiękny bukiet okolicznościowy zamówiony telefonicznie. Kwiaty były niezwykle świeże i przetrwały bardzo długo. Szczerze polecam Kwiaciarnię BONZAI!</p>
-        <div>
-          <div class="review-author">Anna K.</div>
-          <div class="review-city">Klientka z Miechowa</div>
-        </div>
-      </div>
-
-      <div class="review-card">
-        <span class="review-quote-mark">“</span>
-        <p class="review-text">Pani Iwona ma ogromny talent florystyczny. Bukiet ślubny przeszedł moje najśmielsze oczekiwania. Przemiła obsługa i pełen profesjonalizm.</p>
-        <div>
-          <div class="review-author">Katarzyna M.</div>
-          <div class="review-city">Klientka z Miechowa</div>
-        </div>
-      </div>
-
-      <div class="review-card">
-        <span class="review-quote-mark">“</span>
-        <p class="review-text">Zawsze bogaty wybór świeżych kwiatów ciętych oraz wspaniała pomoc przy doborze wiązanki. Świetny punkt florystyczny przy ul. Piłsudskiego.</p>
-        <div>
-          <div class="review-author">Marek W.</div>
-          <div class="review-city">Klient z okolic Miechowa</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- KONTAKT & MAPA SECTION -->
-  <section id="kontakt" class="contact-section">
-    <div class="contact-container">
-      <div class="contact-info-card">
-        <span class="section-badge">Kontakt</span>
-        <h2 class="section-title">Odwiedź nas lub zadzwoń</h2>
-        <p style="color: var(--text-muted);">Jesteśmy do Twojej dyspozycji w Miechowie. Z chęcią doradzimy w wyborze odpowiednich kwiatów.</p>
-
-        <div class="contact-details">
-          <div class="contact-item">
-            <div class="contact-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <div>
-              <div class="contact-item-title">Adres</div>
-              <div class="contact-item-value">ul. Piłsudskiego 1a<br>32-200 Miechów</div>
-            </div>
-          </div>
-
-          <div class="contact-item">
-            <div class="contact-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            </div>
-            <div>
-              <div class="contact-item-title">Telefon</div>
-              <a href="tel:513039550" class="contact-item-value">513 039 550</a>
-            </div>
-          </div>
-
-          <div class="contact-item">
-            <div class="contact-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </div>
-            <div>
-              <div class="contact-item-title">E-mail</div>
-              <a href="mailto:kwiaciarniabonzai@gmail.com" class="contact-item-value" style="word-break: break-all;">kwiaciarniabonzai@gmail.com</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="map-wrapper">
-        <div class="map-frame">
-          <iframe 
-            src="https://www.google.com/maps?q=ul.%20Pi%C5%82sudskiego%201a%2C%2032-200%20Miech%C3%B3w%2C%20Miech%C3%B3w&output=embed" 
-            loading="lazy" 
-            allowfullscreen=""
-            title="Lokalizacja Kwiaciarnia BONZAI Miechów">
-          </iframe>
-        </div>
-        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Pi%C5%82sudskiego%201a%2C%2032-200%20Miech%C3%B3w%2C%20Miech%C3%B3w" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          Otwórz w Mapach Google
+          <span class="phone-label-desktop">513 039 550</span>
+          <span class="phone-label-mobile" aria-hidden="true">Zadzwoń</span>
         </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileNav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
       </div>
     </div>
-  </section>
 
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-container">
-      <div class="footer-logo">BONZAI</div>
-      <p style="color: #a39792; max-width: 460px;">Kwiaciarnia „BONZAI” Iwona Selega • Usługi florystyczne i piękno świeżych kwiatów w Miechowie przy ul. Piłsudskiego 1a.</p>
-      
-      <ul class="footer-links">
-        <li><a href="#uslugi">Usługi</a></li>
-        <li><a href="#cennik">Cennik</a></li>
-        <li><a href="#dlaczego-my">Dlaczego my</a></li>
-        <li><a href="#opinie">Opinie</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
-      </ul>
+    <div class="mobile-nav" id="mobileNav" aria-label="Menu mobilne">
+      <a href="#uslugi">Usługi</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#dlaczego-my">Dlaczego my</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+  </header>
 
-      <div class="footer-bottom">
-        &copy; <script>document.write(new Date().getFullYear())</script> Kwiaciarnia „BONZAI” Iwona Selega. Wszelkie prawa zastrzeżone.
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero-section">
+      <!-- Botanical corners -->
+      <svg class="hero-deco hero-deco-tl" viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M10 10C48 56 84 102 152 138" stroke="#5B7566" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M52 54C30 62 20 82 26 98C48 92 60 76 52 54Z" fill="#B7C9BC" fill-opacity="0.55" stroke="#5B7566" stroke-width="1"/>
+        <path d="M84 88C98 64 124 54 142 62C132 86 110 98 84 88Z" fill="#E3ECE5" stroke="#5B7566" stroke-width="1"/>
+        <path d="M106 108C86 122 80 144 90 160C110 150 118 130 106 108Z" fill="#B7C9BC" fill-opacity="0.45" stroke="#5B7566" stroke-width="1"/>
+        <g transform="translate(158 142)">
+          <circle cx="0" cy="-16" r="18" fill="#F3DFE2" stroke="#7D3646" stroke-opacity="0.35" stroke-width="1"/>
+          <circle cx="15" cy="4" r="17" fill="#F8E6DA" stroke="#7D3646" stroke-opacity="0.3" stroke-width="1"/>
+          <circle cx="-15" cy="6" r="17" fill="#F3DFE2" stroke="#7D3646" stroke-opacity="0.3" stroke-width="1"/>
+          <circle cx="0" cy="0" r="10" fill="#E5C2C8"/>
+          <circle cx="0" cy="0" r="4" fill="#7D3646" fill-opacity="0.55"/>
+        </g>
+        <g transform="translate(192 78)">
+          <path d="M0 16C-10 4 -10 -12 0 -22C10 -12 10 4 0 16Z" fill="#E5C2C8" fill-opacity="0.7" stroke="#7D3646" stroke-opacity="0.35"/>
+          <path d="M0 14C-14 6 -18 -8 -12 -18C-4 -10 -2 2 0 14Z" fill="#F3DFE2" stroke="#7D3646" stroke-opacity="0.3"/>
+        </g>
+      </svg>
+
+      <svg class="hero-deco hero-deco-br" viewBox="0 0 280 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M270 220C214 176 170 130 112 96" stroke="#5B7566" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M204 166C224 144 226 116 212 104C192 122 188 148 204 166Z" fill="#B7C9BC" fill-opacity="0.5" stroke="#5B7566" stroke-width="1"/>
+        <path d="M168 136C146 154 134 178 144 196C166 184 176 160 168 136Z" fill="#E3ECE5" stroke="#5B7566" stroke-width="1"/>
+        <g transform="translate(106 88)">
+          <ellipse cx="0" cy="-22" rx="14" ry="20" fill="#F3DFE2" stroke="#7D3646" stroke-opacity="0.32"/>
+          <ellipse cx="20" cy="0" rx="20" ry="13" fill="#F8E6DA" stroke="#7D3646" stroke-opacity="0.28"/>
+          <ellipse cx="-20" cy="4" rx="20" ry="13" fill="#F3DFE2" stroke="#7D3646" stroke-opacity="0.28"/>
+          <ellipse cx="0" cy="20" rx="14" ry="18" fill="#E5C2C8" fill-opacity="0.65" stroke="#7D3646" stroke-opacity="0.28"/>
+          <circle cx="0" cy="0" r="8" fill="#7D3646" fill-opacity="0.45"/>
+        </g>
+      </svg>
+
+      <!-- Gentle drifting petals -->
+      <div class="falling-petals" aria-hidden="true">
+        <svg class="petal petal-1" viewBox="0 0 24 24" fill="none"><path d="M12 2C18 8 18 16 12 22C6 16 6 8 12 2Z" fill="#E5C2C8"/></svg>
+        <svg class="petal petal-2" viewBox="0 0 24 24" fill="none"><path d="M12 2C19 7 18 17 12 22C6 17 5 7 12 2Z" fill="#F8E6DA"/></svg>
+        <svg class="petal petal-3" viewBox="0 0 24 24" fill="none"><path d="M12 3C18 9 17 17 12 21C7 17 6 9 12 3Z" fill="#B7C9BC"/></svg>
+        <svg class="petal petal-4" viewBox="0 0 24 24" fill="none"><path d="M12 2C18 8 18 16 12 22C6 16 6 8 12 2Z" fill="#F3DFE2"/></svg>
       </div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Kwiaciarnia • Florystyka • Miechów
+          </div>
+          <h1 class="hero-title">Kwiaty pełne<br>naturalnego <em>piękna</em></h1>
+          <p class="hero-desc">
+            Tworzymy świeże bukiety, eleganckie flower boxy i wyjątkową oprawę florystyczną na każdą okazję. Odwiedź Kwiaciarnię „BONZAI” Iwony Selegi przy ul. Piłsudskiego 1a w Miechowie lub zamów telefonicznie.
+          </p>
+          <div class="hero-buttons">
+            <a href="tel:+48513039550" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">
+              Poznaj ofertę
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              ul. Piłsudskiego 1a, 32-200 Miechów
+            </span>
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              kwiaciarniabonzai@gmail.com
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-card-frame">
+            <div class="photo-placeholder">
+              <svg class="placeholder-botanical-bg" viewBox="0 0 320 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M60 400C96 310 120 220 110 80" stroke="#1F3D32" stroke-width="1.4" stroke-opacity="0.4"/>
+                <path d="M270 40C214 110 198 190 218 330" stroke="#7D3646" stroke-width="1.4" stroke-opacity="0.32"/>
+                <circle cx="110" cy="90" r="34" fill="#FFFFFF" fill-opacity="0.4" stroke="#7D3646" stroke-opacity="0.28"/>
+                <ellipse cx="78" cy="240" rx="28" ry="14" transform="rotate(-28 78 240)" fill="#B7C9BC" fill-opacity="0.45"/>
+                <ellipse cx="236" cy="180" rx="30" ry="14" transform="rotate(32 236 180)" fill="#E5C2C8" fill-opacity="0.45"/>
+                <circle cx="222" cy="326" r="24" fill="#F8E6DA" fill-opacity="0.65" stroke="#1F3D32" stroke-opacity="0.2"/>
+              </svg>
+              <div class="placeholder-content">
+                <div class="camera-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </div>
+                <div class="placeholder-title">Miejsce na Twoje zdjęcie</div>
+                <div class="placeholder-sub">Autorski bukiet lub wnętrze kwiaciarni</div>
+              </div>
+            </div>
+            <div class="floating-tag">
+              <div class="floating-tag-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22V12"/>
+                  <path d="M12 12C8 11 5 7.5 6 3c4 0 6.5 3.5 6 9z"/>
+                  <path d="M12 12c4-1 7-4.5 6-9-4 0-6.5 3.5-6 9z"/>
+                </svg>
+              </div>
+              <div class="floating-tag-text">
+                <strong>Kwiaciarnia „BONZAI”</strong>
+                <span>Iwona Selega • Miechów</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Petal Divider -->
+    <div class="botanical-divider" aria-hidden="true">
+      <svg viewBox="0 0 460 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="16" y1="18" x2="176" y2="18" stroke="#1F3D32" stroke-opacity="0.18" stroke-width="1"/>
+        <line x1="284" y1="18" x2="444" y2="18" stroke="#1F3D32" stroke-opacity="0.18" stroke-width="1"/>
+        <path d="M230 8C236 13 236 23 230 28C224 23 224 13 230 8Z" fill="#E5C2C8" stroke="#7D3646" stroke-opacity="0.4"/>
+        <path d="M216 14C220 12 225 14 227 18C223 21 218 20 216 14Z" fill="#B7C9BC"/>
+        <path d="M244 14C240 12 235 14 233 18C237 21 242 20 244 14Z" fill="#B7C9BC"/>
+        <circle cx="196" cy="18" r="2.5" fill="#E5C2C8"/>
+        <circle cx="264" cy="18" r="2.5" fill="#E5C2C8"/>
+      </svg>
+    </div>
+
+    <!-- ================= USŁUGI ================= -->
+    <section class="content-section section-soft" id="uslugi">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Nasza oferta</span>
+          <h2 class="section-title">Usługi <em>florystyczne</em> i kwiaty</h2>
+          <p class="section-lead">Kompozycje tworzone z myślą o ważnych chwilach, codziennej radości i estetyce wnętrz. Dobieramy kwiaty do okazji i indywidualnych preferencji.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22v-9"/>
+                <path d="M12 13c-3 0-5.5-2.5-5.5-5.5 0-2 1.2-3.7 3-4.5.7 1.2 1.6 2 2.5 2s1.8-.8 2.5-2c1.8.8 3 2.5 3 4.5 0 3-2.5 5.5-5.5 5.5z"/>
+                <path d="M9 17c-2-.4-3.5-1.8-4-3.5 2 .2 3.5 1.5 4 3.5z"/>
+                <path d="M15 17c2-.4 3.5-1.8 4-3.5-2 .2-3.5 1.5-4 3.5z"/>
+              </svg>
+            </div>
+            <h3>Bukiety okolicznościowe</h3>
+            <p>Świeże bukiety urodzinowe, imieninowe, rocznicowe i na co dzień – układane ręcznie i estetycznie pakowane.</p>
+            <svg class="card-botanical-corner" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <path d="M10 95C36 68 62 48 88 22" stroke="#1F3D32" stroke-width="1.5"/>
+              <ellipse cx="42" cy="60" rx="16" ry="7" transform="rotate(-35 42 60)" fill="#B7C9BC"/>
+              <ellipse cx="66" cy="40" rx="14" ry="6" transform="rotate(-25 66 40)" fill="#E5C2C8"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="10" width="16" height="11" rx="2"/>
+                <path d="M3 10h18"/>
+                <path d="M12 10V6"/>
+                <circle cx="9.5" cy="5.5" r="2.2"/>
+                <circle cx="14.5" cy="5.5" r="2.2"/>
+              </svg>
+            </div>
+            <h3>Flower boxy</h3>
+            <p>Eleganckie kompozycje w ozdobnych pudełkach, gotowe do wręczenia. Nowoczesna forma kwiatowego upominku.</p>
+            <svg class="card-botanical-corner" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <circle cx="66" cy="64" r="18" fill="#E5C2C8"/>
+              <circle cx="48" cy="76" r="12" fill="#F8E6DA"/>
+              <circle cx="80" cy="44" r="10" fill="#B7C9BC"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <h3>Florystyka ślubna</h3>
+            <p>Bukiety panny młodej, butonierki, korsarze oraz subtelne dekoracje uroczystości dopasowane do motywu przewodniego.</p>
+            <svg class="card-botanical-corner" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <path d="M20 92C44 58 64 42 90 16" stroke="#7D3646" stroke-width="1.4"/>
+              <circle cx="64" cy="46" r="12" fill="#F3DFE2"/>
+              <circle cx="82" cy="28" r="8" fill="#E5C2C8"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="8"/>
+                <path d="M12 4v4"/>
+                <path d="M12 16v4"/>
+                <path d="M4 12h4"/>
+                <path d="M16 12h4"/>
+              </svg>
+            </div>
+            <h3>Florystyka żałobna</h3>
+            <p>Wieńce, wiązanki pogrzebowe oraz stroiki na groby przygotowywane z należytą starannością, spokojem i wyczuciem.</p>
+            <svg class="card-botanical-corner" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <path d="M22 86C42 64 62 50 88 26" stroke="#1F3D32" stroke-width="1.4"/>
+              <ellipse cx="52" cy="62" rx="14" ry="6" transform="rotate(-38 52 62)" fill="#B7C9BC"/>
+              <ellipse cx="74" cy="42" rx="12" ry="5" transform="rotate(-30 74 42)" fill="#B7C9BC"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 20h10"/>
+                <path d="M10 20c5.5-2.5.8-6.4 3-10"/>
+                <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/>
+                <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/>
+              </svg>
+            </div>
+            <h3>Rośliny doniczkowe</h3>
+            <p>Kwiaty zielone i kwitnące do domu lub biura. Pomożemy dobrać odpowiednią roślinę i pasującą osłonkę.</p>
+            <svg class="card-botanical-corner" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <ellipse cx="70" cy="68" rx="18" ry="10" transform="rotate(-30 70 68)" fill="#B7C9BC"/>
+              <ellipse cx="52" cy="82" rx="15" ry="8" transform="rotate(-12 52 82)" fill="#E3ECE5"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8-5-3.6-5 3.6 1.9-5.8-4.9-3.6h6.1z"/>
+              </svg>
+            </div>
+            <h3>Dekoracje sezonowe</h3>
+            <p>Wianki na drzwi, stroiki świąteczne oraz aranżacje stołów inspirowane barwami i charakterem każdej pory roku.</p>
+            <svg class="card-botanical-corner" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <circle cx="68" cy="68" r="22" stroke="#7D3646" stroke-width="2" stroke-dasharray="4 4"/>
+              <circle cx="54" cy="52" r="8" fill="#E5C2C8"/>
+            </svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Petal Divider -->
+    <div class="botanical-divider" aria-hidden="true">
+      <svg viewBox="0 0 460 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="20" y1="18" x2="180" y2="18" stroke="#7D3646" stroke-opacity="0.18" stroke-width="1"/>
+        <line x1="280" y1="18" x2="440" y2="18" stroke="#7D3646" stroke-opacity="0.18" stroke-width="1"/>
+        <circle cx="230" cy="18" r="5" fill="#E5C2C8" stroke="#7D3646" stroke-opacity="0.35"/>
+        <circle cx="212" cy="18" r="3" fill="#B7C9BC"/>
+        <circle cx="248" cy="18" r="3" fill="#B7C9BC"/>
+        <path d="M192 14L200 22" stroke="#7D3646" stroke-opacity="0.25" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M260 22L268 14" stroke="#7D3646" stroke-opacity="0.25" stroke-width="1.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- ================= CENNIK ================= -->
+    <section class="content-section section-sage" id="cennik">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Orientacyjny cennik</span>
+          <h2 class="section-title">Przykładowe <em>ceny</em> kompozycji</h2>
+          <p class="section-lead">Każdą pracę florystyczną przygotowujemy na miarę – zgodnie z wybranymi kwiatami, wielkością oraz sezonem.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Bukiet klasyczny</h3>
+              <p>Kompozycja z kwiatów sezonowych w estetycznym opakowaniu</p>
+            </div>
+            <div class="price-tag">od 70 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Rozbudowany bukiet okolicznościowy</h3>
+              <p>Większa forma prezentowa na urodziny, rocznicę lub gratulacje</p>
+            </div>
+            <div class="price-tag">od 150 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Flower box</h3>
+              <p>Kwiaty cięte w eleganckim pudełku prezentowym</p>
+            </div>
+            <div class="price-tag">od 130 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Bukiet ślubny panny młodej</h3>
+              <p>Indywidualny projekt dopasowany do stylu uroczystości</p>
+            </div>
+            <div class="price-tag">od 280 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Butonierka lub korsarz</h3>
+              <p>Drobny dodatek florystyczny spójny z bukietem głównym</p>
+            </div>
+            <div class="price-tag">od 35 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Wiązanka lub wieniec pogrzebowy</h3>
+              <p>Kompozycja żałobna przygotowana z należytą estetyką</p>
+            </div>
+            <div class="price-tag">od 180 zł</div>
+          </div>
+        </div>
+
+        <p class="pricing-note reveal">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+      </div>
+    </section>
+
+    <!-- ================= DLACZEGO MY ================= -->
+    <section class="content-section" id="dlaczego-my">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Dlaczego my</span>
+          <h2 class="section-title">Kwiaty dopasowane z <em>sercem</em></h2>
+          <p class="section-lead">W naszej kwiaciarni w Miechowie stawiamy na spokojną rozmowę, wyczucie koloru i staranne wykonanie każdej kompozycji.</p>
+        </div>
+
+        <div class="why-layout">
+          <div class="why-visual-wrap reveal">
+            <div class="photo-placeholder ratio-4-3">
+              <svg class="placeholder-botanical-bg" viewBox="0 0 360 270" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M24 250C88 180 128 130 160 24" stroke="#1F3D32" stroke-opacity="0.32" stroke-width="1.4"/>
+                <path d="M340 210C290 150 250 110 218 40" stroke="#7D3646" stroke-opacity="0.28" stroke-width="1.4"/>
+                <circle cx="156" cy="48" r="24" fill="#F3DFE2" fill-opacity="0.6"/>
+                <ellipse cx="98" cy="176" rx="26" ry="12" transform="rotate(-32 98 176)" fill="#B7C9BC" fill-opacity="0.48"/>
+                <ellipse cx="268" cy="136" rx="24" ry="11" transform="rotate(28 268 136)" fill="#E5C2C8" fill-opacity="0.45"/>
+              </svg>
+              <div class="placeholder-content">
+                <div class="camera-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </div>
+                <div class="placeholder-title">Miejsce na Twoje zdjęcie</div>
+                <div class="placeholder-sub">Pracownia florystyczna</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-points">
+            <div class="why-item reveal">
+              <div class="why-num">01</div>
+              <div>
+                <h3>Indywidualne podejście</h3>
+                <p>Uważnie słuchamy wskazówek i dobieramy gatunki oraz paletę barw do okazji i osoby, którą chcesz obdarować.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <div class="why-num">02</div>
+              <div>
+                <h3>Harmonia barw i estetyka</h3>
+                <p>Każdy bukiet, flower box i stroik tworzymy z dbałością o proporcje, naturalny charakter i ładne wykończenie.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <div class="why-num">03</div>
+              <div>
+                <h3>Lokalna kwiaciarnia w Miechowie</h3>
+                <p>Jesteśmy na miejscu przy ul. Piłsudskiego 1a. Możesz wpaść osobiście albo szybko ustalić szczegóły przez telefon.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <div class="why-num">04</div>
+              <div>
+                <h3>Kompleksowe usługi florystyczne</h3>
+                <p>Przygotowujemy zarówno drobne upominki kwiatowe, jak i pełną oprawę uroczystości rodzinnych oraz dekoracji sezonowych.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compact 4-tile photo placeholder gallery -->
+        <div class="gallery-strip reveal" aria-label="Galeria realizacji – miejsca na zdjęcia">
+          <div class="gallery-tile">
+            <div class="photo-placeholder ratio-1-1">
+              <div class="placeholder-content">
+                <div class="camera-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </div>
+                <div class="placeholder-title">Miejsce na Twoje zdjęcie</div>
+                <div class="placeholder-sub">Bukiety</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-tile">
+            <div class="photo-placeholder ratio-1-1">
+              <div class="placeholder-content">
+                <div class="camera-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </div>
+                <div class="placeholder-title">Miejsce na Twoje zdjęcie</div>
+                <div class="placeholder-sub">Flower boxy</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-tile">
+            <div class="photo-placeholder ratio-1-1">
+              <div class="placeholder-content">
+                <div class="camera-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </div>
+                <div class="placeholder-title">Miejsce na Twoje zdjęcie</div>
+                <div class="placeholder-sub">Ślubne</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-tile">
+            <div class="photo-placeholder ratio-1-1">
+              <div class="placeholder-content">
+                <div class="camera-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                    <circle cx="12" cy="13" r="4"/>
+                  </svg>
+                </div>
+                <div class="placeholder-title">Miejsce na Twoje zdjęcie</div>
+                <div class="placeholder-sub">Doniczkowe</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Petal Divider -->
+    <div class="botanical-divider" aria-hidden="true">
+      <svg viewBox="0 0 460 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="16" y1="18" x2="176" y2="18" stroke="#1F3D32" stroke-opacity="0.18" stroke-width="1"/>
+        <line x1="284" y1="18" x2="444" y2="18" stroke="#1F3D32" stroke-opacity="0.18" stroke-width="1"/>
+        <path d="M230 9C236 14 236 22 230 27C224 22 224 14 230 9Z" fill="#B7C9BC" stroke="#1F3D32" stroke-opacity="0.35"/>
+        <circle cx="212" cy="18" r="3" fill="#E5C2C8"/>
+        <circle cx="248" cy="18" r="3" fill="#E5C2C8"/>
+      </svg>
+    </div>
+
+    <!-- ================= OPINIE ================= -->
+    <section class="content-section section-blush" id="opinie">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="demo-badge-wrap">
+            <span class="demo-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+          </div>
+          <span class="section-kicker">Głos klientów</span>
+          <h2 class="section-title">Co mówią <em>klienci</em></h2>
+          <p class="section-lead">Poniższe treści stanowią prezentację układu sekcji opinii na stronie wizytówkowej.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <span class="quote-mark" aria-hidden="true">„</span>
+              <p class="review-text">Przepiękny bukiet przygotowany dokładnie według mojej prośby. Delikatne pastelowe kolory i bardzo staranne pakowanie zrobiły świetne wrażenie.</p>
+            </div>
+            <div class="review-author">
+              <div class="author-avatar" aria-hidden="true">AK</div>
+              <div>
+                <div class="author-name">Anna K.</div>
+                <div class="author-label">Przykładowa opinia</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <span class="quote-mark" aria-hidden="true">„</span>
+              <p class="review-text">Bardzo miła i pomocna obsługa. Zamówiłam kompozycję na uroczystość rodzinną i każdy szczegół został dopasowany ze smakiem.</p>
+            </div>
+            <div class="review-author">
+              <div class="author-avatar" aria-hidden="true">KM</div>
+              <div>
+                <div class="author-name">Katarzyna M.</div>
+                <div class="author-label">Przykładowa opinia</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <span class="quote-mark" aria-hidden="true">„</span>
+              <p class="review-text">Świetne wyczucie stylu i bezproblemowy kontakt telefoniczny. Z łatwością dobrałem elegancki flower box jako prezent.</p>
+            </div>
+            <div class="review-author">
+              <div class="author-avatar" aria-hidden="true">TW</div>
+              <div>
+                <div class="author-name">Tomasz W.</div>
+                <div class="author-label">Przykładowa opinia</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KONTAKT ================= -->
+    <section class="content-section" id="kontakt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Kontakt i dojazd</span>
+          <h2 class="section-title">Zapraszamy do <em>kwiaciarni</em></h2>
+          <p class="section-lead">Chętnie pomożemy w wyborze bukietu lub wycenie kompozycji na specjalną okazję. Zadzwoń lub odwiedź nas w Miechowie.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div>
+              <h3>Kwiaciarnia „BONZAI” Iwona Selega</h3>
+              <p class="contact-sub">Usługi florystyczne i kwiaty w sercu Miechowa.</p>
+
+              <div class="contact-list">
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Telefon</div>
+                    <div class="contact-value"><a href="tel:+48513039550">513 039 550</a></div>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                      <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">E-mail</div>
+                    <div class="contact-value"><a href="mailto:kwiaciarniabonzai@gmail.com">kwiaciarniabonzai@gmail.com</a></div>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                      <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Adres</div>
+                    <div class="contact-value">ul. Piłsudskiego 1a<br>32-200 Miechów</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a href="tel:+48513039550" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                Zadzwoń teraz
+              </a>
+              <a href="mailto:kwiaciarniabonzai@gmail.com" class="btn btn-secondary">Napisz e-mail</a>
+            </div>
+          </div>
+
+          <div class="map-card reveal">
+            <div class="map-frame-wrap">
+              <iframe
+                title="Mapa dojazdu do Kwiaciarni BONZAI Iwona Selega w Miechowie"
+                src="https://www.google.com/maps?q=ul.%20Pi%C5%82sudskiego%201a%2C%2032-200%20Miech%C3%B3w%2C%20Miech%C3%B3w&output=embed"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <a
+              class="btn btn-secondary map-btn"
+              href="https://www.google.com/maps/search/?api=1&query=ul.%20Pi%C5%82sudskiego%201a%2C%2032-200%20Miech%C3%B3w%2C%20Miech%C3%B3w"
+              target="_blank"
+              rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">Kwiaciarnia „BONZAI” Iwona Selega</div>
+        <p class="footer-desc">Usługi florystyczne i kwiaty. Bukiety okolicznościowe, flower boxy, florystyka ślubna i żałobna w Miechowie.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Nawigacja</h4>
+        <ul class="footer-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Dane kontaktowe</h4>
+        <ul class="footer-links">
+          <li>ul. Piłsudskiego 1a, 32-200 Miechów</li>
+          <li><a href="tel:+48513039550">tel. 513 039 550</a></li>
+          <li><a href="mailto:kwiaciarniabonzai@gmail.com">kwiaciarniabonzai@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2025</span> Kwiaciarnia „BONZAI” Iwona Selega. Wszelkie prawa zastrzeżone.</span>
+      <span>Miechów • Florystyka</span>
     </div>
   </footer>
 
-  <!-- MOBILE FLOATING CALL BUTTON -->
-  <a href="tel:513039550" class="mobile-float-call" aria-label="Zadzwoń do kwiaciarni">
-    <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.02-.24c1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-  </a>
+  <!-- Sticky Call Button on Mobile -->
+  <div class="sticky-call-bar">
+    <a href="tel:+48513039550" aria-label="Zadzwoń do Kwiaciarni BONZAI">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Zadzwoń: 513 039 550
+    </a>
+  </div>
 
-  <!-- LIGHTWEIGHT JAVASCRIPT FOR MOBILE MENU & INTERACTIVITY -->
   <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      const menuBtn = document.getElementById('mobileMenuBtn');
-      const navLinks = document.getElementById('navLinks');
+    (function () {
+      var yearEl = document.getElementById('year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
 
-      if (menuBtn && navLinks) {
-        menuBtn.addEventListener('click', function () {
-          navLinks.classList.toggle('active');
+      var header = document.getElementById('siteHeader');
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 18) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      }, { passive: true });
+
+      var menuToggle = document.getElementById('menuToggle');
+      var mobileNav = document.getElementById('mobileNav');
+      if (menuToggle && mobileNav) {
+        menuToggle.addEventListener('click', function () {
+          var isOpen = mobileNav.classList.toggle('open');
+          menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          menuToggle.setAttribute('aria-label', isOpen ? 'Zamknij menu' : 'Otwórz menu');
         });
 
-        // Close menu after clicking link
-        navLinks.querySelectorAll('a').forEach(link => {
-          link.addEventListener('click', () => {
-            navLinks.classList.remove('active');
+        var mobileLinks = mobileNav.querySelectorAll('a');
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileNav.classList.remove('open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Otwórz menu');
           });
         });
       }
-    });
+
+      var revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && revealEls.length) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add('visible');
+        });
+      }
+    })();
   </script>
 </body>
 </html>
