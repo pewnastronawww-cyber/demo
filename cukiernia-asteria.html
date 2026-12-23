@@ -3,32 +3,30 @@
 <head><meta name="robots" content="noindex, nofollow, noarchive">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cukiernia Asteria — Czechowice-Dziedzice | Wypieki i słodkości</title>
-  <meta name="description" content="Cukiernia Asteria w Czechowicach-Dziedzicach (ul. Traugutta 29). Rzemieślnicze wypieki, torty, ciasta i słodkie stoły przygotowywane na co dzień i na wyjątkowe okazje.">
+  <title>Cukiernia Asteria – Cukiernia i wypieki, Czechowice-Dziedzice</title>
+  <meta name="description" content="Cukiernia Asteria w Czechowicach-Dziedzicach (ul. Traugutta 29). Rzemieślnicze wypieki, torty, ciasta domowe i słodkie dodatki na co dzień oraz na wyjątkowe okazje.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-deep: #150E0A;
-      --bg-surface: #1F1510;
-      --bg-card: #271B14;
-      --bg-elevated: #31231B;
-      --cream: #F5E9DC;
-      --sand: #D5BE9F;
-      --muted: #A99279;
-      --caramel: #C68B59;
-      --caramel-light: #DFAA77;
-      --caramel-soft: rgba(198, 139, 89, 0.16);
-      --border: rgba(213, 190, 159, 0.15);
-      --border-strong: rgba(198, 139, 89, 0.36);
-      --shadow-lg: 0 24px 60px rgba(8, 4, 2, 0.48);
-      --shadow-md: 0 12px 32px rgba(8, 4, 2, 0.32);
-      --radius-sm: 12px;
-      --radius-md: 20px;
+      --cream: #FAF5EE;
+      --cream-deep: #F2E8DB;
+      --sand: #E4D5C1;
+      --sand-dark: #D2BDA2;
+      --coffee: #2B1C14;
+      --coffee-mid: #4A3327;
+      --coffee-soft: #6C5244;
+      --caramel: #A96B35;
+      --caramel-dark: #8B5324;
+      --caramel-light: #C68D58;
+      --card: #FFFBF6;
       --radius-lg: 28px;
-      --font-display: 'Fraunces', Georgia, serif;
-      --font-body: 'Karla', sans-serif;
+      --radius-md: 20px;
+      --radius-sm: 12px;
+      --shadow-soft: 0 14px 38px rgba(43, 28, 20, 0.08);
+      --shadow-card: 0 10px 28px rgba(43, 28, 20, 0.06);
+      --transition: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     *, *::before, *::after {
@@ -37,45 +35,45 @@
 
     html {
       scroll-behavior: smooth;
-      background-color: var(--bg-deep);
-      color: var(--cream);
       overflow-x: clip;
+      background-color: var(--cream);
     }
 
     body {
       margin: 0;
-      font-family: var(--font-body);
+      padding: 0;
+      width: 100%;
+      overflow-x: clip;
+      font-family: 'Karla', sans-serif;
       font-size: 16px;
       line-height: 1.65;
-      color: var(--cream);
-      background-color: var(--bg-deep);
+      color: var(--coffee-mid);
+      background-color: var(--cream);
       background-image:
-        radial-gradient(ellipse 65% 45% at 12% 8%, rgba(198, 139, 89, 0.10), transparent 65%),
-        radial-gradient(ellipse 55% 40% at 88% 34%, rgba(198, 139, 89, 0.08), transparent 65%),
-        radial-gradient(ellipse 60% 45% at 50% 90%, rgba(198, 139, 89, 0.07), transparent 70%);
-      overflow-x: clip;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    img, svg, iframe {
-      max-width: 100%;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
+        radial-gradient(circle at 12% 10%, rgba(198, 141, 88, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 88% 28%, rgba(210, 189, 162, 0.16) 0%, transparent 42%);
     }
 
     h1, h2, h3, h4 {
-      font-family: var(--font-display);
-      font-weight: 500;
-      line-height: 1.12;
+      font-family: 'Fraunces', serif;
+      color: var(--coffee);
       margin: 0;
-      letter-spacing: -0.02em;
+      font-weight: 600;
+      line-height: 1.15;
     }
 
     p {
       margin: 0;
+    }
+
+    a {
+      color: var(--coffee);
+      text-decoration: none;
+    }
+
+    img, svg, iframe {
+      max-width: 100%;
+      display: block;
     }
 
     .container {
@@ -85,26 +83,31 @@
       padding: 0 24px;
     }
 
-    /* HEADER / NAWIGACJA */
-    .site-header {
+    /* Sticky Header */
+    .nav-shell {
       position: sticky;
       top: 0;
-      z-index: 1000;
+      z-index: 100;
       width: 100%;
-      background: rgba(21, 14, 10, 0.88);
+      background: rgba(250, 245, 238, 0.92);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid rgba(210, 189, 162, 0.55);
+      transition: box-shadow var(--transition);
     }
 
-    header.nav-bar {
+    .nav-shell.scrolled {
+      box-shadow: 0 8px 26px rgba(43, 28, 20, 0.08);
+    }
+
+    header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
       max-width: 1200px;
       margin: 0 auto;
       padding: 18px 24px;
+      gap: 16px;
     }
 
     .brand {
@@ -112,40 +115,50 @@
       align-items: center;
       gap: 10px;
       text-decoration: none;
-      color: var(--cream);
-      white-space: nowrap;
+      color: var(--coffee);
       flex-shrink: 0;
     }
 
     .brand-mark {
-      width: 34px;
-      height: 34px;
+      width: 38px;
+      height: 38px;
       border-radius: 50%;
-      border: 1px solid var(--border-strong);
-      background: linear-gradient(145deg, rgba(198, 139, 89, 0.2), rgba(39, 27, 20, 0.9));
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--caramel-light);
+      background: var(--coffee);
+      color: var(--cream);
+      display: grid;
+      place-items: center;
       flex-shrink: 0;
     }
 
     .brand-text {
-      font-family: var(--font-display);
-      font-size: 1.2rem;
-      font-weight: 500;
-      letter-spacing: -0.01em;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
     }
 
-    .brand-text em {
-      color: var(--caramel-light);
-      font-style: italic;
+    .brand-name {
+      font-family: 'Fraunces', serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+      color: var(--coffee);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--caramel-dark);
+      font-weight: 700;
+      margin-top: 2px;
+      white-space: nowrap;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 26px;
+      gap: 24px;
       list-style: none;
       margin: 0;
       padding: 0;
@@ -153,295 +166,234 @@
 
     .nav-links a {
       text-decoration: none;
-      color: var(--sand);
-      font-size: 0.93rem;
-      font-weight: 500;
-      letter-spacing: 0.02em;
-      white-space: nowrap;
+      color: var(--coffee-mid);
+      font-weight: 600;
+      font-size: 0.94rem;
       position: relative;
       padding: 4px 0;
-      transition: color 0.25s ease;
+      white-space: nowrap;
+      transition: color var(--transition);
     }
 
     .nav-links a::after {
-      content: "";
+      content: '';
       position: absolute;
       left: 0;
       bottom: 0;
-      width: 0;
-      height: 1px;
-      background: var(--caramel-light);
-      transition: width 0.25s ease;
+      width: 100%;
+      height: 2px;
+      background: var(--caramel);
+      border-radius: 2px;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition);
     }
 
-    .nav-links a:hover,
-    .nav-links a:focus-visible {
-      color: var(--cream);
+    .nav-links a:hover {
+      color: var(--coffee);
     }
 
     .nav-links a:hover::after {
-      width: 100%;
+      transform: scaleX(1);
     }
 
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       flex-shrink: 0;
     }
 
-    .nav-phone {
+    .btn-phone-nav {
       display: inline-flex;
       align-items: center;
       gap: 8px;
+      background: var(--coffee);
+      color: var(--cream);
+      text-decoration: none;
       padding: 10px 18px;
       border-radius: 999px;
-      background: var(--caramel);
-      color: #18100B;
-      font-weight: 700;
       font-size: 0.9rem;
+      font-weight: 700;
       white-space: nowrap;
-      text-decoration: none;
-      transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
-      box-shadow: 0 6px 20px rgba(198, 139, 89, 0.25);
+      box-shadow: 0 6px 16px rgba(43, 28, 20, 0.16);
+      transition: background var(--transition), transform var(--transition);
     }
 
-    .nav-phone:hover {
-      background: var(--caramel-light);
-      transform: translateY(-1px);
-      box-shadow: 0 10px 26px rgba(198, 139, 89, 0.35);
+    .btn-phone-nav:hover {
+      background: var(--caramel-dark);
+      transform: translateY(-2px);
     }
 
-    .hamburger {
+    .menu-toggle {
       display: none;
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      border: 1px solid var(--border-strong);
-      background: var(--bg-card);
-      color: var(--cream);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1.5px solid var(--sand-dark);
+      background: var(--card);
+      color: var(--coffee);
+      cursor: pointer;
       align-items: center;
       justify-content: center;
-      cursor: pointer;
+      flex-shrink: 0;
       padding: 0;
-      transition: background-color 0.2s ease;
+      transition: background var(--transition), border-color var(--transition);
     }
 
-    .hamburger:hover {
-      background: var(--bg-elevated);
+    .menu-toggle:hover {
+      background: var(--cream-deep);
+      border-color: var(--caramel);
     }
 
-    .mobile-menu {
+    .mobile-drawer {
       display: none;
-      background: #1B120D;
-      border-top: 1px solid var(--border);
+      width: 100%;
+      background: var(--card);
+      border-top: 1px solid var(--sand);
       padding: 12px 24px 20px;
+      box-shadow: 0 14px 28px rgba(43, 28, 20, 0.1);
     }
 
-    .mobile-menu.open {
+    .mobile-drawer.open {
       display: block;
     }
 
-    .mobile-menu ul {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .mobile-menu a {
+    .mobile-drawer a {
       display: block;
-      padding: 12px 6px;
-      color: var(--cream);
+      padding: 12px 0;
+      color: var(--coffee);
       text-decoration: none;
+      font-weight: 600;
       font-size: 1rem;
-      font-weight: 500;
-      border-bottom: 1px solid rgba(213, 190, 159, 0.08);
+      border-bottom: 1px dashed var(--sand);
     }
 
-    .mobile-menu li:last-child a {
+    .mobile-drawer a:last-child {
       border-bottom: none;
     }
 
-    .mobile-menu a:hover {
-      color: var(--caramel-light);
-    }
-
-    /* PRZYCISKI */
-    .btn-primary,
-    .btn-secondary {
+    /* Buttons */
+    .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
-      padding: 15px 28px;
+      gap: 9px;
+      padding: 14px 26px;
       border-radius: 999px;
-      font-family: var(--font-body);
-      font-size: 0.98rem;
+      font-family: 'Karla', sans-serif;
       font-weight: 700;
-      letter-spacing: 0.01em;
+      font-size: 0.98rem;
       text-decoration: none;
-      transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
       cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform var(--transition), box-shadow var(--transition), background var(--transition), color var(--transition), border-color var(--transition);
       white-space: nowrap;
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, var(--caramel-light), var(--caramel));
-      color: #160F0B;
-      box-shadow: 0 12px 30px rgba(198, 139, 89, 0.28);
+      background: var(--coffee);
+      color: var(--cream);
+      box-shadow: 0 10px 24px rgba(43, 28, 20, 0.18);
     }
 
     .btn-primary:hover {
+      background: var(--caramel-dark);
       transform: translateY(-2px);
-      box-shadow: 0 16px 36px rgba(198, 139, 89, 0.4);
+      box-shadow: 0 14px 28px rgba(139, 83, 36, 0.25);
     }
 
     .btn-secondary {
-      background: rgba(245, 233, 220, 0.04);
-      color: var(--cream);
-      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--coffee);
+      border-color: var(--sand-dark);
     }
 
     .btn-secondary:hover {
-      background: rgba(198, 139, 89, 0.14);
-      border-color: var(--caramel-light);
+      border-color: var(--coffee);
+      background: rgba(228, 213, 193, 0.35);
       transform: translateY(-2px);
     }
 
-    /* ETYKIETY & NAGŁÓWKI SEKCJI */
+    .btn-caramel {
+      background: var(--caramel);
+      color: var(--cream);
+      box-shadow: 0 10px 22px rgba(169, 107, 53, 0.22);
+    }
+
+    .btn-caramel:hover {
+      background: var(--caramel-dark);
+      transform: translateY(-2px);
+    }
+
+    /* Section labels & headings */
     .eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       font-size: 0.78rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.18em;
-      color: var(--caramel-light);
+      letter-spacing: 0.16em;
+      color: var(--caramel-dark);
+      background: rgba(228, 213, 193, 0.48);
+      border: 1px solid rgba(198, 141, 88, 0.35);
+      padding: 6px 14px;
+      border-radius: 999px;
       margin-bottom: 18px;
     }
 
-    .eyebrow::before {
-      content: "";
-      display: inline-block;
-      width: 24px;
-      height: 1px;
-      background: var(--caramel);
-    }
-
-    .section {
-      padding: 88px 0;
-      position: relative;
-    }
-
-    .section-alt {
-      background: linear-gradient(180deg, rgba(31, 21, 16, 0.55) 0%, rgba(21, 14, 10, 0) 100%);
-    }
-
-    .section-head {
+    .section-header {
       max-width: 680px;
-      margin-bottom: 48px;
+      margin-bottom: 46px;
     }
 
-    .section-head.center {
+    .section-header.center {
+      text-align: center;
       margin-left: auto;
       margin-right: auto;
-      text-align: center;
-    }
-
-    .section-head.center .eyebrow::after {
-      content: "";
-      display: inline-block;
-      width: 24px;
-      height: 1px;
-      background: var(--caramel);
     }
 
     .section-title {
       font-size: clamp(2rem, 4.2vw, 3.1rem);
-      color: var(--cream);
-      margin-bottom: 16px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
     }
 
     .section-title .accent {
-      color: var(--caramel-light);
+      color: var(--caramel-dark);
       font-style: italic;
+      font-weight: 400;
       position: relative;
       display: inline-block;
     }
 
     .section-title .accent::after {
-      content: "";
+      content: '';
       position: absolute;
       left: 0;
       right: 0;
       bottom: 2px;
       height: 6px;
-      background: rgba(198, 139, 89, 0.22);
+      background: rgba(198, 141, 88, 0.28);
       border-radius: 4px;
       z-index: -1;
     }
 
-    .section-lead {
-      color: var(--sand);
-      font-size: 1.06rem;
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--coffee-soft);
       line-height: 1.7;
     }
 
-    /* DEKORACJE DIVIDER */
-    .divider {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 18px;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 24px;
-      color: rgba(198, 139, 89, 0.55);
-    }
-
-    .divider::before,
-    .divider::after {
-      content: "";
-      height: 1px;
-      flex: 1;
-      background: linear-gradient(90deg, transparent, rgba(198, 139, 89, 0.35), transparent);
-    }
-
-    /* HERO */
-    .hero-wrapper {
+    /* Hero */
+    .hero-wrap {
       position: relative;
-      overflow: hidden;
-      padding: 20px 0 40px;
-    }
-
-    .hero-blob {
-      position: absolute;
-      pointer-events: none;
-      opacity: 0.4;
-      z-index: 0;
-    }
-
-    .hero-blob-1 {
-      top: -40px;
-      left: -60px;
-      width: 280px;
-      height: 280px;
-    }
-
-    .hero-blob-2 {
-      bottom: 10px;
-      right: -30px;
-      width: 220px;
-      height: 220px;
+      overflow: clip;
     }
 
     .hero {
-      position: relative;
-      z-index: 1;
       display: grid;
       grid-template-columns: 1.1fr 0.9fr;
       gap: 48px;
@@ -449,581 +401,691 @@
       max-width: 1200px;
       margin: 0 auto;
       padding: 64px 24px;
+      position: relative;
     }
 
     .hero-content {
-      min-width: 0;
+      position: relative;
+      z-index: 2;
     }
 
-    .hero-title {
-      font-size: clamp(2.6rem, 7vw, 5rem);
-      line-height: 1.04;
+    .hero h1 {
+      font-size: clamp(2.6rem, 6.2vw, 4.75rem);
       letter-spacing: -0.025em;
-      color: var(--cream);
-      margin-bottom: 24px;
+      line-height: 1.05;
+      font-weight: 600;
+      margin-bottom: 22px;
     }
 
-    .hero-title em {
+    .hero h1 em {
+      color: var(--caramel-dark);
       font-style: italic;
-      color: var(--caramel-light);
       font-weight: 400;
+      position: relative;
+      display: inline-block;
     }
 
     .hero-desc {
       font-size: 1.12rem;
+      color: var(--coffee-soft);
+      max-width: 52ch;
+      margin-bottom: 32px;
       line-height: 1.72;
-      color: var(--sand);
-      max-width: 540px;
-      margin-bottom: 34px;
     }
 
-    .hero-buttons {
+    .hero-actions {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 14px;
-      margin-bottom: 32px;
+      margin-bottom: 34px;
     }
 
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px 28px;
-      padding-top: 22px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .hero-meta span {
+    .hero-note {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
+      font-size: 0.92rem;
+      color: var(--coffee-mid);
+      padding-top: 20px;
+      border-top: 1px dashed var(--sand-dark);
     }
 
-    .hero-meta svg {
-      color: var(--caramel);
-      flex-shrink: 0;
+    .hero-visual {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: center;
     }
 
-    /* ZAŚLEPKI NA ZDJĘCIA */
-    .photo-slot {
+    .hero-blob {
+      position: absolute;
+      inset: -14px -10px -16px -14px;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.72;
+    }
+
+    .hero-card {
       position: relative;
       width: 100%;
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      border: 1px solid var(--border-strong);
+      max-width: 440px;
+      aspect-ratio: 3 / 4;
+      border-radius: 36px;
+      padding: 14px;
+      background: var(--card);
+      box-shadow: var(--shadow-soft);
+      border: 1px solid var(--sand);
+      z-index: 1;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .hero-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 46px rgba(43, 28, 20, 0.12);
+    }
+
+    .photo-placeholder {
+      width: 100%;
+      height: 100%;
+      border-radius: 24px;
+      border: 1.5px dashed rgba(139, 83, 36, 0.38);
       background:
-        radial-gradient(circle at 22% 18%, rgba(223, 170, 119, 0.22), transparent 45%),
-        radial-gradient(circle at 82% 82%, rgba(198, 139, 89, 0.16), transparent 50%),
-        linear-gradient(155deg, #2D2017 0%, #1E140F 55%, #18100B 100%);
-      box-shadow: var(--shadow-lg);
+        radial-gradient(circle at 22% 18%, rgba(255, 251, 246, 0.85) 0%, transparent 48%),
+        radial-gradient(circle at 82% 82%, rgba(169, 107, 53, 0.16) 0%, transparent 50%),
+        linear-gradient(155deg, #F4EBDD 0%, #E7D6C0 55%, #DEC7AA 100%);
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 28px;
-      transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+      padding: 24px;
+      gap: 12px;
+      position: relative;
+      overflow: hidden;
+      transition: transform var(--transition), border-color var(--transition);
     }
 
-    .photo-slot::before {
-      content: "";
+    .photo-placeholder:hover {
+      border-color: var(--caramel-dark);
+    }
+
+    .photo-placeholder .ph-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: rgba(250, 245, 238, 0.88);
+      border: 1px solid rgba(169, 107, 53, 0.3);
+      color: var(--coffee);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 20px rgba(43, 28, 20, 0.08);
+      transition: transform var(--transition);
+    }
+
+    .photo-placeholder:hover .ph-icon {
+      transform: scale(1.06);
+    }
+
+    .photo-placeholder .ph-label {
+      font-family: 'Fraunces', serif;
+      font-size: 1.05rem;
+      color: var(--coffee);
+      font-weight: 600;
+    }
+
+    .photo-placeholder .ph-sub {
+      font-size: 0.82rem;
+      color: var(--coffee-soft);
+      letter-spacing: 0.04em;
+    }
+
+    .ph-decor {
       position: absolute;
-      inset: 14px;
-      border-radius: calc(var(--radius-lg) - 10px);
-      border: 1px dashed rgba(213, 190, 159, 0.25);
-      pointer-events: none;
-      transition: border-color 0.35s ease;
-    }
-
-    .photo-slot:hover {
-      transform: translateY(-4px);
-      border-color: var(--caramel-light);
-      box-shadow: 0 28px 66px rgba(8, 4, 2, 0.58);
-    }
-
-    .photo-slot:hover::before {
-      border-color: rgba(223, 170, 119, 0.5);
-    }
-
-    .photo-slot.hero-slot {
-      aspect-ratio: 3 / 4;
-      max-width: 440px;
-      margin-left: auto;
-    }
-
-    .photo-slot.wide-slot {
-      aspect-ratio: 4 / 3;
-    }
-
-    .photo-slot.square-slot {
-      aspect-ratio: 1 / 1;
-      border-radius: var(--radius-md);
-      padding: 20px;
-    }
-
-    .photo-slot.square-slot::before {
-      inset: 10px;
-      border-radius: calc(var(--radius-md) - 8px);
-    }
-
-    .slot-art {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
       pointer-events: none;
       opacity: 0.24;
+      color: var(--coffee);
     }
 
-    .slot-inner {
-      position: relative;
-      z-index: 1;
+    .hero-sticker {
+      position: absolute;
+      bottom: -18px;
+      left: -12px;
+      background: var(--coffee);
+      color: var(--cream);
+      padding: 12px 18px;
+      border-radius: 18px;
       display: flex;
-      flex-direction: column;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
+      box-shadow: 0 12px 26px rgba(43, 28, 20, 0.22);
+      z-index: 3;
+      border: 1px solid rgba(250, 245, 238, 0.14);
     }
 
-    .slot-icon {
-      width: 54px;
-      height: 54px;
-      border-radius: 50%;
-      border: 1px solid var(--border-strong);
-      background: rgba(21, 14, 10, 0.65);
+    .hero-sticker strong {
+      font-family: 'Fraunces', serif;
+      display: block;
+      font-size: 0.96rem;
+      line-height: 1.15;
+    }
+
+    .hero-sticker span {
+      font-size: 0.78rem;
+      color: var(--sand);
+    }
+
+    /* Section Dividers */
+    .divider {
       display: flex;
       align-items: center;
       justify-content: center;
-      color: var(--caramel-light);
+      gap: 18px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 8px 24px;
+      color: var(--caramel);
+      opacity: 0.8;
     }
 
-    .slot-label {
-      font-family: var(--font-display);
-      font-size: 1.05rem;
-      color: var(--cream);
-      letter-spacing: 0.01em;
+    .divider-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--sand-dark), transparent);
     }
 
-    .slot-sub {
-      font-size: 0.82rem;
-      color: var(--muted);
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+    /* Generic Section Padding */
+    section.block {
+      padding: 84px 0;
+      position: relative;
     }
 
-    /* KARTY USŁUG */
+    .section-sand {
+      background: var(--cream-deep);
+      border-top: 1px solid rgba(210, 189, 162, 0.5);
+      border-bottom: 1px solid rgba(210, 189, 162, 0.5);
+    }
+
+    /* Services */
     .services-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(3, 1fr);
       gap: 24px;
     }
 
     .service-card {
+      background: var(--card);
+      border: 1px solid var(--sand);
+      border-radius: var(--radius-md);
+      padding: 32px 26px;
       position: relative;
       overflow: hidden;
-      background: linear-gradient(165deg, var(--bg-card) 0%, #1F150F 100%);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 32px 28px;
-      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-      box-shadow: var(--shadow-md);
+      box-shadow: var(--shadow-card);
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: -28px;
+      right: -28px;
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(198, 141, 88, 0.14), transparent 70%);
+      pointer-events: none;
     }
 
     .service-card:hover {
       transform: translateY(-5px);
-      border-color: var(--border-strong);
-      box-shadow: var(--shadow-lg);
-    }
-
-    .card-bg-motif {
-      position: absolute;
-      right: -18px;
-      bottom: -18px;
-      width: 120px;
-      height: 120px;
-      opacity: 0.08;
-      color: var(--caramel-light);
-      pointer-events: none;
-      transition: transform 0.4s ease, opacity 0.4s ease;
-    }
-
-    .service-card:hover .card-bg-motif {
-      opacity: 0.16;
-      transform: rotate(-8deg) scale(1.06);
+      border-color: var(--caramel-light);
+      box-shadow: 0 18px 36px rgba(43, 28, 20, 0.1);
     }
 
     .service-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 14px;
-      background: var(--caramel-soft);
-      border: 1px solid rgba(198, 139, 89, 0.32);
-      color: var(--caramel-light);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 22px;
+      width: 58px;
+      height: 58px;
+      border-radius: 18px;
+      background: var(--cream-deep);
+      border: 1px solid var(--sand);
+      color: var(--caramel-dark);
+      display: grid;
+      place-items: center;
+      margin-bottom: 20px;
+      transition: background var(--transition), color var(--transition), transform var(--transition);
+    }
+
+    .service-card:hover .service-icon {
+      background: var(--coffee);
+      color: var(--cream);
+      transform: rotate(-4deg);
     }
 
     .service-card h3 {
-      font-size: 1.4rem;
-      color: var(--cream);
-      margin-bottom: 12px;
+      font-size: 1.32rem;
+      margin-bottom: 10px;
     }
 
     .service-card p {
-      color: var(--sand);
       font-size: 0.96rem;
-      line-height: 1.65;
+      color: var(--coffee-soft);
+      line-height: 1.66;
     }
 
-    /* CENNIK */
+    /* Pricing */
+    .pricing-board {
+      background: var(--card);
+      border: 1px solid var(--sand);
+      border-radius: var(--radius-lg);
+      padding: 40px 44px;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pricing-board::after {
+      content: '';
+      position: absolute;
+      inset: 10px;
+      border: 1px dashed rgba(198, 141, 88, 0.35);
+      border-radius: 20px;
+      pointer-events: none;
+    }
+
     .pricing-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
-    }
-
-    .price-card {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px 44px;
       position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 24px 26px;
-      transition: border-color 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+      z-index: 1;
     }
 
-    .price-card:hover {
-      border-color: var(--border-strong);
-      background: var(--bg-elevated);
-      transform: translateY(-2px);
+    .price-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px dashed var(--sand-dark);
+    }
+
+    .price-item:nth-last-child(-n+2) {
+      border-bottom: none;
+      padding-bottom: 0;
     }
 
     .price-info h3 {
-      font-size: 1.24rem;
-      color: var(--cream);
-      margin-bottom: 6px;
+      font-size: 1.16rem;
+      margin-bottom: 4px;
     }
 
     .price-info p {
-      color: var(--muted);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
+      color: var(--coffee-soft);
     }
 
     .price-tag {
-      font-family: var(--font-display);
-      font-size: 1.28rem;
-      font-style: italic;
-      color: var(--caramel-light);
-      white-space: nowrap;
-      padding: 8px 16px;
+      font-family: 'Fraunces', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--caramel-dark);
+      background: rgba(228, 213, 193, 0.42);
+      padding: 6px 14px;
       border-radius: 999px;
-      background: rgba(198, 139, 89, 0.12);
-      border: 1px solid rgba(198, 139, 89, 0.28);
+      white-space: nowrap;
       flex-shrink: 0;
     }
 
-    .pricing-note {
-      margin-top: 26px;
+    .pricing-disclaimer {
+      margin-top: 28px;
       text-align: center;
       font-size: 0.92rem;
-      color: var(--muted);
+      color: var(--coffee-soft);
       font-style: italic;
     }
 
-    /* DLACZEGO MY */
-    .why-layout {
+    /* Why Us + Photo gallery placeholders */
+    .why-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 0.95fr 1.05fr;
       gap: 48px;
       align-items: center;
+      margin-bottom: 52px;
+    }
+
+    .why-photo-frame {
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-lg);
+      padding: 12px;
+      background: var(--card);
+      border: 1px solid var(--sand);
+      box-shadow: var(--shadow-soft);
     }
 
     .why-list {
       display: grid;
-      gap: 20px;
+      gap: 18px;
     }
 
     .why-item {
-      display: grid;
-      grid-template-columns: 48px 1fr;
+      display: flex;
       gap: 18px;
-      align-items: start;
-      padding: 22px;
+      align-items: flex-start;
+      background: var(--card);
+      border: 1px solid var(--sand);
       border-radius: var(--radius-md);
-      background: rgba(39, 27, 20, 0.65);
-      border: 1px solid var(--border);
-      transition: border-color 0.25s ease, transform 0.25s ease;
+      padding: 20px 22px;
+      box-shadow: var(--shadow-card);
+      transition: transform var(--transition), border-color var(--transition);
     }
 
     .why-item:hover {
-      border-color: var(--border-strong);
       transform: translateX(4px);
+      border-color: var(--caramel-light);
     }
 
     .why-num {
-      width: 48px;
-      height: 48px;
+      font-family: 'Fraunces', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--caramel-dark);
+      background: var(--cream-deep);
+      border: 1px solid var(--sand-dark);
+      min-width: 44px;
+      height: 44px;
       border-radius: 50%;
-      border: 1px solid var(--border-strong);
-      background: var(--caramel-soft);
-      color: var(--caramel-light);
-      font-family: var(--font-display);
-      font-style: italic;
-      font-size: 1.15rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      display: grid;
+      place-items: center;
       flex-shrink: 0;
     }
 
     .why-item h3 {
-      font-size: 1.24rem;
-      margin-bottom: 6px;
-      color: var(--cream);
+      font-size: 1.16rem;
+      margin-bottom: 4px;
     }
 
     .why-item p {
-      color: var(--sand);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
+      color: var(--coffee-soft);
     }
 
-    .gallery-mini {
-      margin-top: 20px;
+    .gallery-strip {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
     }
 
-    .gallery-mini .slot-icon {
-      width: 42px;
-      height: 42px;
+    .gallery-tile {
+      aspect-ratio: 1 / 1;
+      border-radius: var(--radius-md);
+      padding: 8px;
+      background: var(--card);
+      border: 1px solid var(--sand);
+      box-shadow: var(--shadow-card);
+      transition: transform var(--transition), box-shadow var(--transition);
     }
 
-    .gallery-mini .slot-label {
+    .gallery-tile:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 30px rgba(43, 28, 20, 0.1);
+    }
+
+    .gallery-tile .photo-placeholder {
+      border-radius: 14px;
+      padding: 14px;
+      gap: 8px;
+    }
+
+    .gallery-tile .ph-icon {
+      width: 40px;
+      height: 40px;
+    }
+
+    .gallery-tile .ph-label {
       font-size: 0.88rem;
     }
 
-    .gallery-mini .slot-sub {
-      font-size: 0.7rem;
-    }
-
-    /* OPINIE */
-    .reviews-badge {
+    /* Reviews */
+    .demo-badge {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 8px 16px;
-      border-radius: 999px;
-      background: rgba(245, 233, 220, 0.05);
-      border: 1px solid var(--border-strong);
-      color: var(--sand);
       font-size: 0.82rem;
-      letter-spacing: 0.04em;
-      margin-top: 12px;
+      font-weight: 700;
+      color: var(--coffee-mid);
+      background: var(--card);
+      border: 1px dashed var(--caramel);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-top: 10px;
     }
 
     .reviews-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(3, 1fr);
       gap: 24px;
     }
 
     .review-card {
-      position: relative;
-      background: linear-gradient(170deg, var(--bg-card) 0%, #1C130E 100%);
-      border: 1px solid var(--border);
+      background: var(--card);
+      border: 1px solid var(--sand);
       border-radius: var(--radius-md);
-      padding: 32px 28px;
+      padding: 30px 26px;
+      box-shadow: var(--shadow-card);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 22px;
-      box-shadow: var(--shadow-md);
-      transition: transform 0.3s ease, border-color 0.3s ease;
+      position: relative;
+      transition: transform var(--transition);
     }
 
     .review-card:hover {
       transform: translateY(-4px);
-      border-color: var(--border-strong);
     }
 
     .quote-mark {
-      font-family: var(--font-display);
+      font-family: 'Fraunces', serif;
       font-size: 3.4rem;
-      line-height: 0.7;
-      color: var(--caramel);
+      line-height: 0.8;
+      color: var(--caramel-light);
       opacity: 0.65;
       margin-bottom: 10px;
     }
 
     .review-text {
-      color: var(--cream);
-      font-size: 1rem;
-      line-height: 1.72;
+      font-size: 0.98rem;
+      color: var(--coffee-mid);
+      line-height: 1.7;
+      margin-bottom: 22px;
       font-style: italic;
-      font-family: var(--font-display);
     }
 
     .review-author {
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
       display: flex;
       align-items: center;
       gap: 12px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--sand);
     }
 
-    .author-dot {
-      width: 36px;
-      height: 36px;
+    .author-avatar {
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
-      background: var(--caramel-soft);
-      border: 1px solid var(--border-strong);
-      color: var(--caramel-light);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--font-display);
-      font-size: 0.95rem;
+      background: var(--cream-deep);
+      border: 1px solid var(--sand-dark);
+      color: var(--coffee);
+      display: grid;
+      place-items: center;
+      font-family: 'Fraunces', serif;
+      font-weight: 700;
       flex-shrink: 0;
     }
 
     .author-name {
       font-weight: 700;
-      color: var(--cream);
-      font-size: 0.96rem;
+      color: var(--coffee);
+      font-size: 0.95rem;
     }
 
-    .author-meta {
-      font-size: 0.82rem;
-      color: var(--muted);
+    .author-tag {
+      font-size: 0.8rem;
+      color: var(--coffee-soft);
     }
 
-    /* KONTAKT */
-    .contact-layout {
+    /* Contact */
+    .contact-grid {
       display: grid;
       grid-template-columns: 0.92fr 1.08fr;
-      gap: 32px;
+      gap: 36px;
       align-items: stretch;
     }
 
     .contact-card {
-      background: linear-gradient(160deg, var(--bg-card), #1D140F);
-      border: 1px solid var(--border);
+      background: var(--coffee);
+      color: var(--cream);
       border-radius: var(--radius-lg);
-      padding: 36px 32px;
-      box-shadow: var(--shadow-lg);
+      padding: 40px 34px;
+      position: relative;
+      overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 28px;
+      box-shadow: var(--shadow-soft);
     }
 
-    .contact-items {
+    .contact-card h3 {
+      color: var(--cream);
+      font-size: 1.9rem;
+      margin-bottom: 10px;
+    }
+
+    .contact-card > div > p {
+      color: var(--sand);
+      margin-bottom: 28px;
+    }
+
+    .contact-list {
       display: grid;
-      gap: 22px;
+      gap: 18px;
+      margin-bottom: 32px;
     }
 
-    .contact-item {
+    .contact-row {
       display: flex;
       align-items: flex-start;
-      gap: 16px;
+      gap: 14px;
     }
 
-    .contact-icon {
-      width: 46px;
-      height: 46px;
+    .contact-ico {
+      width: 44px;
+      height: 44px;
       border-radius: 14px;
-      background: var(--caramel-soft);
-      border: 1px solid rgba(198, 139, 89, 0.3);
+      background: rgba(250, 245, 238, 0.1);
+      border: 1px solid rgba(228, 213, 193, 0.22);
       color: var(--caramel-light);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      display: grid;
+      place-items: center;
       flex-shrink: 0;
     }
 
     .contact-label {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       text-transform: uppercase;
       letter-spacing: 0.14em;
-      color: var(--muted);
-      margin-bottom: 4px;
+      color: var(--sand-dark);
+      margin-bottom: 2px;
     }
 
-    .contact-value {
-      font-size: 1.08rem;
-      font-weight: 600;
+    .contact-val {
       color: var(--cream);
+      font-weight: 600;
+      font-size: 1.05rem;
+      text-decoration: none;
       word-break: break-word;
     }
 
-    .contact-value a {
-      transition: color 0.2s ease;
-    }
-
-    .contact-value a:hover {
+    .contact-val:hover {
       color: var(--caramel-light);
     }
 
-    .map-wrapper {
+    .map-card {
+      background: var(--card);
+      border: 1px solid var(--sand);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      box-shadow: var(--shadow-soft);
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
 
     .map-frame {
       width: 100%;
-      min-height: 360px;
-      flex: 1;
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      border: 1px solid var(--border-strong);
-      background: var(--bg-card);
-      box-shadow: var(--shadow-lg);
-    }
-
-    .map-frame iframe {
-      display: block;
-      width: 100%;
       height: 100%;
       min-height: 360px;
       border: 0;
-      filter: sepia(0.22) contrast(0.95) brightness(0.92);
+      border-radius: 18px;
+      display: block;
     }
 
-    /* STOPKA */
+    .map-action {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    /* Footer */
     footer {
-      border-top: 1px solid var(--border);
-      background: #110B08;
-      padding: 46px 0 38px;
-      margin-top: 40px;
+      background: #23160F;
+      color: var(--sand);
+      padding: 52px 0 32px;
+      border-top: 3px solid var(--caramel);
     }
 
     .footer-inner {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
       justify-content: space-between;
-      gap: 24px;
-      padding-bottom: 26px;
-      border-bottom: 1px solid rgba(213, 190, 159, 0.1);
+      align-items: flex-start;
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(228, 213, 193, 0.15);
     }
 
-    .footer-links {
+    .footer-brand .brand-name {
+      color: var(--cream);
+    }
+
+    .footer-brand .brand-sub {
+      color: var(--caramel-light);
+    }
+
+    .footer-brand .brand-mark {
+      background: var(--caramel);
+    }
+
+    .footer-brand p {
+      margin-top: 12px;
+      max-width: 34ch;
+      font-size: 0.92rem;
+      color: var(--sand-dark);
+    }
+
+    .footer-nav {
       display: flex;
       flex-wrap: wrap;
-      gap: 20px;
-      font-size: 0.92rem;
-      color: var(--sand);
+      gap: 18px 26px;
     }
 
-    .footer-links a:hover {
+    .footer-nav a {
+      color: var(--sand);
+      text-decoration: none;
+      font-size: 0.94rem;
+      font-weight: 500;
+      transition: color var(--transition);
+    }
+
+    .footer-nav a:hover {
       color: var(--caramel-light);
     }
 
@@ -1031,23 +1093,39 @@
       padding-top: 22px;
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
       justify-content: space-between;
       gap: 12px;
-      color: var(--muted);
-      font-size: 0.86rem;
+      font-size: 0.85rem;
+      color: var(--sand-dark);
     }
 
-    /* STICKY PRZYCISK MOBILE */
+    /* Sticky mobile phone bar */
     .mobile-sticky-call {
       display: none;
+      position: fixed;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      z-index: 95;
+      background: var(--coffee);
+      color: var(--cream);
+      border-radius: 999px;
+      padding: 13px 20px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.96rem;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 14px 30px rgba(43, 28, 20, 0.3);
+      border: 1.5px solid rgba(198, 141, 88, 0.55);
     }
 
-    /* ANIMACJE FADE-IN */
+    /* Scroll Reveal */
     .reveal {
       opacity: 0;
       transform: translateY(22px);
-      transition: opacity 0.7s ease, transform 0.7s ease;
+      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .reveal.visible {
@@ -1055,171 +1133,135 @@
       transform: translateY(0);
     }
 
-    /* RESPONSIVE */
-    @media (max-width: 960px) {
+    /* Responsive */
+    @media (max-width: 1024px) {
       .nav-links {
         gap: 16px;
       }
-      .nav-links a {
-        font-size: 0.86rem;
-      }
       .services-grid,
       .reviews-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(2, 1fr);
       }
-      .why-layout,
-      .contact-layout {
-        grid-template-columns: 1fr;
+      .gallery-strip {
+        grid-template-columns: repeat(2, 1fr);
       }
     }
 
-    @media (max-width: 820px) {
+    @media (max-width: 860px) {
       .nav-links {
         display: none;
       }
-      .hamburger {
+      .menu-toggle {
         display: inline-flex;
+      }
+      .why-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      .price-item:nth-last-child(-n+2) {
+        border-bottom: 1px dashed var(--sand-dark);
+        padding-bottom: 20px;
+      }
+      .price-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
       }
     }
 
     @media (max-width: 768px) {
-      body {
-        padding-bottom: 76px;
+      header {
+        padding: 14px 18px;
       }
-
-      header.nav-bar {
-        padding: 14px 16px;
-        gap: 10px;
-      }
-
-      .brand-text {
-        font-size: 1.05rem;
-      }
-
-      .nav-phone {
-        padding: 8px 13px;
-        font-size: 0.82rem;
-      }
-
       .hero {
         grid-template-columns: 1fr;
         gap: 36px;
-        padding: 36px 20px 44px;
+        padding: 36px 20px 56px;
       }
-
-      .photo-slot.hero-slot {
-        max-width: 100%;
-        aspect-ratio: 4 / 5;
-        margin: 0 auto;
+      .hero-card {
+        max-width: 360px;
       }
-
-      .hero-buttons {
-        flex-direction: column;
-        align-items: stretch;
+      .hero-sticker {
+        left: 8px;
+        bottom: -14px;
       }
-
-      .hero-buttons .btn-primary,
-      .hero-buttons .btn-secondary {
+      .hero-actions {
         width: 100%;
       }
-
-      .section {
-        padding: 62px 0;
+      .hero-actions .btn {
+        flex: 1 1 auto;
       }
-
+      section.block {
+        padding: 60px 0;
+      }
+      .container {
+        padding: 0 18px;
+      }
       .services-grid,
-      .pricing-grid,
       .reviews-grid {
         grid-template-columns: 1fr;
       }
-
-      .price-card {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 14px;
-      }
-
-      .gallery-mini {
-        grid-template-columns: 1fr 1fr 1fr;
-        gap: 10px;
-      }
-
-      .gallery-mini .photo-slot.square-slot {
-        padding: 10px;
-      }
-
-      .gallery-mini .slot-sub {
-        display: none;
-      }
-
-      .contact-card {
+      .pricing-board {
         padding: 28px 22px;
       }
-
-      .map-frame,
-      .map-frame iframe {
-        min-height: 290px;
+      .contact-card {
+        padding: 30px 24px;
       }
-
+      .btn-phone-nav .phone-label {
+        display: none;
+      }
+      .btn-phone-nav {
+        padding: 10px 12px;
+      }
       .mobile-sticky-call {
         display: flex;
-        position: fixed;
-        left: 16px;
-        right: 16px;
-        bottom: 14px;
-        z-index: 950;
-        align-items: center;
-        justify-content: center;
-        gap: 10px;
-        padding: 14px 20px;
-        border-radius: 999px;
-        background: linear-gradient(135deg, var(--caramel-light), var(--caramel));
-        color: #160F0B;
-        font-weight: 700;
-        font-size: 0.96rem;
-        text-decoration: none;
-        box-shadow: 0 12px 30px rgba(8, 4, 2, 0.55);
+      }
+      body {
+        padding-bottom: 76px;
+      }
+      .map-action .btn {
+        width: 100%;
       }
     }
 
     @media (max-width: 480px) {
-      .nav-phone-text {
-        display: none;
+      .hero-actions .btn {
+        width: 100%;
       }
-      .nav-phone {
-        width: 40px;
-        height: 40px;
-        padding: 0;
-        justify-content: center;
+      .brand-name {
+        font-size: 1.02rem;
       }
-      .gallery-mini {
-        grid-template-columns: 1fr;
+      .brand-sub {
+        font-size: 0.65rem;
       }
-      .gallery-mini .photo-slot.square-slot {
-        aspect-ratio: 4 / 3;
-      }
-      .gallery-mini .slot-sub {
-        display: block;
+      .gallery-strip {
+        gap: 12px;
       }
     }
   </style>
 <style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
 <body>
 
-  <!-- NAWIGACJA -->
-  <div class="site-header">
-    <header class="nav-bar">
-      <a href="#top" class="brand" aria-label="Cukiernia Asteria — strona główna">
+  <!-- Navigation -->
+  <div class="nav-shell" id="navShell">
+    <header>
+      <a href="#start" class="brand" aria-label="Cukiernia Asteria – strona główna">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 3l1.9 5.3L19 10.2l-5.1 1.9L12 17.5l-1.9-5.4L5 10.2l5.1-1.9L12 3z"/>
-            <path d="M7 20h10"/>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3c2 3 6 4 6 9a6 6 0 1 1-12 0c0-5 4-6 6-9Z"/>
+            <path d="M9.5 14.5c1.5 1 3.5 1 5 0"/>
           </svg>
         </span>
-        <span class="brand-text">Cukiernia <em>Asteria</em></span>
+        <span class="brand-text">
+          <span class="brand-name">Cukiernia Asteria</span>
+          <span class="brand-sub">Czechowice-Dziedzice</span>
+        </span>
       </a>
 
-      <nav aria-label="Menu główne">
+      <nav aria-label="Nawigacja główna">
         <ul class="nav-links">
           <li><a href="#uslugi">Usługi</a></li>
           <li><a href="#cennik">Cennik</a></li>
@@ -1230,13 +1272,13 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="tel:530202302" class="nav-phone" aria-label="Zadzwoń: 530 202 302">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        <a href="tel:+48530202302" class="btn-phone-nav" aria-label="Zadzwoń: 530 202 302">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92Z"/>
           </svg>
-          <span class="nav-phone-text">530 202 302</span>
+          <span class="phone-label">530 202 302</span>
         </a>
-        <button class="hamburger" id="menuToggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileMenu">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileDrawer">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
             <line x1="4" y1="7" x2="20" y2="7"/>
             <line x1="4" y1="12" x2="20" y2="12"/>
@@ -1246,472 +1288,443 @@
       </div>
     </header>
 
-    <nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobilne">
-      <ul>
-        <li><a href="#uslugi">Usługi</a></li>
-        <li><a href="#cennik">Cennik</a></li>
-        <li><a href="#dlaczego-my">Dlaczego my</a></li>
-        <li><a href="#opinie">Opinie</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
-      </ul>
-    </nav>
+    <div class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobilne">
+      <a href="#uslugi">Usługi</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#dlaczego-my">Dlaczego my</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
   </div>
 
-  <main id="top">
-    <!-- HERO -->
-    <div class="hero-wrapper">
-      <!-- Ręcznie rysowane plamki i ziarna kawy -->
-      <svg class="hero-blob hero-blob-1" viewBox="0 0 240 240" fill="none" aria-hidden="true">
-        <path d="M56 34c42-22 108-18 134 26 26 44 12 108-34 134-46 26-112 8-132-38C4 110 14 56 56 34z" stroke="#C68B59" stroke-width="1" stroke-dasharray="4 6"/>
-        <ellipse cx="96" cy="96" rx="16" ry="22" transform="rotate(-24 96 96)" stroke="#DFAA77" stroke-width="1.3"/>
-        <path d="M89 76c7 12 6 24 14 39" stroke="#DFAA77" stroke-width="1.2" stroke-linecap="round"/>
-      </svg>
-      <svg class="hero-blob hero-blob-2" viewBox="0 0 220 220" fill="none" aria-hidden="true">
-        <circle cx="110" cy="110" r="82" stroke="#C68B59" stroke-width="1" stroke-dasharray="3 8"/>
-        <circle cx="145" cy="70" r="6" fill="#C68B59" opacity="0.45"/>
-        <circle cx="72" cy="148" r="4" fill="#DFAA77" opacity="0.5"/>
-      </svg>
-
-      <section class="hero">
-        <div class="hero-content">
-          <div class="eyebrow">Cukiernia &amp; Wypieki · Czechowice-Dziedzice</div>
-          <h1 class="hero-title">Słodkie chwile pieczone z <em>sercem</em></h1>
+  <main>
+    <!-- Hero -->
+    <section class="hero-wrap" id="start">
+      <div class="hero">
+        <div class="hero-content reveal visible">
+          <span class="eyebrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2c2.5 3.5 7 5 7 10a7 7 0 0 1-14 0c0-5 4.5-6.5 7-10Z"/>
+            </svg>
+            Cukiernia &amp; Wypieki · Czechowice-Dziedzice
+          </span>
+          <h1>Słodkie chwile, <em>pieczone</em> z sercem</h1>
           <p class="hero-desc">
-            W Cukierni Asteria przy ul. Traugutta 29 tworzymy pachnące wypieki, klasyczne ciasta oraz torty na zamówienie. Połączenie ciepłego, rzemieślniczego klimatu, sprawdzonych smaków i starannego wykończenia każdego detalu.
+            Cukiernia Asteria przy ul. Traugutta 29 w Czechowicach-Dziedzicach. Zapraszamy na domowe ciasta, kruche wypieki, torty okolicznościowe i słodkie dodatki, które umilą każdą kawę i rodzinne spotkanie.
           </p>
-          <div class="hero-buttons">
-            <a href="tel:530202302" class="btn-primary">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          <div class="hero-actions">
+            <a href="tel:+48530202302" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92Z"/>
               </svg>
               Zadzwoń teraz
             </a>
-            <a href="#uslugi" class="btn-secondary">Poznaj ofertę</a>
+            <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
           </div>
-          <div class="hero-meta">
-            <span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                <circle cx="12" cy="10" r="3"/>
-              </svg>
-              ul. Traugutta 29, Czechowice-Dziedzice
-            </span>
-            <span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                <polyline points="22,6 12,13 2,6"/>
-              </svg>
-              cukiernia.asteria@wp.pl
-            </span>
+          <div class="hero-note">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color: var(--caramel-dark); flex-shrink: 0;" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span><strong>ul. Traugutta 29</strong>, Czechowice-Dziedzice · Zamówienia telefoniczne: <strong>530 202 302</strong></span>
           </div>
         </div>
 
-        <div class="hero-visual">
-          <div class="photo-slot hero-slot" role="img" aria-label="Miejsce na Twoje zdjęcie — główna fotografia wypieków Cukierni Asteria">
-            <!-- Line-art w tle zaślepki -->
-            <svg class="slot-art" viewBox="0 0 360 480" fill="none" aria-hidden="true">
-              <path d="M92 310h176l-18 68H110l-18-68z" stroke="#DFAA77" stroke-width="1.4" stroke-linejoin="round"/>
-              <path d="M78 310c0-38 30-56 54-56 14 0 22 10 48 10s34-10 48-10c24 0 54 18 54 56" stroke="#DFAA77" stroke-width="1.4"/>
-              <path d="M126 254c-4-32 18-56 54-56s58 24 54 56" stroke="#C68B59" stroke-width="1.3"/>
-              <path d="M180 198v-28m0-12a8 8 0 1 0 0-16 8 8 0 0 0 0 16z" stroke="#DFAA77" stroke-width="1.3"/>
-              <path d="M108 118c0-18 16-24 16-42M140 124c0-16 14-22 14-36M228 112c0-14 12-20 12-34" stroke="#C68B59" stroke-width="1.2" stroke-linecap="round"/>
-              <circle cx="72" cy="180" r="18" stroke="#C68B59" stroke-width="1" stroke-dasharray="3 4"/>
-              <ellipse cx="292" cy="182" rx="12" ry="17" transform="rotate(20 292 182)" stroke="#DFAA77" stroke-width="1.2"/>
-              <path d="M286 167c5 9 4 19 10 29" stroke="#DFAA77" stroke-width="1"/>
-            </svg>
-            <div class="slot-inner">
-              <span class="slot-icon" aria-hidden="true">
+        <div class="hero-visual reveal visible">
+          <svg class="hero-blob" viewBox="0 0 420 500" fill="none" aria-hidden="true">
+            <path d="M76 58C144 10 288 8 354 78C420 148 412 314 342 404C272 494 134 484 68 410C2 336 8 106 76 58Z" fill="#E9DAC6"/>
+            <circle cx="48" cy="112" r="14" stroke="#A96B35" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <circle cx="382" cy="390" r="18" stroke="#6C5244" stroke-width="1.4" opacity="0.5"/>
+          </svg>
+
+          <div class="hero-card">
+            <div class="photo-placeholder">
+              <!-- Decorative coffee bean & croissant line art -->
+              <svg class="ph-decor" style="top: 18px; left: 18px;" width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+                <path d="M14 28c0-9 10-16 18-10 4 3 4 10 0 14-6 6-18 4-18-4Z"/>
+                <path d="M17 27c6 1 10-3 14-8"/>
+              </svg>
+              <svg class="ph-decor" style="bottom: 18px; right: 18px;" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+                <path d="M10 26h22v7a7 7 0 0 1-7 7h-8a7 7 0 0 1-7-7v-7Z"/>
+                <path d="M32 28h3a4 4 0 0 1 0 8h-3"/>
+                <path d="M16 19c0-3 2-3 2-6M22 19c0-3 2-3 2-6M28 19c0-3 2-3 2-6"/>
+              </svg>
+
+              <span class="ph-icon" aria-hidden="true">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
-                  <circle cx="12" cy="13" r="4"/>
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/>
+                  <circle cx="12" cy="13" r="3"/>
                 </svg>
               </span>
-              <span class="slot-label">Miejsce na Twoje zdjęcie</span>
-              <span class="slot-sub">Fotografia główna · 3:4</span>
+              <span class="ph-label">Miejsce na Twoje zdjęcie</span>
+              <span class="ph-sub">np. witryna z wypiekami lub tort</span>
+            </div>
+          </div>
+
+          <div class="hero-sticker">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color: var(--caramel-light);" aria-hidden="true">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8Z"/>
+              <line x1="6" y1="2" x2="6" y2="4"/>
+              <line x1="10" y1="2" x2="10" y2="4"/>
+              <line x1="14" y1="2" x2="14" y2="4"/>
+            </svg>
+            <div>
+              <strong>Cukiernia Asteria</strong>
+              <span>Wypieki &amp; słodkości</span>
             </div>
           </div>
         </div>
-      </section>
-    </div>
+      </div>
+    </section>
 
-    <!-- DIVIDER LINE-ART: ROGALIK -->
+    <!-- Ornamental Divider -->
     <div class="divider" aria-hidden="true">
-      <svg width="36" height="24" viewBox="0 0 36 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M4 16c1-6 6-11 14-11s13 5 14 11c-4 3-9 2-14 0-5 2-10 3-14 0z"/>
-        <path d="M12 6l-2 10M18 5v11M24 6l2 10"/>
+      <span class="divider-line"></span>
+      <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="16" cy="16" rx="7" ry="11" transform="rotate(28 16 16)"/>
+        <path d="M11 23c3-4 7-10 10-14"/>
       </svg>
+      <span class="divider-line"></span>
     </div>
 
-    <!-- USŁUGI -->
-    <section class="section reveal" id="uslugi">
+    <!-- Services -->
+    <section class="block" id="uslugi">
       <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">Nasza oferta</div>
-          <h2 class="section-title">Rzemieślnicze wypieki na <span class="accent">każdą porę</span></h2>
-          <p class="section-lead">
-            Od porannego rogalika do filiżanki kawy po elegancki tort na rodzinną uroczystość. Wybierz słodkości dopasowane do swoich potrzeb.
+        <div class="section-header center reveal">
+          <span class="eyebrow">Nasza oferta</span>
+          <h2 class="section-title">Rzemieślnicze <span class="accent">wypieki</span> na każdą okazję</h2>
+          <p class="section-subtitle">
+            Przygotowujemy słodkości, które łączą prostotę domowych przepisów z estetyką nowoczesnej cukierni. Wybierz ulubione wypieki dla siebie lub zamów je na przyjęcie.
           </p>
         </div>
 
         <div class="services-grid">
-          <article class="service-card">
-            <svg class="card-bg-motif" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="50" cy="50" r="36"/>
-              <path d="M22 50h56M50 14v72"/>
-            </svg>
+          <article class="service-card reveal">
             <div class="service-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/>
                 <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/>
                 <path d="M2 21h20"/>
-                <path d="M7 8v3M12 8v3M17 8v3"/>
-                <path d="M7 4h.01M12 4h.01M17 4h.01"/>
+                <path d="M12 7v4"/>
+                <path d="M12 3a1 1 0 0 1 1 1c0 .8-1 2-1 2s-1-1.2-1-2a1 1 0 0 1 1-1Z"/>
               </svg>
             </div>
             <h3>Torty okolicznościowe</h3>
-            <p>Torty urodzinowe, komunijne, weselne i na spotkania rodzinne. Dopasowujemy smak kremów, biszkoptu oraz wykończenie do charakteru przyjęcia.</p>
+            <p>Urodziny, chrzciny, komunie czy jubileusze — przygotowujemy torty o harmonijnym smaku i estetycznym, dopasowanym wykończeniu.</p>
           </article>
 
-          <article class="service-card">
-            <svg class="card-bg-motif" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M18 72L52 24l30 48H18z"/>
-              <path d="M26 56h48"/>
-            </svg>
+          <article class="service-card reveal">
             <div class="service-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 14l9-9 9 9"/>
-                <path d="M3 14v5h18v-5"/>
-                <path d="M3 14h18"/>
-                <path d="M12 5a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19h16v-7L12 5 4 12v7Z"/>
+                <path d="M4 14c4 1 12 1 16 0"/>
+                <path d="M4 17c4 1 12 1 16 0"/>
               </svg>
             </div>
-            <h3>Ciasta domowe i tarty</h3>
-            <p>Serniki, szarlotki, makowce, ciasta czekoladowe oraz kruche tarty z owocami. Doskonałe na niedzielny stół i spotkanie z bliskimi.</p>
+            <h3>Ciasta domowe i na blachy</h3>
+            <p>Klasyczne serniki, szarlotki, ciasta z kremem i owocami — idealne na weekend, święta lub spotkanie w gronie bliskich.</p>
           </article>
 
-          <article class="service-card">
-            <svg class="card-bg-motif" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M16 64c4-22 20-34 34-34s30 12 34 34c-12 8-22 6-34 0-12 6-22 8-34 0z"/>
-            </svg>
+          <article class="service-card reveal">
             <div class="service-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 15c1-5 4-9 9-9s8 4 9 9c-3 2-6 1.5-9 0-3 1.5-6 2-9 0z"/>
-                <path d="M8 7l-1.5 7.5M12 6v9M16 7l1.5 7.5"/>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.6 13.11l5.79-3.21c1.89-1.05 4.79 1.78 3.71 3.71l-3.22 5.81C8.8 23.16.79 15.23 4.6 13.11Z"/>
+                <path d="M10.5 9.5 14 4c1 0 4 2 4 4l-3.5 3.5"/>
+                <path d="M14.5 13.5 20 10c0 1 2 4 0 5l-5.5 3.5"/>
               </svg>
             </div>
-            <h3>Wypieki śniadaniowe</h3>
-            <p>Rogaliki, drożdżówki, bułeczki cynamonowe i maślane wypieki na dobry początek dnia. Świetnie smakują w towarzystwie aromatycznej kawy.</p>
+            <h3>Drobne wypieki i drożdżówki</h3>
+            <p>Aromatyczne rogaliki, bułeczki słodkie i kruche ciasteczka, które doskonale smakują rano i do popołudniowej filiżanki kawy.</p>
           </article>
 
-          <article class="service-card">
-            <svg class="card-bg-motif" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <ellipse cx="50" cy="50" rx="22" ry="34" transform="rotate(-22 50 50)"/>
-              <path d="M40 20c10 18 8 38 20 60"/>
-            </svg>
+          <article class="service-card reveal">
             <div class="service-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
-                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
-                <line x1="6" y1="2" x2="6" y2="4"/>
-                <line x1="10" y1="2" x2="10" y2="4"/>
-                <line x1="14" y1="2" x2="14" y2="4"/>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8Z"/>
+                <path d="M6 2v2M10 2v2M14 2v2"/>
               </svg>
             </div>
-            <h3>Ciastka porcjowe i desery</h3>
-            <p>Babeczki, eklerki, tartaletki oraz drobne wypieki deserowe idealne do popołudniowej kawy lub jako słodki upominek.</p>
+            <h3>Słodkości do kawy</h3>
+            <p>Deserowe tartaletki, babeczki oraz porcjowane ciasta, które tworzą przytulny zestaw na chwilę wytchnienia w ciągu dnia.</p>
           </article>
 
-          <article class="service-card">
-            <svg class="card-bg-motif" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <rect x="20" y="34" width="60" height="44" rx="8"/>
-              <path d="M34 34v-8a16 16 0 0 1 32 0v8"/>
-            </svg>
+          <article class="service-card reveal">
             <div class="service-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="20 12 20 22 4 22 4 12"/>
-                <rect x="2" y="7" width="20" height="5"/>
-                <line x1="12" y1="22" x2="12" y2="7"/>
-                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/>
-                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 12h12l-1.5 8h-9L6 12Z"/>
+                <path d="M5 12c0-2.2 1.8-4 4-4 .4-1.7 1.8-3 3.5-3S15.6 6.3 16 8c2.2 0 4 1.8 4 4"/>
+                <circle cx="12" cy="4" r="1"/>
               </svg>
             </div>
-            <h3>Słodkie stoły i paczki</h3>
-            <p>Przygotowujemy zestawy wypieków na uroczystości rodzinne, przyjęcia oraz wydarzenia firmowe — elegancko skomponowane i gotowe do podania.</p>
+            <h3>Słodkie stoły i zestawy</h3>
+            <p>Zróżnicowane paczki ciast oraz zestawy deserów na uroczystości rodzinne, przyjęcia domowe i firmowe spotkania.</p>
           </article>
 
-          <article class="service-card">
-            <svg class="card-bg-motif" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M50 18l8 22 22 8-22 8-8 22-8-22-22-8 22-8 8-22z"/>
-            </svg>
+          <article class="service-card reveal">
             <div class="service-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21c4.5-4.5 7-7.7 7-11a7 7 0 1 0-14 0c0 3.3 2.5 6.5 7 11Z"/>
+                <path d="M9 10.5l2 2 4-4"/>
               </svg>
             </div>
-            <h3>Wypieki sezonowe</h3>
-            <p>Pączki, faworki, mazurki, baby i świąteczne pierniki tworzone według sezonowego kalendarza smaków — na wyjątkowe dni w roku.</p>
+            <h3>Wypieki na indywidualne zamówienie</h3>
+            <p>Ustalamy smak, wielkość i wygląd wypieku zgodnie z Twoimi potrzebami — wystarczy zadzwonić lub napisać wiadomość.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- DIVIDER LINE-ART: FILIŻANKA Z PARĄ -->
-    <div class="divider" aria-hidden="true">
-      <svg width="32" height="26" viewBox="0 0 32 26" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M6 12h16v6a5 5 0 0 1-5 5h-6a5 5 0 0 1-5-5v-6z"/>
-        <path d="M22 13h2a3 3 0 0 1 0 6h-2"/>
-        <path d="M10 4c0 2 2 3 0 5M15 3c0 2 2 3 0 5M20 4c0 2 2 3 0 5"/>
-      </svg>
-    </div>
-
-    <!-- CENNIK -->
-    <section class="section section-alt reveal" id="cennik">
+    <!-- Pricing -->
+    <section class="block section-sand" id="cennik">
       <div class="container">
-        <div class="section-head center">
-          <div class="eyebrow">Cennik orientacyjny</div>
-          <h2 class="section-title">Przejrzyste ceny <span class="accent">wypieków</span></h2>
-          <p class="section-lead">
-            Poniżej znajdziesz orientacyjne ceny najpopularniejszych propozycji. Ostateczny koszt zamówienia zależy od wielkości, smaku oraz zdobień.
+        <div class="section-header center reveal">
+          <span class="eyebrow">Cennik</span>
+          <h2 class="section-title">Przejrzyste <span class="accent">ceny</span> wypieków</h2>
+          <p class="section-subtitle">
+            Poniżej znajdziesz przykładowe propozycje z naszej oferty wraz z orientacyjnymi widełkami cenowymi.
           </p>
         </div>
 
-        <div class="pricing-grid">
-          <div class="price-card">
-            <div class="price-info">
-              <h3>Tort okolicznościowy (ok. 1 kg)</h3>
-              <p>Klasyczny lub nowoczesny tort z wybranym kremem i dekoracją.</p>
+        <div class="pricing-board reveal">
+          <div class="pricing-grid">
+            <div class="price-item">
+              <div class="price-info">
+                <h3>Kawałek ciasta domowego</h3>
+                <p>Sernik, szarlotka, ciasto z kremem lub sezonowymi owocami</p>
+              </div>
+              <span class="price-tag">od 12 zł</span>
             </div>
-            <div class="price-tag">od 120 zł</div>
+
+            <div class="price-item">
+              <div class="price-info">
+                <h3>Drożdżówka / rogalik</h3>
+                <p>Puszyste, aromatyczne wypieki idealne na co dzień i do kawy</p>
+              </div>
+              <span class="price-tag">od 6 zł</span>
+            </div>
+
+            <div class="price-item">
+              <div class="price-info">
+                <h3>Babeczka / tartaletka</h3>
+                <p>Porcjowany deser z delikatnym kremem lub owocową nutą</p>
+              </div>
+              <span class="price-tag">od 11 zł</span>
+            </div>
+
+            <div class="price-item">
+              <div class="price-info">
+                <h3>Kruche ciasteczka (1 kg)</h3>
+                <p>Ręcznie formowane zestawy ciastek na stół lub prezent</p>
+              </div>
+              <span class="price-tag">od 65 zł</span>
+            </div>
+
+            <div class="price-item">
+              <div class="price-info">
+                <h3>Cała blacha ciasta</h3>
+                <p>Świetny wybór na święta, przyjęcie lub rodzinny obiad</p>
+              </div>
+              <span class="price-tag">od 110 zł</span>
+            </div>
+
+            <div class="price-item">
+              <div class="price-info">
+                <h3>Tort okolicznościowy (1 kg)</h3>
+                <p>Kompozycja smakowa i dekoracja dopasowana do uroczystości</p>
+              </div>
+              <span class="price-tag">od 130 zł</span>
+            </div>
           </div>
 
-          <div class="price-card">
-            <div class="price-info">
-              <h3>Ciasto domowe (blacha / kg)</h3>
-              <p>Sernik, szarlotka, makowiec lub ciasto czekoladowe na wynos.</p>
-            </div>
-            <div class="price-tag">od 65 zł</div>
-          </div>
-
-          <div class="price-card">
-            <div class="price-info">
-              <h3>Tarta z owocami lub kremem</h3>
-              <p>Kruchy spód, delikatny krem i sezonowe dodatki owocowe.</p>
-            </div>
-            <div class="price-tag">od 75 zł</div>
-          </div>
-
-          <div class="price-card">
-            <div class="price-info">
-              <h3>Porcja ciasta na miejscu / wynos</h3>
-              <p>Pojedynczy kawałek świeżego wypieku do popołudniowej kawy.</p>
-            </div>
-            <div class="price-tag">od 14 zł</div>
-          </div>
-
-          <div class="price-card">
-            <div class="price-info">
-              <h3>Drożdżówki i rogaliki</h3>
-              <p>Codzienne wypieki śniadaniowe z nadzieniem lub posypką.</p>
-            </div>
-            <div class="price-tag">od 6 zł</div>
-          </div>
-
-          <div class="price-card">
-            <div class="price-info">
-              <h3>Zestaw ciastek deserowych (10 szt.)</h3>
-              <p>Różnorodny wybór tartaletek, babeczek i drobnych wypieków.</p>
-            </div>
-            <div class="price-tag">od 85 zł</div>
-          </div>
+          <p class="pricing-disclaimer">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
         </div>
-
-        <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
       </div>
     </section>
 
-    <!-- DIVIDER LINE-ART: ZIARNO KAWY -->
-    <div class="divider" aria-hidden="true">
-      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
-        <ellipse cx="13" cy="13" rx="7" ry="10" transform="rotate(-24 13 13)"/>
-        <path d="M10 4c4 5 2 11 6 18"/>
+    <!-- Ornamental Divider -->
+    <div class="divider" aria-hidden="true" style="padding-top: 32px;">
+      <span class="divider-line"></span>
+      <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 19c2-7 18-7 20 0-3 4-17 4-20 0Z"/>
+        <path d="M11 14c1-2 9-2 10 0"/>
       </svg>
+      <span class="divider-line"></span>
     </div>
 
-    <!-- DLACZEGO MY -->
-    <section class="section reveal" id="dlaczego-my">
+    <!-- Why Us -->
+    <section class="block" id="dlaczego-my" style="padding-top: 48px;">
       <div class="container">
-        <div class="why-layout">
-          <div>
-            <div class="section-head">
-              <div class="eyebrow">Dlaczego Cukiernia Asteria</div>
-              <h2 class="section-title">Ciepło rzemiosła i <span class="accent">dbałość</span> o smak</h2>
-              <p class="section-lead">
-                Stawiamy na spokojną pracę w rytmie piekarnika, sprawdzone połączenia smaków oraz indywidualną rozmowę przy każdym zamówieniu.
-              </p>
-            </div>
+        <div class="section-header reveal">
+          <span class="eyebrow">Dlaczego my</span>
+          <h2 class="section-title">Ciepło <span class="accent">lokalnej</span> cukierni</h2>
+          <p class="section-subtitle">
+            Stawiamy na smak, prostotę i indywidualne podejście do każdego zamówienia w Czechowicach-Dziedzicach.
+          </p>
+        </div>
 
-            <div class="why-list">
-              <div class="why-item">
-                <div class="why-num">01</div>
-                <div>
-                  <h3>Wypieki przygotowywane na miejscu</h3>
-                  <p>Dbamy o świeżość oferty i spójny, domowy charakter naszych ciast, deserów oraz słodkich przekąsek.</p>
-                </div>
-              </div>
-
-              <div class="why-item">
-                <div class="why-num">02</div>
-                <div>
-                  <h3>Indywidualne podejście do zamówień</h3>
-                  <p>Wspólnie ustalamy wielkość tortu, dobór smaków oraz estetykę wykończenia dopasowaną do okazji.</p>
-                </div>
-              </div>
-
-              <div class="why-item">
-                <div class="why-num">03</div>
-                <div>
-                  <h3>Klasyka i lekka nuta nowoczesności</h3>
-                  <p>Łączymy znane, lubiane wypieki ze staranną, elegancką formą podania idealną także na prezent.</p>
-                </div>
-              </div>
-
-              <div class="why-item">
-                <div class="why-num">04</div>
-                <div>
-                  <h3>Wygodna lokalizacja w mieście</h3>
-                  <p>Znajdziesz nas w Czechowicach-Dziedzicach przy ul. Traugutta 29 — łatwo wstąpić po coś słodkiego po drodze.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div>
-            <div class="photo-slot wide-slot" role="img" aria-label="Miejsce na Twoje zdjęcie — pracownia lub wnętrze cukierni">
-              <svg class="slot-art" viewBox="0 0 400 300" fill="none" aria-hidden="true">
-                <path d="M90 190c14-56 56-90 110-90s96 34 110 90c-36 22-72 16-110 0-38 16-74 22-110 0z" stroke="#DFAA77" stroke-width="1.4"/>
-                <path d="M150 105l-16 80M200 100v90M250 105l16 80" stroke="#C68B59" stroke-width="1.2"/>
-                <circle cx="82" cy="74" r="16" stroke="#C68B59" stroke-width="1" stroke-dasharray="3 5"/>
-                <circle cx="326" cy="84" r="8" fill="#C68B59" opacity="0.28"/>
+        <div class="why-grid">
+          <div class="why-photo-frame reveal">
+            <div class="photo-placeholder">
+              <svg class="ph-decor" style="top: 16px; right: 16px;" width="42" height="42" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+                <circle cx="21" cy="21" r="14" stroke-dasharray="3 4"/>
               </svg>
-              <div class="slot-inner">
-                <span class="slot-icon" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
-                    <circle cx="12" cy="13" r="4"/>
-                  </svg>
-                </span>
-                <span class="slot-label">Miejsce na Twoje zdjęcie</span>
-                <span class="slot-sub">Wnętrze lub witryna · 4:3</span>
+              <span class="ph-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </span>
+              <span class="ph-label">Miejsce na Twoje zdjęcie</span>
+              <span class="ph-sub">np. wnętrze cukierni lub proces wypieku</span>
+            </div>
+          </div>
+
+          <div class="why-list reveal">
+            <div class="why-item">
+              <span class="why-num">01</span>
+              <div>
+                <h3>Rzemieślnicze podejście</h3>
+                <p>Każde ciasto i wypiek przygotowujemy z uważnością na teksturę, aromat oraz estetyczne podanie.</p>
               </div>
             </div>
 
-            <div class="gallery-mini">
-              <div class="photo-slot square-slot" role="img" aria-label="Miejsce na Twoje zdjęcie — tort">
-                <div class="slot-inner">
-                  <span class="slot-icon" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
-                      <circle cx="12" cy="13" r="4"/>
-                    </svg>
-                  </span>
-                  <span class="slot-label">Miejsce na Twoje zdjęcie</span>
-                  <span class="slot-sub">Torty · 1:1</span>
-                </div>
+            <div class="why-item">
+              <span class="why-num">02</span>
+              <div>
+                <h3>Dopasowanie do Twojej okazji</h3>
+                <p>Indywidualnie uzgadniamy wielkość tortów, dobór smaków i zestawów ciast na rodzinne uroczystości.</p>
               </div>
+            </div>
 
-              <div class="photo-slot square-slot" role="img" aria-label="Miejsce na Twoje zdjęcie — ciasta">
-                <div class="slot-inner">
-                  <span class="slot-icon" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
-                      <circle cx="12" cy="13" r="4"/>
-                    </svg>
-                  </span>
-                  <span class="slot-label">Miejsce na Twoje zdjęcie</span>
-                  <span class="slot-sub">Ciasta · 1:1</span>
-                </div>
+            <div class="why-item">
+              <span class="why-num">03</span>
+              <div>
+                <h3>Przyjazny, lokalny kontakt</h3>
+                <p>Jesteśmy na miejscu przy ul. Traugutta 29 — łatwo zadzwonić, dopytać o ofertę i ustalić szczegóły.</p>
               </div>
+            </div>
 
-              <div class="photo-slot square-slot" role="img" aria-label="Miejsce na Twoje zdjęcie — desery">
-                <div class="slot-inner">
-                  <span class="slot-icon" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
-                      <circle cx="12" cy="13" r="4"/>
-                    </svg>
-                  </span>
-                  <span class="slot-label">Miejsce na Twoje zdjęcie</span>
-                  <span class="slot-sub">Desery · 1:1</span>
-                </div>
+            <div class="why-item">
+              <span class="why-num">04</span>
+              <div>
+                <h3>Bogactwo słodkich form</h3>
+                <p>Od drobnych rogalików i ciastek po efektowne torty — wszystko w spójnym, domowym stylu.</p>
               </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo gallery placeholders -->
+        <div class="gallery-strip reveal" aria-label="Galeria zdjęć">
+          <div class="gallery-tile">
+            <div class="photo-placeholder">
+              <span class="ph-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </span>
+              <span class="ph-label">Miejsce na Twoje zdjęcie</span>
+            </div>
+          </div>
+
+          <div class="gallery-tile">
+            <div class="photo-placeholder">
+              <span class="ph-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </span>
+              <span class="ph-label">Miejsce na Twoje zdjęcie</span>
+            </div>
+          </div>
+
+          <div class="gallery-tile">
+            <div class="photo-placeholder">
+              <span class="ph-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </span>
+              <span class="ph-label">Miejsce na Twoje zdjęcie</span>
+            </div>
+          </div>
+
+          <div class="gallery-tile">
+            <div class="photo-placeholder">
+              <span class="ph-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </span>
+              <span class="ph-label">Miejsce na Twoje zdjęcie</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- DIVIDER LINE-ART: KWIAT / GWIAZDKA -->
-    <div class="divider" aria-hidden="true">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
-        <path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3z"/>
-      </svg>
-    </div>
-
-    <!-- OPINIE -->
-    <section class="section section-alt reveal" id="opinie">
+    <!-- Reviews -->
+    <section class="block section-sand" id="opinie">
       <div class="container">
-        <div class="section-head center">
-          <div class="eyebrow">Głos klientów</div>
-          <h2 class="section-title">Słodkie słowa <span class="accent">gości</span></h2>
-          <div class="reviews-badge">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"/>
-              <line x1="12" y1="8" x2="12" y2="12"/>
-              <line x1="12" y1="16" x2="12.01" y2="16"/>
-            </svg>
-            Przykładowe opinie (wersja demonstracyjna)
+        <div class="section-header center reveal">
+          <span class="eyebrow">Opinie klientów</span>
+          <h2 class="section-title">Miłe <span class="accent">słowa</span> naszych gości</h2>
+          <div>
+            <span class="demo-badge">Przykładowe opinie (wersja demonstracyjna)</span>
           </div>
         </div>
 
         <div class="reviews-grid">
-          <article class="review-card">
+          <article class="review-card reveal">
             <div>
-              <div class="quote-mark" aria-hidden="true">„</div>
-              <p class="review-text">Tort zamówiony na rodzinne spotkanie wyglądał niezwykle elegancko, a smak lekkiego kremu zachwycił wszystkich przy stole. Z pewnością wrócimy przy kolejnej okazji.</p>
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <p class="review-text">
+                Sernik i drożdżówki zniknęły ze stołu szybciej, niż zdążyliśmy zaparzyć kawę. Piękny wygląd i bardzo domowy smak.
+              </p>
             </div>
             <div class="review-author">
-              <span class="author-dot" aria-hidden="true">K</span>
+              <span class="author-avatar" aria-hidden="true">K</span>
               <div>
-                <div class="author-name">Katarzyna N.</div>
-                <div class="author-meta">Czechowice-Dziedzice</div>
+                <div class="author-name">Katarzyna M.</div>
+                <div class="author-tag">Przykładowa opinia</div>
               </div>
             </div>
           </article>
 
-          <article class="review-card">
+          <article class="review-card reveal">
             <div>
-              <div class="quote-mark" aria-hidden="true">„</div>
-              <p class="review-text">Przepyszne serniki i kruche tarty. Wypieki mają przyjemny, domowy smak i nie są przesłodzone — idealnie pasują do popołudniowej kawy.</p>
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <p class="review-text">
+                Zamawialiśmy tort na rodzinne spotkanie i cała rodzina była zachwycona. Świetny kontakt telefoniczny i miła obsługa.
+              </p>
             </div>
             <div class="review-author">
-              <span class="author-dot" aria-hidden="true">M</span>
+              <span class="author-avatar" aria-hidden="true">T</span>
               <div>
-                <div class="author-name">Marcin W.</div>
-                <div class="author-meta">Klient lokalny</div>
+                <div class="author-name">Tomasz R.</div>
+                <div class="author-tag">Przykładowa opinia</div>
               </div>
             </div>
           </article>
 
-          <article class="review-card">
+          <article class="review-card reveal">
             <div>
-              <div class="quote-mark" aria-hidden="true">„</div>
-              <p class="review-text">Bardzo miła obsługa i konkretne doradztwo przy wyborze zestawu ciast na uroczystość. Wszystko było świeże, starannie zapakowane i gotowe na czas.</p>
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <p class="review-text">
+                Bardzo przytulne miejsce w Czechowicach-Dziedzicach. Kruche ciasteczka świetnie sprawdziły się jako słodki upominek.
+              </p>
             </div>
             <div class="review-author">
-              <span class="author-dot" aria-hidden="true">A</span>
+              <span class="author-avatar" aria-hidden="true">A</span>
               <div>
-                <div class="author-name">Anna P.</div>
-                <div class="author-meta">Czechowice-Dziedzice</div>
+                <div class="author-name">Anna W.</div>
+                <div class="author-tag">Przykładowa opinia</div>
               </div>
             </div>
           </article>
@@ -1719,166 +1732,201 @@
       </div>
     </section>
 
-    <!-- KONTAKT -->
-    <section class="section reveal" id="kontakt">
+    <!-- Contact -->
+    <section class="block" id="kontakt">
       <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">Kontakt i dojazd</div>
+        <div class="section-header center reveal">
+          <span class="eyebrow">Kontakt</span>
           <h2 class="section-title">Odwiedź nas lub <span class="accent">zadzwoń</span></h2>
-          <p class="section-lead">
-            Masz pytanie o wypieki, dostępność ciast lub wycenę tortu na zamówienie? Skontaktuj się telefonicznie, mailowo albo zajrzyj do nas na ul. Traugutta 29.
+          <p class="section-subtitle">
+            Chcesz zamówić tort, ciasto na przyjęcie albo zapytać o dostępne wypieki? Skontaktuj się z nami bezpośrednio.
           </p>
         </div>
 
-        <div class="contact-layout">
-          <div class="contact-card">
-            <div class="contact-items">
-              <div class="contact-item">
-                <span class="contact-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                  </svg>
-                </span>
-                <div>
-                  <div class="contact-label">Telefon</div>
-                  <div class="contact-value"><a href="tel:530202302">530 202 302</a></div>
-                </div>
-              </div>
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div>
+              <h3>Cukiernia Asteria</h3>
+              <p>Cukiernia i wypieki · Czechowice-Dziedzice</p>
 
-              <div class="contact-item">
-                <span class="contact-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                    <polyline points="22,6 12,13 2,6"/>
-                  </svg>
-                </span>
-                <div>
-                  <div class="contact-label">E-mail</div>
-                  <div class="contact-value"><a href="mailto:cukiernia.asteria@wp.pl">cukiernia.asteria@wp.pl</a></div>
+              <div class="contact-list">
+                <div class="contact-row">
+                  <span class="contact-ico" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92Z"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="contact-label">Telefon</div>
+                    <a href="tel:+48530202302" class="contact-val">530 202 302</a>
+                  </div>
                 </div>
-              </div>
 
-              <div class="contact-item">
-                <span class="contact-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                    <circle cx="12" cy="10" r="3"/>
-                  </svg>
-                </span>
-                <div>
-                  <div class="contact-label">Adres</div>
-                  <div class="contact-value">ul. Traugutta 29<br>Czechowice-Dziedzice</div>
+                <div class="contact-row">
+                  <span class="contact-ico" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="4" width="20" height="16" rx="2"/>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="contact-label">E-mail</div>
+                    <a href="mailto:cukiernia.asteria@wp.pl" class="contact-val">cukiernia.asteria@wp.pl</a>
+                  </div>
+                </div>
+
+                <div class="contact-row">
+                  <span class="contact-ico" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/>
+                      <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="contact-label">Adres</div>
+                    <div class="contact-val">ul. Traugutta 29<br>Czechowice-Dziedzice</div>
+                  </div>
                 </div>
               </div>
             </div>
 
-            <a href="tel:530202302" class="btn-primary">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-              </svg>
-              Zadzwoń i zapytaj o wypieki
-            </a>
+            <div>
+              <a href="tel:+48530202302" class="btn btn-caramel" style="width: 100%;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92Z"/>
+                </svg>
+                Zadzwoń teraz
+              </a>
+            </div>
           </div>
 
-          <div class="map-wrapper">
-            <div class="map-frame">
-              <iframe
-                title="Mapa dojazdu — Cukiernia Asteria, ul. Traugutta 29, Czechowice-Dziedzice"
-                src="https://www.google.com/maps?q=ul.%20Traugutta%2029%2C%20Czechowice-Dziedzice%2C%20Czechowice-Dziedzice&output=embed"
-                loading="lazy"
-                allowfullscreen>
-              </iframe>
+          <div class="map-card reveal">
+            <iframe
+              class="map-frame"
+              title="Mapa dojazdu – Cukiernia Asteria, ul. Traugutta 29, Czechowice-Dziedzice"
+              src="https://www.google.com/maps?q=ul.%20Traugutta%2029%2C%20Czechowice-Dziedzice%2C%20Czechowice-Dziedzice&output=embed"
+              loading="lazy"
+              allowfullscreen>
+            </iframe>
+            <div class="map-action">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=ul.%20Traugutta%2029%2C%20Czechowice-Dziedzice%2C%20Czechowice-Dziedzice"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-secondary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+                Otwórz w Mapach Google
+              </a>
             </div>
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=ul.%20Traugutta%2029%2C%20Czechowice-Dziedzice%2C%20Czechowice-Dziedzice"
-              target="_blank"
-              rel="noopener"
-              class="btn-secondary">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                <polyline points="15 3 21 3 21 9"/>
-                <line x1="10" y1="14" x2="21" y2="3"/>
-              </svg>
-              Otwórz w Mapach Google
-            </a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- STOPKA -->
+  <!-- Footer -->
   <footer>
     <div class="container">
       <div class="footer-inner">
-        <a href="#top" class="brand">
-          <span class="brand-mark" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 3l1.9 5.3L19 10.2l-5.1 1.9L12 17.5l-1.9-5.4L5 10.2l5.1-1.9L12 3z"/>
-              <path d="M7 20h10"/>
-            </svg>
-          </span>
-          <span class="brand-text">Cukiernia <em>Asteria</em></span>
-        </a>
+        <div class="footer-brand">
+          <a href="#start" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3c2 3 6 4 6 9a6 6 0 1 1-12 0c0-5 4-6 6-9Z"/>
+                <path d="M9.5 14.5c1.5 1 3.5 1 5 0"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Cukiernia Asteria</span>
+              <span class="brand-sub">Cukiernia &amp; Wypieki</span>
+            </span>
+          </a>
+          <p>ul. Traugutta 29, Czechowice-Dziedzice<br>Tel.: 530 202 302 · cukiernia.asteria@wp.pl</p>
+        </div>
 
-        <div class="footer-links">
+        <nav class="footer-nav" aria-label="Nawigacja w stopce">
           <a href="#uslugi">Usługi</a>
           <a href="#cennik">Cennik</a>
           <a href="#dlaczego-my">Dlaczego my</a>
           <a href="#opinie">Opinie</a>
           <a href="#kontakt">Kontakt</a>
-        </div>
+        </nav>
       </div>
 
       <div class="footer-bottom">
-        <span>Cukiernia Asteria · ul. Traugutta 29, Czechowice-Dziedzice</span>
-        <span>tel. <a href="tel:530202302">530 202 302</a> · <a href="mailto:cukiernia.asteria@wp.pl">cukiernia.asteria@wp.pl</a></span>
+        <span>© <span id="year">2025</span> Cukiernia Asteria. Wszelkie prawa zastrzeżone.</span>
+        <span>Czechowice-Dziedzice</span>
       </div>
     </div>
   </footer>
 
-  <!-- STICKY PRZYCISK MOBILE -->
-  <a href="tel:530202302" class="mobile-sticky-call" aria-label="Zadzwoń teraz: 530 202 302">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+  <!-- Sticky mobile phone CTA -->
+  <a href="tel:+48530202302" class="mobile-sticky-call" aria-label="Zadzwoń do Cukierni Asteria">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92Z"/>
     </svg>
     Zadzwoń: 530 202 302
   </a>
 
   <script>
-    // Menu mobilne
-    const menuToggle = document.getElementById('menuToggle');
-    const mobileMenu = document.getElementById('mobileMenu');
+    (function () {
+      const navShell = document.getElementById('navShell');
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const yearEl = document.getElementById('year');
 
-    menuToggle.addEventListener('click', () => {
-      const isOpen = mobileMenu.classList.toggle('open');
-      menuToggle.setAttribute('aria-expanded', String(isOpen));
-      menuToggle.setAttribute('aria-label', isOpen ? 'Zamknij menu' : 'Otwórz menu');
-    });
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
 
-    mobileMenu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.remove('open');
-        menuToggle.setAttribute('aria-expanded', 'false');
-        menuToggle.setAttribute('aria-label', 'Otwórz menu');
-      });
-    });
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 12) {
+          navShell.classList.add('scrolled');
+        } else {
+          navShell.classList.remove('scrolled');
+        }
+      }, { passive: true });
 
-    // Fade-in przy przewijaniu
-    const revealEls = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver((entries, obs) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            obs.unobserve(entry.target);
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener('click', function () {
+          const isOpen = mobileDrawer.classList.toggle('open');
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        mobileDrawer.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileDrawer.classList.remove('open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        reveals.forEach(function (el) {
+          if (!el.classList.contains('visible')) {
+            observer.observe(el);
           }
         });
-      }, { threshold: 0.12 });
-      revealEls.forEach(el => observer.observe(el));
-    } else {
-      revealEls.forEach(el => el.classList.add('visible'));
-    }
+      } else {
+        reveals.forEach(function (el) {
+          el.classList.add('visible');
+        });
+      }
+    })();
   </script>
 </body>
 </html>
