@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biuro Rachunkowe Kpir Patrycja Morciszek | Księgowość Zabrze</title>
+    <meta name="description" content="Kompleksowe usługi księgowe i prowadzenie KPiR w Zabrzu. Biuro Rachunkowe Patrycja Morciszek – rzetelna obsługa finansowa dla firm. Skontaktuj się z nami: 603 834 227.">
+    
+    <!-- Google Fonts: Manrope + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:ital,wght@0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy-dark: #0f172a;
+            --navy-main: #1e293b;
+            --navy-light: #334155;
+            --gray-bg: #f8fafc;
+            --gray-card: #f1f5f9;
+            --gray-border: #e2e8f0;
+            --gray-text: #64748b;
+            --emerald-accent: #059669;
+            --emerald-hover: #047857;
+            --emerald-light: #ecfdf5;
+            --white: #ffffff;
+            
+            --font-heading: 'Manrope', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            
+            --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.05);
+            --shadow-lg: 0 10px 25px -5px rgba(15, 23, 42, 0.1), 0 8px 10px -6px rgba(15, 23, 42, 0.05);
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--navy-main);
+            background-color: #ffffff;
+            line-height: 1.6;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        /* Container constraints */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Accounting Grid Pattern SVG Background */
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        /* Header Navigation */
+        .site-header {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--gray-border);
+            z-index: 1000;
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 18px 24px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--navy-dark);
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 1.15rem;
+            letter-spacing: -0.02em;
+        }
+
+        .logo-icon {
+            width: 36px;
+            height: 36px;
+            background: var(--navy-dark);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--emerald-accent);
+        }
+
+        .logo span {
+            color: var(--emerald-accent);
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--navy-main);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--emerald-accent);
+        }
+
+        .header-cta {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: all 0.25s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--emerald-accent);
+            color: var(--white);
+            box-shadow: 0 4px 14px rgba(5, 150, 105, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--emerald-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(5, 150, 105, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: var(--gray-card);
+            color: var(--navy-dark);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--gray-border);
+            color: var(--navy-dark);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--navy-dark);
+            color: var(--navy-dark);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--navy-dark);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* Mobile Menu Toggle */
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background-color: var(--navy-dark);
+            margin: 5px 0;
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 64px 0 80px 0;
+            position: relative;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 48px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            background-color: var(--emerald-light);
+            color: var(--emerald-accent);
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 24px;
+        }
+
+        .hero-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            color: var(--navy-dark);
+            margin-bottom: 24px;
+        }
+
+        .accent-italic {
+            color: var(--emerald-accent);
+            font-style: italic;
+        }
+
+        .hero-description {
+            font-size: 1.125rem;
+            color: var(--gray-text);
+            margin-bottom: 36px;
+            max-width: 540px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        /* Visual Graphic Card Right Hero */
+        .hero-visual {
+            position: relative;
+        }
+
+        .hero-card {
+            background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-main) 100%);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hero-card-pattern {
+            position: absolute;
+            top: 0;
+            right: 0;
+            opacity: 0.15;
+        }
+
+        /* Photo Placeholders */
+        .photo-placeholder {
+            width: 100%;
+            background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+            border: 2px dashed #cbd5e1;
+            border-radius: var(--radius-md);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            color: var(--gray-text);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .photo-placeholder:hover {
+            border-color: var(--emerald-accent);
+            background: linear-gradient(135deg, #ecfdf5 0%, #e2e8f0 100%);
+            color: var(--emerald-hover);
+        }
+
+        .photo-placeholder span {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+        }
+
+        .aspect-3-4 {
+            aspect-ratio: 3 / 4;
+            min-height: 380px;
+        }
+
+        .aspect-4-3 {
+            aspect-ratio: 4 / 3;
+            min-height: 260px;
+        }
+
+        .aspect-1-1 {
+            aspect-ratio: 1 / 1;
+        }
+
+        /* Section Styling */
+        .section {
+            padding: 96px 0;
+        }
+
+        .section-alt {
+            background-color: var(--gray-bg);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 64px auto;
+        }
+
+        .section-tag {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--emerald-accent);
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 3.5vw, 2.75rem);
+            font-weight: 800;
+            color: var(--navy-dark);
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 48px;
+            height: 4px;
+            background: var(--emerald-accent);
+            margin: 16px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border: 1px solid var(--gray-border);
+            border-radius: var(--radius-md);
+            padding: 36px 28px;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(5, 150, 105, 0.3);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 12px;
+            background-color: var(--emerald-light);
+            color: var(--emerald-accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .service-card h3 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--navy-dark);
+        }
+
+        .service-card p {
+            color: var(--gray-text);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Pricing Section */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .pricing-card {
+            background: var(--white);
+            border: 1px solid var(--gray-border);
+            border-radius: var(--radius-md);
+            padding: 32px 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .pricing-card:hover {
+            border-color: var(--emerald-accent);
+            box-shadow: var(--shadow-md);
+        }
+
+        .pricing-header h3 {
+            font-family: var(--font-heading);
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+            margin-bottom: 8px;
+        }
+
+        .pricing-header p {
+            font-size: 0.875rem;
+            color: var(--gray-text);
+            margin-bottom: 20px;
+        }
+
+        .pricing-price {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--navy-dark);
+            margin-bottom: 4px;
+        }
+
+        .pricing-price span {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--gray-text);
+        }
+
+        .pricing-disclaimer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--gray-text);
+            font-style: italic;
+            margin-top: 16px;
+        }
+
+        /* Why Us Section */
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .why-us-features {
+            display: grid;
+            gap: 24px;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .feature-icon-box {
+            width: 44px;
+            height: 44px;
+            flex-shrink: 0;
+            background-color: var(--navy-dark);
+            color: var(--emerald-accent);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .feature-item h4 {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+            margin-bottom: 4px;
+        }
+
+        .feature-item p {
+            font-size: 0.95rem;
+            color: var(--gray-text);
+        }
+
+        /* Reviews Section */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .review-card {
+            background: var(--white);
+            border: 1px solid var(--gray-border);
+            border-radius: var(--radius-md);
+            padding: 32px 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 20px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .review-text {
+            font-size: 0.95rem;
+            color: var(--navy-main);
+            font-style: italic;
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-top: 1px solid var(--gray-border);
+            padding-top: 16px;
+        }
+
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--emerald-light);
+            color: var(--emerald-accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .author-info h5 {
+            font-family: var(--font-heading);
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+        }
+
+        .author-info span {
+            font-size: 0.8rem;
+            color: var(--gray-text);
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 36px;
+        }
+
+        .contact-info-card {
+            background: var(--navy-dark);
+            color: var(--white);
+            border-radius: var(--radius-md);
+            padding: 40px 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+            height: 100%;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .contact-item-icon {
+            width: 44px;
+            height: 44px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--emerald-accent);
+            flex-shrink: 0;
+        }
+
+        .contact-item-content h4 {
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--gray-text);
+            margin-bottom: 4px;
+        }
+
+        .contact-item-content a,
+        .contact-item-content p {
+            color: var(--white);
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .contact-item-content a:hover {
+            color: var(--emerald-accent);
+        }
+
+        .map-wrapper {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            border: 1px solid var(--gray-border);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            min-height: 400px;
+            background-color: var(--gray-card);
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 340px;
+            border: none;
+            flex-grow: 1;
+        }
+
+        .map-action {
+            padding: 16px 20px;
+            background: var(--white);
+            border-top: 1px solid var(--gray-border);
+            text-align: center;
+        }
+
+        /* Floating Sticky Phone Button Mobile */
+        .mobile-floating-call {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999;
+            background-color: var(--emerald-accent);
+            color: var(--white);
+            padding: 14px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            box-shadow: 0 8px 24px rgba(5, 150, 105, 0.4);
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--navy-dark);
+            color: var(--gray-text);
+            padding: 40px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 0.9rem;
+        }
+
+        .footer-inner {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 24px;
+            list-style: none;
+        }
+
+        .footer-links a {
+            color: var(--gray-text);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 992px) {
+            .why-us-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 36px;
+                padding-top: 20px;
+            }
+
+            .hero-title {
+                font-size: clamp(2.2rem, 8vw, 3rem);
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 73px;
+                left: 0;
+                right: 0;
+                background: var(--white);
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 24px;
+                gap: 20px;
+                border-bottom: 1px solid var(--gray-border);
+                box-shadow: var(--shadow-lg);
+                display: none;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .header-cta .btn-phone-text {
+                display: none;
+            }
+
+            .mobile-floating-call {
+                display: flex;
+            }
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body class="bg-grid-pattern">
+
+    <!-- Header Navigation -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                </div>
+                <span>KPiR</span> Morciszek
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+                <li><a href="#cennik" class="nav-link">Cennik</a></li>
+                <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+                <li><a href="#opinie" class="nav-link">Opinie</a></li>
+                <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+            </ul>
+
+            <div class="header-cta">
+                <a href="tel:603834227" class="btn btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <span class="btn-phone-text">603 834 227</span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Otwórz menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    KSIĘGOWOŚĆ • ZABRZE
+                </div>
+                <h1 class="hero-title">Nowoczesna i <span class="accent-italic">bezpieczna</span> księgowość dla Twojej firmy</h1>
+                <p class="hero-description">Profesjonalne prowadzenie Podatkowej Księgi Przychodów i Rozchodów oraz kompleksowa obsługa rachunkowa w Zabrzu. Zadbaj o finanse bez zbędnego stresu.</p>
+                <div class="hero-actions">
+                    <a href="tel:603834227" class="btn btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Zadzwoń teraz
+                    </a>
+                    <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <!-- Inline SVG Chart Motif -->
+                    <svg class="hero-card-pattern" width="300" height="300" viewBox="0 0 100 100">
+                        <path d="M0,100 L20,80 L40,85 L60,40 L80,50 L100,10 L100,100 Z" fill="rgba(5, 150, 105, 0.2)"/>
+                        <path d="M0,100 L20,80 L40,85 L60,40 L80,50 L100,10" fill="none" stroke="#059669" stroke-width="2"/>
+                    </svg>
+
+                    <!-- Photo Placeholder Card -->
+                    <div class="photo-placeholder aspect-3-4">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                        <span>Miejsce na Twoje zdjęcie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-alt" id="uslugi">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">ZAKRES USŁUG</span>
+                <h2 class="section-title">Kompleksowe wsparcie dla przedsiębiorców</h2>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                    </div>
+                    <h3>Prowadzenie KPiR</h3>
+                    <p>Skrupulatne i terminowe ewidencjonowanie przychodów oraz kosztów uzyskania przychodów zgodnie z obowiązującymi przepisami prawa podatkowego.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="18"></line><path d="M16 10h.01"></path><path d="M12 10h.01"></path><path d="M8 10h.01"></path><path d="M12 14h.01"></path><path d="M8 14h.01"></path><path d="M12 18h.01"></path><path d="M8 18h.01"></path></svg>
+                    </div>
+                    <h3>Ryczałt ewidencjonowany</h3>
+                    <p>Obsługa uproszczonej formy opodatkowania – bieżące wyliczanie należnego podatku oraz prowadzenie niezbędnych ewidencji przychodów.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+                    </div>
+                    <h3>Deklaracje ZUS i VAT</h3>
+                    <p>Sporządzanie oraz przesyłanie plików JPK_V7, deklaracji podatkowych do Urzędu Skarbowego oraz kompleksowych rozliczeń z ZUS.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                    <h3>Rozliczenia Roczne PIT</h3>
+                    <p>Przygotowywanie i wysyłka rocznych zeznań podatkowych dla osób fizycznych oraz przedsiębiorców (PIT-36, PIT-36L, PIT-28, PIT-37).</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    </div>
+                    <h3>Środki Trwałe i Wyposażenie</h3>
+                    <p>Prowadzenie ewidencji środków trwałych, wartości niematerialnych i prawnych oraz wyliczanie amortyzacji.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
+                    <h3>Konsultacje Księgowe</h3>
+                    <p>Bieżące doradztwo operacyjne w zakresie prawidłowego dokumentowania operacji gospodarczych i optymalizacji form opodatkowania.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section" id="cennik">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">CENNIK</span>
+                <h2 class="section-title">Clear & Transparent Pricing</h2>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Pricing Item 1 -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Ryczałt Ewidencjonowany</h3>
+                        <p>Dla małych firm bez podatku VAT</p>
+                    </div>
+                    <div class="pricing-price">
+                        od 120 zł <span>/ mies.</span>
+                    </div>
+                </div>
+
+                <!-- Pricing Item 2 -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>KPiR (bez VAT)</h3>
+                        <p>Dla mikroprzedsiębiorców</p>
+                    </div>
+                    <div class="pricing-price">
+                        od 150 zł <span>/ mies.</span>
+                    </div>
+                </div>
+
+                <!-- Pricing Item 3 -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>KPiR (z VAT)</h3>
+                        <p>Pełna obsługa księgowa z JPK_V7</p>
+                    </div>
+                    <div class="pricing-price">
+                        od 200 zł <span>/ mies.</span>
+                    </div>
+                </div>
+
+                <!-- Pricing Item 4 -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Rozliczenie Roczne</h3>
+                        <p>Sporządzenie zeznania PIT</p>
+                    </div>
+                    <div class="pricing-price">
+                        od 100 zł <span>/ jednorazowo</span>
+                    </div>
+                </div>
+            </div>
+
+            <p class="pricing-disclaimer">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="section section-alt" id="dlaczego-my">
+        <div class="container">
+            <div class="why-us-grid">
+                <div class="why-us-content">
+                    <div class="section-header" style="text-align: left; margin-bottom: 36px;">
+                        <span class="section-tag">DLACZEGO MY</span>
+                        <h2 class="section-title" style="margin-left: 0;">Spokój i porządek w dokumentach</h2>
+                    </div>
+
+                    <div class="why-us-features">
+                        <div class="feature-item">
+                            <div class="feature-icon-box">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>
+                            <div>
+                                <h4>Terminowość i Rzetelność</h4>
+                                <p>Wszystkie deklaracje i wyliczenia realizowane są zawsze na czas, bez zbędnych opóźnień.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon-box">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>
+                            <div>
+                                <h4>Indywidualne Podejście</h4>
+                                <p>Każda firma ma swoją specyfikę – dopasowuję model współpracy do Twoich potrzeb.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon-box">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>
+                            <div>
+                                <h4>Jasne Zasady Współpracy</h4>
+                                <p>Brak ukrytych opłat i przejrzysty cennik ustalany na wstępie.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon-box">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>
+                            <div>
+                                <h4>Lokalne Biuro w Zabrzu</h4>
+                                <p>Dogodna lokalizacja przy ul. Wolności 191 ułatwia szybki kontakt i przekazywanie dokumentów.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="why-us-image">
+                    <div class="photo-placeholder aspect-4-3">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                        <span>Miejsce na Twoje zdjęcie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section" id="opinie">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">OPINIE KLIENTÓW</span>
+                <h2 class="section-title">Co mówią o nas klienci</h2>
+                <p style="margin-top: 8px; color: var(--gray-text); font-size: 0.85rem;">Przykładowe opinie (wersja demonstracyjna)</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <p class="review-text">"Prowadzenie KPiR od czasu przekazania księgowości do biura pani Patrycji stało się całkowicie bezobsługowe. Świetny kontakt i rzetelne doradztwo."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">MK</div>
+                        <div class="author-info">
+                            <h5>Marek K.</h5>
+                            <span>Usługi Budowlane, Zabrze</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-text">"Bardzo cenię sobie terminowość i spokój ducha. Wszystkie deklaracje ZUS i podatki zawsze wyliczone na czas z jasną informacją."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">AN</div>
+                        <div class="author-info">
+                            <h5>Anna N.</h5>
+                            <span>Handel i E-commerce</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-text">"Profesjonalne podejście do małego przedsiębiorcy. Otrzymałem kompleksowe wsparcie przy wyborze formy opodatkowania ryczałtem."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">PZ</div>
+                        <div class="author-info">
+                            <h5>Piotr Z.</h5>
+                            <span>Branża IT / Zabrze</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="kontakt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">KONTAKT</span>
+                <h2 class="section-title">Zapraszamy do kontaktu</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <div>
+                        <h3 style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 8px;">Biuro Rachunkowe Kpir</h3>
+                        <p style="color: rgba(255, 255, 255, 0.7); font-size: 1rem;">Patrycja Morciszek</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </div>
+                        <div class="contact-item-content">
+                            <h4>Telefon</h4>
+                            <a href="tel:603834227">603 834 227</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </div>
+                        <div class="contact-item-content">
+                            <h4>E-mail</h4>
+                            <a href="mailto:kpir.pm@gmail.com">kpir.pm@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <div class="contact-item-content">
+                            <h4>Adres</h4>
+                            <p>ul. Wolności 191<br>Zabrze</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-wrapper">
+                    <iframe src="https://www.google.com/maps?q=ul.%20Wolno%C5%9Bci%20191%2C%20Zabrze%2C%20Zabrze&output=embed" loading="lazy" allowfullscreen></iframe>
+                    <div class="map-action">
+                        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Wolno%C5%9Bci%20191%2C%20Zabrze%2C%20Zabrze" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">
+                            Otwórz w Mapach Google
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Mobile Call Button -->
+    <a href="tel:603834227" class="mobile-floating-call">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        Zadzwoń teraz
+    </a>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                &copy; Biuro Rachunkowe Kpir Patrycja Morciszek. Wszelkie prawa zastrzeżone.
+            </div>
+            <ul class="footer-links">
+                <li><a href="#uslugi">Usługi</a></li>
+                <li><a href="#cennik">Cennik</a></li>
+                <li><a href="#dlaczego-my">Dlaczego my</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- Simple JS for Mobile Menu Toggle -->
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
