@@ -1,0 +1,2012 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>„Perełka” Kwiaciarnia Agnieszka Wabik — Borzytuchom</title>
+  <meta name="description" content="Kwiaciarnia „Perełka” Agnieszka Wabik w Borzytuchomiu. Bukiety okolicznościowe, wiązanki, kwiaty cięte i doniczkowe. Ul. Zwycięstwa 27. Zadzwoń: 518 728 362.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,500;6..12,600;6..12,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #fcfaf7;
+      --cream-warm: #f6f1ea;
+      --blush: #f3dce0;
+      --blush-soft: #faf0f2;
+      --peach: #f6e2d3;
+      --sage: #cad7c7;
+      --sage-light: #e9efe7;
+      --forest: #213e31;
+      --forest-dark: #172c23;
+      --forest-soft: #3b5c4d;
+      --burgundy: #733440;
+      --burgundy-soft: #96525e;
+      --text: #2a2d2b;
+      --text-muted: #5d645f;
+      --border: #e5ddd4;
+      --shadow-sm: 0 8px 24px rgba(33, 62, 49, 0.05);
+      --shadow-md: 0 18px 44px rgba(33, 62, 49, 0.08);
+      --shadow-lg: 0 28px 60px rgba(33, 62, 49, 0.11);
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 30px;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Nunito Sans', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 86px;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--cream);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg, iframe {
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      color: var(--forest-dark);
+      margin: 0;
+      line-height: 1.15;
+      font-weight: 500;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    /* HEADER / NAV */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(252, 250, 247, 0.9);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(229, 221, 212, 0.7);
+      transition: box-shadow 0.3s ease, background 0.3s ease;
+    }
+
+    .site-header.scrolled {
+      background: rgba(252, 250, 247, 0.97);
+      box-shadow: 0 6px 24px rgba(33, 62, 49, 0.06);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--forest-dark);
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blush), var(--peach));
+      border: 1px solid rgba(115, 52, 64, 0.14);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 600;
+      color: var(--forest-dark);
+      letter-spacing: 0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--burgundy);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--burgundy);
+      transition: width 0.28s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--forest-dark);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .btn-phone-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--forest);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+      box-shadow: 0 8px 20px rgba(33, 62, 49, 0.16);
+    }
+
+    .btn-phone-nav:hover {
+      background: var(--forest-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(33, 62, 49, 0.22);
+    }
+
+    .phone-short {
+      display: none;
+    }
+
+    .hamburger {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--forest-dark);
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      transition: background 0.25s ease, border-color 0.25s ease;
+    }
+
+    .hamburger:hover {
+      background: var(--blush-soft);
+      border-color: var(--blush);
+    }
+
+    .mobile-menu {
+      display: none;
+      background: rgba(252, 250, 247, 0.98);
+      border-top: 1px solid var(--border);
+      padding: 16px 24px 24px;
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 12px 4px;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--forest-dark);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(229, 221, 212, 0.55);
+      transition: color 0.2s ease, padding-left 0.2s ease;
+    }
+
+    .mobile-menu a:hover {
+      color: var(--burgundy);
+      padding-left: 8px;
+    }
+
+    .mobile-menu li:last-child a {
+      border-bottom: none;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 28px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .btn-primary {
+      background: var(--forest);
+      color: #ffffff;
+      box-shadow: 0 12px 28px rgba(33, 62, 49, 0.2);
+    }
+
+    .btn-primary:hover {
+      background: var(--forest-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(33, 62, 49, 0.26);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.78);
+      color: var(--forest-dark);
+      border-color: rgba(33, 62, 49, 0.22);
+    }
+
+    .btn-secondary:hover {
+      background: var(--blush-soft);
+      border-color: var(--burgundy-soft);
+      color: var(--burgundy);
+      transform: translateY(-2px);
+    }
+
+    /* HERO */
+    .hero-wrapper {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 12% 20%, rgba(243, 220, 224, 0.58) 0%, rgba(243, 220, 224, 0) 44%),
+        radial-gradient(circle at 88% 75%, rgba(202, 215, 199, 0.52) 0%, rgba(202, 215, 199, 0) 46%),
+        radial-gradient(circle at 75% 15%, rgba(246, 226, 211, 0.55) 0%, rgba(246, 226, 211, 0) 38%),
+        var(--cream);
+    }
+
+    .hero-decor-left,
+    .hero-decor-right {
+      position: absolute;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.48;
+    }
+
+    .hero-decor-left {
+      top: -28px;
+      left: -46px;
+      width: 280px;
+      height: 280px;
+      animation: sway 11s ease-in-out infinite;
+      transform-origin: top left;
+    }
+
+    .hero-decor-right {
+      bottom: -36px;
+      right: -34px;
+      width: 310px;
+      height: 310px;
+      animation: sway-reverse 13s ease-in-out infinite;
+      transform-origin: bottom right;
+    }
+
+    .petals-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .petal {
+      position: absolute;
+      top: -30px;
+      opacity: 0;
+      animation: petal-fall linear infinite;
+    }
+
+    .petal:nth-child(1) { left: 12%; animation-duration: 15s; animation-delay: 0s; width: 16px; }
+    .petal:nth-child(2) { left: 36%; animation-duration: 19s; animation-delay: 4s; width: 13px; }
+    .petal:nth-child(3) { left: 62%; animation-duration: 16s; animation-delay: 2s; width: 18px; }
+    .petal:nth-child(4) { left: 82%; animation-duration: 21s; animation-delay: 7s; width: 14px; }
+    .petal:nth-child(5) { left: 48%; animation-duration: 17s; animation-delay: 9s; width: 15px; }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--burgundy);
+      background: rgba(243, 220, 224, 0.45);
+      border: 1px solid rgba(115, 52, 64, 0.15);
+      padding: 7px 14px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--burgundy);
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+      color: var(--forest-dark);
+      margin-bottom: 22px;
+    }
+
+    .hero-title em {
+      font-family: var(--font-serif);
+      font-style: italic;
+      color: var(--burgundy);
+      font-weight: 500;
+    }
+
+    .hero-desc {
+      font-size: 1.12rem;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin-bottom: 34px;
+      line-height: 1.72;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 32px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(229, 221, 212, 0.85);
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-frame {
+      position: relative;
+      width: 100%;
+      max-width: 410px;
+      aspect-ratio: 3 / 4;
+      border-radius: 190px 190px var(--radius-lg) var(--radius-lg);
+      background:
+        radial-gradient(circle at 25% 20%, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0) 50%),
+        linear-gradient(155deg, var(--blush) 0%, var(--peach) 48%, var(--sage-light) 100%);
+      border: 1px solid rgba(115, 52, 64, 0.14);
+      box-shadow: var(--shadow-lg);
+      padding: 16px;
+      display: flex;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .hero-frame:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 34px 70px rgba(33, 62, 49, 0.14);
+    }
+
+    .photo-placeholder {
+      width: 100%;
+      height: 100%;
+      border-radius: inherit;
+      border: 1.5px dashed rgba(33, 62, 49, 0.24);
+      background:
+        radial-gradient(circle at 75% 22%, rgba(255, 255, 255, 0.65), transparent 45%),
+        linear-gradient(145deg, rgba(252, 250, 247, 0.65) 0%, rgba(243, 220, 224, 0.45) 55%, rgba(202, 215, 199, 0.48) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      gap: 12px;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.3s ease, background 0.3s ease;
+    }
+
+    .photo-placeholder:hover {
+      border-color: rgba(115, 52, 64, 0.42);
+    }
+
+    .photo-placeholder .cam-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(33, 62, 49, 0.12);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--forest);
+      box-shadow: 0 10px 24px rgba(33, 62, 49, 0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .photo-placeholder:hover .cam-icon {
+      transform: scale(1.06);
+    }
+
+    .photo-label {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-style: italic;
+      color: var(--forest-dark);
+      position: relative;
+      z-index: 1;
+    }
+
+    .photo-sublabel {
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      font-weight: 600;
+      position: relative;
+      z-index: 1;
+    }
+
+    .placeholder-sprig {
+      position: absolute;
+      bottom: -8px;
+      right: -6px;
+      width: 118px;
+      opacity: 0.25;
+      pointer-events: none;
+    }
+
+    /* SECTION DIVIDERS */
+    .botanical-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      padding: 12px 24px;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .divider-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(115, 52, 64, 0.24), transparent);
+    }
+
+    /* SECTIONS COMMON */
+    section {
+      padding: 86px 0;
+      position: relative;
+    }
+
+    .section-alt {
+      background:
+        radial-gradient(circle at 90% 10%, rgba(243, 220, 224, 0.35), transparent 40%),
+        radial-gradient(circle at 10% 90%, rgba(202, 215, 199, 0.34), transparent 42%),
+        var(--cream-warm);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 660px;
+      margin: 0 auto 54px;
+    }
+
+    .section-kicker {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--burgundy);
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4.2vw, 3rem);
+      font-weight: 500;
+      color: var(--forest-dark);
+      margin-bottom: 14px;
+    }
+
+    .section-title span {
+      position: relative;
+      display: inline-block;
+      font-style: italic;
+      color: var(--burgundy);
+    }
+
+    .section-title span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 4px;
+      height: 8px;
+      background: rgba(243, 220, 224, 0.65);
+      z-index: -1;
+      border-radius: 4px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    /* SERVICES */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      position: relative;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 26px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--blush);
+    }
+
+    .card-bg-svg {
+      position: absolute;
+      right: -18px;
+      bottom: -18px;
+      width: 124px;
+      height: 124px;
+      opacity: 0.14;
+      pointer-events: none;
+      transition: transform 0.4s ease, opacity 0.4s ease;
+    }
+
+    .service-card:hover .card-bg-svg {
+      transform: scale(1.08) rotate(-4deg);
+      opacity: 0.22;
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--forest);
+      position: relative;
+      z-index: 1;
+    }
+
+    .icon-blush { background: linear-gradient(135deg, var(--blush), var(--blush-soft)); color: var(--burgundy); }
+    .icon-sage { background: linear-gradient(135deg, var(--sage), var(--sage-light)); color: var(--forest-dark); }
+    .icon-peach { background: linear-gradient(135deg, var(--peach), #fcf1e8); color: var(--burgundy); }
+    .icon-cream { background: linear-gradient(135deg, #e7ede5, var(--peach)); color: var(--forest); }
+
+    .service-card h3 {
+      font-size: 1.38rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* PRICING */
+    .pricing-card {
+      max-width: 880px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px 44px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pricing-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--blush), var(--peach), var(--sage));
+    }
+
+    .pricing-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+
+    .pricing-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 20px 0;
+      border-bottom: 1px dashed rgba(33, 62, 49, 0.16);
+      transition: padding-left 0.25s ease;
+    }
+
+    .pricing-row:last-child {
+      border-bottom: none;
+    }
+
+    .pricing-row:hover {
+      padding-left: 8px;
+    }
+
+    .pricing-info {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .pricing-name {
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      font-weight: 500;
+      color: var(--forest-dark);
+    }
+
+    .pricing-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .pricing-price {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--burgundy);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .pricing-note {
+      text-align: center;
+      margin-top: 26px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* WHY US */
+    .why-layout {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-points {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .why-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px 22px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .why-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .why-num {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-style: italic;
+      color: var(--burgundy);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .why-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .why-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .why-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .gallery-tile {
+      border-radius: var(--radius-md);
+      padding: 10px;
+      background: #fff;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .gallery-tile:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .gallery-tile.wide {
+      grid-column: span 2;
+      aspect-ratio: 16 / 9;
+    }
+
+    .gallery-tile.square {
+      aspect-ratio: 1 / 1;
+    }
+
+    .gallery-tile .photo-placeholder {
+      padding: 16px;
+      border-radius: 13px;
+    }
+
+    .gallery-tile .cam-icon {
+      width: 44px;
+      height: 44px;
+    }
+
+    .gallery-tile .photo-label {
+      font-size: 0.95rem;
+    }
+
+    .gallery-tile .photo-sublabel {
+      font-size: 0.68rem;
+    }
+
+    /* REVIEWS */
+    .demo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--sage-light);
+      color: var(--forest);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      border: 1px solid rgba(33, 62, 49, 0.14);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .review-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      position: relative;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .quote-mark {
+      font-family: var(--font-serif);
+      font-size: 3.4rem;
+      line-height: 0.7;
+      color: var(--blush);
+      user-select: none;
+    }
+
+    .review-text {
+      font-size: 0.98rem;
+      color: var(--text);
+      font-style: italic;
+      line-height: 1.72;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(229, 221, 212, 0.7);
+    }
+
+    .author-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blush), var(--peach));
+      color: var(--burgundy);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .author-name {
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--forest-dark);
+    }
+
+    .author-tag {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* CONTACT */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 36px;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px 36px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-items {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      background: var(--blush-soft);
+      color: var(--burgundy);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid rgba(115, 52, 64, 0.12);
+    }
+
+    .contact-label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--text-muted);
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .contact-value {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      color: var(--forest-dark);
+      word-break: break-word;
+    }
+
+    .contact-value a {
+      text-decoration: none;
+      color: var(--forest-dark);
+      transition: color 0.25s ease;
+    }
+
+    .contact-value a:hover {
+      color: var(--burgundy);
+    }
+
+    .map-wrapper {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .map-frame {
+      width: 100%;
+      flex: 1;
+      min-height: 330px;
+      border: 0;
+      border-radius: var(--radius-md);
+      background: var(--cream-warm);
+    }
+
+    .map-btn {
+      width: 100%;
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background: var(--forest-dark);
+      color: rgba(252, 250, 247, 0.85);
+      padding: 54px 0 36px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(252, 250, 247, 0.14);
+    }
+
+    .footer-brand .brand-name {
+      color: #fff;
+      font-size: 1.5rem;
+    }
+
+    .footer-brand .brand-sub {
+      color: var(--blush);
+    }
+
+    .footer-desc {
+      margin-top: 12px;
+      max-width: 320px;
+      font-size: 0.92rem;
+      color: rgba(252, 250, 247, 0.72);
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .footer-nav a {
+      color: rgba(252, 250, 247, 0.8);
+      text-decoration: none;
+      font-size: 0.92rem;
+      transition: color 0.2s ease;
+    }
+
+    .footer-nav a:hover {
+      color: var(--blush);
+    }
+
+    .footer-contact {
+      font-size: 0.92rem;
+      line-height: 1.85;
+      color: rgba(252, 250, 247, 0.82);
+    }
+
+    .footer-contact a:hover {
+      color: var(--blush);
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 24px;
+      font-size: 0.82rem;
+      color: rgba(252, 250, 247, 0.58);
+    }
+
+    /* STICKY MOBILE PHONE BAR */
+    .mobile-sticky-cta {
+      display: none;
+      position: fixed;
+      bottom: 14px;
+      left: 16px;
+      right: 16px;
+      z-index: 95;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .mobile-sticky-cta a {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 420px;
+      background: var(--forest);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.96rem;
+      padding: 14px 22px;
+      border-radius: 999px;
+      box-shadow: 0 14px 32px rgba(23, 44, 35, 0.34);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    /* ANIMATIONS */
+    @keyframes sway {
+      0%, 100% { transform: rotate(0deg) translateY(0); }
+      50% { transform: rotate(3.5deg) translateY(6px); }
+    }
+
+    @keyframes sway-reverse {
+      0%, 100% { transform: rotate(0deg) translateY(0); }
+      50% { transform: rotate(-3deg) translateY(-6px); }
+    }
+
+    @keyframes petal-fall {
+      0% { transform: translateY(-20px) rotate(0deg) translateX(0); opacity: 0; }
+      12% { opacity: 0.65; }
+      50% { transform: translateY(280px) rotate(140deg) translateX(18px); opacity: 0.55; }
+      88% { opacity: 0.4; }
+      100% { transform: translateY(620px) rotate(280deg) translateX(-14px); opacity: 0; }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .why-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hamburger {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding-bottom: 84px;
+      }
+
+      .header-inner {
+        padding: 14px 18px;
+      }
+
+      .phone-full {
+        display: none;
+      }
+
+      .phone-short {
+        display: inline;
+      }
+
+      .btn-phone-nav {
+        padding: 9px 14px;
+        font-size: 0.84rem;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 40px 20px 56px;
+      }
+
+      .hero-frame {
+        max-width: 340px;
+      }
+
+      .hero-decor-left {
+        width: 190px;
+        height: 190px;
+        opacity: 0.32;
+      }
+
+      .hero-decor-right {
+        width: 210px;
+        height: 210px;
+        opacity: 0.32;
+      }
+
+      section {
+        padding: 64px 0;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .why-points {
+        grid-template-columns: 1fr;
+      }
+
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .pricing-card {
+        padding: 28px 22px;
+      }
+
+      .pricing-row {
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .contact-card {
+        padding: 28px 22px;
+      }
+
+      .mobile-sticky-cta {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .brand-name {
+        font-size: 1.15rem;
+      }
+
+      .brand-sub {
+        font-size: 0.62rem;
+      }
+
+      .hero-buttons .btn {
+        width: 100%;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Perełka Kwiaciarnia Agnieszka Wabik">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="3" fill="#733440"/>
+            <path d="M12 3C14 5.5 14 8.5 12 9C10 8.5 10 5.5 12 3Z" fill="#733440" opacity="0.72"/>
+            <path d="M12 21C14 18.5 14 15.5 12 15C10 15.5 10 18.5 12 21Z" fill="#733440" opacity="0.72"/>
+            <path d="M3 12C5.5 10 8.5 10 9 12C8.5 14 5.5 14 3 12Z" fill="#733440" opacity="0.72"/>
+            <path d="M21 12C18.5 10 15.5 10 15 12C15.5 14 18.5 14 21 12Z" fill="#733440" opacity="0.72"/>
+            <circle cx="12" cy="12" r="1.4" fill="#fcfaf7"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">„Perełka”</span>
+          <span class="brand-sub">Kwiaciarnia</span>
+        </span>
+      </a>
+
+      <nav aria-label="Nawigacja główna">
+        <ul class="nav-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+48518728362" class="btn-phone-nav" aria-label="Zadzwoń: 518 728 362">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="phone-full">518 728 362</span>
+          <span class="phone-short">Zadzwoń</span>
+        </a>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <div class="hero-wrapper">
+      <svg class="hero-decor-left" viewBox="0 0 240 240" fill="none" aria-hidden="true">
+        <path d="M18 18C68 54 112 96 154 162" stroke="#4f6d5d" stroke-width="2" stroke-linecap="round"/>
+        <path d="M74 62C64 38 82 22 104 34C96 54 88 60 74 62Z" fill="#cad7c7" stroke="#4f6d5d" stroke-width="1.2"/>
+        <path d="M52 80C24 84 18 108 42 118C54 104 58 92 52 80Z" fill="#cad7c7" stroke="#4f6d5d" stroke-width="1.2"/>
+        <path d="M108 104C92 78 112 58 134 72C126 90 120 98 108 104Z" fill="#d9e4d6" stroke="#4f6d5d" stroke-width="1.2"/>
+        <g transform="translate(152,158)">
+          <ellipse cx="0" cy="-22" rx="14" ry="20" fill="#f3dce0" stroke="#96525e" stroke-width="1.2"/>
+          <ellipse cx="20" cy="-6" rx="14" ry="20" transform="rotate(72 20 -6)" fill="#f6e2d3" stroke="#96525e" stroke-width="1.2"/>
+          <ellipse cx="12" cy="18" rx="14" ry="20" transform="rotate(144 12 18)" fill="#f3dce0" stroke="#96525e" stroke-width="1.2"/>
+          <ellipse cx="-14" cy="18" rx="14" ry="20" transform="rotate(216 -14 18)" fill="#f6e2d3" stroke="#96525e" stroke-width="1.2"/>
+          <ellipse cx="-21" cy="-6" rx="14" ry="20" transform="rotate(288 -21 -6)" fill="#f3dce0" stroke="#96525e" stroke-width="1.2"/>
+          <circle cx="0" cy="0" r="10" fill="#e8c2ca"/>
+          <circle cx="0" cy="0" r="4.5" fill="#733440" opacity="0.65"/>
+        </g>
+      </svg>
+
+      <svg class="hero-decor-right" viewBox="0 0 260 260" fill="none" aria-hidden="true">
+        <path d="M240 242C198 192 162 138 110 74" stroke="#4f6d5d" stroke-width="2" stroke-linecap="round"/>
+        <path d="M180 168C204 156 220 174 206 196C190 188 182 180 180 168Z" fill="#cad7c7" stroke="#4f6d5d" stroke-width="1.2"/>
+        <path d="M150 124C144 96 168 82 182 104C172 118 162 124 150 124Z" fill="#d9e4d6" stroke="#4f6d5d" stroke-width="1.2"/>
+        <path d="M134 154C106 162 94 142 114 126C128 134 134 144 134 154Z" fill="#cad7c7" stroke="#4f6d5d" stroke-width="1.2"/>
+        <g transform="translate(106,68)">
+          <path d="M0 14C-24 6 -28 -24 -6 -32C4 -20 4 -6 0 14Z" fill="#f3dce0" stroke="#96525e" stroke-width="1.2"/>
+          <path d="M0 14C24 6 28 -24 6 -32C-4 -20 -4 -6 0 14Z" fill="#f6e2d3" stroke="#96525e" stroke-width="1.2"/>
+          <path d="M-12 -14C0 -38 0 -38 12 -14C10 6 -10 6 -12 -14Z" fill="#edd0d6" stroke="#96525e" stroke-width="1.2"/>
+        </g>
+        <circle cx="62" cy="112" r="5" fill="#f3dce0"/>
+        <circle cx="192" cy="84" r="4" fill="#cad7c7"/>
+        <circle cx="72" cy="196" r="6" fill="#f6e2d3"/>
+      </svg>
+
+      <div class="petals-layer" aria-hidden="true">
+        <svg class="petal" viewBox="0 0 24 24" fill="none"><path d="M12 2C18 6 20 14 12 22C4 14 6 6 12 2Z" fill="#e8bec6"/></svg>
+        <svg class="petal" viewBox="0 0 24 24" fill="none"><path d="M12 2C18 6 20 14 12 22C4 14 6 6 12 2Z" fill="#f2d5be"/></svg>
+        <svg class="petal" viewBox="0 0 24 24" fill="none"><path d="M12 2C18 6 20 14 12 22C4 14 6 6 12 2Z" fill="#cad7c7"/></svg>
+        <svg class="petal" viewBox="0 0 24 24" fill="none"><path d="M12 2C18 6 20 14 12 22C4 14 6 6 12 2Z" fill="#e8bec6"/></svg>
+        <svg class="petal" viewBox="0 0 24 24" fill="none"><path d="M12 2C18 6 20 14 12 22C4 14 6 6 12 2Z" fill="#f2d5be"/></svg>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Kwiaciarnia / Florystyka • Borzytuchom
+          </div>
+
+          <h1 class="hero-title">
+            Kwiaty pełne <em>uroku</em> na każdą okazję
+          </h1>
+
+          <p class="hero-desc">
+            „Perełka” Kwiaciarnia Agnieszka Wabik w Borzytuchomiu. Tworzymy starannie dobrane bukiety okolicznościowe i wiązanki oraz oferujemy świeże kwiaty cięte i doniczkowe.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="tel:+48518728362" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="hero-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#733440" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              ul. Zwycięstwa 27, 77-141 Borzytuchom
+            </span>
+            <span class="hero-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#213e31" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-10 7L2 7"/>
+              </svg>
+              Kwiaciarnia.perelka@wp.pl
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <div class="photo-placeholder">
+              <span class="cam-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3.2"/>
+                </svg>
+              </span>
+              <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+              <span class="photo-sublabel">Kompozycja główna</span>
+              <svg class="placeholder-sprig" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                <path d="M108 112C82 86 58 58 34 22" stroke="#213e31" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M72 72C90 66 96 50 78 46C70 54 68 62 72 72Z" fill="#733440"/>
+                <path d="M54 52C36 56 30 40 46 34C54 40 56 46 54 52Z" fill="#213e31"/>
+                <circle cx="32" cy="20" r="8" fill="#96525e"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DIVIDER -->
+    <div class="botanical-divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <svg width="46" height="24" viewBox="0 0 46 24" fill="none">
+        <path d="M4 12C12 12 16 6 23 12C30 6 34 12 42 12" stroke="#4f6d5d" stroke-width="1.3" stroke-linecap="round"/>
+        <ellipse cx="14" cy="10" rx="5" ry="2.6" transform="rotate(-24 14 10)" fill="#cad7c7"/>
+        <ellipse cx="32" cy="10" rx="5" ry="2.6" transform="rotate(24 32 10)" fill="#cad7c7"/>
+        <circle cx="23" cy="12" r="4" fill="#f3dce0" stroke="#96525e" stroke-width="1.1"/>
+        <circle cx="23" cy="12" r="1.4" fill="#733440"/>
+      </svg>
+      <span class="divider-line"></span>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="uslugi">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Nasza oferta</span>
+          <h2 class="section-title">Co dla Ciebie <span>przygotujemy</span></h2>
+          <p class="section-subtitle">
+            Od drobnego gestu z bukietu ciętych kwiatów po okazałe wiązanki okolicznościowe i rośliny do domu.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-icon icon-blush" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21v-8"/>
+                <path d="M9 13c-3 0-5-2-5-5 3 0 5 2 5 5Z"/>
+                <path d="M15 13c3 0 5-2 5-5-3 0-5 2-5 5Z"/>
+                <circle cx="12" cy="7" r="3.5"/>
+              </svg>
+            </span>
+            <h3>Bukiety okolicznościowe</h3>
+            <p>Kompozycje kwiatowe na urodziny, imieniny, rocznice, podziękowania i inne wyjątkowe chwile.</p>
+            <svg class="card-bg-svg" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <circle cx="58" cy="42" r="16" fill="#e8bec6"/>
+              <circle cx="42" cy="54" r="14" fill="#f6e2d3"/>
+              <circle cx="66" cy="60" r="12" fill="#cad7c7"/>
+              <path d="M52 54L30 92" stroke="#213e31" stroke-width="2.5"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon icon-sage" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3c2 2 3 5 3 8s-1 6-3 8c-2-2-3-5-3-8s1-6 3-8Z"/>
+                <path d="M6 12c2-2 5-3 6-1s-1 5-4 6-4-3-2-5Z"/>
+                <path d="M18 12c-2-2-5-3-6-1s1 5 4 6 4-3 2-5Z"/>
+              </svg>
+            </span>
+            <h3>Wiązanki</h3>
+            <p>Estetyczne wiązanki okolicznościowe oraz godne kompozycje pożegnalne, dopasowane do charakteru uroczystości.</p>
+            <svg class="card-bg-svg" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <ellipse cx="52" cy="52" rx="30" ry="18" transform="rotate(-35 52 52)" fill="#cad7c7"/>
+              <circle cx="44" cy="48" r="10" fill="#f3dce0"/>
+              <circle cx="60" cy="56" r="8" fill="#f6e2d3"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon icon-peach" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22V10"/>
+                <path d="M12 10C9 10 7 7.5 7 4.5 9.5 4.5 11.5 6 12 8.5 12.5 6 14.5 4.5 17 4.5c0 3-2 5.5-5 5.5Z"/>
+                <path d="M12 16c-2.5 0-4.5-1.5-5-3.5 2.5-.2 4.3 1 5 3.5Z"/>
+              </svg>
+            </span>
+            <h3>Kwiaty cięte</h3>
+            <p>Pojedyncze kwiaty oraz swobodne kompozycje z sezonowych odmian — idealne do domowego wazonu lub jako drobny upominek.</p>
+            <svg class="card-bg-svg" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <path d="M40 90L62 24" stroke="#213e31" stroke-width="2"/>
+              <path d="M62 24C52 10 72 8 76 26C70 30 64 28 62 24Z" fill="#e8bec6"/>
+              <path d="M50 60C34 58 32 46 46 46" fill="#cad7c7"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon icon-cream" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 14h10l-1.2 7H8.2L7 14Z"/>
+                <path d="M12 14V7"/>
+                <path d="M12 9c-3 0-5-2-5-4.5C9.5 4.5 11.5 6.5 12 9Z"/>
+                <path d="M12 10c3 0 5-2 5-4.5C14.5 5.5 12.5 7.5 12 10Z"/>
+              </svg>
+            </span>
+            <h3>Kwiaty doniczkowe</h3>
+            <p>Rośliny zielone i kwitnące do mieszkania, domu i na prezent — piękne przez długi czas przy prostej pielęgnacji.</p>
+            <svg class="card-bg-svg" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <path d="M36 62H74L68 92H42L36 62Z" fill="#f6e2d3"/>
+              <ellipse cx="48" cy="40" rx="14" ry="22" transform="rotate(-22 48 40)" fill="#cad7c7"/>
+              <ellipse cx="64" cy="44" rx="12" ry="18" transform="rotate(24 64 44)" fill="#b8cab4"/>
+            </svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="cennik" class="section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Cennik</span>
+          <h2 class="section-title">Orientacyjne <span>ceny</span></h2>
+          <p class="section-subtitle">
+            Każdą kompozycję dopasowujemy do okazji, preferowanych kolorów i budżetu.
+          </p>
+        </div>
+
+        <div class="pricing-card reveal">
+          <div class="pricing-list">
+            <div class="pricing-row">
+              <div class="pricing-info">
+                <span class="pricing-name">Kwiaty cięte (pojedyncze sztuki)</span>
+                <span class="pricing-desc">Róże, kwiaty sezonowe oraz zieleń dekoracyjna</span>
+              </div>
+              <span class="pricing-price">od 10 zł</span>
+            </div>
+
+            <div class="pricing-row">
+              <div class="pricing-info">
+                <span class="pricing-name">Kwiaty doniczkowe</span>
+                <span class="pricing-desc">Rośliny zielone i kwitnące do wnętrz lub na prezent</span>
+              </div>
+              <span class="pricing-price">od 25 zł</span>
+            </div>
+
+            <div class="pricing-row">
+              <div class="pricing-info">
+                <span class="pricing-name">Bukiety okolicznościowe</span>
+                <span class="pricing-desc">Kompozycje wiązane na urodziny, rocznice, imieniny i święta</span>
+              </div>
+              <span class="pricing-price">od 80 zł</span>
+            </div>
+
+            <div class="pricing-row">
+              <div class="pricing-info">
+                <span class="pricing-name">Kompozycje prezentowe i dekoracyjne</span>
+                <span class="pricing-desc">Zestawienia kwiatowe do postawienia w domu lub biurze</span>
+              </div>
+              <span class="pricing-price">od 95 zł</span>
+            </div>
+
+            <div class="pricing-row">
+              <div class="pricing-info">
+                <span class="pricing-name">Wiązanki</span>
+                <span class="pricing-desc">Wiązanki okolicznościowe oraz kompozycje pożegnalne</span>
+              </div>
+              <span class="pricing-price">od 120 zł</span>
+            </div>
+
+            <div class="pricing-row">
+              <div class="pricing-info">
+                <span class="pricing-name">Indywidualne zamówienia florystyczne</span>
+                <span class="pricing-desc">Większe kompozycje przygotowywane według ustaleń</span>
+              </div>
+              <span class="pricing-price">od 150 zł</span>
+            </div>
+          </div>
+
+          <p class="pricing-note">
+            Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="botanical-divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <svg width="46" height="24" viewBox="0 0 46 24" fill="none">
+        <path d="M5 12H41" stroke="#4f6d5d" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+        <circle cx="15" cy="12" r="2.6" fill="#f6e2d3"/>
+        <circle cx="23" cy="12" r="4.2" fill="#e8bec6"/>
+        <circle cx="31" cy="12" r="2.6" fill="#cad7c7"/>
+      </svg>
+      <span class="divider-line"></span>
+    </div>
+
+    <!-- WHY US -->
+    <section id="dlaczego-my">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Dlaczego „Perełka”</span>
+          <h2 class="section-title">Kwiaty wybierane <span>z sercem</span></h2>
+          <p class="section-subtitle">
+            Lokalna kwiaciarnia w centrum Borzytuchomia, w której liczy się estetyka i uważne słuchanie potrzeb.
+          </p>
+        </div>
+
+        <div class="why-layout">
+          <div class="why-points reveal">
+            <div class="why-card">
+              <span class="why-num">01</span>
+              <h3>Indywidualne podejście</h3>
+              <p>Dobieramy kolorystykę, gatunki i charakter kompozycji tak, aby pasowały do konkretnej osoby i okazji.</p>
+            </div>
+            <div class="why-card">
+              <span class="why-num">02</span>
+              <h3>Estetyka i dbałość o detale</h3>
+              <p>Zwracamy uwagę na proporcje, świeże połączenia zieleni i staranne wykończenie każdego bukietu.</p>
+            </div>
+            <div class="why-card">
+              <span class="why-num">03</span>
+              <h3>Wygodnie na miejscu</h3>
+              <p>Znajdziesz nas w Borzytuchomiu przy ul. Zwycięstwa 27 — blisko i z możliwością szybkiego kontaktu telefonicznego.</p>
+            </div>
+            <div class="why-card">
+              <span class="why-num">04</span>
+              <h3>Szeroki wybór form</h3>
+              <p>Oferujemy zarówno bukiety i wiązanki, jak i pojedyncze kwiaty cięte oraz trwałe rośliny doniczkowe.</p>
+            </div>
+          </div>
+
+          <div class="why-gallery reveal" aria-label="Galeria zdjęć kwiaciarni — miejsca do uzupełnienia">
+            <div class="gallery-tile wide">
+              <div class="photo-placeholder">
+                <span class="cam-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                    <circle cx="12" cy="13" r="3.2"/>
+                  </svg>
+                </span>
+                <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+                <span class="photo-sublabel">Wnętrze kwiaciarni</span>
+              </div>
+            </div>
+            <div class="gallery-tile square">
+              <div class="photo-placeholder">
+                <span class="cam-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                    <circle cx="12" cy="13" r="3.2"/>
+                  </svg>
+                </span>
+                <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+                <span class="photo-sublabel">Bukiety</span>
+              </div>
+            </div>
+            <div class="gallery-tile square">
+              <div class="photo-placeholder">
+                <span class="cam-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                    <circle cx="12" cy="13" r="3.2"/>
+                  </svg>
+                </span>
+                <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+                <span class="photo-sublabel">Wiązanki i rośliny</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="opinie" class="section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Opinie klientów</span>
+          <h2 class="section-title">Słowa od <span>odwiedzających</span></h2>
+          <div class="demo-badge">Przykładowe opinie (wersja demonstracyjna)</div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <div class="quote-mark" aria-hidden="true">„</div>
+              <p class="review-text">
+                Zamawiałam bukiet na urodziny mamy i wyszedł dokładnie taki, jak sobie wymarzyłam — delikatny, pachnący i bardzo starannie ułożony.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="author-avatar" aria-hidden="true">M</span>
+              <div>
+                <div class="author-name">Marta K.</div>
+                <div class="author-tag">Bukiet okolicznościowy</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="quote-mark" aria-hidden="true">„</div>
+              <p class="review-text">
+                Bardzo miła obsługa i pomoc w dobraniu kwiatów doniczkowych do domu. Chętnie wracam, gdy potrzebuję ładnego prezentu.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="author-avatar" aria-hidden="true">T</span>
+              <div>
+                <div class="author-name">Tomasz W.</div>
+                <div class="author-tag">Kwiaty doniczkowe</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="quote-mark" aria-hidden="true">„</div>
+              <p class="review-text">
+                Wiązanka została przygotowana bardzo elegancko i z wyczuciem. Dobry kontakt telefoniczny i spokojne podejście do klienta.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="author-avatar" aria-hidden="true">A</span>
+              <div>
+                <div class="author-name">Anna P.</div>
+                <div class="author-tag">Wiązanka</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="kontakt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Kontakt</span>
+          <h2 class="section-title">Zapraszamy do <span>kwiaciarni</span></h2>
+          <p class="section-subtitle">
+            Zadzwoń, napisz wiadomość albo odwiedź nas bezpośrednio w Borzytuchomiu.
+          </p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div class="contact-card">
+            <div class="contact-items">
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">Telefon</div>
+                  <div class="contact-value"><a href="tel:+48518728362">518 728 362</a></div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="m22 7-10 7L2 7"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">E-mail</div>
+                  <div class="contact-value"><a href="mailto:Kwiaciarnia.perelka@wp.pl">Kwiaciarnia.perelka@wp.pl</a></div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">Adres</div>
+                  <div class="contact-value">ul. Zwycięstwa 27<br>77-141 Borzytuchom</div>
+                </div>
+              </div>
+            </div>
+
+            <a href="tel:+48518728362" class="btn btn-primary" style="width: 100%;">
+              Zadzwoń i zapytaj o bukiet
+            </a>
+          </div>
+
+          <div class="map-wrapper">
+            <iframe
+              class="map-frame"
+              title="Mapa dojazdu do Kwiaciarni Perełka w Borzytuchomiu"
+              src="https://www.google.com/maps?q=ul.%20Zwyci%C4%99stwa%2027%2C%2077-141%20Borzytuchom%2C%20Borzytuchom&output=embed"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=ul.%20Zwyci%C4%99stwa%2027%2C%2077-141%20Borzytuchom%2C%20Borzytuchom"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-secondary map-btn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="brand-text">
+            <span class="brand-name">„Perełka” Kwiaciarnia</span>
+            <span class="brand-sub">Agnieszka Wabik • Borzytuchom</span>
+          </div>
+          <p class="footer-desc">
+            Bukiety okolicznościowe, wiązanki, kwiaty cięte i doniczkowe w sercu Borzytuchomia.
+          </p>
+        </div>
+
+        <ul class="footer-nav" aria-label="Linki w stopce">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+
+        <div class="footer-contact">
+          <div>ul. Zwycięstwa 27, 77-141 Borzytuchom</div>
+          <div>Tel.: <a href="tel:+48518728362">518 728 362</a></div>
+          <div>E-mail: <a href="mailto:Kwiaciarnia.perelka@wp.pl">Kwiaciarnia.perelka@wp.pl</a></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2025 „Perełka” Kwiaciarnia Agnieszka Wabik. Wszelkie prawa zastrzeżone.</span>
+        <span>Strona wizytówka — Borzytuchom</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE PHONE CTA -->
+  <div class="mobile-sticky-cta">
+    <a href="tel:+48518728362">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Zadzwoń: 518 728 362
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      const header = document.getElementById('siteHeader');
+      const hamburger = document.getElementById('hamburgerBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 12) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      }, { passive: true });
+
+      if (hamburger && mobileMenu) {
+        hamburger.addEventListener('click', () => {
+          const isOpen = mobileMenu.classList.toggle('open');
+          hamburger.setAttribute('aria-expanded', String(isOpen));
+          hamburger.setAttribute('aria-label', isOpen ? 'Zamknij menu' : 'Otwórz menu');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.remove('open');
+            hamburger.setAttribute('aria-expanded', 'false');
+            hamburger.setAttribute('aria-label', 'Otwórz menu');
+          });
+        });
+      }
+
+      const revealItems = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.14 });
+
+        revealItems.forEach((el) => observer.observe(el));
+      } else {
+        revealItems.forEach((el) => el.classList.add('visible'));
+      }
+    })();
+  </script>
+</body>
+</html>
