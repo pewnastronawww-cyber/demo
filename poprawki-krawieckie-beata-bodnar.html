@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poprawki Krawieckie Beata Bodnar | Warszawa Grochów</title>
+    <meta name="description" content="Profesjonalne poprawki krawieckie, skracanie, dopasowywanie odzieży oraz szycie zasłon i firan. Warszawa, ul. Grochowska 207 lok. 88. Tel: 730 870 280.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-main: #FBF9F5;
+            --bg-surface: #FFFFFF;
+            --bg-card: #F4EFE6;
+            --text-main: #1A2823;
+            --text-muted: #5A6963;
+            --primary: #112A22;
+            --primary-light: #1D4237;
+            --accent-brass: #C5A059;
+            --accent-brass-hover: #B08C46;
+            --border-color: #E2DACD;
+            --shadow-soft: 0 12px 32px rgba(17, 42, 34, 0.05);
+            --shadow-hover: 0 20px 40px rgba(17, 42, 34, 0.1);
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --font-heading: 'Cormorant Garamond', Georgia, serif;
+            --font-body: 'Jost', sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        /* STICKY HEADER & NAV */
+        .header-wrapper {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(251, 249, 245, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(226, 218, 205, 0.6);
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 18px 24px;
+            width: 100%;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-title {
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: var(--primary);
+            line-height: 1.1;
+        }
+
+        .logo-subtitle {
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--accent-brass);
+            font-weight: 500;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-size: 0.95rem;
+            font-weight: 400;
+            color: var(--text-main);
+            position: relative;
+            padding: 4px 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: var(--accent-brass);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--accent-brass);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .btn-header {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--primary);
+            color: #FFFFFF !important;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border: 1px solid var(--primary);
+            box-shadow: 0 4px 12px rgba(17, 42, 34, 0.15);
+        }
+
+        .btn-header:hover {
+            background-color: var(--accent-brass);
+            border-color: var(--accent-brass);
+            transform: translateY(-2px);
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 25px;
+            height: 2px;
+            background-color: var(--primary);
+            margin: 5px 0;
+            transition: all 0.3s ease;
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            padding: 40px 0 64px 0;
+        }
+
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 48px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 24px 64px 24px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            color: var(--accent-brass);
+            font-weight: 600;
+            margin-bottom: 16px;
+            background-color: rgba(197, 160, 89, 0.1);
+            padding: 6px 14px;
+            border-radius: 30px;
+            border: 1px solid rgba(197, 160, 89, 0.25);
+        }
+
+        .hero-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.6rem, 5.5vw, 4.8rem);
+            font-weight: 600;
+            line-height: 1.08;
+            color: var(--primary);
+            margin-bottom: 24px;
+        }
+
+        .hero-title em {
+            font-style: italic;
+            color: var(--accent-brass);
+            font-weight: 400;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 36px;
+            max-width: 520px;
+            font-weight: 300;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: var(--accent-brass);
+            color: #FFFFFF !important;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-weight: 500;
+            font-size: 1rem;
+            border: 1px solid var(--accent-brass);
+            box-shadow: 0 6px 20px rgba(197, 160, 89, 0.3);
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-brass-hover);
+            border-color: var(--accent-brass-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(197, 160, 89, 0.4);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-weight: 500;
+            font-size: 1rem;
+            color: var(--primary);
+            border: 1px solid var(--border-color);
+            background-color: var(--bg-surface);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--primary);
+            background-color: var(--primary);
+            color: #FFFFFF !important;
+            transform: translateY(-2px);
+        }
+
+        /* PLACEHOLDERS */
+        .photo-placeholder {
+            width: 100%;
+            aspect-ratio: 4 / 5;
+            background: linear-gradient(135deg, #F4EFE6 0%, #E8DFC8 100%);
+            border-radius: var(--radius-lg);
+            border: 1px dashed var(--accent-brass);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: all 0.4s ease;
+        }
+
+        .photo-placeholder::before {
+            content: '';
+            position: absolute;
+            inset: 12px;
+            border: 1px solid rgba(197, 160, 89, 0.3);
+            border-radius: calc(var(--radius-lg) - 8px);
+            pointer-events: none;
+        }
+
+        .photo-placeholder:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary);
+        }
+
+        .photo-placeholder svg {
+            width: 48px;
+            height: 48px;
+            stroke: var(--accent-brass);
+            opacity: 0.85;
+        }
+
+        .photo-placeholder span {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 500;
+        }
+
+        /* SECTORS & DIVIDERS */
+        .stitch-divider {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .stitch-line {
+            width: 100%;
+            height: 2px;
+            background-image: linear-gradient(to right, var(--accent-brass) 50%, transparent 50%);
+            background-size: 12px 2px;
+            background-repeat: repeat-x;
+            opacity: 0.4;
+        }
+
+        section {
+            padding: 80px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 56px auto;
+        }
+
+        .section-tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent-brass);
+            font-weight: 600;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            color: var(--primary);
+            font-weight: 600;
+            line-height: 1.15;
+        }
+
+        .section-subtitle {
+            font-size: 1rem;
+            color: var(--text-muted);
+            margin-top: 12px;
+            font-weight: 300;
+        }
+
+        /* SERVICES SECTION */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 28px;
+        }
+
+        .service-card {
+            background-color: var(--bg-surface);
+            padding: 36px 28px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-soft);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--accent-brass);
+        }
+
+        .service-icon-box {
+            width: 56px;
+            height: 56px;
+            border-radius: 12px;
+            background-color: rgba(197, 160, 89, 0.12);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .service-icon-box svg {
+            width: 28px;
+            height: 28px;
+            stroke: var(--accent-brass);
+        }
+
+        .service-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .service-card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        /* PRICING SECTION */
+        .pricing-section-bg {
+            background-color: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 64px 36px;
+            border: 1px solid var(--border-color);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 32px;
+        }
+
+        .price-item {
+            background-color: var(--bg-surface);
+            padding: 20px 24px;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border: 1px solid rgba(226, 218, 205, 0.7);
+        }
+
+        .price-item-name {
+            font-weight: 500;
+            color: var(--primary);
+            font-size: 1rem;
+        }
+
+        .price-item-val {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--accent-brass);
+            white-space: nowrap;
+        }
+
+        .pricing-note {
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* WHY US SECTION */
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .why-us-list {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .why-us-item {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .why-us-num {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent-brass);
+            line-height: 1;
+            background: rgba(197, 160, 89, 0.1);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .why-us-content h4 {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+
+        .why-us-content p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            font-weight: 300;
+        }
+
+        /* TESTIMONIALS SECTION */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .review-card {
+            background-color: var(--bg-surface);
+            padding: 32px 24px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-soft);
+            position: relative;
+        }
+
+        .review-quote-mark {
+            font-family: var(--font-heading);
+            font-size: 4rem;
+            color: var(--accent-brass);
+            opacity: 0.25;
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            line-height: 1;
+        }
+
+        .review-text {
+            font-size: 0.95rem;
+            color: var(--text-main);
+            font-style: italic;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+            font-weight: 300;
+        }
+
+        .review-author {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--primary);
+        }
+
+        .review-tag {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* CONTACT SECTION */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: stretch;
+        }
+
+        .contact-info-card {
+            background-color: var(--primary);
+            color: #FFFFFF;
+            padding: 44px 36px;
+            border-radius: var(--radius-lg);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .contact-info-card h3 {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            color: var(--accent-brass);
+            margin-bottom: 24px;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 32px;
+        }
+
+        .contact-detail-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .contact-detail-item svg {
+            width: 24px;
+            height: 24px;
+            stroke: var(--accent-brass);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .contact-detail-item span {
+            font-size: 1rem;
+            line-height: 1.5;
+            color: #E2E8E5;
+        }
+
+        .map-container {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .map-iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 320px;
+            border: none;
+            flex-grow: 1;
+        }
+
+        .map-btn-wrapper {
+            background-color: var(--bg-surface);
+            padding: 16px;
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .btn-map {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--primary);
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .btn-map:hover {
+            color: var(--accent-brass);
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: var(--primary);
+            color: #8A9B94;
+            padding: 40px 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .footer-logo {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            color: #FFFFFF;
+        }
+
+        /* STICKY MOBILE CALL BUTTON */
+        .mobile-call-btn {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999;
+            background-color: var(--accent-brass);
+            color: #FFFFFF !important;
+            padding: 14px 22px;
+            border-radius: 50px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+            font-weight: 600;
+            font-size: 0.95rem;
+            align-items: center;
+            gap: 10px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .mobile-call-btn svg {
+            width: 20px;
+            height: 20px;
+            stroke: #FFFFFF;
+        }
+
+        /* MEDIA QUERIES */
+        @media (max-width: 992px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .hero-description {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-cta-group {
+                justify-content: center;
+            }
+
+            .why-us-grid, .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 73px;
+                left: 0;
+                width: 100%;
+                background-color: var(--bg-main);
+                flex-direction: column;
+                padding: 32px 24px;
+                gap: 24px;
+                border-bottom: 1px solid var(--border-color);
+                box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+                transform: translateY(-150%);
+                transition: transform 0.4s ease;
+                z-index: 999;
+            }
+
+            .nav-menu.active {
+                transform: translateY(0);
+            }
+
+            .btn-header {
+                display: none;
+            }
+
+            .mobile-call-btn {
+                display: inline-flex;
+            }
+
+            section {
+                padding: 56px 20px;
+            }
+
+            .pricing-section-bg {
+                padding: 36px 20px;
+            }
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+    <!-- STICKY HEADER -->
+    <div class="header-wrapper">
+        <header>
+            <a href="#" class="logo">
+                <span class="logo-title">Beata Bodnar</span>
+                <span class="logo-subtitle">Pracownia Krawiecka</span>
+            </a>
+
+            <button class="hamburger" id="hamburger" aria-label="Otwórz menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+                <li><a href="#cennik" class="nav-link">Cennik</a></li>
+                <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+                <li><a href="#opinie" class="nav-link">Opinie</a></li>
+                <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+            </ul>
+
+            <a href="tel:+48730870280" class="btn-header">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                730 870 280
+            </a>
+        </header>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m12 8 4 4-4 4-4-4 4-4z"/></svg>
+                    Krawiectwo • Warszawa Grochów
+                </span>
+                <h1 class="hero-title">
+                    Perfekcyjne <em>dopasowanie</em> Twojej garderoby.
+                </h1>
+                <p class="hero-description">
+                    Poprawki krawieckie wykonywane z najwyższą precyzją. Przywracam idealny fason ubraniom oraz szyję eleganckie dekoracje okienne.
+                </p>
+                <div class="hero-cta-group">
+                    <a href="tel:+48730870280" class="btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        Zadzwoń teraz
+                    </a>
+                    <a href="#uslugi" class="btn-secondary">Poznaj ofertę</a>
+                </div>
+            </div>
+            
+            <div class="hero-media">
+                <div class="photo-placeholder">
+                    <!-- CAMERA SVG -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                        <circle cx="12" cy="13" r="3"/>
+                    </svg>
+                    <span>Miejsce na Twoje zdjęcie</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STITCH DIVIDER -->
+    <div class="stitch-divider">
+        <div class="stitch-line"></div>
+    </div>
+
+    <!-- SERVICES SECTION -->
+    <section id="uslugi">
+        <div class="section-header">
+            <span class="section-tag">Oferta Pracowni</span>
+            <h2 class="section-title">Usługi Krawieckie</h2>
+            <p class="section-subtitle">Dbam o każdy detal, by Twoje ubrania leżały idealnie i odzyskały dawny blask.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon-box">
+                    <!-- SCISSORS SVG -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+                </div>
+                <h3>Skracanie i wydłużanie</h3>
+                <p>Precyzyjne korekty długości rękawów, nogawek w spodniach, sukienek oraz spódnic z zachowaniem oryginalnego wykończenia.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon-box">
+                    <!-- NEEDLE/THREAD SVG -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M12 2c-2 0-4 1.5-4 4s2 4 4 4"/><path d="M12 6h8"/></svg>
+                </div>
+                <h3>Dopasowywanie odzieży</h3>
+                <p>Zwężanie, poszerzanie oraz modelowanie ubrań do indywidualnej sylwetki. Sprawię, że garderoba będzie leżeć jak uszyta na miarę.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon-box">
+                    <!-- REPAIR SVG -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </div>
+                <h3>Naprawa i renowacja</h3>
+                <p>Wymiana zamków błyskawicznych, łatanie przetarć, naprawa podszewek, cerowanie oraz przyszywanie guzików.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon-box">
+                    <!-- HOME DECOR SVG -->
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                </div>
+                <h3>Szycie zasłon i firan</h3>
+                <p>Obszywanie tkanin dekoracyjnych, skracanie firan i zasłon oraz wszywanie taśm marszczących do Twojego wnętrza.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- STITCH DIVIDER -->
+    <div class="stitch-divider">
+        <div class="stitch-line"></div>
+    </div>
+
+    <!-- PRICING SECTION -->
+    <section id="cennik">
+        <div class="pricing-section-bg">
+            <div class="section-header">
+                <span class="section-tag">Cennik usług</span>
+                <h2 class="section-title">Orientacyjny Cennik</h2>
+                <p class="section-subtitle">Każde zlecenie traktuję indywidualnie. Ostateczny koszt zależy od stopnia skomplikowania prac.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="price-item">
+                    <span class="price-item-name">Skracanie spodni / spódnicy</span>
+                    <span class="price-item-val">od 35 zł</span>
+                </div>
+                <div class="price-item">
+                    <span class="price-item-name">Wymiana zamka błyskawicznego</span>
+                    <span class="price-item-val">od 40 zł</span>
+                </div>
+                <div class="price-item">
+                    <span class="price-item-name">Skracanie rękawów (marynarka/płaszcz)</span>
+                    <span class="price-item-val">od 60 zł</span>
+                </div>
+                <div class="price-item">
+                    <span class="price-item-name">Zwężanie / dopasowanie sukienki</span>
+                    <span class="price-item-val">od 50 zł</span>
+                </div>
+                <div class="price-item">
+                    <span class="price-item-name">Obszywanie firan i zasłon (mb)</span>
+                    <span class="price-item-val">od 15 zł</span>
+                </div>
+                <div class="price-item">
+                    <span class="price-item-name">Drobne naprawy (łaty, guziki)</span>
+                    <span class="price-item-val">od 20 zł</span>
+                </div>
+            </div>
+
+            <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+        </div>
+    </section>
+
+    <!-- WHY US SECTION -->
+    <section id="dlaczego-my">
+        <div class="why-us-grid">
+            <div class="why-us-content">
+                <div class="section-header" style="text-align: left; margin-bottom: 36px;">
+                    <span class="section-tag">Jakość i Doświadczenie</span>
+                    <h2 class="section-title">Dlaczego warto wybrać moją pracownię?</h2>
+                </div>
+
+                <div class="why-us-list">
+                    <div class="why-us-item">
+                        <div class="why-us-num">01</div>
+                        <div class="why-us-content">
+                            <h4>Precyzja i estetyka</h4>
+                            <p>Dbam o każdy szew, dobierając nici i technikę tak, aby efekt końcowy był niewidoczny i trwały.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-us-item">
+                        <div class="why-us-num">02</div>
+                        <div class="why-us-content">
+                            <h4>Indywidualne podejście</h4>
+                            <p>Każdą rzecz mierzymy i dopasowujemy tak, by spełniała Twoje oczekiwania i zapewniała komfort.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-us-item">
+                        <div class="why-us-num">03</div>
+                        <div class="why-us-content">
+                            <h4>Lokalna pracownia na Grochowie</h4>
+                            <p>Wygodny punkt przy ul. Grochowskiej z łatwym dojazdem dla mieszkańców Warszawy.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="photo-placeholder" style="aspect-ratio: 1 / 1;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                    <circle cx="12" cy="13" r="3"/>
+                </svg>
+                <span>Miejsce na Twoje zdjęcie</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="opinie">
+        <div class="section-header">
+            <span class="section-tag">Opinie Klientów</span>
+            <h2 class="section-title">Co mówią o mojej pracy?</h2>
+            <p class="section-subtitle">Przykładowe opinie (wersja demonstracyjna)</p>
+        </div>
+
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-quote-mark">“</div>
+                <p class="review-text">Pani Beata uratowała moją ulubioną sukienkę! Skrócenie i dopasowanie w talii leży absolutnie idealnie. Ścieg czysty, profesjonalny robota.</p>
+                <div class="review-author">Marta W.</div>
+                <div class="review-tag">Klientka z Grochowa</div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-quote-mark">“</div>
+                <p class="review-text">Spodnie garniturowe skrócone z zachowaniem oryginalnego wykończenia. Szybko, sprawnie i bardzo miła obsługa. Szczerze polecam!</p>
+                <div class="review-author">Piotr K.</div>
+                <div class="review-tag">Warszawa</div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-quote-mark">“</div>
+                <p class="review-text">Zamawiałam obszycie i skracanie zasłon do salonu. Wszystko równe co do milimetra. Bardzo rzetelna usługa krawiecka.</p>
+                <div class="review-author">Anna M.</div>
+                <div class="review-tag">Klientka</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STITCH DIVIDER -->
+    <div class="stitch-divider">
+        <div class="stitch-line"></div>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <section id="kontakt">
+        <div class="section-header">
+            <span class="section-tag">Lokalizacja i Kontakt</span>
+            <h2 class="section-title">Zapraszam do Pracowni</h2>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info-card">
+                <div>
+                    <h3>Poprawki Krawieckie<br>Beata Bodnar</h3>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>ul. Grochowska 207 lok. 88<br>04-077 Warszawa</span>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span><a href="tel:+48730870280" style="color:#FFF;">730 870 280</a></span>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <span><a href="mailto:b.bodnar@wp.pl" style="color:#FFF;">b.bodnar@wp.pl</a></span>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="tel:+48730870280" class="btn-primary" style="text-align: center;">Skontaktuj się telefonicznie</a>
+            </div>
+
+            <div class="map-container">
+                <iframe 
+                    class="map-iframe"
+                    src="https://www.google.com/maps?q=ul.%20Grochowska%20207%20lok.%2088%2C%2004-077%20Warszawa%2C%20Warszawa&output=embed" 
+                    loading="lazy" 
+                    allowfullscreen>
+                </iframe>
+                <div class="map-btn-wrapper">
+                    <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Grochowska%20207%20lok.%2088%2C%2004-077%20Warszawa%2C%20Warszawa" target="_blank" rel="noopener" class="btn-map">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                        Otwórz w Mapach Google
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Poprawki Krawieckie Beata Bodnar</div>
+            <p>ul. Grochowska 207 lok. 88, 04-077 Warszawa | Tel: 730 870 280</p>
+            <p>&copy; Wszystkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <!-- MOBILE FLOATING CALL BUTTON -->
+    <a href="tel:+48730870280" class="mobile-call-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Zadzwoń
+    </a>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Mobile Menu Toggle
+        const hamburger = id('hamburger');
+        const navMenu = id('nav-menu');
+
+        function id(name) { return document.getElementById(name); }
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
