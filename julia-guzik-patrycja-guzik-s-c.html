@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Julia Guzik, Patrycja Guzik s.c. - Zaopatrzenie i Wyposażenie | Kraków</title>
+  <meta name="description" content="Kompleksowe zaopatrzenie, wyposażenie, handel i usługi w Krakowie. Julia Guzik, Patrycja Guzik s.c. – sprawna obsługa i dostawy. Os. Wysokie 8/21, Kraków Bieńczyce.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #0b1120;
+      --bg-surface: #151f32;
+      --bg-card: #1e293b;
+      --bg-card-hover: #26354a;
+      
+      --accent: #38bdf8;
+      --accent-glow: rgba(56, 189, 248, 0.25);
+      --accent-dark: #0284c7;
+      
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      
+      --border-color: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(56, 189, 248, 0.3);
+      
+      --font-heading: 'Outfit', sans-serif;
+      --font-body: 'DM Sans', sans-serif;
+      
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-full: 9999px;
+      
+      --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.2);
+      --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.4);
+      --shadow-accent: 0 8px 30px rgba(56, 189, 248, 0.2);
+      
+      --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body {
+      overflow-x: hidden;
+      width: 100%;
+      position: relative;
+    }
+
+    /* TYPOGRAPHY */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      color: var(--text-main);
+      line-height: 1.15;
+      font-weight: 700;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    .accent-text {
+      color: var(--accent);
+    }
+
+    .accent-italic {
+      color: var(--accent);
+      font-style: italic;
+      font-weight: 700;
+    }
+
+    .section-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 16px;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 56px auto;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 16px;
+    }
+
+    .section-header p {
+      font-size: 1.1rem;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: var(--radius-full);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #040914;
+      box-shadow: var(--shadow-accent);
+    }
+
+    .btn-primary:hover {
+      background: #7dd3fc;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 35px rgba(56, 189, 248, 0.35);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-main);
+      border: 1px solid var(--border-color);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+
+    .btn-phone-header {
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      border: 1px solid var(--border-accent);
+      padding: 10px 20px;
+      font-size: 0.9rem;
+    }
+
+    .btn-phone-header:hover {
+      background: var(--accent);
+      color: #040914;
+    }
+
+    /* HEADER & NAV */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(11, 17, 32, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+    }
+
+    .logo-container {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .logo-title {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .logo-subtitle {
+      font-size: 0.72rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* HAMBURGER */
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      z-index: 1001;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--text-main);
+      margin: 5px 0;
+      transition: var(--transition);
+      border-radius: 2px;
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      position: relative;
+      padding: 40px 0 64px 0;
+      overflow: hidden;
+    }
+
+    .hero-bg-glow {
+      position: absolute;
+      top: -100px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 800px;
+      height: 400px;
+      background: radial-gradient(ellipse at center, rgba(56, 189, 248, 0.15), transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.6rem, 5.5vw, 4.5rem);
+      margin-bottom: 24px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-content p {
+      font-size: 1.15rem;
+      margin-bottom: 36px;
+      max-width: 540px;
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* PLACEHOLDER COMPONENTS */
+    .photo-placeholder {
+      width: 100%;
+      background: linear-gradient(135deg, var(--bg-surface) 0%, var(--bg-card) 100%);
+      border: 1px dashed var(--border-accent);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 24px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      transition: var(--transition);
+    }
+
+    .photo-placeholder:hover {
+      border-color: var(--accent);
+      box-shadow: 0 20px 40px rgba(56, 189, 248, 0.15);
+      transform: translateY(-4px);
+    }
+
+    .photo-placeholder::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(45deg, transparent 45%, rgba(56, 189, 248, 0.03) 50%, transparent 55%);
+      background-size: 200% 200%;
+      animation: placeholderShimmer 6s infinite;
+    }
+
+    @keyframes placeholderShimmer {
+      0% { background-position: -100% -100%; }
+      100% { background-position: 200% 200%; }
+    }
+
+    .photo-placeholder-hero {
+      aspect-ratio: 4 / 5;
+      min-height: 380px;
+    }
+
+    .placeholder-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: var(--radius-full);
+      background: rgba(56, 189, 248, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      margin-bottom: 16px;
+      border: 1px solid rgba(56, 189, 248, 0.2);
+    }
+
+    .placeholder-text {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .placeholder-subtext {
+      font-size: 0.8rem;
+      color: var(--text-dim);
+      margin-top: 4px;
+    }
+
+    /* SECTION CONTAINERS */
+    section {
+      padding: 96px 24px;
+      position: relative;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* SERVICES SECTION */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 32px 24px;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .service-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-accent);
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-sm);
+      background: rgba(56, 189, 248, 0.1);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* PRICING SECTION */
+    .pricing-bg {
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+    }
+
+    .pricing-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .pricing-card:hover {
+      border-color: var(--border-accent);
+      transform: translateY(-4px);
+    }
+
+    .pricing-card-header h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .pricing-card-header p {
+      font-size: 0.88rem;
+      color: var(--text-dim);
+      margin-bottom: 20px;
+    }
+
+    .pricing-price {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      font-family: var(--font-heading);
+      margin-bottom: 16px;
+    }
+
+    .pricing-price span {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .pricing-note {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: var(--text-dim);
+      font-style: italic;
+    }
+
+    /* WHY US SECTION */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-us-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .why-us-item {
+      display: flex;
+      gap: 16px;
+      background: var(--bg-card);
+      padding: 20px 24px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      transition: var(--transition);
+    }
+
+    .why-us-item:hover {
+      border-color: var(--border-accent);
+    }
+
+    .why-us-num {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .why-us-content h3 {
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+    }
+
+    .why-us-content p {
+      font-size: 0.9rem;
+    }
+
+    .photo-placeholder-why {
+      aspect-ratio: 4 / 3;
+      width: 100%;
+    }
+
+    /* REVIEWS SECTION */
+    .reviews-bg {
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .review-text {
+      font-size: 0.95rem;
+      font-style: italic;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .avatar-placeholder {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-full);
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .author-info h4 {
+      font-size: 0.95rem;
+    }
+
+    .author-info p {
+      font-size: 0.8rem;
+      color: var(--text-dim);
+    }
+
+    /* CONTACT SECTION */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 48px;
+    }
+
+    .contact-info-boxes {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      transition: var(--transition);
+    }
+
+    .contact-box:hover {
+      border-color: var(--border-accent);
+    }
+
+    .contact-box-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      background: rgba(56, 189, 248, 0.1);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-box-details h3 {
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    .contact-box-details a, .contact-box-details p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .contact-box-details a:hover {
+      color: var(--accent);
+    }
+
+    .map-wrapper {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-card);
+    }
+
+    .map-wrapper iframe {
+      width: 100%;
+      height: 340px;
+      border: none;
+      filter: opacity(0.85) contrast(1.1);
+      transition: var(--transition);
+    }
+
+    .map-wrapper iframe:hover {
+      filter: opacity(1);
+    }
+
+    .map-action {
+      padding: 16px;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border-color);
+      text-align: center;
+    }
+
+    .map-action .btn {
+      width: 100%;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #060a14;
+      border-top: 1px solid var(--border-color);
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .footer-links a {
+      color: var(--text-dim);
+      text-decoration: none;
+      font-size: 0.88rem;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    .footer-copyright {
+      font-size: 0.85rem;
+      color: var(--text-dim);
+    }
+
+    /* STICKY MOBILE CALL BUTTON */
+    .mobile-call-btn {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 999;
+      background: var(--accent);
+      color: #040914;
+      width: 56px;
+      height: 56px;
+      border-radius: var(--radius-full);
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px rgba(56, 189, 248, 0.5);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .mobile-call-btn:active {
+      transform: scale(0.92);
+    }
+
+    /* SVG DIVIDERS */
+    .divider-pattern {
+      position: absolute;
+      width: 100%;
+      left: 0;
+      line-height: 0;
+      pointer-events: none;
+      opacity: 0.3;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 992px) {
+      .why-us-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+        padding: 40px 24px;
+      }
+
+      .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .photo-placeholder-hero {
+        aspect-ratio: 16 / 9;
+        min-height: 250px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 64px 24px;
+      }
+
+      .nav-menu {
+        position: fixed;
+        top: 73px;
+        left: 0;
+        right: 0;
+        background: var(--bg-surface);
+        border-bottom: 1px solid var(--border-color);
+        padding: 24px;
+        display: none;
+        box-shadow: var(--shadow-lg);
+      }
+
+      .nav-menu.active {
+        display: block;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+        text-align: center;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 8px 0;
+        font-size: 1.05rem;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .menu-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+      }
+
+      .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+      }
+
+      .menu-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -5px);
+      }
+
+      .header-right .btn-phone-header {
+        display: none;
+      }
+
+      .mobile-call-btn {
+        display: flex;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <div class="header-wrapper">
+    <header>
+      <a href="#" class="logo-container">
+        <span class="logo-title">GUZIK s.c.</span>
+        <span class="logo-subtitle">Zaopatrzenie & Wyposażenie</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <a href="tel:182646637" class="btn btn-phone-header">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          18 264 66 37
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Otwórz menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="section-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Zaopatrzenie i Handel • Kraków
+        </div>
+        <h1>Kompleksowe zaopatrzenie dla Twojego <span class="accent-italic">biznesu</span></h1>
+        <p>Julia Guzik, Patrycja Guzik s.c. to pewny partner w zakresie zaopatrzenia, dostaw oraz usług handlowych w Krakowie. Oferujemy profesjonalne wsparcie i optymalne rozwiązania wyposażeniowe dla firm.</p>
+        <div class="hero-actions">
+          <a href="tel:182646637" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="photo-placeholder photo-placeholder-hero">
+          <div class="placeholder-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+          </div>
+          <div class="placeholder-text">Miejsce na Twoje zdjęcie</div>
+          <div class="placeholder-subtext">Prezentacja asortymentu / magazynu</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USŁUGI -->
+  <section id="uslugi">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Zakres działalności</div>
+        <h2>Nasze usługi i zaopatrzenie</h2>
+        <p>Dostarczamy sprawne i dopasowane rozwiązania w obszarze zaopatrzenia materiałowego oraz handlu.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
+          <h3>Zaopatrzenie materiałowe</h3>
+          <p>Kompleksowe wyposażenie obiektów i przedsiębiorstw w niezbędne materiały eksploatacyjne i towary handlowe.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <div class="service-title">Kompletacja zamówień</div>
+          <p>Precyzyjne przygotowanie zestawów wyposażenia i sprawny transport bezpośrednio do zamawiającego.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Usługi handlowe</h3>
+          <p>Obsługa transakcji kupna i sprzedaży, doradztwo materiałowe oraz dobór sprawdzonych artykułów.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Dostawy lokalne</h3>
+          <p>Szybkie realizowanie zleceń w obrębie Krakowa i okolic, ze szczególnym uwzględnieniem dzielnicy Bieńczyce.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENNIK -->
+  <section id="cennik" class="pricing-bg">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Przejrzyste warunki</div>
+        <h2>Cennik orientacyjny</h2>
+        <p>Poniżej przedstawiamy przykładowy kosztorys najczęstszych usług i pakietów zaopatrzeniowych.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <h3>Zaopatrzenie podstawowe</h3>
+            <p>Pojedyncza kompletacja artykułów</p>
+          </div>
+          <div class="pricing-price">od 150 zł <span>/ zlecenie</span></div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <h3>Kompletacja wyposażenia</h3>
+            <p>Złożone zamówienia asortymentowe</p>
+          </div>
+          <div class="pricing-price">od 300 zł <span>/ usługa</span></div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <h3>Dostawa lokalna (Kraków)</h3>
+            <p>Transport wyposażenia na terenie miasta</p>
+          </div>
+          <div class="pricing-price">od 80 zł <span>/ kurs</span></div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <h3>Doradztwo i audyt zapotrzebowania</h3>
+            <p>Analiza potrzeb materiałowych firmy</p>
+          </div>
+          <div class="pricing-price">od 200 zł <span>/ konsultacja</span></div>
+        </div>
+      </div>
+
+      <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+    </div>
+  </section>
+
+  <!-- DLACZEGO MY -->
+  <section id="dlaczego-my">
+    <div class="container">
+      <div class="why-us-grid">
+        <div class="why-us-content-wrapper">
+          <div class="section-badge">Standard obsługi</div>
+          <h2>Dlaczego warto nawiązać współpracę?</h2>
+          <p style="margin-bottom: 32px;">Stawiamy na solidność, bezpośrednią komunikację i elastyczne podejście do każdego zlecenia handlowego.</p>
+
+          <div class="why-us-list">
+            <div class="why-us-item">
+              <div class="why-us-num">01</div>
+              <div class="why-us-content">
+                <h3>Indywidualne podejście</h3>
+                <p>Każde zamówienie analizujemy pod kątem rzeczywistych potrzeb i budżetu klienta.</p>
+              </div>
+            </div>
+
+            <div class="why-us-item">
+              <div class="why-us-num">02</div>
+              <div class="why-us-content">
+                <h3>Lokalna dostępność</h3>
+                <p>Siedziba w Krakowie (Bieńczyce) umożliwia nam sprawne i terminowe działania.</p>
+              </div>
+            </div>
+
+            <div class="why-us-item">
+              <div class="why-us-num">03</div>
+              <div class="why-us-content">
+                <h3>Rzetelność kupiecka</h3>
+                <p>Dbamy o przejrzyste zasady współpracy oraz stały kontakt na każdym etapie realizacji.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-us-media">
+          <div class="photo-placeholder photo-placeholder-why">
+            <div class="placeholder-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+            </div>
+            <div class="placeholder-text">Miejsce na Twoje zdjęcie</div>
+            <div class="placeholder-subtext">Siedziba lub zespół realizacyjny</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIE KLIENTÓW -->
+  <section id="opinie" class="reviews-bg">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Przykładowe opinie (wersja demonstracyjna)</div>
+        <h2>Co mówią nasi partnerzy</h2>
+        <p>Opinie klientów korzystających z usług zaopatrzeniowo-handlowych.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-text">„Sprawna i bezproblemowa obsługa dostaw materiałowych. Wszystko dostarczona na czas, zgodnie z ustaleniami.”</div>
+          <div class="review-author">
+            <div class="avatar-placeholder">MK</div>
+            <div class="author-info">
+              <h4>Marek K.</h4>
+              <p>Klient biznesowy</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-text">„Bardzo dobry kontakt i elastyczność przy kompletowaniu nietypowego wyposażenia dla naszego obiektu.”</div>
+          <div class="review-author">
+            <div class="avatar-placeholder">AN</div>
+            <div class="author-info">
+              <h4>Anna N.</h4>
+              <p>Kraków Bieńczyce</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-text">„Rzetelne podejście do handlu i profesjonalizm. Zdecydowanie polecam usługi firmy Pani Julii i Patrycji.”</div>
+          <div class="review-author">
+            <div class="avatar-placeholder">PW</div>
+            <div class="author-info">
+              <h4>Piotr W.</h4>
+              <p>Partner handlowy</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section id="kontakt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Kontakt</div>
+        <h2>Skontaktuj się z nami</h2>
+        <p>Masz pytania dotyczące zaopatrzenia lub oferty handlowej? Zadzwoń lub napisz do nas.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-boxes">
+          <div class="contact-box">
+            <div class="contact-box-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="contact-box-details">
+              <h3>Nazwa firmy</h3>
+              <p>Julia Guzik, Patrycja Guzik s.c.</p>
+              <p style="font-size: 0.85rem; color: var(--text-dim);">Zaopatrzenie / Handel i usługi</p>
+            </div>
+          </div>
+
+          <div class="contact-box">
+            <div class="contact-box-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="contact-box-details">
+              <h3>Telefon</h3>
+              <a href="tel:182646637">18 264 66 37</a>
+            </div>
+          </div>
+
+          <div class="contact-box">
+            <div class="contact-box-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-box-details">
+              <h3>E-mail</h3>
+              <a href="mailto:baromega76@gmail.com">baromega76@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-box">
+            <div class="contact-box-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="contact-box-details">
+              <h3>Adres</h3>
+              <p>os. Wysokie 8/21</p>
+              <p>Kraków Bieńczyce, Kraków</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <iframe src="https://www.google.com/maps?q=os.%20Wysokie%208%2F21%2C%20Krak%C3%B3w%20Bie%C5%84czyce%2C%20Krak%C3%B3w&amp;output=embed" loading="lazy" allowfullscreen title="Mapa dojazdu"></iframe>
+          <div class="map-action">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=os.%20Wysokie%208%2F21%2C%20Krak%C3%B3w%20Bie%C5%84czyce%2C%20Krak%C3%B3w" target="_blank" rel="noopener" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <ul class="footer-links">
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+      <p class="footer-copyright">
+        © Julia Guzik, Patrycja Guzik s.c. Wszystkie prawa zastrzeżone. | Zaopatrzenie / Handel i usługi • Kraków
+      </p>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY CALL BUTTON -->
+  <a href="tel:182646637" class="mobile-call-btn" aria-label="Zadzwoń do nas">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+
+  <!-- SCRIPTS -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('active');
+      navMenu.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        menuToggle.classList.remove('active');
+        navMenu.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
