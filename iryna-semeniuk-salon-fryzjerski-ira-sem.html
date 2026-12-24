@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iryna Semeniuk Salon Fryzjerski "Ira Sem" | Łódź</title>
+  <meta name="description" content="Nowoczesny salon fryzjerski Iryny Semeniuk w centrum Łodzi przy ul. Kilińskiego 17 lok. 1. Kompleksowe usługi fryzjerskie, koloryzacja, strzyżenie i stylizacja.">
+  
+  <!-- Google Fonts: Playfair Display + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #0f0e0d;
+      --bg-card: #181614;
+      --bg-card-hover: #221f1c;
+      --bg-light: #faf7f2;
+      --accent-copper: #c8834c;
+      --accent-copper-light: #e0a374;
+      --accent-copper-dark: #9e5b29;
+      --gradient-copper: linear-gradient(135deg, #d89661 0%, #c8834c 50%, #9e5b29 100%);
+      --text-light: #f7f4ef;
+      --text-muted: #a39c94;
+      --text-dark: #1a1816;
+      --border-subtle: rgba(200, 131, 76, 0.2);
+      --border-light: rgba(255, 255, 255, 0.08);
+      --font-heading: 'Playfair Display', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --shadow-luxury: 0 20px 40px rgba(0, 0, 0, 0.4);
+      --radius-lg: 16px;
+      --radius-md: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    /* Common Typography */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .copper-italic {
+      color: var(--accent-copper-light);
+      font-style: italic;
+      font-family: var(--font-heading);
+      background: var(--gradient-copper);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .badge-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--accent-copper-light);
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .badge-label::before {
+      content: '';
+      display: inline-block;
+      width: 24px;
+      height: 1px;
+      background: var(--accent-copper);
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 48px auto;
+      font-size: 1rem;
+    }
+
+    /* Navigation */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 14, 13, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .logo-main {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-light);
+      letter-spacing: 0.02em;
+      line-height: 1;
+    }
+
+    .logo-sub {
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--accent-copper);
+      margin-top: 4px;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-link {
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.3s ease;
+      position: relative;
+    }
+
+    .nav-link:hover {
+      color: var(--accent-copper-light);
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background: var(--accent-copper);
+      transition: width 0.3s ease;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .btn-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--gradient-copper);
+      color: var(--text-light);
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 30px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 4px 15px rgba(200, 131, 76, 0.25);
+    }
+
+    .btn-phone:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(200, 131, 76, 0.4);
+    }
+
+    /* Hamburger Menu */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--text-light);
+      margin: 5px 0;
+      transition: 0.3s ease;
+    }
+
+    /* Buttons */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--gradient-copper);
+      color: var(--text-light);
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 20px rgba(200, 131, 76, 0.3);
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(200, 131, 76, 0.5);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: transparent;
+      color: var(--text-light);
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      border: 1px solid var(--border-subtle);
+      transition: all 0.3s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent-copper);
+      background: rgba(200, 131, 76, 0.08);
+      transform: translateY(-3px);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      padding: 64px 24px 80px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 5vw, 4.2rem);
+      margin-bottom: 24px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-bottom: 36px;
+      max-width: 520px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Visual Photo Placeholder Cards */
+    .photo-placeholder {
+      width: 100%;
+      height: 100%;
+      min-height: 480px;
+      background: linear-gradient(145deg, #1d1b18 0%, #121110 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-luxury);
+      transition: transform 0.4s ease, border-color 0.4s ease;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent-copper);
+    }
+
+    .photo-placeholder-bg-art {
+      position: absolute;
+      inset: 0;
+      opacity: 0.12;
+      pointer-events: none;
+    }
+
+    .placeholder-icon-wrap {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: rgba(200, 131, 76, 0.1);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      color: var(--accent-copper-light);
+    }
+
+    .placeholder-title {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      color: var(--text-light);
+      margin-bottom: 6px;
+    }
+
+    .placeholder-sub {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--accent-copper);
+    }
+
+    /* Usługi Section */
+    .services-section {
+      padding: 90px 24px;
+      background: #131211;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .services-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 36px 28px;
+      transition: all 0.3s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-subtle);
+      transform: translateY(-6px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    }
+
+    .service-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 12px;
+      background: rgba(200, 131, 76, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      color: var(--accent-copper-light);
+    }
+
+    .service-title {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .service-desc {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    /* Cennik Section */
+    .pricing-section {
+      padding: 90px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .pricing-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: border-color 0.3s ease;
+    }
+
+    .pricing-card:hover {
+      border-color: var(--border-subtle);
+    }
+
+    .pricing-name {
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: var(--text-light);
+    }
+
+    .pricing-price {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent-copper-light);
+      white-space: nowrap;
+    }
+
+    .pricing-note {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* Dlaczego My Section */
+    .why-section {
+      padding: 90px 24px;
+      background: #131211;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .why-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .why-features {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .why-feature-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .why-feature-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(200, 131, 76, 0.1);
+      border: 1px solid var(--border-subtle);
+      color: var(--accent-copper-light);
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-feature-title {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .why-feature-desc {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Gallery Placeholders Row */
+    .gallery-preview {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 40px;
+    }
+
+    .gallery-preview .photo-placeholder {
+      min-height: 200px;
+      padding: 16px;
+    }
+
+    .gallery-preview .placeholder-icon-wrap {
+      width: 44px;
+      height: 44px;
+      margin-bottom: 8px;
+    }
+
+    .gallery-preview .placeholder-title {
+      font-size: 0.95rem;
+    }
+
+    /* Opinie Section */
+    .reviews-section {
+      padding: 90px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .reviews-demo-tag {
+      display: inline-block;
+      background: rgba(200, 131, 76, 0.1);
+      border: 1px solid var(--border-subtle);
+      color: var(--accent-copper-light);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .review-quote-mark {
+      font-family: var(--font-heading);
+      font-size: 3rem;
+      color: var(--accent-copper);
+      opacity: 0.3;
+      line-height: 1;
+      margin-bottom: -10px;
+    }
+
+    .review-text {
+      color: var(--text-light);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 24px;
+      font-style: italic;
+    }
+
+    .review-author {
+      font-weight: 600;
+      color: var(--accent-copper-light);
+      font-size: 0.9rem;
+    }
+
+    /* Kontakt Section */
+    .contact-section {
+      padding: 90px 24px;
+      background: #131211;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .contact-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-detail-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: rgba(200, 131, 76, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-copper-light);
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+    }
+
+    .contact-value {
+      font-size: 1rem;
+      color: var(--text-light);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    a.contact-value:hover {
+      color: var(--accent-copper-light);
+    }
+
+    .map-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 340px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .btn-map {
+      width: 100%;
+      text-align: center;
+    }
+
+    /* Footer */
+    footer {
+      background: #090807;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding: 40px 24px;
+      text-align: center;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-text {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    /* Sticky Mobile Phone Bar */
+    .mobile-sticky-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(15, 14, 13, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 12px 20px;
+      border-top: 1px solid var(--border-subtle);
+      z-index: 999;
+      box-shadow: 0 -5px 20px rgba(0,0,0,0.5);
+    }
+
+    .mobile-sticky-bar .btn-primary {
+      width: 100%;
+      padding: 12px;
+      font-size: 0.9rem;
+    }
+
+    /* SVG Divider Lines */
+    .divider-svg {
+      width: 100%;
+      height: 30px;
+      display: block;
+      margin: 20px 0;
+    }
+
+    /* Responsive Styles */
+    @media (max-width: 992px) {
+      .hero-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding-top: 40px;
+      }
+
+      .why-container, .contact-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        position: fixed;
+        top: 73px;
+        left: 0;
+        right: 0;
+        background: rgba(15, 14, 13, 0.98);
+        flex-direction: column;
+        padding: 30px 24px;
+        gap: 20px;
+        border-bottom: 1px solid var(--border-subtle);
+        transform: translateY(-150%);
+        transition: transform 0.3s ease;
+      }
+
+      .nav-menu.active {
+        transform: translateY(0);
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-cta .btn-phone span {
+        display: none;
+      }
+
+      .nav-cta .btn-phone {
+        padding: 10px;
+        border-radius: 50%;
+      }
+
+      .mobile-sticky-bar {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 70px;
+      }
+
+      .gallery-preview {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- Sticky Header Nav -->
+  <div class="header-wrapper">
+    <header>
+      <a href="#" class="logo">
+        <span class="logo-main">Ira Sem</span>
+        <span class="logo-sub">Salon Fryzjerski</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+          <li><a href="#cennik" class="nav-link">Cennik</a></li>
+          <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+          <li><a href="#opinie" class="nav-link">Opinie</a></li>
+          <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="tel:+48000000000" class="btn-phone" aria-label="Zadzwoń do salonu">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <span>Zadzwoń</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Otwórz menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <div class="badge-label">Salon Fryzjerski • Łódź</div>
+      <h1 class="hero-title">
+        Odkryj swoje doskonałe <em class="copper-italic">piękno</em> i indywidualny styl
+      </h1>
+      <p class="hero-desc">
+        Iryna Semeniuk Salon Fryzjerski "Ira Sem" to miejsce w sercu Łodzi, w którym dbamy o zdrowie, blask i perfekcyjne cięcie Twoich włosów.
+      </p>
+      <div class="hero-buttons">
+        <a href="tel:+48000000000" class="btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          Zadzwoń teraz
+        </a>
+        <a href="#uslugi" class="btn-secondary">Poznaj ofertę</a>
+      </div>
+    </div>
+
+    <!-- Visual Photo Placeholder -->
+    <div class="photo-placeholder">
+      <!-- Line Art Decorative SVG background -->
+      <svg class="photo-placeholder-bg-art" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M100 50 Q 250 150 150 300 T 350 450" stroke="#c8834c" stroke-width="2" fill="none"/>
+        <path d="M50 200 Q 200 100 300 250 T 100 400" stroke="#c8834c" stroke-width="1.5" fill="none"/>
+        <!-- Scissors Line Art -->
+        <circle cx="120" cy="380" r="15" stroke="#c8834c" stroke-width="2"/>
+        <circle cx="160" cy="380" r="15" stroke="#c8834c" stroke-width="2"/>
+        <line x1="130" y1="368" x2="220" y2="280" stroke="#c8834c" stroke-width="2"/>
+        <line x1="150" y1="368" x2="200" y2="300" stroke="#c8834c" stroke-width="2"/>
+      </svg>
+
+      <div class="placeholder-icon-wrap">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4" ry="4"></rect><circle cx="12" cy="12" r="3.5"></circle><path d="M8.5 7.5h.01"></path></svg>
+      </div>
+      <div class="placeholder-title">Wnętrze Salonu Ira Sem</div>
+      <div class="placeholder-sub">Miejsce na Twoje zdjęcie</div>
+    </div>
+  </section>
+
+  <!-- Usługi Section -->
+  <section class="services-section" id="uslugi">
+    <div class="services-container">
+      <div class="badge-label" style="justify-content: center; width: 100%;">Oferta</div>
+      <h2 class="section-title">Usługi Fryzjerskie</h2>
+      <p class="section-subtitle">Dbamy o każdy szczegół, łącząc nowoczesne techniki ze sprawdzonymi metodami pielęgnacji.</p>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+          </div>
+          <h3 class="service-title">Strzyżenie Damskie</h3>
+          <p class="service-desc">Precyzyjne dobieranie formy do kształtu twarzy, rodzaju włosów i Twoich osobistych preferencji.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3 class="service-title">Koloryzacja & Baleyage</h3>
+          <p class="service-desc">Jednolita koloryzacja, refleksy oraz zaawansowane techniki rozjaśniania z dbałością o kondycję włosów.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L3 13.5V19h5.5l11.74-11.76z"/></svg>
+          </div>
+          <h3 class="service-title">Modelowanie & Stylizacja</h3>
+          <p class="service-desc">Wyjątkowe czesanie i układanie włosów na co dzień oraz na ważne uroczystości i wyjścia.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3 class="service-title">Regeneracja & Pielęgnacja</h3>
+          <p class="service-desc">Rytuały odżywcze przywracające blask, miękkość oraz sprężystość zmęczonym włosom.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cennik Section -->
+  <section class="pricing-section" id="cennik">
+    <div class="badge-label" style="justify-content: center; width: 100%;">Cennik</div>
+    <h2 class="section-title">Orientacyjny Cennik</h2>
+    <p class="section-subtitle">Gwarantujemy najwyższą jakość usług w przystępnych cenach.</p>
+
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <span class="pricing-name">Strzyżenie damskie z modelowaniem</span>
+        <span class="pricing-price">od 90 zł</span>
+      </div>
+      <div class="pricing-card">
+        <span class="pricing-name">Strzyżenie męskie</span>
+        <span class="pricing-price">od 50 zł</span>
+      </div>
+      <div class="pricing-card">
+        <span class="pricing-name">Koloryzacja jednolita</span>
+        <span class="pricing-price">od 160 zł</span>
+      </div>
+      <div class="pricing-card">
+        <span class="pricing-name">Baleyage / Refleksy</span>
+        <span class="pricing-price">od 220 zł</span>
+      </div>
+      <div class="pricing-card">
+        <span class="pricing-name">Pielęgnacja i regeneracja włosów</span>
+        <span class="pricing-price">od 100 zł</span>
+      </div>
+      <div class="pricing-card">
+        <span class="pricing-name">Modelowanie i stylizacja</span>
+        <span class="pricing-price">od 80 zł</span>
+      </div>
+    </div>
+
+    <p class="pricing-note">* Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+  </section>
+
+  <!-- Dlaczego My Section -->
+  <section class="why-section" id="dlaczego-my">
+    <div class="why-container">
+      <div class="why-features">
+        <div class="badge-label">Atuty</div>
+        <h2 class="section-title" style="text-align: left;">Dlaczego warto wybrać Salon Ira Sem?</h2>
+
+        <div class="why-feature-item">
+          <div class="why-feature-num">01</div>
+          <div>
+            <h3 class="why-feature-title">Indywidualne Podejście</h3>
+            <p class="why-feature-desc">Każda wizyta rozpoczyna się od konsultacji, podczas której dobieramy rozwiązanie idealne dla Twojego typu urody.</p>
+          </div>
+        </div>
+
+        <div class="why-feature-item">
+          <div class="why-feature-num">02</div>
+          <div>
+            <h3 class="why-feature-title">Sprawdzone Produkty</h3>
+            <p class="why-feature-desc">Pracujemy na profesjonalnych kosmetykach fryzjerskich, które chronią strukturę włosa i dbają o trwały efekt.</p>
+          </div>
+        </div>
+
+        <div class="why-feature-item">
+          <div class="why-feature-num">03</div>
+          <div>
+            <h3 class="why-feature-title">Kameralna Atmosfera</h3>
+            <p class="why-feature-desc">Zapewniamy komfortowe warunki, spokój i pełne skupienie na Twoich potrzebach podczas całej wizyty.</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="photo-placeholder" style="min-height: 380px;">
+          <svg class="photo-placeholder-bg-art" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="200" cy="200" r="150" stroke="#c8834c" stroke-width="1.5" stroke-dasharray="8 8"/>
+          </svg>
+          <div class="placeholder-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4" ry="4"></rect><circle cx="12" cy="12" r="3.5"></circle><path d="M8.5 7.5h.01"></path></svg>
+          </div>
+          <div class="placeholder-title">Stanowisko Fryzjerskie</div>
+          <div class="placeholder-sub">Miejsce na Twoje zdjęcie</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Placeholders -->
+    <div style="max-width: 1200px; margin: 0 auto; padding-top: 20px;">
+      <div class="gallery-preview">
+        <div class="photo-placeholder">
+          <div class="placeholder-icon-wrap">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4" ry="4"></rect><circle cx="12" cy="12" r="3.5"></circle></svg>
+          </div>
+          <div class="placeholder-title">Efekty koloryzacji</div>
+          <div class="placeholder-sub">Zdjęcie 1</div>
+        </div>
+        <div class="photo-placeholder">
+          <div class="placeholder-icon-wrap">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4" ry="4"></rect><circle cx="12" cy="12" r="3.5"></circle></svg>
+          </div>
+          <div class="placeholder-title">Precyzyjne cięcie</div>
+          <div class="placeholder-sub">Zdjęcie 2</div>
+        </div>
+        <div class="photo-placeholder">
+          <div class="placeholder-icon-wrap">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4" ry="4"></rect><circle cx="12" cy="12" r="3.5"></circle></svg>
+          </div>
+          <div class="placeholder-title">Stylizacja okazjonalna</div>
+          <div class="placeholder-sub">Zdjęcie 3</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Opinie Section -->
+  <section class="reviews-section" id="opinie">
+    <div style="text-align: center;">
+      <span class="reviews-demo-tag">Przykładowe opinie (wersja demonstracyjna)</span>
+    </div>
+    <h2 class="section-title">Co mówią klienci</h2>
+    <p class="section-subtitle">Poznaj opinie osób, które zaufały naszym umiejętnościom.</p>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-quote-mark">“</div>
+        <p class="review-text">Przyszłam do pani Iryny z bardzo zniszczonymi włosami. Po strzyżeniu i odpowiednio dobranej regeneracji moje włosy odzyskały dawny blask!</p>
+        <div class="review-author">— Anna K.</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-quote-mark">“</div>
+        <p class="review-text">Pełen profesjonalizm i świetna atmosfera w salonie. Koloryzacja wyszła dokładnie tak, jak chciałam. Szczerze polecam każdemu z Łodzi!</p>
+        <div class="review-author">— Marta S.</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-quote-mark">“</div>
+        <p class="review-text">Dbałość o detale i dokładność na najwyższym poziomie. Zawsze wychodzę z salonu zadowolony z cięcia. Bardzo wygodny dojazd na ul. Kilińskiego.</p>
+        <div class="review-author">— Piotrek W.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt Section -->
+  <section class="contact-section" id="kontakt">
+    <div class="contact-container">
+      <div class="contact-info">
+        <div class="badge-label">Kontakt</div>
+        <h2 class="section-title" style="text-align: left;">Odwiedź Nasz Salon</h2>
+        <p style="color: var(--text-muted); margin-bottom: 28px;">Serdecznie zapraszamy do kontaktu telefonicznego w celu rezerwacji dogodnego terminu wizyty.</p>
+
+        <div class="contact-detail-card">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          </div>
+          <div>
+            <div class="contact-label">Firma</div>
+            <div class="contact-value">Iryna Semeniuk Salon Fryzjerski "Ira Sem"</div>
+          </div>
+        </div>
+
+        <div class="contact-detail-card">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </div>
+          <div>
+            <div class="contact-label">Adres</div>
+            <div class="contact-value">ul. Kilińskiego 17 lok. 1, 90-205 Łódź</div>
+          </div>
+        </div>
+
+        <div class="contact-detail-card">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </div>
+          <div>
+            <div class="contact-label">E-mail</div>
+            <a href="mailto:irasem06081983@gmail.com" class="contact-value">irasem06081983@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-detail-card">
+          <div class="contact-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </div>
+          <div>
+            <div class="contact-label">Rezerwacje telefoniczne</div>
+            <a href="tel:+48000000000" class="contact-value">Skontaktuj się telefonicznie</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-wrapper">
+        <iframe 
+          class="map-frame"
+          src="https://www.google.com/maps?q=ul.%20Kili%C5%84skiego%2017%20lok.%201%2C%2090-205%20%C5%81%C3%B3d%C5%BA%2C%20%C5%81%C3%B3d%C5%BA&output=embed" 
+          loading="lazy" 
+          allowfullscreen>
+        </iframe>
+        
+        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Kili%C5%84skiego%2017%20lok.%201%2C%2090-205%20%C5%81%C3%B3d%C5%BA%2C%20%C5%81%C3%B3d%C5%BA" 
+           target="_blank" 
+           rel="noopener" 
+           class="btn-secondary btn-map">
+           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+           Otwórz w Mapach Google
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="logo">
+        <span class="logo-main">Ira Sem</span>
+        <span class="logo-sub">Salon Fryzjerski</span>
+      </div>
+      <p class="footer-text">Iryna Semeniuk Salon Fryzjerski "Ira Sem" • ul. Kilińskiego 17 lok. 1, 90-205 Łódź</p>
+      <p class="footer-text">&copy; Wszystkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Phone CTA -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+48000000000" class="btn-primary">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      Zadzwoń teraz
+    </a>
+  </div>
+
+  <script>
+    // Mobile Hamburger Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    // Close menu when clicking links
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
