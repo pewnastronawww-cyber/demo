@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kruszbud sp.j. | Kruszywa i Materiały Budowlane Drawsko Pomorskie</title>
+  <meta name="description" content="Kruszbud sp.j. w Drawsku Pomorskim. Sprzedaż wysokiej jakości kruszyw, piasku, żwiru oraz materiałów budowlanych. Sprawdź naszą ofertę i skontaktuj się z nami.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --color-graphite: #1e232a;
+      --color-graphite-light: #2c323b;
+      --color-concrete: #e2e8f0;
+      --color-concrete-dark: #cbd5e1;
+      --color-slate: #64748b;
+      --color-white: #ffffff;
+      --color-bg-light: #f8fafc;
+      --color-accent: #d97706;
+      --color-accent-hover: #b45309;
+      --color-accent-soft: #fffbebf5;
+      
+      --font-heading: 'Barlow Condensed', sans-serif;
+      --font-body: 'Inter', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--color-bg-light);
+      color: var(--color-graphite);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    /* Tło techniczne SVG dla sekcji */
+    .blueprint-bg {
+      background-color: #f1f5f9;
+      background-image: 
+        radial-gradient(var(--color-concrete-dark) 1px, transparent 0),
+        linear-gradient(to right, rgba(203, 213, 225, 0.3) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(203, 213, 225, 0.3) 1px, transparent 1px);
+      background-size: 24px 24px, 48px 48px, 48px 48px;
+    }
+
+    /* Paski ostrzegawcze akcentowe */
+    .hazard-stripe {
+      height: 6px;
+      width: 100%;
+      background: repeating-linear-gradient(
+        -45deg,
+        var(--color-accent),
+        var(--color-accent) 12px,
+        var(--color-graphite) 12px,
+        var(--color-graphite) 24px
+      );
+    }
+
+    /* Nawigacja */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--color-concrete);
+    }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--color-graphite);
+    }
+
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--color-graphite);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-accent);
+      flex-shrink: 0;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-title {
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      line-height: 1;
+      text-transform: uppercase;
+      color: var(--color-graphite);
+    }
+
+    .logo-subtitle {
+      font-size: 0.72rem;
+      color: var(--color-slate);
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--color-graphite);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+      position: relative;
+    }
+
+    .nav-link:hover {
+      color: var(--color-accent);
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: var(--color-accent);
+      transition: width 0.2s ease;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: none;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--color-accent);
+      color: var(--color-white);
+      box-shadow: 0 4px 14px rgba(217, 119, 6, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--color-accent-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(217, 119, 6, 0.35);
+    }
+
+    .btn-secondary {
+      background-color: var(--color-graphite);
+      color: var(--color-white);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--color-graphite-light);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--color-graphite);
+      border: 2px solid var(--color-concrete-dark);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--color-graphite);
+      background-color: var(--color-white);
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+    }
+
+    /* Mobile Nav Drawer */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 77px;
+      left: 0;
+      width: 100%;
+      background: var(--color-white);
+      border-bottom: 2px solid var(--color-concrete);
+      padding: 24px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      z-index: 999;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .mobile-menu.active {
+      display: flex;
+    }
+
+    .mobile-menu .nav-link {
+      font-size: 1.1rem;
+      padding: 8px 0;
+    }
+
+    /* Układ Hero */
+    .hero-section {
+      position: relative;
+      background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+      border-bottom: 1px solid var(--color-concrete);
+    }
+
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background: var(--color-accent-soft);
+      border: 1px solid rgba(217, 119, 6, 0.3);
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--color-accent);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2.6rem, 5.5vw, 4.5rem);
+      font-weight: 800;
+      line-height: 1.05;
+      text-transform: uppercase;
+      color: var(--color-graphite);
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--color-accent);
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      color: var(--color-slate);
+      margin-bottom: 32px;
+      max-width: 560px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Placeholdery na zdjęcia */
+    .image-placeholder {
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      background: linear-gradient(145deg, #1e232a, #2c323b);
+      border-radius: 16px;
+      border: 2px solid var(--color-concrete-dark);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      color: #94a3b8;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .image-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 25px 50px rgba(0,0,0,0.18);
+    }
+
+    .image-placeholder::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255,255,255,0.1) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+
+    .placeholder-badge {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      background: rgba(15, 23, 42, 0.75);
+      padding: 20px 32px;
+      border-radius: 12px;
+      border: 1px dashed rgba(255, 255, 255, 0.2);
+    }
+
+    .placeholder-text {
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      color: #e2e8f0;
+    }
+
+    /* Sekcje Ogólne */
+    .section-padding {
+      padding: 80px 24px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 56px auto;
+    }
+
+    .section-tag {
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--color-accent);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--color-graphite);
+      line-height: 1.1;
+    }
+
+    /* Sekcja Usługi */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--color-white);
+      border: 1px solid var(--color-concrete);
+      border-radius: 12px;
+      padding: 32px 24px;
+      transition: all 0.3s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      border-color: var(--color-accent);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background: var(--color-bg-light);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      color: var(--color-accent);
+      border: 1px solid var(--color-concrete);
+    }
+
+    .service-title {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .service-desc {
+      color: var(--color-slate);
+      font-size: 0.95rem;
+    }
+
+    /* Sekcja Cennik */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .pricing-card {
+      background: var(--color-white);
+      border: 1px solid var(--color-concrete);
+      border-radius: 12px;
+      padding: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: border-color 0.2s ease;
+    }
+
+    .pricing-card:hover {
+      border-color: var(--color-accent);
+    }
+
+    .pricing-info h3 {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--color-graphite);
+    }
+
+    .pricing-info p {
+      font-size: 0.85rem;
+      color: var(--color-slate);
+    }
+
+    .pricing-price {
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--color-accent);
+      white-space: nowrap;
+    }
+
+    .pricing-note {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.9rem;
+      color: var(--color-slate);
+      font-style: italic;
+    }
+
+    /* Sekcja Dlaczego My */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-us-features {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .feature-item {
+      display: flex;
+      gap: 20px;
+      background: var(--color-white);
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid var(--color-concrete);
+    }
+
+    .feature-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--color-accent-soft);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-accent);
+      flex-shrink: 0;
+    }
+
+    .feature-title {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .feature-desc {
+      color: var(--color-slate);
+      font-size: 0.9rem;
+    }
+
+    /* Sekcja Opinie */
+    .reviews-badge {
+      display: inline-block;
+      padding: 6px 12px;
+      background: #e2e8f0;
+      color: var(--color-slate);
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--color-white);
+      border: 1px solid var(--color-concrete);
+      border-radius: 12px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .review-text {
+      font-style: italic;
+      color: var(--color-graphite);
+      margin-bottom: 20px;
+      font-size: 0.95rem;
+    }
+
+    .review-author {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--color-slate);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .review-author::before {
+      content: '';
+      display: inline-block;
+      width: 12px;
+      height: 2px;
+      background: var(--color-accent);
+    }
+
+    /* Sekcja Kontakt & Mapa */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+
+    .contact-card {
+      background: var(--color-graphite);
+      color: var(--color-white);
+      border-radius: 16px;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .contact-title {
+      font-family: var(--font-heading);
+      font-size: 2.2rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      color: var(--color-white);
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-accent);
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: #94a3b8;
+      font-weight: 600;
+    }
+
+    .contact-value {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--color-white);
+      text-decoration: none;
+    }
+
+    .contact-value:hover {
+      color: var(--color-accent);
+    }
+
+    .map-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 380px;
+      border: 0;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    /* Stopka */
+    .site-footer {
+      background: var(--color-graphite);
+      color: #94a3b8;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 40px 24px;
+      font-size: 0.85rem;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-owners {
+      font-size: 0.8rem;
+      color: #64748b;
+    }
+
+    /* Floating Call Button Mobile */
+    .mobile-call-float {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 999;
+      background: var(--color-accent);
+      color: var(--color-white);
+      padding: 14px 20px;
+      border-radius: 50px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 8px 25px rgba(217, 119, 6, 0.4);
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Media Queries */
+    @media (max-width: 992px) {
+      .why-us-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu, .header-phone {
+        display: none;
+      }
+
+      .hamburger {
+        display: block;
+      }
+
+      .hero-container {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+        gap: 32px;
+      }
+
+      .image-placeholder {
+        min-height: 260px;
+      }
+
+      .mobile-call-float {
+        display: flex;
+      }
+
+      .footer-container {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <div class="hazard-stripe"></div>
+
+  <!-- Nawigacja -->
+  <div class="header-wrapper">
+    <header class="site-header">
+      <a href="#" class="logo-container">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 22h20M12 2v20M2 12h20M7 2v20M17 2v20"/></svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">KRUSZBUD</span>
+          <span class="logo-subtitle">Spółka Jawna</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+          <li><a href="#cennik" class="nav-link">Cennik</a></li>
+          <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+          <li><a href="#opinie" class="nav-link">Opinie</a></li>
+          <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:607036466" class="btn btn-primary header-phone">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          607 036 466
+        </a>
+        <button class="hamburger" id="hamburger-btn" aria-label="Otwórz menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#uslugi" class="nav-link mobile-link">Usługi</a>
+    <a href="#cennik" class="nav-link mobile-link">Cennik</a>
+    <a href="#dlaczego-my" class="nav-link mobile-link">Dlaczego my</a>
+    <a href="#opinie" class="nav-link mobile-link">Opinie</a>
+    <a href="#kontakt" class="nav-link mobile-link">Kontakt</a>
+    <a href="tel:607036466" class="btn btn-primary" style="margin-top: 10px;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Zadzwoń: 607 036 466
+    </a>
+  </div>
+
+  <main>
+    <!-- Sekcja Hero -->
+    <section class="hero-section blueprint-bg">
+      <div class="hero-container">
+        <div>
+          <span class="hero-label">Handel • Materiały Budowlane • Drawsko Pomorskie</span>
+          <h1 class="hero-title">Solidne <em>Kruszywa</em> i materiały na Twoją budowę</h1>
+          <p class="hero-desc">Dostarczamy najwyższej jakości kruszywa drogowe, budowlane oraz materiały konstrukcyjne dla klientów indywidualnych i firm z Drawska Pomorskiego i okolic.</p>
+          <div class="hero-buttons">
+            <a href="tel:607036466" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-outline">Poznaj ofertę</a>
+          </div>
+        </div>
+        <div>
+          <div class="image-placeholder">
+            <div class="placeholder-badge">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              <span class="placeholder-text">Miejsce na Twoje zdjęcie</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja Usługi -->
+    <section id="uslugi" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Co oferujemy</span>
+          <h2 class="section-title">Nasze Usługi i Produkty</h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            </div>
+            <h3 class="service-title">Sprzedaż Kruszyw</h3>
+            <p class="service-desc">Szeroki wybór piasku, żwiru, pospółki, tłucznia oraz klinńca o różnych frakcjach do zastosowań drogowych i budowlanych.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+            </div>
+            <h3 class="service-title">Materiały Budowlane</h3>
+            <p class="service-desc">Podstawowe materiały konstrukcyjne, cement, bloczki betonowe oraz zaprawy niezbędne na każdym etapie inwestycji.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <h3 class="service-title">Transport i Dostawa</h3>
+            <p class="service-desc">Organizujemy sprawny transport zakupionych materiałów i kruszyw bezpośrednio na plac budowy na terenie powiatu.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+            </div>
+            <h3 class="service-title">Doradztwo Materialowe</h3>
+            <p class="service-desc">Pomagamy w doborze odpowiedniego rodzaju kruszywa oraz wyliczeniu zapotrzebowania tonażowego dla Twojego projektu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja Cennik -->
+    <section id="cennik" class="section-padding blueprint-bg">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Orientacyjne Stawki</span>
+          <h2 class="section-title">Cennik Podstawowych Materiałów</h2>
+        </div>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="pricing-info">
+              <h3>Piak Płukany 0-2 mm</h3>
+              <p>Idealny do wylewek i zapraw</p>
+            </div>
+            <div class="pricing-price">od 35 zł / t</div>
+          </div>
+          <div class="pricing-card">
+            <div class="pricing-info">
+              <h3>Żwir Budowlany</h3>
+              <p>Różne frakcje do betonu</p>
+            </div>
+            <div class="pricing-price">od 50 zł / t</div>
+          </div>
+          <div class="pricing-card">
+            <div class="pricing-info">
+              <h3>Tłuczeń / Kruszywo Łamane</h3>
+              <p>Do utwardzania dróg i podjazdów</p>
+            </div>
+            <div class="pricing-price">od 65 zł / t</div>
+          </div>
+          <div class="pricing-card">
+            <div class="pricing-info">
+              <h3>Cement i Zaprawy</h3>
+              <p>Workowane materiały wiążące</p>
+            </div>
+            <div class="pricing-price">od 22 zł / szt</div>
+          </div>
+          <div class="pricing-card">
+            <div class="pricing-info">
+              <h3>Bloczki Betonowe</h3>
+              <p>Wytrzymały materiał fundamentowy</p>
+            </div>
+            <div class="pricing-price">od 4,50 zł / szt</div>
+          </div>
+          <div class="pricing-card">
+            <div class="pricing-info">
+              <h3>Dostawa Ciężarowa</h3>
+              <p>Obszar Drawska Pomorskiego</p>
+            </div>
+            <div class="pricing-price">od 120 zł / kurs</div>
+          </div>
+        </div>
+        <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+      </div>
+    </section>
+
+    <!-- Sekcja Dlaczego My -->
+    <section id="dlaczego-my" class="section-padding">
+      <div class="container">
+        <div class="why-us-grid">
+          <div>
+            <span class="section-tag">Atuty Składu</span>
+            <h2 class="section-title" style="margin-bottom: 32px;">Dlaczego Warto Z nami Współpracować?</h2>
+            <div class="why-us-features">
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <div>
+                  <h3 class="feature-title">Bezpośrednia Dostępność</h3>
+                  <p class="feature-desc">Stale utrzymujemy wysokie stany magazynowe kruszyw na placu, co gwarantuje szybką realizację zamówień.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                </div>
+                <div>
+                  <h3 class="feature-title">Sprawna Dostawa</h3>
+                  <p class="feature-desc">Dysponujemy zapleczem transportowym dostosowanym do dostaw budowlanych na terenie miasta i okolic.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <div>
+                  <h3 class="feature-title">Rzetelna Obsługa Lokalna</h3>
+                  <p class="feature-desc">Jako lokalna spółka stawiamy na jasne warunki, indywidualne podejście do każdego klienta i fachowe doradztwo.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="image-placeholder" style="min-height: 440px;">
+              <div class="placeholder-badge">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                <span class="placeholder-text">Miejsce na Twoje zdjęcie</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja Opinie -->
+    <section id="opinie" class="section-padding blueprint-bg">
+      <div class="container">
+        <div class="section-header">
+          <span class="reviews-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+          <h2 class="section-title">Co Mówią Klienci</h2>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <p class="review-text">"Szybka dostawa piasku na plac budowy w Drawsku. Towar zgodny z zamówieniem, bardzo sprawny kontakt telefoniczny."</p>
+            <div class="review-author">Inwestor prywatny</div>
+          </div>
+          <div class="review-card">
+            <p class="review-text">"Zamawialiśmy kruszywo do utwardzenia podjazdu. Dobra jakość materiału i rozsądne ceny w porównaniu z okolicą."</p>
+            <div class="review-author">Lokalna Firma Wykonawcza</div>
+          </div>
+          <div class="review-card">
+            <p class="review-text">"Wszystko w najlepszym porządku. Dobry kontakt ze współwłaścicielami i pomoc w ustaleniu potrzebnej ilości materiału."</p>
+            <div class="review-author">Klient z Drawska Pomorskiego</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sekcja Kontakt & Mapa -->
+    <section id="kontakt" class="section-padding">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div>
+              <h2 class="contact-title">Skontaktuj się z nami</h2>
+              <div class="contact-details">
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Adres</div>
+                    <div class="contact-value">pl. Gdański 3<br>78-500 Drawsko Pomorskie</div>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Telefon</div>
+                    <a href="tel:607036466" class="contact-value">607 036 466</a>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">E-mail</div>
+                    <a href="mailto:kruszbud.lipce@gmail.com" class="contact-value">kruszbud.lipce@gmail.com</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <a href="tel:607036466" class="btn btn-primary" style="width: 100%;">Zadzwoń w sprawie wyceny</a>
+          </div>
+
+          <div class="map-wrapper">
+            <iframe 
+              class="map-frame"
+              src="https://www.google.com/maps?q=pl.%20Gda%C5%84ski%203%2C%20Drawsko%20Pomorskie%2C%20Drawsko%20Pomorskie&output=embed"
+              loading="lazy"
+              allowfullscreen>
+            </iframe>
+            <a href="https://www.google.com/maps/search/?api=1&query=pl.%20Gda%C5%84ski%203%2C%20Drawsko%20Pomorskie%2C%20Drawsko%20Pomorskie" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Stopka -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <strong>Kruszbud sp.j.</strong> Bolesław Danilewicz Henryk Szczepański
+        <div class="footer-owners">Wspólnicy: Bolesław Danilewicz, Henryk Szczepański</div>
+      </div>
+      <div>
+        pl. Gdański 3, Drawsko Pomorskie
+      </div>
+      <div>
+        &copy; Kruszbud sp.j. Wszelkie prawa zastrzeżone.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Przyklejony przycisk telefonu na mobile -->
+  <a href="tel:607036466" class="mobile-call-float">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Zadzwoń
+  </a>
+
+  <script>
+    // Obsługa menu mobilnego
+    const hamburgerBtn = id => document.getElementById(id);
+    const mobileMenu = hamburgerBtn('mobile-menu');
+    const toggleBtn = hamburgerBtn('hamburger-btn');
+
+    toggleBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+    });
+
+    // Zamknięcie menu po kliknięciu linku
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
