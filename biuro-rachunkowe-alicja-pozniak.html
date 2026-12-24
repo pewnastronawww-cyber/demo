@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biuro Rachunkowe Alicja Poźniak | Księgowość Wąwelnica (k. Szczecina)</title>
+  <meta name="description" content="Kompleksowe usługi księgowe i rachunkowe w Wąwelnicy koło Szczecina. Profesjonalne wsparcie dla Twojego biznesu: KPiR, ryczałt, kadry i płace.">
+  
+  <!-- Google Fonts: Manrope & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:ital,wght@0,500;0,700;0,800;1,700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #0b1120;
+      --bg-card: #151e32;
+      --bg-card-hover: #1c2846;
+      --border: #24324d;
+      --accent: #10b981;
+      --accent-hover: #059669;
+      --accent-glow: rgba(16, 185, 129, 0.15);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --font-heading: 'Manrope', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    /* Subtny motyw siatki księgowej w tle */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: 
+        radial-gradient(rgba(16, 185, 129, 0.04) 1px, transparent 1px),
+        linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+      background-size: 24px 24px, 48px 48px, 48px 48px;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    /* TYPOGRAFIA & PRZYCISKI */
+    .section-tag {
+      display: inline-block;
+      font-family: var(--font-heading);
+      font-size: 0.825rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      background: var(--accent-glow);
+      padding: 6px 14px;
+      border-radius: 100px;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin-bottom: 48px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.95rem;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #042f2e;
+      border: 1px solid var(--accent);
+      box-shadow: 0 4px 20px var(--accent-glow);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(16, 185, 129, 0.3);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--text-muted);
+      transform: translateY(-2px);
+    }
+
+    /* NAGŁÓWEK / STICKY NAV */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(11, 17, 32, 0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--text-main);
+      letter-spacing: -0.01em;
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, var(--accent), #047857);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #042f2e;
+      box-shadow: 0 2px 10px var(--accent-glow);
+    }
+
+    .logo-sub {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      letter-spacing: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text-main);
+      cursor: pointer;
+      padding: 8px;
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      padding: 64px 0;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero-content H1 {
+      font-family: var(--font-heading);
+      font-size: clamp(2.6rem, 5vw, 4.2rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 24px;
+    }
+
+    .hero-content H1 span {
+      color: var(--accent);
+      font-style: italic;
+      font-weight: 700;
+    }
+
+    .hero-description {
+      font-size: 1.125rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 540px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* ZAŚLEPKI NA ZDJĘCIA & MOTYWY DEKORACYJNE */
+    .photo-placeholder {
+      background: linear-gradient(145deg, #151e32, #0d1424);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      transition: var(--transition);
+    }
+
+    .photo-placeholder:hover {
+      border-color: rgba(16, 185, 129, 0.4);
+      transform: translateY(-4px);
+    }
+
+    .photo-placeholder::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 80% 20%, rgba(16, 185, 129, 0.1), transparent 50%);
+      pointer-events: none;
+    }
+
+    .photo-placeholder-ratio-hero {
+      width: 100%;
+      min-height: 440px;
+    }
+
+    .placeholder-icon-wrapper {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      color: var(--accent);
+    }
+
+    .placeholder-text {
+      font-family: var(--font-heading);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* Grafika księgowa dekoracyjna w hero */
+    .hero-decor-card {
+      position: absolute;
+      bottom: -20px;
+      left: -20px;
+      background: rgba(21, 30, 50, 0.95);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    .hero-decor-chart {
+      display: flex;
+      align-items: flex-end;
+      gap: 4px;
+      height: 28px;
+    }
+
+    .hero-decor-bar {
+      width: 6px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    /* SEKCJA USŁUGI */
+    .services-section {
+      padding: 96px 0;
+      background: rgba(0, 0, 0, 0.2);
+      border-top: 1px solid rgba(255, 255, 255, 0.03);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .service-card:hover {
+      background: var(--bg-card-hover);
+      border-color: rgba(16, 185, 129, 0.3);
+      transform: translateY(-4px);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--accent-glow);
+      border: 1px solid rgba(16, 185, 129, 0.2);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* SEKCJA CENNIK */
+    .pricing-section {
+      padding: 96px 0;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    .pricing-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition);
+    }
+
+    .pricing-card:hover {
+      border-color: var(--accent);
+    }
+
+    .pricing-header h3 {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .pricing-price {
+      font-family: var(--font-heading);
+      font-size: 2.25rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin: 16px 0;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .pricing-price span {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .pricing-desc {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 16px;
+      margin-top: 16px;
+    }
+
+    .pricing-note {
+      text-align: center;
+      color: var(--text-dim);
+      font-size: 0.875rem;
+      margin-top: 16px;
+      font-style: italic;
+    }
+
+    /* SEKCJA DLACZEGO MY */
+    .why-section {
+      padding: 96px 0;
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .why-features {
+      display: grid;
+      gap: 24px;
+    }
+
+    .why-feature-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .why-feature-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--accent-glow);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 4px;
+    }
+
+    .why-feature-item h4 {
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .why-feature-item p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* SEKCJA OPINIE */
+    .reviews-section {
+      padding: 96px 0;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      position: relative;
+    }
+
+    .review-quote {
+      color: var(--text-muted);
+      font-size: 0.975rem;
+      margin-bottom: 24px;
+      font-style: italic;
+      line-height: 1.7;
+    }
+
+    .review-author {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+
+    .review-tag {
+      font-size: 0.8rem;
+      color: var(--accent);
+    }
+
+    /* SEKCJA KONTAKT */
+    .contact-section {
+      padding: 96px 0;
+      background: rgba(0, 0, 0, 0.3);
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+
+    .contact-info-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+
+    .contact-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-icon {
+      width: 52px;
+      height: 52px;
+      background: var(--accent-glow);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 0.825rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .map-wrapper {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-card);
+    }
+
+    .map-iframe {
+      width: 100%;
+      height: 320px;
+      border: none;
+      filter: grayscale(0.8) invert(0.9) contrast(1.2);
+    }
+
+    .map-btn-container {
+      padding: 16px;
+      background: var(--bg-card);
+      text-align: center;
+    }
+
+    /* STOPKA */
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding: 32px 0;
+      text-align: center;
+      color: var(--text-dim);
+      font-size: 0.875rem;
+    }
+
+    /* MOBILE FLOATING CTA */
+    .mobile-floating-btn {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 999;
+      background: var(--accent);
+      color: #042f2e;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(16, 185, 129, 0.4);
+    }
+
+    /* RESPONSYWNOŚĆ */
+    @media (max-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+      }
+      .hero-content H1 {
+        font-size: clamp(2.2rem, 6vw, 3.2rem);
+      }
+      .hero-description {
+        margin: 0 auto 32px auto;
+      }
+      .hero-actions {
+        justify-content: center;
+      }
+      .why-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 14px 20px;
+      }
+      
+      .mobile-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--bg-card);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        padding: 24px;
+        gap: 20px;
+        display: none;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .header-phone-btn {
+        display: none;
+      }
+
+      .mobile-floating-btn {
+        display: flex;
+      }
+      
+      .hero-section {
+        padding: 40px 0;
+      }
+
+      .photo-placeholder-ratio-hero {
+        min-height: 280px;
+      }
+
+      .section-title {
+        font-size: 1.85rem;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- STICKY HEADER NAV -->
+  <div class="header-wrapper">
+    <header>
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <!-- Inline SVG Icon logo: księgi / kalkulator -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+            <line x1="8" y1="6" x2="16" y2="6"></line>
+            <line x1="16" y1="14" x2="16" y2="18"></line>
+            <path d="M16 10h.01"></path>
+            <path d="M12 10h.01"></path>
+            <path d="M8 10h.01"></path>
+            <path d="M12 14h.01"></path>
+            <path d="M8 14h.01"></path>
+            <path d="M12 18h.01"></path>
+            <path d="M8 18h.01"></path>
+          </svg>
+        </div>
+        <div>
+          Alicja Poźniak
+          <span class="logo-sub">BIURO RACHUNKOWE</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+
+      <div class="header-cta">
+        <a href="tel:794182043" class="btn btn-primary header-phone-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          794 182 043
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Otwórz menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="section-tag">KSIĘGOWOŚĆ • WĄWELNICA (K. SZCZECINA)</div>
+        <h1>Spokój i <span>bezpieczeństwo</span> finansów Twojej firmy</h1>
+        <p class="hero-description">
+          Kompleksowa obsługa rachunkowa dla małych i średnich przedsiębiorstw oraz osób fizycznych. Profesjonalizm, terminowość i pełne wsparcie na każdym etapie rozwoju.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:794182043" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
+        </div>
+      </div>
+
+      <!-- PIONOWA KARTA / ZAŚLEPKA Z MOTYWEM GRAFICZNYM -->
+      <div style="position: relative;">
+        <div class="photo-placeholder photo-placeholder-ratio-hero">
+          <div class="placeholder-icon-wrapper">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+              <circle cx="12" cy="13" r="4"></circle>
+            </svg>
+          </div>
+          <div class="placeholder-text">Miejsce na Twoje zdjęcie</div>
+          <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 6px;">Biuro Rachunkowe Alicja Poźniak</div>
+        </div>
+
+        <!-- Nakładka dekoracyjna SVG / Wykres -->
+        <div class="hero-decor-card">
+          <div class="hero-decor-chart">
+            <div class="hero-decor-bar" style="height: 40%;"></div>
+            <div class="hero-decor-bar" style="height: 70%;"></div>
+            <div class="hero-decor-bar" style="height: 55%;"></div>
+            <div class="hero-decor-bar" style="height: 100%;"></div>
+          </div>
+          <div>
+            <div style="font-size: 0.75rem; color: var(--text-muted); font-weight: 600;">Rozliczenia ZUS i US</div>
+            <div style="font-size: 0.875rem; color: var(--accent); font-weight: 700;">100% Terminowości</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA USŁUGI -->
+  <section class="services-section" id="uslugi">
+    <div class="container">
+      <div class="section-tag">ZAKRES DZIAŁALNOŚCI</div>
+      <h2 class="section-title">Usługi księgowe dopasowane do Ciebie</h2>
+      <p class="section-subtitle">Zapewniam kompleksowe rozliczenia finansowe dla firm oraz osób fizycznych w Wąwelnicy i okolicach Szczecina.</p>
+
+      <div class="services-grid">
+        <!-- Kart 1 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            </svg>
+          </div>
+          <h3>Książka Przychodów i Rozchodów (KPiR)</h3>
+          <p>Prowadzenie ewidencji księgowej dla jednoosobowych działalności gospodarczych oraz spółek cywilnych. Wyliczanie zaliczek na podatki i deklaracji VAT.</p>
+        </div>
+
+        <!-- Kart 2 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="1" x2="12" y2="23"></line>
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+          </div>
+          <h3>Ryczałt Ewidencjonowany</h3>
+          <p>Ewidencja przychodów dla przedsiębiorców rozliczających się w formie ryczałtu. Szybka i skrupulatna weryfikacja dokumentów.</p>
+        </div>
+
+        <!-- Kart 3 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="8.5" cy="7" r="4"></circle>
+              <polyline points="17 11 19 13 23 9"></polyline>
+            </svg>
+          </div>
+          <h3>Obsługa Kadr i Płac</h3>
+          <p>Przygotowywanie list płac, sporządzanie umów cywilnoprawnych i o pracę, rozliczenia ZUS oraz prowadzenie akt osobowych pracowników.</p>
+        </div>
+
+        <!-- Kart 4 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+          </div>
+          <h3>Rozliczenia Roczne i ZUS</h3>
+          <p>Sporządzanie rocznych deklaracji podatkowych (PIT) oraz terminowe wysyłanie dokumentów zgłoszeniowych i rozliczeniowych do Zakładu Ubezpieczeń Społecznych.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA CENNIK -->
+  <section class="pricing-section" id="cennik">
+    <div class="container">
+      <div class="section-tag">ORIENTACYJNY CENNIK</div>
+      <h2 class="section-title">Clear i przejrzyste warunki</h2>
+      <p class="section-subtitle">Ostateczny koszt obsługi zależy od liczby dokumentów oraz skomplikowania księgowego.</p>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Ryczałt Ewidencjonowany</h3>
+            <p style="color: var(--text-dim); font-size: 0.85rem;">Dla małych firm i usługodawców</p>
+          </div>
+          <div class="pricing-price">od 150 <span>zł / mies.</span></div>
+          <div class="pricing-desc">Prowadzenie ewidencji przychodów, ewidencja wyposażenia oraz deklaracje podatkowe.</div>
+        </div>
+
+        <div class="pricing-card" style="border-color: rgba(16, 185, 129, 0.4); background: linear-gradient(145deg, #18243c, #151e32);">
+          <div class="pricing-header">
+            <span style="font-size: 0.7rem; color: var(--accent); font-weight: 700; text-transform: uppercase;">Najczęściej wybierane</span>
+            <h3 style="margin-top: 4px;">Księga Przychodów i Rozchodów</h3>
+            <p style="color: var(--text-dim); font-size: 0.85rem;">Dla rozwijających się firm (KPiR)</p>
+          </div>
+          <div class="pricing-price">od 250 <span>zł / mies.</span></div>
+          <div class="pricing-desc">Księgowanie dokumentów kosztowych i sprzedażowych, rejestry VAT, wyliczanie zaliczek podatkowych.</div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Kadry i Płace</h3>
+            <p style="color: var(--text-dim); font-size: 0.85rem;">Obsługa zatrudnienia</p>
+          </div>
+          <div class="pricing-price">od 40 <span>zł / pracownik</span></div>
+          <div class="pricing-desc">Sporządzanie list płac, deklaracje ZUS DRA, obsługa umów o pracę i umów cywilnoprawnych.</div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Rozliczenia Roczne PIT</h3>
+            <p style="color: var(--text-dim); font-size: 0.85rem;">Usługa jednorazowa</p>
+          </div>
+          <div class="pricing-price">od 100 <span>zł / zeznanie</span></div>
+          <div class="pricing-desc">Kompleksowe sporządzenie i wysłanie deklaracji PIT-36, PIT-37, PIT-36L lub PIT-28 do urzędu skarbowego.</div>
+        </div>
+      </div>
+
+      <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+    </div>
+  </section>
+
+  <!-- SEKCJA DLACZEGO MY -->
+  <section class="why-section" id="dlaczego-my">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-features">
+          <div class="section-tag">DLACZEGO WARTO WARTO WYBRAĆ MOJE BIURO</div>
+          <h2 class="section-title">Partner na którym możesz polegać</h2>
+          <p style="color: var(--text-muted); margin-bottom: 32px;">Prowadzenie firmy wymaga skupienia na własnym biznesie. Sprawy papierkowe i kontakty z urzędami możesz bezpiecznie przekazać w moje ręce.</p>
+
+          <div class="why-feature-item">
+            <div class="why-feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h4>Indywidualne Podejście</h4>
+              <p>Każdy biznes ma swoją specyfikę. Dopasowuję styl pracy i komunikacji bezpośrednio do Twoich potrzeb.</p>
+            </div>
+          </div>
+
+          <div class="why-feature-item">
+            <div class="why-feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h4>Termonowość i Skrupulatność</h4>
+              <p>Zasady rachunkowości nie wybaczą błędów. Dbamy o skrupulatność wpisów i przestrzeganie terminów podatkowych.</p>
+            </div>
+          </div>
+
+          <div class="why-feature-item">
+            <div class="why-feature-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h4>Lokalne Wsparcie</h4>
+              <p>Wąwelnica tuż obok Szczecina — wygodny kontakt telefoniczny, mailowy i osobisty bez zbędnych formalności.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Zaślepka na zdjęcie w sekcji dlaczego my -->
+        <div class="photo-placeholder" style="min-height: 380px;">
+          <div class="placeholder-icon-wrapper">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
+          </div>
+          <div class="placeholder-text">Miejsce na Twoje zdjęcie</div>
+          <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 6px;">Biuro Księgowe w Wąwelnicy</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA OPINIE -->
+  <section class="reviews-section" id="opinie">
+    <div class="container">
+      <div style="text-align: center; max-width: 650px; margin: 0 auto;">
+        <div class="section-tag">REKOMENDACJE</div>
+        <h2 class="section-title">Co mówią klienci</h2>
+        <p class="section-subtitle" style="margin-bottom: 48px;">Przykładowe opinie (wersja demonstracyjna)</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <p class="review-quote">„Pani Alicja prowadzi moją księgowość od kilku miesięcy. Wreszcie mam pewność, że wszystkie dokumenty i rozliczenia ZUS są przesłane na czas. Gorąco polecam!”</p>
+          <div class="review-author">Marek K.</div>
+          <div class="review-tag">Lokalny przedsiębiorca</div>
+        </div>
+
+        <div class="review-card">
+          <p class="review-quote">„Bardzo profesjonalny kontakt i cierpliwe wyjaśnianie kwestii podatkowych. Zawsze mogę liczyć na fachową radę i sprawne załatwienie sprawy.”</p>
+          <div class="review-author">Anna W.</div>
+          <div class="review-tag">Usługi florystyczne</div>
+        </div>
+
+        <div class="review-card">
+          <p class="review-quote">„Rzetelne i terminowe biuro rachunkowe. Wybór tego biura w Wąwelnicy okazał się świetną decyzją dla mojej małej firmy.”</p>
+          <div class="review-author">Tomasz P.</div>
+          <div class="review-tag">Działalność handlowa</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA KONTAKT -->
+  <section class="contact-section" id="kontakt">
+    <div class="container">
+      <div class="section-tag">SKONTAKTUJ SIĘ</div>
+      <h2 class="section-title">Porozmawiajmy o Twojej księgowości</h2>
+      <p class="section-subtitle">Masz pytania? Chcesz ustalić warunki współpracy? Zadzwoń lub napisz wiadomość e-mail.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-label">Telefon</div>
+              <a href="tel:794182043" class="contact-value">794 182 043</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-label">Adres e-mail</div>
+              <a href="mailto:ap.biuroszczecin@wp.pl" class="contact-value" style="font-size: 1.05rem;">ap.biuroszczecin@wp.pl</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-label">Lokalizacja</div>
+              <div class="contact-value">Wąwelnica (k. Szczecina)</div>
+              <div style="font-size: 0.875rem; color: var(--text-muted);">woj. zachodniopomorskie</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <iframe 
+            class="map-iframe"
+            src="https://www.google.com/maps?q=W%C4%85welnica%20(woj.%20zachodniopomorskie)%2C%20W%C4%85welnica%20(k.%20Szczecina)&output=embed" 
+            loading="lazy" 
+            allowfullscreen>
+          </iframe>
+          <div class="map-btn-container">
+            <a href="https://www.google.com/maps/search/?api=1&query=W%C4%85welnica%20(woj.%20zachodniopomorskie)%2C%20W%C4%85welnica%20(k.%20Szczecina)" 
+               target="_blank" 
+               rel="noopener" 
+               class="btn btn-secondary" 
+               style="width: 100%; font-size: 0.875rem;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+              </svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STOPKA -->
+  <footer>
+    <div class="container">
+      <p>&copy; Biuro Rachunkowe Alicja Poźniak. Wąwelnica (k. Szczecina). Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <!-- MOBILE FLOATING CALL BUTTON -->
+  <a href="tel:794182043" class="mobile-floating-btn" aria-label="Zadzwoń do biura">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+    </svg>
+  </a>
+
+  <!-- VANILLA JS DLA MOBILNEJ NAWIGACJI -->
+  <script>
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    mobileToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Zamknij menu po kliknięciu w link na telefonie
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
