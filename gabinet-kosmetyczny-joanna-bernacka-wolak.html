@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabinet Kosmetyczny Joanna Bernacka-Wolak | Brzeg</title>
+  <meta name="description" content="Gabinet Kosmetyczny Joanna Bernacka-Wolak w Brzegu. Profesjonalne zabiegi pielęgnacyjne i kosmetyka twarzy. Skontaktuj się i umów wizytę: 788 552 170.">
+  
+  <!-- Google Fonts: Cormorant Garamond + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* --------------------------------------------------
+       RESET & VARIABLES (Dark Elegant Beauty Palette)
+    -------------------------------------------------- */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg-dark: #121011;
+      --bg-card: #1c181a;
+      --bg-card-hover: #241f22;
+      --accent-gold: #dfb76c;
+      --accent-gold-light: #f3d9a2;
+      --accent-pink: #d8a4a8;
+      --accent-sage: #8a9a86;
+      --text-main: #f7f4f0;
+      --text-muted: #a69c98;
+      --border-gold: rgba(223, 183, 108, 0.2);
+      --border-gold-hover: rgba(223, 183, 108, 0.5);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'DM Sans', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+      position: relative;
+    }
+
+    /* Ambient Background Glows */
+    .bg-glow-1 {
+      position: absolute;
+      top: 0;
+      left: 10%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(216, 164, 168, 0.08) 0%, rgba(18, 16, 17, 0) 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .bg-glow-2 {
+      position: absolute;
+      top: 1200px;
+      right: 5%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(223, 183, 108, 0.06) 0%, rgba(18, 16, 17, 0) 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* --------------------------------------------------
+       TYPOGRAPHY & UTILITIES
+    -------------------------------------------------- */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text-main);
+    }
+
+    .accent-italic {
+      font-style: italic;
+      color: var(--accent-gold);
+      font-weight: 500;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--accent-gold);
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .section-label::before,
+    .section-label::after {
+      content: '';
+      display: inline-block;
+      width: 16px;
+      height: 1px;
+      background-color: var(--accent-gold);
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto 48px auto;
+      font-size: 1.05rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .section-padding {
+      padding: 96px 0;
+    }
+
+    /* --------------------------------------------------
+       BUTTONS
+    -------------------------------------------------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent-gold) 0%, #c89e52 100%);
+      color: #121011;
+      border: 1px solid var(--accent-gold);
+      box-shadow: 0 4px 20px rgba(223, 183, 108, 0.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 25px rgba(223, 183, 108, 0.4);
+      background: linear-gradient(135deg, var(--accent-gold-light) 0%, var(--accent-gold) 100%);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-main);
+      border: 1px solid var(--border-gold);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(223, 183, 108, 0.1);
+      border-color: var(--accent-gold);
+      color: var(--accent-gold-light);
+      transform: translateY(-2px);
+    }
+
+    /* --------------------------------------------------
+       HEADER & NAVIGATION (Strict Spec)
+    -------------------------------------------------- */
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      background: rgba(18, 16, 17, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(223, 183, 108, 0.12);
+      width: 100%;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .logo-name {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--text-main);
+      letter-spacing: 0.5px;
+      line-height: 1.1;
+    }
+
+    .logo-sub {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--accent-gold);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-size: 0.92rem;
+      font-weight: 400;
+      letter-spacing: 0.3px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-gold);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text-main);
+      cursor: pointer;
+      padding: 6px;
+    }
+
+    /* Mobile Nav Overlay */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 73px;
+      left: 0;
+      width: 100%;
+      background: rgba(18, 16, 17, 0.98);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border-gold);
+      padding: 24px;
+      flex-direction: column;
+      gap: 20px;
+      z-index: 998;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+
+    .mobile-menu.active {
+      display: flex;
+    }
+
+    .mobile-menu a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-size: 1.1rem;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .mobile-menu a:hover {
+      color: var(--accent-gold);
+    }
+
+    /* --------------------------------------------------
+       HERO SECTION (Strict Spec)
+    -------------------------------------------------- */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-description {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 520px;
+      font-weight: 300;
+      line-height: 1.7;
+    }
+
+    .hero-buttons {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Photo Placeholder Base Styling */
+    .photo-placeholder {
+      width: 100%;
+      aspect-ratio: 3/4;
+      background: linear-gradient(145deg, #1f1b1d 0%, #151214 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+      transition: all 0.4s ease;
+    }
+
+    .photo-placeholder:hover {
+      border-color: var(--accent-gold);
+      transform: translateY(-4px);
+      box-shadow: 0 25px 60px rgba(223, 183, 108, 0.12);
+    }
+
+    /* Background decorative pattern for placeholder */
+    .placeholder-bg-svg {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 80%;
+      height: 80%;
+      opacity: 0.15;
+      pointer-events: none;
+    }
+
+    .placeholder-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: rgba(223, 183, 108, 0.1);
+      border: 1px solid var(--border-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+    }
+
+    .placeholder-text {
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      color: var(--accent-gold-light);
+      text-transform: uppercase;
+      z-index: 2;
+      font-weight: 500;
+    }
+
+    /* --------------------------------------------------
+       USŁUGI (Services Section)
+    -------------------------------------------------- */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 36px 28px;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-gold-hover);
+      transform: translateY(-6px);
+      box-shadow: 0 16px 36px rgba(0,0,0,0.4);
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background: rgba(223, 183, 108, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      border: 1px solid rgba(223, 183, 108, 0.15);
+    }
+
+    .service-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+      color: var(--text-main);
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* --------------------------------------------------
+       CENNIK (Pricing Section)
+    -------------------------------------------------- */
+    .pricing-container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    .pricing-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .pricing-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px dashed rgba(223, 183, 108, 0.15);
+    }
+
+    .pricing-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .pricing-title {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .pricing-dots {
+      flex: 1;
+      border-bottom: 1px dotted rgba(223, 183, 108, 0.2);
+      margin: 0 12px;
+    }
+
+    .pricing-price {
+      font-family: var(--font-body);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--accent-gold);
+      white-space: nowrap;
+    }
+
+    .pricing-note {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* --------------------------------------------------
+       DLACZEGO MY (Why Us Section + Gallery)
+    -------------------------------------------------- */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .features-list {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .feature-item {
+      display: flex;
+      gap: 20px;
+    }
+
+    .feature-num {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--accent-pink);
+      line-height: 1;
+      width: 32px;
+    }
+
+    .feature-content h4 {
+      font-size: 1.3rem;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .feature-content p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .gallery-grid .photo-placeholder {
+      aspect-ratio: 1/1;
+    }
+
+    .gallery-grid .photo-placeholder:nth-child(2) {
+      margin-top: 24px;
+    }
+
+    /* --------------------------------------------------
+       OPINIE (Testimonials Section - Strict Demo Rules)
+    -------------------------------------------------- */
+    .demo-badge {
+      display: block;
+      width: fit-content;
+      margin: 0 auto 16px auto;
+      padding: 6px 16px;
+      background: rgba(216, 164, 168, 0.1);
+      border: 1px solid rgba(216, 164, 168, 0.3);
+      border-radius: 50px;
+      font-size: 0.8rem;
+      color: var(--accent-pink);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      position: relative;
+    }
+
+    .review-quote-icon {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      opacity: 0.15;
+    }
+
+    .review-text {
+      color: var(--text-main);
+      font-size: 0.98rem;
+      font-style: italic;
+      margin-bottom: 24px;
+      line-height: 1.7;
+    }
+
+    .review-author {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    /* --------------------------------------------------
+       KONTAKT & MAPA
+    -------------------------------------------------- */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-info-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+
+    .contact-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(223, 183, 108, 0.1);
+      border: 1px solid var(--border-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-details h4 {
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+      color: var(--accent-gold-light);
+    }
+
+    .contact-details p, .contact-details a {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .contact-details a:hover {
+      color: var(--accent-gold);
+    }
+
+    .map-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 340px;
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* --------------------------------------------------
+       FOOTER
+    -------------------------------------------------- */
+    footer {
+      background: #0d0b0c;
+      border-top: 1px solid rgba(223, 183, 108, 0.1);
+      padding: 40px 0;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-text {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    /* --------------------------------------------------
+       MOBILE STICKY BAR
+    -------------------------------------------------- */
+    .mobile-sticky-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(18, 16, 17, 0.95);
+      backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border-gold);
+      padding: 12px 20px;
+      z-index: 990;
+      box-shadow: 0 -10px 25px rgba(0,0,0,0.5);
+    }
+
+    .mobile-sticky-bar .btn {
+      width: 100%;
+      padding: 12px 20px;
+    }
+
+    /* --------------------------------------------------
+       RESPONSIVE BREAKPOINTS (Max Width 768px Rules)
+    -------------------------------------------------- */
+    @media (max-width: 992px) {
+      .why-us-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+
+      .mobile-toggle {
+        display: block;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        padding: 36px 20px;
+        gap: 36px;
+        text-align: center;
+      }
+
+      .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .section-padding {
+        padding: 60px 0;
+      }
+
+      .pricing-container {
+        padding: 24px 18px;
+      }
+
+      .pricing-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+      }
+
+      .pricing-dots {
+        display: none;
+      }
+
+      .mobile-sticky-bar {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 70px; /* Space for mobile sticky bar */
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- Background Ambient Glow Effects -->
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+
+  <!-- HEADER / NAVIGATION (Strict 1 line Header Requirement) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-name">Joanna Bernacka-Wolak</span>
+        <span class="logo-sub">Gabinet Kosmetyczny • Brzeg</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <ul class="nav-links">
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+
+      <!-- Desktop Header CTA -->
+      <div class="header-actions">
+        <a href="tel:788552170" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.88rem;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>788 552 170</span>
+        </a>
+        <button class="mobile-toggle" id="menuToggle" aria-label="Otwórz menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DROPDOWN MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#uslugi" onclick="closeMenu()">Usługi</a>
+    <a href="#cennik" onclick="closeMenu()">Cennik</a>
+    <a href="#dlaczego-my" onclick="closeMenu()">Dlaczego my</a>
+    <a href="#opinie" onclick="closeMenu()">Opinie</a>
+    <a href="#kontakt" onclick="closeMenu()">Kontakt</a>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="section-label">Kosmetyka • Brzeg</div>
+        <h1>Odkryj swoje naturalne <span class="accent-italic">piękno</span> w eleganckim wydaniu</h1>
+        <p class="hero-description">
+          Zabiegi pielęgnacji urody dopasowane do indywidualnych potrzeb Twojej skóry. Kameralna atmosfera, profesjonalizm oraz troska o Twój relaks w samym sercu Brzegu.
+        </p>
+        <div class="hero-buttons">
+          <a href="tel:788552170" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-secondary">
+            Poznaj ofertę
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Photo Placeholder -->
+      <div class="hero-image-box">
+        <div class="photo-placeholder">
+          <!-- Soft Organic Line Art SVG overlay -->
+          <svg class="placeholder-bg-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M40,100 Q60,20 120,40 T180,120 T100,180 T40,100 Z" fill="rgba(223, 183, 108, 0.05)" stroke="rgba(223, 183, 108, 0.2)" stroke-width="1"/>
+            <path d="M70,30 Q120,5 150,60 T130,150 T40,120 Z" stroke="rgba(216, 164, 168, 0.2)" stroke-width="1"/>
+          </svg>
+          <div class="placeholder-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          </div>
+          <span class="placeholder-text">Miejsce na Twoje zdjęcie</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USŁUGI (Services Section) -->
+  <section id="uslugi" class="section-padding">
+    <div class="container">
+      <div class="section-label" style="display: flex; justify-content: center;">Oferta Gabinetu</div>
+      <h2 class="section-title">Zabiegi Pielęgnacyjne</h2>
+      <p class="section-subtitle">Stworzone z myślą o zdrowiu, blasku i doskonałej kondycji Twojej skóry.</p>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Pielęgnacja Twarzy</h3>
+          <p>Kompleksowe zabiegi oczyszczające, odżywcze i regenerujące, indywidualnie dobrane do potrzeb Twojej cery.</p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+          </div>
+          <h3>Nawilżanie i Odmładzanie</h3>
+          <p>Głębokie nawodnienie skóry, przywracające elastyczność, wygładzenie oraz promienny, młodzieńczy wygląd.</p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="1.8"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Oprawa Oczu & Henna</h3>
+          <p>Stylizacja brwi i rzęs, wyregulowanie kształtu oraz henna podkreślająca naturalną głębię Twojego spojrzenia.</p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="1.8"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          </div>
+          <h3>Masaż Relaksacyjny Twarzy</h3>
+          <p>Kojący masaż poprawiający mikrokrążenie, łagodzący napięcia mięśniowe i przynoszący głęboki relaks.</p>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="1.8"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <h3>Zabiegi Bankietowe</h3>
+          <p>Błyskawiczne zabiegi rozświetlające i wygładzające, idealne przed ważnym wyjściem lub uroczystością.</p>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.72-8.72 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Pielęgnacja Dłoni</h3>
+          <p>Zabiegi odżywcze i regeneracyjne dla dłoni, dbające o nawilżenie skóry oraz estetyczny wygląd paznokci.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENNIK (Pricing Section) -->
+  <section id="cennik" class="section-padding" style="background: rgba(0,0,0,0.2);">
+    <div class="container">
+      <div class="section-label" style="display: flex; justify-content: center;">Transparentne Ceny</div>
+      <h2 class="section-title">Cennik Zabiegów</h2>
+      <p class="section-subtitle">Poznaj orientacyjny cennik naszych najpopularniejszych zabiegów pielęgnacyjnych.</p>
+
+      <div class="pricing-container">
+        <div class="pricing-list">
+          <div class="pricing-item">
+            <span class="pricing-title">Zabieg Nawilżająco-Regenerujący Twarzy</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 150 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-title">Głębokie Oczyszczanie Dobrej Cery</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 160 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-title">Masaż Relaksacyjny Twarzy, Szyi i Dekoltu</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 100 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-title">Regulacja z Henną Brwi i Rzęs (Komplet)</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 60 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-title">Zabieg Rozświetlający Przed Wyjściem</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 180 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-title">Manicure Pielęgnacyjny z Odżywką</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 80 zł</span>
+          </div>
+        </div>
+
+        <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DLACZEGO MY (Why Choose Us Section) -->
+  <section id="dlaczego-my" class="section-padding">
+    <div class="container">
+      <div class="why-us-grid">
+        <div class="why-us-content">
+          <div class="section-label">Dlaczego Warto</div>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 32px;">Troska, do której chcesz wracać</h2>
+
+          <div class="features-list">
+            <div class="feature-item">
+              <span class="feature-num">01</span>
+              <div class="feature-content">
+                <h4>Indywidualne Podejście</h4>
+                <p>Każda skóra jest inna. Przed zabiegiem dokładnie analizujemy Twoje potrzeby, aby dobrać odpowiednią pielęgnację.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <span class="feature-num">02</span>
+              <div class="feature-content">
+                <h4>Starannie Dobrane Preparaty</h4>
+                <p>Pracujemy wyłącznie na sprawdzonych, wysokiej jakości kosmetykach zapewniających bezpieczeństwo i widoczne efekty.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <span class="feature-num">03</span>
+              <div class="feature-content">
+                <h4>Kameralna Atmosfera</h4>
+                <p>Zadbany, przytulny gabinet stworzony z myślą o pełnym wyciszeniu, relaksie i odpoczynku od codziennego pośpiechu.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <span class="feature-num">04</span>
+              <div class="feature-content">
+                <h4>Dogodna Lokalizacja</h4>
+                <p>Gabinet znajduje się w dogodnym punkcie Brzegu przy ulicy Długiej 13 lok. 2, z łatwym dojazdem.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Placeholder Gallery Grid -->
+        <div class="gallery-grid">
+          <div class="photo-placeholder">
+            <div class="placeholder-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            </div>
+            <span class="placeholder-text" style="font-size: 0.75rem;">Miejsce na Twoje zdjęcie</span>
+          </div>
+
+          <div class="photo-placeholder">
+            <div class="placeholder-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            </div>
+            <span class="placeholder-text" style="font-size: 0.75rem;">Miejsce na Twoje zdjęcie</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIE (Reviews Section - Strict Spec compliance) -->
+  <section id="opinie" class="section-padding" style="background: rgba(0,0,0,0.2);">
+    <div class="container">
+      <span class="demo-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+      <h2 class="section-title">Co Mówią Klienci</h2>
+      <p class="section-subtitle">Komfort i zadowolenie naszych gości są dla nas najważniejszym priorytetem.</p>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <svg class="review-quote-icon" width="40" height="40" viewBox="0 0 24 24" fill="#dfb76c"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+          <p class="review-text">„Przemila atmosfera i wspaniała pielęgnacja. Skóra po zabiegu wygląda promiennie, jest nawilżona i bardzo gładka w dotyku.”</p>
+          <div class="review-author">Marta K.</div>
+        </div>
+
+        <div class="review-card">
+          <svg class="review-quote-icon" width="40" height="40" viewBox="0 0 24 24" fill="#dfb76c"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+          <p class="review-text">„Pełen profesjonalizm i dbałość o każdy detal. Bardzo kameralne miejsce w Brzegu, w którym można się naprawdę zrelaksować.”</p>
+          <div class="review-author">Agnieszka W.</div>
+        </div>
+
+        <div class="review-card">
+          <svg class="review-quote-icon" width="40" height="40" viewBox="0 0 24 24" fill="#dfb76c"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+          <p class="review-text">„Regularnie korzystam z zabiegów odżywczych. Indywidualne podejście do potrzeb cery i widoczny efekt po każdej wizycie.”</p>
+          <div class="review-author">Ewa M.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT & MAPA (Strict Map & Contact Requirements) -->
+  <section id="kontakt" class="section-padding">
+    <div class="container">
+      <div class="section-label" style="display: flex; justify-content: center;">Kontakt i Rezerwacje</div>
+      <h2 class="section-title">Zapraszamy do Gabinetu</h2>
+      <p class="section-subtitle">Skontaktuj się z nami telefonicznie, aby umówić wygodny termin wizyty.</p>
+
+      <div class="contact-grid">
+        <!-- Contact Details Card -->
+        <div class="contact-info-box">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Gabinet Kosmetyczny</h4>
+              <p style="color: var(--text-main); font-weight: 500;">Joanna Bernacka-Wolak</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Adres</h4>
+              <p>ul. Długa 13 lok. 2</p>
+              <p>49-300 Brzeg</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Telefon</h4>
+              <p><a href="tel:788552170" style="font-size: 1.1rem; color: var(--accent-gold); font-weight: 600;">788 552 170</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#dfb76c" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Adres E-mail</h4>
+              <p><a href="mailto:asia.bernacka.wolak@gmail.com">asia.bernacka.wolak@gmail.com</a></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Map Section (Exact Spec Link) -->
+        <div class="map-wrapper">
+          <div class="map-frame">
+            <iframe 
+              src="https://www.google.com/maps?q=ul.%20D%C5%82uga%2013%20lok.%202%2C%2049-300%20Brzeg%2C%20Brzeg&output=embed" 
+              loading="lazy" 
+              allowfullscreen>
+            </iframe>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=ul.%20D%C5%82uga%2013%20lok.%202%2C%2049-300%20Brzeg%2C%20Brzeg" 
+             target="_blank" 
+             rel="noopener" 
+             class="btn btn-secondary" 
+             style="width: 100%;">
+             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+             Otwórz w Mapach Google
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <a href="#" class="logo">
+          <span class="logo-name" style="font-size: 1.2rem;">Joanna Bernacka-Wolak</span>
+          <span class="logo-sub">Gabinet Kosmetyczny</span>
+        </a>
+        <p class="footer-text">ul. Długa 13 lok. 2, 49-300 Brzeg • Tel: 788 552 170</p>
+        <p class="footer-text" style="opacity: 0.5; font-size: 0.8rem;">&copy; Gabinet Kosmetyczny Joanna Bernacka-Wolak. Wszelkie prawa zastrzeżone.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY CALL BUTTON -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:788552170" class="btn btn-primary">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Zadzwoń: 788 552 170
+    </a>
+  </div>
+
+  <!-- JAVASCRIPT FOR MOBILE MENU TOGGLE -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+    });
+
+    function closeMenu() {
+      mobileMenu.classList.remove('active');
+    }
+  </script>
+</body>
+</html>
