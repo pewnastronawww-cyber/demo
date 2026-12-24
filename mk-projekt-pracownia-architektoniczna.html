@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MK-Projekt Pracownia Architektoniczna | Łódź</title>
+  <meta name="description" content="MK-Projekt to profesjonalna pracownia architektoniczna z Łodzi. Projekty domów, wnętrz, adaptacje oraz doradztwo architektoniczne. Skontaktuj się z nami!">
+
+  <!-- Google Fonts import -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #fbf9f5;
+      --bg-card: #ffffff;
+      --bg-alt: #f3efe9;
+      --text-main: #1c222a;
+      --text-muted: #586270;
+      --accent: #b85d1e;
+      --accent-hover: #984a15;
+      --accent-light: rgba(184, 93, 30, 0.08);
+      --border: #e6e0d7;
+      --shadow-sm: 0 4px 12px rgba(28, 34, 42, 0.04);
+      --shadow-md: 0 12px 32px rgba(28, 34, 42, 0.08);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --font-heading: 'Fraunces', serif;
+      --font-body: 'Manrope', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Container global */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Typography utils */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.2;
+    }
+
+    .badge-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border-radius: 100px;
+      border: 1px solid rgba(184, 93, 30, 0.2);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 56px auto;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      margin-top: 14px;
+      position: relative;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      margin-top: 12px;
+      font-size: 1.05rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 100px;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      cursor: pointer;
+      border: 2px solid transparent;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff !important;
+      box-shadow: 0 6px 20px rgba(184, 93, 30, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(184, 93, 30, 0.35);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--text-main) !important;
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-alt);
+      border-color: var(--text-main);
+      transform: translateY(-2px);
+    }
+
+    /* HEADER / NAVBAR */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(251, 249, 245, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--text-main);
+      color: var(--bg-main);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-name {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      display: block;
+      font-family: var(--font-body);
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-link {
+      text-decoration: none !important;
+      color: var(--text-main) !important;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+      position: relative;
+    }
+
+    .nav-link:hover {
+      color: var(--accent) !important;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .phone-btn-desktop {
+      padding: 10px 20px;
+      font-size: 0.9rem;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      color: var(--text-main);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      padding: 64px 0 80px 0;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 5.5vw, 4.4rem);
+      margin-top: 20px;
+      margin-bottom: 20px;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-title span.accent-text {
+      color: var(--accent);
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .hero-description {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 520px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* IMAGE PLACEHOLDER STYLES */
+    .img-placeholder {
+      width: 100%;
+      background: linear-gradient(145deg, #f5f1eb 0%, #eae4dc 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 24px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+    }
+
+    .img-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(28, 34, 42, 0.12);
+    }
+
+    .img-placeholder-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.35;
+      pointer-events: none;
+    }
+
+    .img-placeholder-icon {
+      width: 64px;
+      height: 64px;
+      background: var(--bg-card);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+      z-index: 2;
+    }
+
+    .img-placeholder-text {
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      z-index: 2;
+    }
+
+    .hero-img-box {
+      aspect-ratio: 4 / 5;
+    }
+
+    /* USŁUGI / SERVICES */
+    .services-section {
+      padding: 96px 0;
+      background-color: var(--bg-card);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--bg-main);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 36px 30px;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    .service-title {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .service-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* CENNIK / PRICING */
+    .pricing-section {
+      padding: 96px 0;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .price-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.3s ease;
+    }
+
+    .price-card:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .price-header {
+      margin-bottom: 20px;
+    }
+
+    .price-title {
+      font-size: 1.2rem;
+      font-family: var(--font-body);
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+
+    .price-tag {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .price-tag span {
+      font-size: 0.9rem;
+      font-family: var(--font-body);
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .price-features {
+      list-style: none;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .price-features li {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .pricing-disclaimer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 16px 24px;
+      background: rgba(184, 93, 30, 0.05);
+      border-radius: 100px;
+      border: 1px dashed rgba(184, 93, 30, 0.3);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* DLACZEGO MY / WHY US */
+    .why-us-section {
+      padding: 96px 0;
+      background-color: var(--bg-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .why-us-list {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .why-us-item {
+      display: flex;
+      gap: 20px;
+    }
+
+    .why-us-number {
+      width: 44px;
+      height: 44px;
+      background: var(--text-main);
+      color: var(--bg-main);
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-us-content h4 {
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+      font-family: var(--font-body);
+      font-weight: 700;
+    }
+
+    .why-us-content p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .why-us-img-box {
+      aspect-ratio: 4 / 3;
+    }
+
+    /* OPINIE / TESTIMONIALS */
+    .reviews-section {
+      padding: 96px 0;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .quote-icon {
+      color: var(--accent);
+      opacity: 0.3;
+      margin-bottom: 16px;
+    }
+
+    .review-text {
+      color: var(--text-main);
+      font-style: italic;
+      font-size: 0.98rem;
+      margin-bottom: 24px;
+    }
+
+    .review-author {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    .review-project {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* KONTAKT / CONTACT */
+    .contact-section {
+      padding: 96px 0;
+      background-color: var(--bg-card);
+      border-top: 1px solid var(--border);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .contact-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px;
+      background: var(--bg-main);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text-main);
+      text-decoration: none;
+    }
+
+    a.contact-value:hover {
+      color: var(--accent);
+    }
+
+    .map-box {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 340px;
+      border: 0;
+    }
+
+    .map-action {
+      padding: 16px;
+      background: var(--bg-main);
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background: var(--text-main);
+      color: #ffffff;
+      padding: 48px 0 32px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+    }
+
+    .footer-copyright {
+      color: #94a3b8;
+      font-size: 0.85rem;
+      text-align: center;
+      margin-top: 24px;
+    }
+
+    /* STICKY MOBILE CALL BUTTON */
+    .mobile-sticky-call {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 999;
+      background: var(--accent);
+      color: #ffffff !important;
+      padding: 14px 22px;
+      border-radius: 100px;
+      box-shadow: 0 8px 24px rgba(184, 93, 30, 0.4);
+      text-decoration: none !important;
+      font-weight: 700;
+      font-size: 0.95rem;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* RESPONSIVE MEDIA QUERIES */
+    @media (max-width: 992px) {
+      .why-us-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding-top: 32px;
+      }
+
+      .hero-title {
+        font-size: 2.5rem;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg-main);
+        flex-direction: column;
+        padding: 24px;
+        gap: 20px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: block;
+      }
+
+      .phone-btn-desktop {
+        display: none;
+      }
+
+      .mobile-sticky-call {
+        display: flex;
+      }
+
+      .hero-buttons {
+        width: 100%;
+      }
+
+      .hero-buttons .btn {
+        width: 100%;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="nav-wrapper">
+      <a href="#" class="brand-logo">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9h1"/><path d="M9 13h1"/><path d="M9 17h1"/></svg>
+        </div>
+        <div>
+          <span class="brand-name">MK-Projekt</span>
+          <span class="brand-sub">Pracownia Architektoniczna</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+          <li><a href="#cennik" class="nav-link">Cennik</a></li>
+          <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+          <li><a href="#opinie" class="nav-link">Opinie</a></li>
+          <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:505176752" class="btn btn-primary phone-btn-desktop">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          505 176 752
+        </a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="badge-tag">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+            Architektura • Łódź
+          </span>
+          <h1 class="hero-title">
+            Tworzymy <span class="accent-text">przestrzeń</span> dopasowaną do Ciebie.
+          </h1>
+          <p class="hero-description">
+            Pracownia architektoniczna MK-Projekt oferuje kompleksowe usługi projektowe na terenie Łodzi i okolic. Łączymy estetykę, nowoczesność i funkcjonalność.
+          </p>
+          <div class="hero-buttons">
+            <a href="tel:505176752" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">
+              Poznaj ofertę
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <div class="img-placeholder hero-img-box">
+            <svg class="img-placeholder-pattern" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+                  <path d="M 30 0 L 0 0 0 30" fill="none" stroke="rgba(184, 93, 30, 0.15)" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+            <div class="img-placeholder-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+            </div>
+            <span class="img-placeholder-text">Miejsce na Twoje zdjęcie</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- USŁUGI / SERVICES -->
+    <section class="services-section" id="uslugi">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge-tag">Czym się zajmujemy</span>
+          <h2 class="section-title">Kompleksowe Usługi Architektoniczne</h2>
+          <p class="section-subtitle">Projektujemy budynki oraz wnętrza z myślą o ergonomii, nowoczesnych trendach oraz Twoich indywidualnych potrzebach.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3 class="service-title">Projekty Domów Jednorodzinnych</h3>
+            <p class="service-desc">Indywidualne koncepcje architektoniczne dopasowane do uwarunkowań działki oraz Twojego stylu życia.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            </div>
+            <h3 class="service-title">Projektowanie Wnętrz</h3>
+            <p class="service-desc">Funkcjonalne i estetyczne aranżacje przestrzeni mieszkalnych oraz użytkowych ze szczegółową specyfikacją.</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3 class="service-title">Adaptacje Projektów Gotowych</h3>
+            <p class="service-desc">Dostosowanie wybranego projektu gotowego do warunków lokalnych, MPOZ oraz warunków zabudowy.</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            </div>
+            <h3 class="service-title">Inwentaryzacje Budowlane</h3>
+            <p class="service-desc">Precyzyjne pomiary i dokumentacja odtworzeniowa istniejących obiektów budowlanych.</p>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+            </div>
+            <h3 class="service-title">Przebudowy i Rozbudowy</h3>
+            <p class="service-desc">Projekty modernizacji, nadbudowy oraz zmiany sposobu użytkowania istniejących budynków.</p>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+            <h3 class="service-title">Doradztwo Architektoniczne</h3>
+            <p class="service-desc">Konsultacje przedzakupowe działek i nieruchomości pod kątem możliwości inwestycyjnych.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CENNIK / PRICING -->
+    <section class="pricing-section" id="cennik">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge-tag">Szacunkowe koszty</span>
+          <h2 class="section-title">Orientacyjny Cennik Usług</h2>
+          <p class="section-subtitle">Każdy projekt wyceniamy precyzyjnie po omówieniu zakresu prac oraz wymagań inwestora.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Item 1 -->
+          <div class="price-card">
+            <div class="price-header">
+              <div class="price-title">Projekt Indywidualny Domu</div>
+              <div class="price-tag">od 120 zł <span>/ m²</span></div>
+            </div>
+            <ul class="price-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Koncepcja architektoniczna</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Projekt budowlany i wykonawczy</li>
+            </ul>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="price-card">
+            <div class="price-header">
+              <div class="price-title">Kompleksowy Projekt Wnętrza</div>
+              <div class="price-tag">od 140 zł <span>/ m²</span></div>
+            </div>
+            <ul class="price-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Rysunki techniczne i wizualizacje</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Zestawienie materiałów i mebli</li>
+            </ul>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="price-card">
+            <div class="price-header">
+              <div class="price-title">Adaptacja Projektu Gotowego</div>
+              <div class="price-tag">od 2 500 zł</div>
+            </div>
+            <ul class="price-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Dostosowanie do działki</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Załatwianie formalności</li>
+            </ul>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="price-card">
+            <div class="price-header">
+              <div class="price-title">Inwentaryzacja Budowlana</div>
+              <div class="price-tag">od 1 200 zł</div>
+            </div>
+            <ul class="price-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Pomiary z natury</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Dokumentacja rysunkowa CAD</li>
+            </ul>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="price-card">
+            <div class="price-header">
+              <div class="price-title">Przebudowa / Rozbudowa</div>
+              <div class="price-tag">od 3 500 zł</div>
+            </div>
+            <ul class="price-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Projekt zmian konstrukcyjnych</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Uzgodnienia formalne</li>
+            </ul>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="price-card">
+            <div class="price-header">
+              <div class="price-title">Konsultacja Architektoniczna</div>
+              <div class="price-tag">od 250 zł <span>/ godz.</span></div>
+            </div>
+            <ul class="price-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Analiza możliwości działki</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Porady ukierunkowujące</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pricing-disclaimer">
+          Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.
+        </div>
+      </div>
+    </section>
+
+    <!-- DLACZEGO MY / WHY US -->
+    <section class="why-us-section" id="dlaczego-my">
+      <div class="container">
+        <div class="why-us-grid">
+          <div>
+            <span class="badge-tag">Nasze atuty</span>
+            <h2 class="section-title" style="text-align: left; margin-bottom: 32px;">Podejście, które robi różnicę</h2>
+            
+            <div class="why-us-list">
+              <div class="why-us-item">
+                <div class="why-us-number">1</div>
+                <div class="why-us-content">
+                  <h4>Indywidualne podejście</h4>
+                  <p>Nie stosujemy powtarzalnych schematów. Każdy projekt tworzony jest na miarę potrzeb oraz specyfiki danej nieruchomości.</p>
+                </div>
+              </div>
+
+              <div class="why-us-item">
+                <div class="why-us-number">2</div>
+                <div class="why-us-content">
+                  <h4>Dbałość o funkcjonalność</h4>
+                  <p>Estetyka jest dla nas kluczowa, ale zawsze idzie w parze z wygodą i użytecznością przestrzeni w codziennym życiu.</p>
+                </div>
+              </div>
+
+              <div class="why-us-item">
+                <div class="why-us-number">3</div>
+                <div class="why-us-content">
+                  <h4>Precyzja i kompletność</h4>
+                  <p>Dostarczamy pełną i przejrzystą dokumentację techniczną, ułatwiającą sprawny przebieg prac budowlanych.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-us-img-wrap">
+            <div class="img-placeholder why-us-img-box">
+              <svg class="img-placeholder-pattern" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <circle cx="2" cy="2" r="1.5" fill="rgba(184, 93, 30, 0.2)" />
+                  </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#dots)" />
+              </svg>
+              <div class="img-placeholder-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              </div>
+              <span class="img-placeholder-text">Miejsce na Twoje zdjęcie</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPINIE / TESTIMONIALS -->
+    <section class="reviews-section" id="opinie">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge-tag">Przykładowe opinie (wersja demonstracyjna)</span>
+          <h2 class="section-title">Co mówią nasi klienci</h2>
+          <p class="section-subtitle">Poznaj opinie osób, z którymi mieliśmy przyjemność współpracować przy projektach.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="quote-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            </div>
+            <p class="review-text">Świetny kontakt i ogromny profesjonalizm. Projekt mojego domu został dopracowany w najmniejszych szczegółach, a rozwiązania przestrzenne idealnie trafiły w nasze potrzeby.</p>
+            <div>
+              <div class="review-author">Tomasz M.</div>
+              <div class="review-project">Projekt domu jednorodzinnego • Łódź</div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="quote-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            </div>
+            <p class="review-text">Współpraca przebiegła gładko i bezstresowo. Adaptacja projektu gotowego została wykonana sprawnie, a wszystkie nasze sugestie zostały uwzględnione.</p>
+            <div>
+              <div class="review-author">Anna i Piotr K.</div>
+              <div class="review-project">Adaptacja projektu • Łódź</div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="quote-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.995 3.638-3.995 5.849h3.983v10h-9.983z"/></svg>
+            </div>
+            <p class="review-text">Bardzo dobre wyczucie stylu przy projekcie wnętrz mieszkania. Funkcjonalność układu oraz dobór materiałów przerosły nasze oczekiwania.</p>
+            <div>
+              <div class="review-author">Karolina W.</div>
+              <div class="review-project">Projekt wnętrza mieszkania • Łódź</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT / CONTACT & MAP -->
+    <section class="contact-section" id="kontakt">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge-tag">Napisz lub zadzwoń</span>
+          <h2 class="section-title">Skontaktuj się z nami</h2>
+          <p class="section-subtitle">Chętnie odpowiemy na Twoje pytania i omówimy szczegóły planowanej inwestycji.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Telefon</div>
+                <a href="tel:505176752" class="contact-value">505 176 752</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Adres e-mail</div>
+                <a href="mailto:mk-projekt@wp.pl" class="contact-value">mk-projekt@wp.pl</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Adres biura</div>
+                <div class="contact-value" style="font-size: 1rem; font-weight: 500;">
+                  ul. Grabieniec 16 m.196<br>Łódź
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-box">
+            <iframe 
+              class="map-frame"
+              src="https://www.google.com/maps?q=ul.%20Grabieniec%2016%20m.196%2C%20%C5%81%C3%B3d%C5%BA%2C%20%C5%81%C3%B3d%C5%BA&output=embed" 
+              loading="lazy" 
+              allowfullscreen>
+            </iframe>
+            <div class="map-action">
+              <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Grabieniec%2016%20m.196%2C%20%C5%81%C3%B3d%C5%BA%2C%20%C5%81%C3%B3d%C5%BA" target="_blank" rel="noopener" class="btn btn-secondary" style="width: 100%;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Otwórz w Mapach Google
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-wrapper">
+        <div class="footer-brand">
+          MK-Projekt
+        </div>
+        <div style="font-size: 0.9rem; color: #94a3b8;">
+          Pracownia Architektoniczna • Łódź
+        </div>
+      </div>
+      <div class="footer-copyright">
+        &copy; MK-Projekt Pracownia Architektoniczna. Wszelkie prawa zastrzeżone.
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY PHONE BUTTON -->
+  <a href="tel:505176752" class="mobile-sticky-call">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Zadzwoń: 505 176 752
+  </a>
+
+  <!-- LIGHTWEIGHT JS FOR HAMBURGER MENU -->
+  <script>
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburgerBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
