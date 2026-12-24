@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabinet Weterynaryjny "WeteryMaria" Maria Kurnatowska-Kordus | Gostyń</title>
+  <meta name="description" content="Gabinet Weterynaryjny WeteryMaria w Gostyniu przy ul. Słowackiego 68. Profesjonalna i troskliwa opieka weterynaryjna dla Twojego pupila. Zadzwoń: 509 209 743.">
+  
+  <!-- Google Fonts: Plus Jakarta Sans + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #334155;
+      --text-muted: #64748b;
+      --text-dark: #0f172a;
+      --primary: #0f172a;
+      --accent: #0d9488;
+      --accent-hover: #0f766e;
+      --accent-light: #ccfbf1;
+      --accent-glow: rgba(13, 148, 136, 0.15);
+      --border-color: #e2e8f0;
+      --shadow-sm: 0 2px 4px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 20px 30px -10px rgba(15, 23, 42, 0.12);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--text-dark);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    /* Modern Scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-main);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 5px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+
+    /* HEADER & NAVIGATION */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.35rem;
+      color: var(--text-dark);
+    }
+
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-text span {
+      color: var(--accent);
+    }
+
+    .logo-sub {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-main);
+      position: relative;
+    }
+
+    .nav-link:hover {
+      color: var(--accent);
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      transition: var(--transition);
+      border-radius: 2px;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta-wrap {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 24px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border-radius: 99px;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 4px 14px var(--accent-glow);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(13, 148, 136, 0.3);
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--text-dark);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-secondary:hover {
+      background: #f1f5f9;
+      border-color: #cbd5e1;
+      transform: translateY(-2px);
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      color: var(--text-dark);
+    }
+
+    /* HERO SECTION */
+    .hero-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border-radius: 99px;
+      margin-bottom: 24px;
+    }
+
+    .hero-badge-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+      line-height: 1.1;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 24px;
+    }
+
+    .hero-title .accent {
+      color: var(--accent);
+      font-style: italic;
+      position: relative;
+    }
+
+    .hero-description {
+      font-size: 1.125rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 540px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* IMAGE PLACEHOLDER STYLES */
+    .image-placeholder {
+      width: 100%;
+      height: 100%;
+      min-height: 440px;
+      background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+      border: 2px dashed #cbd5e1;
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      color: var(--text-muted);
+      position: relative;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: var(--shadow-md);
+    }
+
+    .image-placeholder:hover {
+      border-color: var(--accent);
+      background: linear-gradient(135deg, #f1f5f9 0%, #ccfbf1 100%);
+      transform: translateY(-4px);
+    }
+
+    .image-placeholder-bg-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.4;
+      background-image: radial-gradient(var(--accent) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    .placeholder-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 24px;
+    }
+
+    .placeholder-icon {
+      width: 64px;
+      height: 64px;
+      background: #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 12px;
+      color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .placeholder-text {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+    }
+
+    /* SECTION GENERAL */
+    section {
+      padding: 80px 24px;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 56px;
+    }
+
+    .section-tag {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 3.5vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* SERVICES SECTION */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 32px;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(13, 148, 136, 0.3);
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      background: var(--accent-light);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    .service-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .service-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* PRICING SECTION */
+    .pricing-bg {
+      background: #ffffff;
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .price-card {
+      background: var(--bg-main);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition);
+    }
+
+    .price-card:hover {
+      border-color: var(--accent);
+      background: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .price-name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .price-desc {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .price-val {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .price-disclaimer {
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      background: rgba(13, 148, 136, 0.05);
+      padding: 14px 20px;
+      border-radius: 99px;
+      max-width: 600px;
+      margin: 0 auto;
+      border: 1px solid rgba(13, 148, 136, 0.15);
+    }
+
+    /* WHY US SECTION */
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-features {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 20px;
+    }
+
+    .why-icon-box {
+      width: 48px;
+      height: 48px;
+      shrink: 0;
+      flex-shrink: 0;
+      background: var(--accent-light);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+    }
+
+    .why-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .why-text {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* REVIEWS SECTION */
+    .reviews-bg {
+      background: #ffffff;
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--bg-main);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 28px;
+      position: relative;
+    }
+
+    .quote-icon {
+      color: var(--accent);
+      opacity: 0.2;
+      position: absolute;
+      top: 24px;
+      right: 24px;
+    }
+
+    .review-text {
+      font-size: 0.95rem;
+      color: var(--text-main);
+      margin-bottom: 20px;
+      font-style: italic;
+      position: relative;
+      z-index: 2;
+    }
+
+    .review-author {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--text-dark);
+    }
+
+    .review-pet {
+      font-size: 0.8rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* CONTACT SECTION */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 40px;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 40px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      margin-top: 32px;
+      margin-bottom: 32px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--accent-light);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .contact-value {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .contact-value a:hover {
+      color: var(--accent);
+    }
+
+    .map-container {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      min-height: 420px;
+      background: var(--bg-card);
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+      flex-grow: 1;
+    }
+
+    .map-btn-wrap {
+      padding: 16px;
+      background: #ffffff;
+      border-top: 1px solid var(--border-color);
+      text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--primary);
+      color: #94a3b8;
+      padding: 48px 24px 32px;
+      font-size: 0.9rem;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    .footer-logo {
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+    }
+
+    .footer-logo span {
+      color: var(--accent);
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 24px auto 0;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    /* STICKY MOBILE CALL BAR */
+    .mobile-call-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      padding: 12px 16px;
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+      z-index: 999;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .mobile-call-bar .btn {
+      width: 100%;
+      padding: 14px;
+    }
+
+    /* RESPONSIVE BREAKPOINTS */
+    @media (max-width: 992px) {
+      .why-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        flex-direction: column;
+        padding: 24px;
+        gap: 20px;
+        border-bottom: 1px solid var(--border-color);
+        box-shadow: var(--shadow-md);
+        display: none;
+      }
+
+      .nav-menu.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: block;
+      }
+
+      .nav-cta-wrap .btn-phone-text {
+        display: none;
+      }
+
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 40px 24px 60px;
+        text-align: center;
+      }
+
+      .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .image-placeholder {
+        min-height: 320px;
+      }
+
+      .mobile-call-bar {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 60px;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <div class="header-wrapper">
+    <header>
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <!-- Paw SVG Icon -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5c.83 0 1.5.67 1.5 1.5S12.83 8 12 8s-1.5-.67-1.5-1.5S11.17 5 12 5z"/>
+            <path d="M19 8c.83 0 1.5.67 1.5 1.5S19.83 11 19 11s-1.5-.67-1.5-1.5S18.17 8 19 8z"/>
+            <path d="M5 8c.83 0 1.5.67 1.5 1.5S5.83 11 5 11s-1.5-.67-1.5-1.5S4.17 8 5 8z"/>
+            <path d="M16 3c.83 0 1.5.67 1.5 1.5S16.83 6 16 6s-1.5-.67-1.5-1.5S15.17 3 16 3z"/>
+            <path d="M8 3c.83 0 1.5.67 1.5 1.5S8.83 6 8 6s-1.5-.67-1.5-1.5S7.17 3 8 3z"/>
+            <path d="M12 10c-3.5 0-6 2.5-6 6 0 2.2 1.8 4 4 4 1.3 0 2.1-.8 2-1.5-.1-.7.5-1.5 1.5-1.5s1.6.8 1.5 1.5c-.1.7.7 1.5 2 1.5 2.2 0 4-1.8 4-4 0-3.5-2.5-6-6-6z"/>
+          </svg>
+        </div>
+        <div>
+          <div class="logo-text">Wetery<span>Maria</span></div>
+          <span class="logo-sub">Maria Kurnatowska-Kordus</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+        <li><a href="#cennik" class="nav-link">Cennik</a></li>
+        <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+        <li><a href="#opinie" class="nav-link">Opinie</a></li>
+        <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+      </ul>
+
+      <div class="nav-cta-wrap">
+        <a href="tel:509209743" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="btn-phone-text">509 209 743</span>
+        </a>
+        
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Weterynaria • Gostyń
+      </div>
+      <h1 class="hero-title">
+        Profesjonalna opieka dla Twojego <span class="accent">pupila</span>
+      </h1>
+      <p class="hero-description">
+        Indywidualne podejście, profilaktyka, precyzyjna diagnostyka oraz troskliwe leczenie zwierząt w Gostyniu przy ul. Słowackiego 68.
+      </p>
+      <div class="hero-actions">
+        <a href="tel:509209743" class="btn btn-primary">
+          Zadzwoń teraz
+        </a>
+        <a href="#uslugi" class="btn btn-secondary">
+          Poznaj ofertę
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-media">
+      <div class="image-placeholder" style="aspect-ratio: 4/5;">
+        <div class="image-placeholder-bg-pattern"></div>
+        <div class="placeholder-content">
+          <div class="placeholder-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+              <circle cx="12" cy="13" r="4"/>
+            </svg>
+          </div>
+          <div class="placeholder-text">Miejsce na zdjęcie gabinetu</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USŁUGI SECTION -->
+  <section id="uslugi">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">ZAKRES USŁUG</span>
+        <h2 class="section-title">Kompleksowa troska o zdrowie i komfort zwierząt</h2>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service Card 1 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Profilaktyka i szczepienia</h3>
+          <p class="service-desc">Okresowe przeglądy zdrowia, ochronne szczepienia przeciw chorobom zakaźnym, odrobaczanie oraz skuteczne zabezpieczenie przed pasożytami.</p>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Diagnostyka i leczenie</h3>
+          <p class="service-desc">Szczegółowe badanie kliniczne, dobór odpowiedniej terapii w chorobach wewnętrznych oraz prowadzenie pacjentów przewlekle chorych.</p>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Zabiegi chirurgiczne</h3>
+          <p class="service-desc">Podstawowe oraz specjalistyczne zabiegi z zakresu chirurgii miękkiej z zachowaniem najwyższych standardów higieny i bezpieczeństwa.</p>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Stomatologia weterynaryjna</h3>
+          <p class="service-desc">Sanacja jamy ustnej, usuwanie kamienia nazębnego, leczenie stanów zapalnych dziąseł oraz profilaktyka higieny zębów u psów i kotów.</p>
+        </div>
+
+        <!-- Service Card 5 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2"/>
+              <line x1="7" y1="8" x2="17" y2="8"/>
+              <line x1="7" y1="12" x2="13" y2="12"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Czipowanie i paszporty</h3>
+          <p class="service-desc">Elektroniczne znakowanie mikroczipem oraz wystawianie oficjalnych paszportów Unii Europejskiej niezbędnych do podróży ze zwierzęciem.</p>
+        </div>
+
+        <!-- Service Card 6 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20h9"/>
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Poradnictwo żywieniowe</h3>
+          <p class="service-desc">Indywidualny dobór diety dostosowanej do wieku, wagi i stanu zdrowia zwierzęcia. Pomoc w przypadku alergii żywieniowych i nadwagi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENNIK SECTION -->
+  <section id="cennik" class="pricing-bg">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CENNIK</span>
+        <h2 class="section-title">Przejrzyste zasady</h2>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div>
+            <div class="price-name">Konsultacja weterynaryjna</div>
+            <div class="price-desc">Badanie ogólne pacjenta i postawienie diagnozy</div>
+          </div>
+          <div class="price-val">od 90 zł</div>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <div class="price-name">Szczepienie ochronne</div>
+            <div class="price-desc">Pies / Kot (wraz z wpisem do książeczki)</div>
+          </div>
+          <div class="price-val">od 80 zł</div>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <div class="price-name">Znakowanie mikroczipem</div>
+            <div class="price-desc">Aplikacja czipa oraz rejestracja w bazie</div>
+          </div>
+          <div class="price-val">od 100 zł</div>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <div class="price-name">Wystawienie paszportu UE</div>
+            <div class="price-desc">Wraz z oficjalną weryfikacją danych</div>
+          </div>
+          <div class="price-val">od 110 zł</div>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <div class="price-name">Toaleta jamy ustnej</div>
+            <div class="price-desc">Sanacja i usuwanie kamienia nazębnego</div>
+          </div>
+          <div class="price-val">od 220 zł</div>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <div class="price-name">Zabieg chirurgiczny</div>
+            <div class="price-desc">Zabiegi z zakresu chirurgii miękkiej</div>
+          </div>
+          <div class="price-val">od 280 zł</div>
+        </div>
+      </div>
+
+      <div class="price-disclaimer">
+        Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.
+      </div>
+    </div>
+  </section>
+
+  <!-- DLACZEGO MY SECTION -->
+  <section id="dlaczego-my">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-features">
+          <div>
+            <span class="section-tag">DLACZEGO WETERMYARIA</span>
+            <h2 class="section-title" style="margin-bottom: 24px;">Podejście z pasją i sercem</h2>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="why-title">Empatia i cierpliwość</div>
+              <div class="why-text">Dbamy o bezstresowy przebieg wizyty, dając Twojemu pupilowi czas na oswojenie się z gabinetem i badaniem.</div>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div>
+              <div class="why-title">Sprawna obsługa i stała opieka</div>
+              <div class="why-text">Szybka rejestracja telefoniczna i skupienie się na wyczerpującym wyjaśnieniu każdego etapu leczenia.</div>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <div class="why-title">Dogodny dojazd w Gostyniu</div>
+              <div class="why-text">Gabinet mieści się przy ul. Słowackiego 68, w łatwo dostępnej i spokojnej lokalizacji z miejscem do zaparkowania.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-media">
+          <div class="image-placeholder" style="aspect-ratio: 4/3;">
+            <div class="image-placeholder-bg-pattern"></div>
+            <div class="placeholder-content">
+              <div class="placeholder-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                  <circle cx="12" cy="13" r="4"/>
+                </svg>
+              </div>
+              <div class="placeholder-text">Miejsce na zdjęcie pacjentów</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIE SECTION -->
+  <section id="opinie" class="reviews-bg">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Przykładowe opinie (wersja demonstracyjna)</span>
+        <h2 class="section-title">Co mówią o nas opiekunowie</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <svg class="quote-icon" width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+          </svg>
+          <p class="review-text">Wspaniałe podejście do zwierząt. Pani Maria wykazała się ogromną cierpliwością do naszego bardzo zestresowanego psa. Szczerze polecam ten gabinet!</p>
+          <div class="review-author">Anna K.</div>
+          <div class="review-pet">Właścicielka psa Reksia</div>
+        </div>
+
+        <div class="review-card">
+          <svg class="quote-icon" width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+          </svg>
+          <p class="review-text">Pełen profesjonalizm, rzeczowe wyjaśnienie problemu i wyczerpujące odpowiedzi na wszystkie moje pytania. Kot szybko wrócił do formy.</p>
+          <div class="review-author">Michał W.</div>
+          <div class="review-pet">Właściciel kota Mruczka</div>
+        </div>
+
+        <div class="review-card">
+          <svg class="quote-icon" width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+          </svg>
+          <p class="review-text">Wizyty przebiegają w sprawnie i bezstresowo. Czuć dużą wiedzę oraz serce do zwierząt. Najlepszy gabinet weterynaryjny w okolicy.</p>
+          <div class="review-author">Katarzyna Z.</div>
+          <div class="review-pet">Właścicielka suczki Belli</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT SECTION -->
+  <section id="kontakt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">KONTAKT</span>
+        <h2 class="section-title">Zapraszamy do kontaktu</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div>
+            <h3 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 8px;">Gabinet Weterynaryjny "WeteryMaria"</h3>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">lek. wet. Maria Kurnatowska-Kordus</p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Telefon</div>
+                  <div class="contact-value"><a href="tel:509209743">509 209 743</a></div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">E-mail</div>
+                  <div class="contact-value"><a href="mailto:maria.kurnatowska@gmail.com">maria.kurnatowska@gmail.com</a></div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Adres</div>
+                  <div class="contact-value">ul. Słowackiego 68<br>63-800 Gostyń</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="tel:509209743" class="btn btn-primary" style="width: 100%;">
+            Umów wizytę telefonicznie
+          </a>
+        </div>
+
+        <div class="map-container">
+          <iframe 
+            src="https://www.google.com/maps?q=ul.%20S%C5%82owackiego%2068%2C%2063-800%20Gosty%C5%84%2C%20Gosty%C5%84&output=embed" 
+            loading="lazy" 
+            allowfullscreen
+            title="Lokalizacja Gabinetu Weterynaryjnego WeteryMaria">
+          </iframe>
+          <div class="map-btn-wrap">
+            <a href="https://www.google.com/maps/search/?api=1&query=ul.%20S%C5%82owackiego%2068%2C%2063-800%20Gosty%C5%84%2C%20Gosty%C5%84" target="_blank" rel="noopener" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+              </svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div>
+        <div class="footer-logo">Wetery<span>Maria</span></div>
+        <p style="margin-top: 6px; font-size: 0.85rem;">Maria Kurnatowska-Kordus</p>
+      </div>
+
+      <div style="display: flex; gap: 24px; flex-wrap: wrap;">
+        <a href="#uslugi" style="color: #94a3b8;">Usługi</a>
+        <a href="#cennik" style="color: #94a3b8;">Cennik</a>
+        <a href="#dlaczego-my" style="color: #94a3b8;">Dlaczego my</a>
+        <a href="#opinie" style="color: #94a3b8;">Opinie</a>
+        <a href="#kontakt" style="color: #94a3b8;">Kontakt</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; Gabinet Weterynaryjny "WeteryMaria" Maria Kurnatowska-Kordus. Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY PHONE BAR -->
+  <div class="mobile-call-bar">
+    <a href="tel:509209743" class="btn btn-primary">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Zadzwoń: 509 209 743
+    </a>
+  </div>
+
+  <!-- SIMPLE JAVASCRIPT FOR MOBILE MENU -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const hamburgerBtn = document.getElementById('hamburgerBtn');
+      const navMenu = document.getElementById('navMenu');
+
+      hamburgerBtn.addEventListener('click', function() {
+        navMenu.classList.toggle('active');
+      });
+
+      // Close mobile menu when clicking links
+      const navLinks = document.querySelectorAll('.nav-link');
+      navLinks.forEach(function(link) {
+        link.addEventListener('click', function() {
+          navMenu.classList.remove('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
