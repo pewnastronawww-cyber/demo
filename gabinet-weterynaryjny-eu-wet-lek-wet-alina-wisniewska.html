@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabinet Weterynaryjny Eu-wet | lek. wet. Alina Wiśniewska | Gołańcz</title>
+  <meta name="description" content="Gabinet Weterynaryjny Eu-wet w Gołańczy. Lek. wet. Alina Wiśniewska oferuje profesjonalną profilaktykę, diagnostykę i leczenie małych zwierząt. Zadzwoń: 694 079 767.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #0F172A;
+      --primary-light: #1E293B;
+      --accent: #0D9488;
+      --accent-hover: #0F766E;
+      --accent-light: #CCFBF1;
+      --accent-soft: rgba(13, 148, 136, 0.08);
+      --bg-light: #F8FAFC;
+      --surface: #FFFFFF;
+      --text-main: #0F172A;
+      --text-muted: #64748B;
+      --border: #E2E8F0;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 20px 40px rgba(15, 23, 42, 0.12);
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--primary);
+    }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(13, 148, 136, 0.35);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(13, 148, 136, 0.45);
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--primary);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-light);
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    /* Header & Navigation */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .logo-icon {
+      width: 42px;
+      height: 42px;
+      background: var(--accent-light);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1;
+    }
+
+    .logo-subtitle {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      color: var(--primary);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      padding: 64px 0 80px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background-color: var(--accent-soft);
+      border: 1px solid rgba(13, 148, 136, 0.2);
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+    }
+
+    .hero-title .highlight {
+      color: var(--accent);
+      font-style: italic;
+      position: relative;
+    }
+
+    .hero-description {
+      font-size: 1.125rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 540px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Placeholder Card Design */
+    .image-placeholder {
+      width: 100%;
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, #F1F5F9 0%, #E2E8F0 100%);
+      border: 2px dashed rgba(13, 148, 136, 0.3);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      color: var(--text-muted);
+      padding: 32px;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .image-placeholder::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(13, 148, 136, 0.05) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .image-placeholder:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .placeholder-icon {
+      width: 64px;
+      height: 64px;
+      background: var(--surface);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .placeholder-text {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--primary);
+    }
+
+    /* Section Styling */
+    .section {
+      padding: 96px 0;
+      position: relative;
+    }
+
+    .section-alt {
+      background-color: var(--surface);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 60px auto;
+    }
+
+    .section-label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      margin-bottom: 16px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    /* Usługi - Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 36px 28px;
+      transition: var(--transition);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .service-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background-color: var(--accent-soft);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+    }
+
+    .service-card h3 {
+      font-size: 1.3rem;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Cennik - Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .price-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: var(--transition);
+    }
+
+    .price-card:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .price-info h3 {
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+
+    .price-info p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .price-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .pricing-disclaimer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 16px 24px;
+      background-color: var(--accent-soft);
+      border-radius: 50px;
+      display: inline-block;
+      font-size: 0.9rem;
+      color: var(--accent-hover);
+      font-weight: 500;
+    }
+
+    .disclaimer-wrapper {
+      text-align: center;
+    }
+
+    /* Dlaczego My - Why Us */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .features-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .feature-item {
+      display: flex;
+      gap: 20px;
+    }
+
+    .feature-icon {
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      background-color: var(--accent-soft);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    .feature-content h3 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .feature-content p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Opinie - Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .review-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .review-quote {
+      font-size: 0.98rem;
+      color: var(--text-main);
+      font-style: italic;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .author-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--accent-light);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .author-info h4 {
+      font-size: 0.95rem;
+    }
+
+    .author-info p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Kontakt - Contact & Map */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-card-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 36px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+
+    .contact-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      background-color: var(--accent-soft);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      min-width: 48px;
+    }
+
+    .contact-details h3 {
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .contact-details p, .contact-details a {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .contact-details a:hover {
+      color: var(--accent);
+    }
+
+    .map-wrapper {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+    }
+
+    .map-iframe {
+      width: 100%;
+      height: 380px;
+      border: 0;
+    }
+
+    .map-action {
+      padding: 20px;
+      background-color: var(--surface);
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Decorative Motifs */
+    .bg-pattern {
+      position: absolute;
+      z-index: -1;
+      opacity: 0.4;
+      pointer-events: none;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--primary);
+      color: #94A3B8;
+      padding: 60px 0 30px 0;
+      border-top: 1px solid var(--primary-light);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    .footer-brand h3 {
+      color: #FFFFFF;
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    .footer-brand p {
+      max-width: 400px;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    .footer-links h4 {
+      color: #FFFFFF;
+      font-size: 1rem;
+      margin-bottom: 16px;
+    }
+
+    .footer-links ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      color: #94A3B8;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-light);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--primary-light);
+      padding-top: 28px;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    /* Mobile Floating Call Button */
+    .mobile-call-bar {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      left: 24px;
+      right: 24px;
+      z-index: 999;
+    }
+
+    .mobile-call-btn {
+      width: 100%;
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 992px) {
+      .hero-grid, .why-us-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--surface);
+        flex-direction: column;
+        padding: 24px;
+        box-shadow: var(--shadow-md);
+        border-bottom: 1px solid var(--border);
+        gap: 20px;
+        align-items: flex-start;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: block;
+      }
+
+      .header-phone-btn {
+        display: none;
+      }
+
+      .mobile-call-bar {
+        display: block;
+      }
+
+      .hero-section {
+        padding: 32px 0 60px 0;
+      }
+
+      .section {
+        padding: 64px 0;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-buttons .btn {
+        width: 100%;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- Navigation -->
+  <div class="header-wrapper">
+    <header>
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 5c.492 0 .956.19 1.303.53a1.86 1.86 0 0 1 .536 1.31c0 .49-.193.95-.536 1.29A1.85 1.85 0 0 1 12 8.66a1.85 1.85 0 0 1-1.303-.53A1.86 1.86 0 0 1 10.16 6.84c0-.49.193-.95.537-1.31A1.85 1.85 0 0 1 12 5zm-5.5 2c.49 0 .95.19 1.3.53a1.86 1.86 0 0 1 .54 1.31c0 .49-.19.95-.54 1.29a1.85 1.85 0 0 1-1.3.53 1.85 1.85 0 0 1-1.3-.53 1.86 1.86 0 0 1-.54-1.29c0-.49.19-.95.54-1.31a1.85 1.85 0 0 1 1.3-.53zm11 0c.49 0 .95.19 1.3.53a1.86 1.86 0 0 1 .54 1.31c0 .49-.19.95-.54 1.29a1.85 1.85 0 0 1-1.3.53 1.85 1.85 0 0 1-1.3-.53 1.86 1.86 0 0 1-.54-1.29c0-.49.19-.95.54-1.31a1.85 1.85 0 0 1 1.3-.53zM4 14.5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5S4 15.33 4 14.5zm14 0c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5S18 15.33 18 14.5zm-6-3c2.76 0 5 1.79 5 4 0 2.5-2.24 4.5-5 4.5s-5-2-5-4.5c0-2.21 2.24-4 5-4z"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">Eu-wet</span>
+          <span class="logo-subtitle">lek. wet. Alina Wiśniewska</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <a href="tel:694079767" class="btn btn-primary header-phone-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          694 079 767
+        </a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <!-- Inline SVG Background Motif -->
+    <svg class="bg-pattern" width="400" height="400" viewBox="0 0 400 400" fill="none" style="top: -100px; right: -100px;">
+      <circle cx="200" cy="200" r="160" stroke="#0D9488" stroke-width="1.5" stroke-dasharray="8 8" />
+      <circle cx="200" cy="200" r="120" stroke="#0D9488" stroke-width="0.75" />
+    </svg>
+
+    <div class="hero-grid">
+      <div class="hero-content">
+        <span class="badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+          WETERYNARIA • GOŁAŃCZ
+        </span>
+        <h1 class="hero-title">
+          Troskliwa opieka dla Twojego <span class="highlight">pupila</span>
+        </h1>
+        <p class="hero-description">
+          Gabinet Weterynaryjny Eu-wet prowadzony przez lek. wet. Alinę Wiśniewską. Oferujemy kompleksową pomoc medyczną, empatyczne podejście oraz profesjonalną profilaktykę dla zwierząt domowych.
+        </p>
+        <div class="hero-buttons">
+          <a href="tel:694079767" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-secondary">
+            Poznaj ofertę
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <div class="image-placeholder">
+          <div class="placeholder-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+              <circle cx="12" cy="13" r="4"></circle>
+            </svg>
+          </div>
+          <span class="placeholder-text">Miejsce na Twoje zdjęcie</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usługi / Services Section -->
+  <section class="section section-alt" id="uslugi">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Zakres usług</span>
+        <h2 class="section-title">W czym możemy pomóc?</h2>
+        <p class="section-subtitle">Dbamy o zdrowie i dobre samopoczucie Twoich towarzyszy na każdym etapie ich życia.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3>Profilaktyka i szczepienia</h3>
+          <p>Regularne badania kontrolne, szczepienia ochronne przeciw chorobom zakaźnym oraz skuteczne odrobaczanie.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+          </div>
+          <h3>Diagnostyka i leczenie</h3>
+          <p>Rozpoznawanie oraz precyzyjne leczenie schorzeń internistycznych u małych zwierząt z wykorzystaniem odpowiednich terapii.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+          </div>
+          <h3>Chirurgia miękka</h3>
+          <p>Podstawowe zabiegi chirurgiczne przeprowadzone w bezpiecznych i higienicznych warunkach z należytą troską.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+          </div>
+          <h3>Stomatologia</h3>
+          <p>Ocena stanu jamy ustnej, profilaktyka uzębienia oraz usuwanie kamienia nazębnego dla higieny i komfortu zwierzęcia.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path><line x1="16" y1="8" x2="2" y2="22"></line><line x1="17.5" y1="15" x2="9" y2="15"></line></svg>
+          </div>
+          <h3>Pielęgnacja i dermatologia</h3>
+          <p>Diagnostyka problemów skórnych, leczenie alergii, pielęgnacja uszu oraz zabiegi higieniczne (np. obcinanie pazurków).</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><line x1="7" y1="8" x2="17" y2="8"></line><line x1="7" y1="12" x2="13" y2="12"></line></svg>
+          </div>
+          <h3>Czipowanie i paszporty</h3>
+          <p>Elektroniczne znakowanie mikroczipem oraz rejestracja i wystawianie paszportów umożliwiających podróże zagraniczne.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cennik / Pricing Section -->
+  <section class="section" id="cennik">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Cennik</span>
+        <h2 class="section-title">Orientacyjny cennik usług</h2>
+        <p class="section-subtitle">Przejrzyste zasady i uczciwe ceny zabiegów w naszym gabinecie.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="price-info">
+            <h3>Konsultacja weterynaryjna</h3>
+            <p>Badanie kliniczne i porada lekarska</p>
+          </div>
+          <div class="price-value">od 80 zł</div>
+        </div>
+
+        <div class="price-card">
+          <div class="price-info">
+            <h3>Szczepienie ochronne</h3>
+            <p>Psa lub kota z badaniem wstępnym</p>
+          </div>
+          <div class="price-value">od 70 zł</div>
+        </div>
+
+        <div class="price-card">
+          <div class="price-info">
+            <h3>Czipowanie zwierzęcia</h3>
+            <p>Aplikacja czipu + wpis do bazy</p>
+          </div>
+          <div class="price-value">od 90 zł</div>
+        </div>
+
+        <div class="price-card">
+          <div class="price-info">
+            <h3>Pielęgnacja (pazurki / uszy)</h3>
+            <p>Zabieg higieniczny</p>
+          </div>
+          <div class="price-value">od 40 zł</div>
+        </div>
+
+        <div class="price-card">
+          <div class="price-info">
+            <h3>Wystawienie paszportu</h3>
+            <p>Dokument dla zwierząt domowych</p>
+          </div>
+          <div class="price-value">od 100 zł</div>
+        </div>
+
+        <div class="price-card">
+          <div class="price-info">
+            <h3>Zabiegi chirurgiczne</h3>
+            <p>Cena zależna od wagi i rodzaju zabiegu</p>
+          </div>
+          <div class="price-value">od 150 zł</div>
+        </div>
+      </div>
+
+      <div class="disclaimer-wrapper">
+        <div class="pricing-disclaimer">
+          Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dlaczego My / Why Us Section -->
+  <section class="section section-alt" id="dlaczego-my">
+    <div class="container">
+      <div class="why-us-grid">
+        <div class="why-us-content">
+          <span class="section-label">Dlaczego my</span>
+          <h2 class="section-title" style="margin-bottom: 24px;">Profesjonalizm z sercem dla zwierząt</h2>
+          
+          <div class="features-list">
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              </div>
+              <div class="feature-content">
+                <h3>Empatyczne podejście</h3>
+                <p>Każdy pacjent traktowany jest z wyjątkową delikatnością i cierpliwością, by zminimalizować stres podczas wizyty.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <div class="feature-content">
+                <h3>Indywidualny plan leczenia</h3>
+                <p>Dobieramy metody terapii dopasowane dokładnie do stanu zdrowia oraz potrzeb konkretnego zwierzęcia.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="feature-content">
+                <h3>Lokalny gabinet w Gołańczy</h3>
+                <p>Wygodna lokalizacja przy ul. Walki Młodych 3 pozwala na szybki i bezproblemowy dojazd z całego miasta i okolic.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-us-image">
+          <div class="image-placeholder" style="aspect-ratio: 1/1;">
+            <div class="placeholder-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                <circle cx="12" cy="13" r="4"></circle>
+              </svg>
+            </div>
+            <span class="placeholder-text">Miejsce na Twoje zdjęcie</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Opinie / Reviews Section -->
+  <section class="section" id="opinie">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Opinie klientów</span>
+        <h2 class="section-title">Co mówią o nas właściciele pacjentów?</h2>
+        <p class="section-subtitle">Przykładowe opinie (wersja demonstracyjna)</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <p class="review-quote">
+            „Pani Alina ma przemiłe i niezwykle ciepłe podejście do zwierząt. Mój pies zazwyczaj mocno stresuje się u weterynarza, a tutaj wizyta przebiegła spokojnie.”
+          </p>
+          <div class="review-author">
+            <div class="author-avatar">M</div>
+            <div class="author-info">
+              <h4>Marta K.</h4>
+              <p>Właścicielka psa Reksia</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <p class="review-quote">
+            „Pełen profesjonalizm i świetne wyjaśnienie całego procesu leczenia. Zawsze otrzymujemy trafną diagnozę i życzliwą pomoc w Gołańczy.”
+          </p>
+          <div class="review-author">
+            <div class="author-avatar">P</div>
+            <div class="author-info">
+              <h4>Piotr W.</h4>
+              <p>Właściciel kota Mruczka</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <p class="review-quote">
+            „Bardzo sprawnie przeprowadzone szczepienia i profilaktyka. Zdecydowanie polecam Gabinet Eu-wet każdemu opiekunowi czworonoga.”
+          </p>
+          <div class="review-author">
+            <div class="author-avatar">A</div>
+            <div class="author-info">
+              <h4>Anna M.</h4>
+              <p>Właścicielka suni Luny</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt / Contact & Map Section -->
+  <section class="section section-alt" id="kontakt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Kontakt</span>
+        <h2 class="section-title">Zapraszamy do gabinetu</h2>
+        <p class="section-subtitle">Skontaktuj się z nami telefonicznie lub odwiedź nasz gabinet w Gołańczy.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card-box">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </div>
+            <div class="contact-details">
+              <h3>Telefon</h3>
+              <p><a href="tel:694079767">694 079 767</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div class="contact-details">
+              <h3>E-mail</h3>
+              <p><a href="mailto:eu.wet.golancz@gmail.com">eu.wet.golancz@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <div class="contact-details">
+              <h3>Adres gabinetu</h3>
+              <p>ul. Walki Młodych 3<br>62-130 Gołańcz</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <iframe 
+            class="map-iframe"
+            src="https://www.google.com/maps?q=ul.%20Walki%20M%C5%82odych%203%2C%2062-130%20Go%C5%82a%C5%84cz%2C%20Go%C5%82a%C5%84cz&amp;output=embed"
+            loading="lazy" 
+            allowfullscreen>
+          </iframe>
+          <div class="map-action">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=ul.%20Walki%20M%C5%82odych%203%2C%2062-130%20Go%C5%82a%C5%84cz%2C%20Go%C5%82a%C5%84cz" target="_blank" rel="noopener" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Gabinet Weterynaryjny Eu-wet</h3>
+          <p>lek. wet. Alina Wiśniewska. Profesjonalna opieka weterynaryjna i serce dla zwierząt w Gołańczy.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Nawigacja</h4>
+          <ul>
+            <li><a href="#uslugi">Usługi</a></li>
+            <li><a href="#cennik">Cennik</a></li>
+            <li><a href="#dlaczego-my">Dlaczego my</a></li>
+            <li><a href="#opinie">Opinie</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; Gabinet Weterynaryjny Eu-wet lek. wet. Alina Wiśniewska. Wszelkie prawa zastrzeżone.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Call Bar for Mobile -->
+  <div class="mobile-call-bar">
+    <a href="tel:694079767" class="btn btn-primary mobile-call-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      Zadzwoń: 694 079 767
+    </a>
+  </div>
+
+  <script>
+    // Hamburger menu toggle
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburgerBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Close menu when clicking on a link (mobile)
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
