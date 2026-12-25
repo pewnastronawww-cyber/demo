@@ -1,0 +1,2131 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>"Olo" Trzcionka Marcin — Cukiernia i wypieki na zamówienie | Dąbrowa Górnicza</title>
+  <meta name="description" content="Cukiernia &quot;Olo&quot; Trzcionka Marcin w Dąbrowie Górniczej (ul. Kasprzaka). Rzemieślnicze torty, ciasta, słodkie stoły i wypieki na zamówienie. Zadzwoń: 662 182 097.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #FBF7F1;
+      --cream-deep: #F3EADF;
+      --sand: #E6D7C3;
+      --sand-dark: #D4BFA3;
+      --caramel: #B0723A;
+      --caramel-dark: #8E5626;
+      --caramel-soft: rgba(176, 114, 58, 0.14);
+      --coffee: #2C1D16;
+      --coffee-mid: #4B3529;
+      --coffee-muted: #6E5648;
+      --white: #FFFDF9;
+      --shadow-sm: 0 8px 24px rgba(44, 29, 22, 0.06);
+      --shadow-md: 0 18px 44px rgba(44, 29, 22, 0.10);
+      --shadow-lg: 0 28px 64px rgba(44, 29, 22, 0.14);
+      --radius-sm: 14px;
+      --radius-md: 22px;
+      --radius-lg: 30px;
+      --font-display: 'Fraunces', serif;
+      --font-body: 'Karla', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--cream);
+      color: var(--coffee);
+      line-height: 1.65;
+      font-size: 16px;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      position: relative;
+    }
+
+    /* Subtle warm grain/dot atmosphere */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(75, 53, 41, 0.035) 1px, transparent 1px);
+      background-size: 28px 28px;
+      z-index: 0;
+    }
+
+    main, header, footer {
+      position: relative;
+      z-index: 1;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.12;
+      color: var(--coffee);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(251, 247, 241, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(212, 191, 163, 0.55);
+      transition: box-shadow 0.3s ease, background 0.3s ease;
+    }
+
+    .site-header.scrolled {
+      box-shadow: 0 10px 30px rgba(44, 29, 22, 0.07);
+      background: rgba(251, 247, 241, 0.98);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--coffee);
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--coffee);
+      color: var(--cream);
+      display: grid;
+      place-items: center;
+      box-shadow: var(--shadow-sm);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: -0.02em;
+      color: var(--coffee);
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--caramel-dark);
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--coffee-mid);
+      font-size: 0.95rem;
+      font-weight: 600;
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--caramel);
+      border-radius: 2px;
+      transition: width 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--caramel-dark);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn-phone-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--coffee);
+      color: var(--cream);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 10px 18px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+      box-shadow: 0 6px 18px rgba(44, 29, 22, 0.16);
+    }
+
+    .btn-phone-nav:hover {
+      background: var(--caramel-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px rgba(142, 86, 38, 0.24);
+    }
+
+    .btn-phone-nav .phone-label-short {
+      display: none;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1px solid var(--sand-dark);
+      background: var(--white);
+      color: var(--coffee);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 0;
+      flex-shrink: 0;
+    }
+
+    .menu-toggle:focus-visible {
+      outline: 2px solid var(--caramel);
+      outline-offset: 2px;
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      display: none;
+      background: var(--white);
+      border-bottom: 1px solid var(--sand);
+      padding: 16px 24px 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 12px 14px;
+      border-radius: 12px;
+      text-decoration: none;
+      color: var(--coffee);
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .mobile-drawer a:hover {
+      background: var(--cream-deep);
+      color: var(--caramel-dark);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 16px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+    }
+
+    .btn-primary {
+      background: var(--coffee);
+      color: var(--cream);
+      box-shadow: 0 12px 28px rgba(44, 29, 22, 0.2);
+    }
+
+    .btn-primary:hover {
+      background: var(--caramel-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(142, 86, 38, 0.28);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--coffee);
+      border-color: var(--sand-dark);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-secondary:hover {
+      background: var(--cream-deep);
+      border-color: var(--caramel);
+      color: var(--caramel-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-caramel {
+      background: var(--caramel);
+      color: var(--cream);
+      box-shadow: 0 10px 24px rgba(176, 114, 58, 0.28);
+    }
+
+    .btn-caramel:hover {
+      background: var(--caramel-dark);
+      transform: translateY(-2px);
+    }
+
+    /* Section typography */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--caramel-dark);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 26px;
+      height: 1.5px;
+      background: var(--caramel);
+    }
+
+    .section-head {
+      max-width: 720px;
+      margin-bottom: 52px;
+    }
+
+    .section-head.centered {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .section-head.centered .eyebrow::after {
+      content: "";
+      display: inline-block;
+      width: 26px;
+      height: 1.5px;
+      background: var(--caramel);
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4.4vw, 3.2rem);
+      letter-spacing: -0.025em;
+      font-variant-numeric: oldstyle-nums;
+      margin-bottom: 16px;
+    }
+
+    .section-title em {
+      font-style: italic;
+      color: var(--caramel-dark);
+      font-weight: 500;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title em::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0.04em;
+      height: 6px;
+      background: var(--sand);
+      z-index: -1;
+      border-radius: 4px;
+    }
+
+    .section-lead {
+      font-size: 1.08rem;
+      color: var(--coffee-muted);
+      line-height: 1.7;
+    }
+
+    section {
+      padding: 88px 0;
+      position: relative;
+    }
+
+    /* Hero */
+    .hero-wrapper {
+      position: relative;
+      overflow: hidden;
+      padding: 18px 0 32px;
+    }
+
+    .hero-blob-bg {
+      position: absolute;
+      top: -60px;
+      right: -80px;
+      width: 480px;
+      height: 480px;
+      pointer-events: none;
+      opacity: 0.65;
+      z-index: 0;
+    }
+
+    .hero-blob-left {
+      position: absolute;
+      bottom: 20px;
+      left: -60px;
+      width: 260px;
+      height: 260px;
+      pointer-events: none;
+      opacity: 0.55;
+      z-index: 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-content {
+      min-width: 0;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      background: var(--white);
+      border: 1px solid var(--sand-dark);
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--caramel-dark);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 24px;
+    }
+
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--caramel);
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      font-weight: 600;
+      line-height: 1.03;
+      letter-spacing: -0.03em;
+      margin-bottom: 24px;
+      color: var(--coffee);
+    }
+
+    .hero-title .accent-word {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--caramel);
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero-title .accent-word svg {
+      position: absolute;
+      left: -4px;
+      right: -4px;
+      bottom: -8px;
+      width: calc(100% + 8px);
+      height: 14px;
+      pointer-events: none;
+    }
+
+    .hero-desc {
+      font-size: 1.12rem;
+      color: var(--coffee-muted);
+      max-width: 540px;
+      margin-bottom: 34px;
+      line-height: 1.72;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .hero-meta {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--sand);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      color: var(--coffee-mid);
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-meta-item svg {
+      color: var(--caramel);
+      flex-shrink: 0;
+    }
+
+    /* Photo placeholders */
+    .hero-visual {
+      position: relative;
+      min-width: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .photo-placeholder {
+      position: relative;
+      width: 100%;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, #EFE2CE 0%, #E5D1B6 48%, #D8BA96 100%);
+      border: 1.5px dashed rgba(142, 86, 38, 0.42);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 28px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .photo-placeholder::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border-radius: calc(var(--radius-lg) - 10px);
+      border: 1px solid rgba(255, 253, 249, 0.55);
+      pointer-events: none;
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 32px 68px rgba(44, 29, 22, 0.16);
+      border-color: var(--caramel-dark);
+    }
+
+    .photo-placeholder.ratio-3-4 {
+      aspect-ratio: 3 / 4;
+      max-width: 440px;
+    }
+
+    .photo-placeholder.ratio-4-3 {
+      aspect-ratio: 4 / 3;
+    }
+
+    .photo-placeholder.ratio-1-1 {
+      aspect-ratio: 1 / 1;
+    }
+
+    .placeholder-art {
+      position: absolute;
+      opacity: 0.16;
+      color: var(--coffee);
+      pointer-events: none;
+    }
+
+    .placeholder-icon {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: rgba(255, 253, 249, 0.78);
+      border: 1px solid rgba(176, 114, 58, 0.35);
+      display: grid;
+      place-items: center;
+      color: var(--coffee);
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      z-index: 1;
+      transition: transform 0.35s ease, background 0.35s ease;
+    }
+
+    .photo-placeholder:hover .placeholder-icon {
+      transform: scale(1.06);
+      background: var(--white);
+    }
+
+    .placeholder-label {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--coffee);
+      position: relative;
+      z-index: 1;
+    }
+
+    .placeholder-sub {
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--coffee-mid);
+      margin-top: 6px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-floating-tag {
+      position: absolute;
+      bottom: 24px;
+      left: -14px;
+      background: var(--white);
+      border: 1px solid var(--sand);
+      border-radius: 18px;
+      padding: 14px 18px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      z-index: 2;
+      max-width: 240px;
+    }
+
+    .hero-floating-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--cream-deep);
+      color: var(--caramel-dark);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .hero-floating-tag strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      line-height: 1.2;
+      color: var(--coffee);
+    }
+
+    .hero-floating-tag span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--coffee-muted);
+    }
+
+    /* Decorative Divider */
+    .wave-divider {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      padding: 8px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .wave-divider .line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--sand-dark), transparent);
+    }
+
+    .wave-divider .motif {
+      color: var(--caramel);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      opacity: 0.85;
+    }
+
+    /* Services */
+    .services-section {
+      background: var(--white);
+      border-top: 1px solid rgba(212, 191, 163, 0.45);
+      border-bottom: 1px solid rgba(212, 191, 163, 0.45);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      position: relative;
+      background: var(--cream);
+      border: 1px solid var(--sand);
+      border-radius: var(--radius-md);
+      padding: 34px 28px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--caramel);
+    }
+
+    .service-bg-svg {
+      position: absolute;
+      right: -18px;
+      bottom: -18px;
+      width: 112px;
+      height: 112px;
+      color: var(--caramel);
+      opacity: 0.08;
+      pointer-events: none;
+      transition: transform 0.4s ease, opacity 0.4s ease;
+    }
+
+    .service-card:hover .service-bg-svg {
+      transform: rotate(-6deg) scale(1.06);
+      opacity: 0.14;
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: var(--white);
+      border: 1px solid var(--sand);
+      color: var(--caramel-dark);
+      display: grid;
+      place-items: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .service-card h3 {
+      font-size: 1.42rem;
+      letter-spacing: -0.015em;
+      color: var(--coffee);
+    }
+
+    .service-card p {
+      color: var(--coffee-muted);
+      font-size: 0.98rem;
+      line-height: 1.65;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .price-card {
+      background: var(--white);
+      border: 1px solid var(--sand);
+      border-radius: var(--radius-md);
+      padding: 26px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      position: relative;
+      overflow: hidden;
+      min-width: 0;
+    }
+
+    .price-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: var(--sand-dark);
+      transition: background 0.25s ease;
+    }
+
+    .price-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--caramel);
+      box-shadow: var(--shadow-md);
+    }
+
+    .price-card:hover::before {
+      background: var(--caramel);
+    }
+
+    .price-info h3 {
+      font-size: 1.24rem;
+      margin-bottom: 6px;
+      color: var(--coffee);
+    }
+
+    .price-info p {
+      font-size: 0.92rem;
+      color: var(--coffee-muted);
+    }
+
+    .price-amount {
+      font-family: var(--font-display);
+      font-size: 1.38rem;
+      font-weight: 700;
+      color: var(--caramel-dark);
+      white-space: nowrap;
+      background: var(--cream);
+      border: 1px solid var(--sand);
+      padding: 8px 16px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .pricing-note {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 0.95rem;
+      color: var(--coffee-muted);
+      background: var(--cream-deep);
+      border: 1px dashed var(--sand-dark);
+      border-radius: var(--radius-sm);
+      padding: 14px 20px;
+      font-style: italic;
+    }
+
+    /* Why Us */
+    .why-section {
+      background: var(--cream-deep);
+      border-top: 1px solid rgba(212, 191, 163, 0.55);
+      border-bottom: 1px solid rgba(212, 191, 163, 0.55);
+    }
+
+    .why-layout {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 48px;
+      align-items: center;
+      margin-bottom: 48px;
+    }
+
+    .why-points {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      background: var(--white);
+      border: 1px solid var(--sand);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .why-item:hover {
+      transform: translateX(4px);
+      border-color: var(--caramel);
+    }
+
+    .why-num {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      font-style: italic;
+      color: var(--caramel);
+      line-height: 1;
+      padding-top: 2px;
+      flex-shrink: 0;
+      min-width: 34px;
+    }
+
+    .why-item h3 {
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+
+    .why-item p {
+      font-size: 0.95rem;
+      color: var(--coffee-muted);
+    }
+
+    .gallery-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .gallery-strip .photo-placeholder {
+      border-radius: var(--radius-md);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .gallery-strip .photo-placeholder::before {
+      inset: 9px;
+      border-radius: calc(var(--radius-md) - 7px);
+    }
+
+    .gallery-strip .placeholder-icon {
+      width: 48px;
+      height: 48px;
+      margin-bottom: 10px;
+    }
+
+    .gallery-strip .placeholder-label {
+      font-size: 0.92rem;
+    }
+
+    .gallery-strip .placeholder-sub {
+      font-size: 0.7rem;
+    }
+
+    /* Reviews */
+    .reviews-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      background: var(--cream-deep);
+      border: 1px dashed var(--sand-dark);
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--coffee-mid);
+      margin-bottom: 18px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--white);
+      border: 1px solid var(--sand);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      position: relative;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .quote-mark {
+      font-family: var(--font-display);
+      font-size: 3.4rem;
+      line-height: 0.7;
+      color: var(--caramel);
+      opacity: 0.45;
+    }
+
+    .review-text {
+      font-size: 1rem;
+      color: var(--coffee-mid);
+      line-height: 1.72;
+      font-style: italic;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--cream-deep);
+    }
+
+    .review-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--cream-deep);
+      border: 1px solid var(--sand-dark);
+      color: var(--caramel-dark);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    .review-author strong {
+      display: block;
+      font-size: 0.96rem;
+      color: var(--coffee);
+    }
+
+    .review-author span {
+      font-size: 0.82rem;
+      color: var(--coffee-muted);
+    }
+
+    /* Contact */
+    .contact-section {
+      background: var(--coffee);
+      color: var(--cream);
+      overflow: hidden;
+    }
+
+    .contact-section .section-title,
+    .contact-section h3 {
+      color: var(--cream);
+    }
+
+    .contact-section .section-title em {
+      color: #E3A76E;
+    }
+
+    .contact-section .section-title em::after {
+      background: rgba(227, 167, 110, 0.18);
+    }
+
+    .contact-section .eyebrow {
+      color: #E3A76E;
+    }
+
+    .contact-section .eyebrow::before {
+      background: #E3A76E;
+    }
+
+    .contact-section .section-lead {
+      color: #D8C9BA;
+    }
+
+    .contact-deco {
+      position: absolute;
+      top: -40px;
+      right: -40px;
+      width: 260px;
+      height: 260px;
+      opacity: 0.06;
+      color: var(--cream);
+      pointer-events: none;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 36px;
+      align-items: stretch;
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-info-card {
+      background: rgba(255, 253, 249, 0.06);
+      border: 1px solid rgba(230, 215, 195, 0.18);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: rgba(227, 167, 110, 0.16);
+      border: 1px solid rgba(227, 167, 110, 0.3);
+      color: #E3A76E;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #C7B29D;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      color: var(--cream);
+      text-decoration: none;
+      display: inline-block;
+      word-break: break-word;
+      transition: color 0.2s ease;
+    }
+
+    a.contact-value:hover {
+      color: #E3A76E;
+    }
+
+    .map-card {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    .map-frame-wrap {
+      width: 100%;
+      flex: 1;
+      min-height: 360px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(230, 215, 195, 0.22);
+      background: var(--cream-deep);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+      display: block;
+    }
+
+    .map-btn {
+      align-self: flex-start;
+      background: transparent;
+      color: var(--cream);
+      border: 1.5px solid rgba(230, 215, 195, 0.45);
+      padding: 13px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+    }
+
+    .map-btn:hover {
+      background: var(--cream);
+      border-color: var(--cream);
+      color: var(--coffee);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #211510;
+      color: #C7B29D;
+      padding: 36px 0 42px;
+      border-top: 1px solid rgba(230, 215, 195, 0.12);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 0.92rem;
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      color: var(--cream);
+      font-size: 1.08rem;
+      font-weight: 600;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      color: #C7B29D;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: #E3A76E;
+    }
+
+    /* Sticky mobile CTA */
+    .mobile-sticky-cta {
+      display: none;
+      position: fixed;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      z-index: 95;
+      background: var(--coffee);
+      color: var(--cream);
+      border: 1px solid rgba(227, 167, 110, 0.45);
+      border-radius: 999px;
+      padding: 14px 20px;
+      box-shadow: 0 14px 36px rgba(44, 29, 22, 0.34);
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .nav-links {
+        gap: 18px;
+      }
+      .services-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .gallery-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        display: none;
+      }
+      .menu-toggle {
+        display: inline-flex;
+      }
+      .btn-phone-nav .phone-label-full {
+        display: none;
+      }
+      .btn-phone-nav .phone-label-short {
+        display: inline;
+      }
+      .btn-phone-nav {
+        padding: 9px 14px;
+        font-size: 0.86rem;
+      }
+      .why-layout,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 36px 24px 48px;
+      }
+      .hero-floating-tag {
+        left: 12px;
+        bottom: 14px;
+      }
+      .photo-placeholder.ratio-3-4 {
+        max-width: 100%;
+        aspect-ratio: 4 / 3;
+      }
+      .services-grid,
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+      section {
+        padding: 64px 0;
+      }
+      .header-inner {
+        padding: 14px 16px;
+        gap: 10px;
+      }
+      .brand-name {
+        font-size: 1.05rem;
+      }
+      .brand-sub {
+        font-size: 0.65rem;
+      }
+      .brand-mark {
+        width: 36px;
+        height: 36px;
+      }
+      .container {
+        padding: 0 20px;
+      }
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .hero-actions .btn {
+        width: 100%;
+      }
+      .price-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .contact-info-card {
+        padding: 28px 22px;
+      }
+      .site-footer {
+        padding-bottom: 92px;
+      }
+      .mobile-sticky-cta {
+        display: flex;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#start" class="brand" aria-label="Olo Trzcionka Marcin — strona główna">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 17c0-2.5 2.5-4.5 7-4.5s7 2 7 4.5v2H5v-2z"/>
+            <path d="M6.5 12.8c.5-2.6 2.8-4.3 5.5-4.3s5 1.7 5.5 4.3"/>
+            <path d="M12 8.5V6"/>
+            <circle cx="12" cy="4.5" r="1.5"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">„Olo” Cukiernia</span>
+          <span class="brand-sub">Dąbrowa Górnicza</span>
+        </span>
+      </a>
+
+      <nav aria-label="Menu główne">
+        <ul class="nav-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+48662182097" class="btn-phone-nav" aria-label="Zadzwoń pod numer 662 182 097">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="phone-label-full">662 182 097</span>
+          <span class="phone-label-short">Zadzwoń</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg id="menuIconOpen" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <svg id="menuIconClose" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="display:none;">
+            <line x1="6" y1="6" x2="18" y2="18"/>
+            <line x1="6" y1="18" x2="18" y2="6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <ul>
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="start">
+    <!-- HERO -->
+    <div class="hero-wrapper">
+      <!-- Hand-drawn organic blob & coffee line-art -->
+      <svg class="hero-blob-bg" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+        <path d="M294 64c45 36 74 96 66 154s-55 113-116 128-136-11-174-64-37-134 8-183S249 28 294 64z" fill="#EFE2CE"/>
+        <circle cx="110" cy="110" r="56" stroke="#C89362" stroke-width="1.2" stroke-dasharray="6 8"/>
+      </svg>
+      <svg class="hero-blob-left" viewBox="0 0 260 260" fill="none" aria-hidden="true">
+        <path d="M180 42c38 22 60 68 50 112s-50 82-98 86-98-24-110-68 18-100 60-124 60-28 98-6z" fill="#F0E3D1"/>
+        <!-- Line-art croissant -->
+        <g transform="translate(86,96) rotate(-14)" stroke="#8E5626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.4">
+          <path d="M10 38c8-18 28-28 48-24s36 20 34 38c-14-4-24-14-34-14s-24 6-48 0z"/>
+          <path d="M34 19c4 10 4 20 2 24"/>
+          <path d="M58 14c0 10-4 20-8 26"/>
+          <path d="M76 22c-6 8-10 14-14 19"/>
+        </g>
+      </svg>
+
+      <div class="hero-grid">
+        <div class="hero-content reveal visible">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            Cukiernia · Wypieki na zamówienie · Dąbrowa Górnicza
+          </div>
+
+          <h1 class="hero-title">
+            Domowe wypieki, które
+            <span class="accent-word">zachwycają
+              <svg viewBox="0 0 220 16" fill="none" aria-hidden="true" preserveAspectRatio="none">
+                <path d="M3 11.5C58 3.5 148 2.5 217 10" stroke="#B0723A" stroke-width="3.2" stroke-linecap="round" opacity="0.65"/>
+              </svg>
+            </span>
+            smakiem
+          </h1>
+
+          <p class="hero-desc">
+            „Olo” Trzcionka Marcin to lokalna cukiernia i wypieki na zamówienie przy ul. Kasprzaka w Dąbrowie Górniczej. Przygotowujemy torty okolicznościowe, klasyczne ciasta i słodkie zestawy dopasowane do Twojej uroczystości.
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:+48662182097" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="hero-meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              ul. Kasprzaka, 41-303 Dąbrowa Górnicza
+            </span>
+            <span class="hero-meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              olotrzcionka@gmail.com
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal visible">
+          <div class="photo-placeholder ratio-3-4" aria-label="Miejsce na Twoje zdjęcie">
+            <!-- Decorative cake line-art in background -->
+            <svg class="placeholder-art" style="top:18px; right:18px; width:96px; height:96px;" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 68h60v16H20z"/>
+              <path d="M26 52h48v16H26z"/>
+              <path d="M36 36h28v16H36z"/>
+              <path d="M50 36V22"/>
+              <path d="M50 22c-4-4-2-9 0-11 2 2 4 7 0 11z"/>
+              <path d="M26 58c6 4 10-4 16 0s10-4 16 0 10-4 16 0"/>
+            </svg>
+            <!-- Steaming coffee cup line-art bottom left -->
+            <svg class="placeholder-art" style="bottom:20px; left:20px; width:82px; height:82px;" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 34h34v18a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14V34z"/>
+              <path d="M52 38h6a8 8 0 0 1 0 16h-6"/>
+              <path d="M14 68h44"/>
+              <path d="M28 24c0-4 4-6 4-10"/>
+              <path d="M40 24c0-4 4-6 4-10"/>
+            </svg>
+
+            <div class="placeholder-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+            <span class="placeholder-sub">Torty i wypieki · pion 3:4</span>
+          </div>
+
+          <div class="hero-floating-tag" aria-hidden="true">
+            <span class="hero-floating-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="12" rx="6" ry="9" transform="rotate(-30 12 12)"/>
+                <path d="M9 5c1 4 5 10 6 14"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Na zamówienie</strong>
+              <span>Smak i wygląd pod Ciebie</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative divider with croissant & coffee beans -->
+    <div class="wave-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="motif">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <ellipse cx="12" cy="12" rx="5" ry="8" transform="rotate(-25 12 12)"/>
+          <path d="M9.5 6c1 3.5 4 8.5 5 12"/>
+        </svg>
+        <svg width="34" height="24" viewBox="0 0 40 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 21c3-8 10-13 18-12s14 7 14 14c-6-2-9-6-14-6s-10 3-18 4z"/>
+          <path d="M13 12c2 4 2 8 1 10"/>
+          <path d="M22 9c0 4-2 8-3 10"/>
+        </svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <ellipse cx="12" cy="12" rx="5" ry="8" transform="rotate(25 12 12)"/>
+          <path d="M14.5 6c-1 3.5-4 8.5-5 12"/>
+        </svg>
+      </span>
+      <span class="line"></span>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="uslugi" class="services-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Nasza oferta</span>
+          <h2 class="section-title">Słodkie wypieki na <em>każdą okazję</em></h2>
+          <p class="section-lead">
+            W cukierni „Olo” Trzcionka Marcin realizujemy zamówienia indywidualne dla klientów z Dąbrowy Górniczej i okolic — od pojedynczych ciast na rodzinny stół po kompletne torty na większe uroczystości.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 18h16v3H4z"/>
+                <path d="M5 13h14v5H5z"/>
+                <path d="M7 9h10v4H7z"/>
+                <path d="M12 9V5"/>
+                <circle cx="12" cy="3.5" r="1.2"/>
+              </svg>
+            </div>
+            <h3>Torty okolicznościowe</h3>
+            <p>Urodziny, chrzciny, komunie, rocznice i spotkania rodzinne. Dobieramy smak biszkoptu, kremów oraz styl dekoracji zgodnie z Twoim pomysłem.</p>
+            <svg class="service-bg-svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="16" y="56" width="68" height="26" rx="4"/>
+              <rect x="24" y="34" width="52" height="22" rx="4"/>
+              <path d="M50 34V18"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 14l9-9 9 9"/>
+                <path d="M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"/>
+                <path d="M5 17h14"/>
+              </svg>
+            </div>
+            <h3>Ciasta na blaszkę</h3>
+            <p>Klasyczne serniki, szarlotki, makowce, ciasta czekoladowe i owocowe — pieczone na zamówienie na weekend, święta oraz spotkania przy kawie.</p>
+            <svg class="service-bg-svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polygon points="18,68 82,68 74,34 26,34"/>
+              <line x1="22" y1="52" x2="78" y2="52"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 16c1.5-5 5-8 8-8s6.5 3 8 8"/>
+                <path d="M7 16l1.5 5h7l1.5-5"/>
+                <path d="M12 8V5"/>
+              </svg>
+            </div>
+            <h3>Słodkie stoły i desery</h3>
+            <p>Monoporcje, babeczki, tartaletki, bezy i mini serniczki zestawione w spójną kompozycję smakową oraz wizualną na przyjęcia prywatne i firmowe.</p>
+            <svg class="service-bg-svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M24 58h52l-8 24H32z"/>
+              <path d="M28 58c0-14 10-24 22-24s22 10 22 24"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 16c2.5-6 8-9 13-7s7 7 5 11c-4-2-7-4-10-3s-5 1-8-1z"/>
+                <path d="M9 10c1 3 1 5 0 7"/>
+                <path d="M14 9c0 3-1 5-2 7"/>
+              </svg>
+            </div>
+            <h3>Drożdżówki i rogaliki</h3>
+            <p>Puszyste wypieki drożdżowe, kruche rogaliki i maślane bułeczki idealne do porannej kawy, na szkolne wydarzenia lub spotkania w biurze.</p>
+            <svg class="service-bg-svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M14 66c8-22 28-34 50-30s30 22 24 38c-14-6-22-14-34-14s-24 8-40 6z"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l2.4 5.2L20 8l-4 4 1 5.6L12 15l-5 2.6L8 12 4 8l5.6-.8z"/>
+              </svg>
+            </div>
+            <h3>Wypieki świąteczne</h3>
+            <p>Sezonowe zamówienia na Boże Narodzenie i Wielkanoc — makowce, pierniki, baby, mazurki oraz zestawy domowych ciast w porcjach dla całej rodziny.</p>
+            <svg class="service-bg-svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="50" cy="50" r="28" stroke-dasharray="6 6"/>
+              <path d="M50 28v44M28 50h44"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                <line x1="6" y1="2" x2="6" y2="5"/>
+                <line x1="10" y1="2" x2="10" y2="5"/>
+                <line x1="14" y1="2" x2="14" y2="5"/>
+              </svg>
+            </div>
+            <h3>Zestawy na wynos i do firmy</h3>
+            <p>Pudełka ciast mieszanych oraz słodkie poczęstunki przygotowane pod konkretną liczbę gości — na zebrania, warsztaty i spotkania firmowe.</p>
+            <svg class="service-bg-svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 40h46v28a14 14 0 0 1-14 14H36a14 14 0 0 1-14-14V40z"/>
+              <path d="M68 46h8a9 9 0 0 1 0 18h-8"/>
+            </svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="cennik">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <span class="eyebrow">Cennik</span>
+          <h2 class="section-title">Przykładowe <em>ceny wypieków</em></h2>
+          <p class="section-lead">
+            Poniżej znajdziesz orientacyjne stawki dla najpopularniejszych pozycji zamawianych w naszej cukierni.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Tort klasyczny (1 kg)</h3>
+              <p>Biszkopt, lekki krem śmietankowy lub czekoladowy, prosta dekoracja</p>
+            </div>
+            <span class="price-amount">od 120 zł</span>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Tort dekorowany (1 kg)</h3>
+              <p>Indywidualna stylistyka, świeże owoce, czekolada lub figurki</p>
+            </div>
+            <span class="price-amount">od 145 zł</span>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Ciasto na blaszkę</h3>
+              <p>Sernik, szarlotka, ciasto owocowe lub czekoladowe (cała blacha)</p>
+            </div>
+            <span class="price-amount">od 95 zł</span>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Beza Pavlova / tort bezowy</h3>
+              <p>Chrupiące blaty bezowe, krem mascarpone i sezonowe owoce</p>
+            </div>
+            <span class="price-amount">od 115 zł</span>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Zestaw babeczek (12 szt.)</h3>
+              <p>Muffinki z kremem i wybranym nadzieniem, spójna dekoracja</p>
+            </div>
+            <span class="price-amount">od 90 zł</span>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Paczka ciast mieszanych (1 kg)</h3>
+              <p>Wybór kilku rodzajów wypieków na spotkanie lub na wynos</p>
+            </div>
+            <span class="price-amount">od 65 zł</span>
+          </div>
+        </div>
+
+        <p class="pricing-note reveal">
+          Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.
+        </p>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section id="dlaczego-my" class="why-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Dlaczego my</span>
+          <h2 class="section-title">Rzemieślnicze podejście i <em>czysty smak</em></h2>
+          <p class="section-lead">
+            Stawiamy na proste, sprawdzone rozwiązania i bezpośredni kontakt z każdą osobą składającą zamówienie.
+          </p>
+        </div>
+
+        <div class="why-layout">
+          <div class="reveal">
+            <div class="photo-placeholder ratio-4-3" aria-label="Miejsce na Twoje zdjęcie">
+              <svg class="placeholder-art" style="top:16px; left:16px; width:86px; height:86px;" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                <ellipse cx="32" cy="40" rx="14" ry="22" transform="rotate(-24 32 40)"/>
+                <path d="M25 22c3 10 10 24 14 36"/>
+                <ellipse cx="56" cy="44" rx="10" ry="15" transform="rotate(20 56 44)"/>
+              </svg>
+              <div class="placeholder-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                  <circle cx="12" cy="13" r="4"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+              <span class="placeholder-sub">Pracownia lub realizacja · 4:3</span>
+            </div>
+          </div>
+
+          <div class="why-points">
+            <div class="why-item reveal">
+              <span class="why-num">01</span>
+              <div>
+                <h3>Wypieki przygotowywane pod konkretne zamówienie</h3>
+                <p>Każdy tort i każdą blaszkę ciasta planujemy na ustalony termin, dzięki czemu trafiają na Twój stół świeże.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <span class="why-num">02</span>
+              <div>
+                <h3>Dopasowanie smaku i wyglądu</h3>
+                <p>Wspólnie ustalamy poziom słodyczy, nadzienie, wielkość porcji oraz charakter dekoracji pod konkretną okazję.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <span class="why-num">03</span>
+              <div>
+                <h3>Jasne zasady i bezpośredni kontakt</h3>
+                <p>Rozmawiasz bezpośrednio z osobą realizującą zamówienie — telefonicznie lub mailowo szybko uzgodnisz szczegóły i wycenę.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <span class="why-num">04</span>
+              <div>
+                <h3>Wygodna lokalizacja w Dąbrowie Górniczej</h3>
+                <p>Odbiór zamówień odbywa się przy ul. Kasprzaka (41-303 Dąbrowa Górnicza), w prosto dostępnym punkcie miasta.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery placeholders strip -->
+        <div class="gallery-strip reveal" aria-label="Galeria — miejsca na zdjęcia">
+          <div class="photo-placeholder ratio-1-1">
+            <div class="placeholder-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+            <span class="placeholder-sub">Torty · 1:1</span>
+          </div>
+
+          <div class="photo-placeholder ratio-1-1">
+            <div class="placeholder-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+            <span class="placeholder-sub">Ciasta · 1:1</span>
+          </div>
+
+          <div class="photo-placeholder ratio-1-1">
+            <div class="placeholder-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+            <span class="placeholder-sub">Desery · 1:1</span>
+          </div>
+
+          <div class="photo-placeholder ratio-1-1">
+            <div class="placeholder-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+            <span class="placeholder-sub">Wypieki · 1:1</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Decorative divider -->
+    <div class="wave-divider" aria-hidden="true" style="padding-top: 28px; padding-bottom: 4px;">
+      <span class="line"></span>
+      <span class="motif">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+          <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+          <line x1="7" y1="2" x2="7" y2="5"/>
+          <line x1="12" y1="2" x2="12" y2="5"/>
+        </svg>
+      </span>
+      <span class="line"></span>
+    </div>
+
+    <!-- REVIEWS -->
+    <section id="opinie">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <span class="eyebrow">Opinie klientów</span>
+          <div class="reviews-badge">Przykładowe opinie (wersja demonstracyjna)</div>
+          <h2 class="section-title">Co mówią <em>zamawiający</em></h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <div class="quote-mark" aria-hidden="true">„</div>
+              <p class="review-text">
+                Tort urodzinowy wyszedł dokładnie tak, jak ustaliliśmy przez telefon. Lekki krem, świeże owoce i staranne wykończenie — goście pytali, gdzie został zamówiony.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">AK</span>
+              <div>
+                <strong>Anna K.</strong>
+                <span>Przykładowa opinia · Dąbrowa Górnicza</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="quote-mark" aria-hidden="true">„</div>
+              <p class="review-text">
+                Zamawialiśmy sernik i szarlotkę na rodzinne spotkanie. Domowy smak, dobrze zbalansowana słodycz i bardzo sprawny kontakt przy odbiorze zamówienia.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">TM</span>
+              <div>
+                <strong>Tomasz M.</strong>
+                <span>Przykładowa opinia · Zamówienie rodzinne</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="quote-mark" aria-hidden="true">„</div>
+              <p class="review-text">
+                Zestaw mini deserów i babeczek świetnie sprawdził się na firmowym spotkaniu. Wszystko było świeże, estetycznie zapakowane i gotowe na czas.
+              </p>
+            </div>
+            <div class="review-author">
+              <span class="review-avatar" aria-hidden="true">MW</span>
+              <div>
+                <strong>Magdalena W.</strong>
+                <span>Przykładowa opinia · Słodki poczęstunek</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="kontakt" class="contact-section">
+      <svg class="contact-deco" viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="120" cy="120" r="92" stroke-dasharray="8 10"/>
+        <ellipse cx="120" cy="120" rx="40" ry="62" transform="rotate(-25 120 120)"/>
+        <path d="M100 66c8 26 32 82 40 108"/>
+      </svg>
+
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Kontakt</span>
+          <h2 class="section-title">Zamów wypieki <em>na swój termin</em></h2>
+          <p class="section-lead">
+            Zadzwoń lub napisz, aby uzgodnić smak, wielkość oraz orientacyjną wycenę tortu lub ciasta.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card reveal">
+            <div class="contact-list">
+              <div class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">Telefon</div>
+                  <a href="tel:+48662182097" class="contact-value">662 182 097</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">E-mail</div>
+                  <a href="mailto:olotrzcionka@gmail.com" class="contact-value">olotrzcionka@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">Adres</div>
+                  <div class="contact-value">„Olo” Trzcionka Marcin<br>ul. Kasprzaka, 41-303 Dąbrowa Górnicza</div>
+                </div>
+              </div>
+            </div>
+
+            <a href="tel:+48662182097" class="btn btn-caramel" style="width:100%;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Zadzwoń: 662 182 097
+            </a>
+          </div>
+
+          <div class="map-card reveal">
+            <div class="map-frame-wrap">
+              <iframe
+                title="Mapa dojazdu do cukierni Olo Trzcionka Marcin w Dąbrowie Górniczej"
+                src="https://www.google.com/maps?q=ul.%20Kasprzaka%2C%2041-303%20D%C4%85browa%20G%C3%B3rnicza%2C%20D%C4%85browa%20G%C3%B3rnicza&output=embed"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=ul.%20Kasprzaka%2C%2041-303%20D%C4%85browa%20G%C3%B3rnicza%2C%20D%C4%85browa%20G%C3%B3rnicza"
+              target="_blank"
+              rel="noopener"
+              class="map-btn">
+              Otwórz w Mapach Google
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <span class="footer-brand">„Olo” Trzcionka Marcin</span>
+          <span> — Cukiernia i wypieki na zamówienie · ul. Kasprzaka, 41-303 Dąbrowa Górnicza</span>
+        </div>
+        <div class="footer-links">
+          <a href="#uslugi">Usługi</a>
+          <a href="#cennik">Cennik</a>
+          <a href="#kontakt">Kontakt</a>
+          <a href="tel:+48662182097">662 182 097</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="tel:+48662182097" class="mobile-sticky-cta" aria-label="Zadzwoń teraz pod numer 662 182 097">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </svg>
+    Zadzwoń teraz · 662 182 097
+  </a>
+
+  <script>
+    (function () {
+      const header = document.getElementById('siteHeader');
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const iconOpen = document.getElementById('menuIconOpen');
+      const iconClose = document.getElementById('menuIconClose');
+
+      function setMenu(open) {
+        mobileDrawer.classList.toggle('open', open);
+        mobileDrawer.setAttribute('aria-hidden', String(!open));
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? 'Zamknij menu' : 'Otwórz menu');
+        iconOpen.style.display = open ? 'none' : 'block';
+        iconClose.style.display = open ? 'block' : 'none';
+      }
+
+      if (menuToggle && mobileDrawer) {
+        menuToggle.addEventListener('click', function () {
+          setMenu(!mobileDrawer.classList.contains('open'));
+        });
+        mobileDrawer.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () { setMenu(false); });
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') setMenu(false);
+        });
+      }
+
+      window.addEventListener('scroll', function () {
+        if (header) header.classList.toggle('scrolled', window.scrollY > 12);
+      }, { passive: true });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -32px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>
