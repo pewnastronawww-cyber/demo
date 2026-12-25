@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pamelek Sklep Zoologiczny | Warszawa, ul. Jana Pawła II 15C</title>
+  <meta name="description" content="Sklep Zoologiczny Pamelek w Warszawie przy ul. Jana Pawła II 15C. Bogaty wybór karm, zabawek i akcesoriów dla psów, kotów i małych zwierząt. Sprawdź naszą ofertę!">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #0F172A;
+      --primary-light: #1E293B;
+      --accent: #10B981;
+      --accent-hover: #059669;
+      --accent-light: #ECFDF5;
+      --accent-glow: rgba(16, 185, 129, 0.15);
+      --text-dark: #0F172A;
+      --text-muted: #64748B;
+      --bg-light: #F8FAFC;
+      --white: #FFFFFF;
+      --border: #E2E8F0;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 4px 6px -1px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 20px 35px -10px rgba(15, 23, 42, 0.12);
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text-dark);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    .section-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      background-color: var(--accent-light);
+      color: var(--accent);
+      border-radius: 99px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1.125rem;
+      max-width: 650px;
+      margin-bottom: 48px;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+    .text-center .section-subtitle {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Decorative Background Shapes */
+    .bg-pattern {
+      position: absolute;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.6;
+    }
+
+    /* Header & Navigation */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      transition: var(--transition);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.5rem;
+      color: var(--primary);
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background-color: var(--accent);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+    }
+
+    .logo-text span {
+      color: var(--accent);
+    }
+
+    .logo-sub {
+      font-size: 0.75rem;
+      display: block;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: -4px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 24px;
+      border-radius: 99px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      cursor: pointer;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--white);
+      box-shadow: 0 4px 14px var(--accent-glow);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.3);
+    }
+
+    .btn-secondary {
+      background-color: var(--white);
+      color: var(--primary);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-light);
+      border-color: var(--text-muted);
+      transform: translateY(-2px);
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      color: var(--primary);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      position: relative;
+      padding: 64px 0 80px 0;
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-light) 100%);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 5vw, 4rem);
+      font-weight: 800;
+      margin-bottom: 20px;
+      letter-spacing: -0.03em;
+    }
+
+    .accent-italic {
+      font-style: italic;
+      color: var(--accent);
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero-description {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 540px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Image Placeholders */
+    .img-placeholder {
+      width: 100%;
+      background: linear-gradient(135deg, #F1F5F9 0%, #E2E8F0 100%);
+      border: 2px dashed #CBD5E1;
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: var(--text-muted);
+      text-align: center;
+      padding: 24px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .img-placeholder:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .img-placeholder svg {
+      color: var(--accent);
+    }
+
+    .img-placeholder-text {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .hero-media {
+      position: relative;
+    }
+
+    .hero-img-box {
+      aspect-ratio: 4/5;
+      box-shadow: var(--shadow-lg);
+      border-style: solid;
+      border-width: 1px;
+      border-color: var(--border);
+      background: linear-gradient(145deg, #FFFFFF, #F1F5F9);
+    }
+
+    .hero-decorative-badge {
+      position: absolute;
+      bottom: -20px;
+      left: -20px;
+      background: var(--white);
+      padding: 16px 20px;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      z-index: 3;
+    }
+
+    .badge-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--accent-light);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Services Section */
+    .services-section {
+      padding: 96px 0;
+      background-color: var(--white);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(16, 185, 129, 0.4);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background-color: var(--accent-light);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    .service-card h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Pricing Section */
+    .pricing-section {
+      padding: 96px 0;
+      background-color: var(--bg-light);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .pricing-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: var(--transition);
+    }
+
+    .pricing-card:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pricing-info h4 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .pricing-info p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .pricing-price {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .pricing-note {
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* Why Us Section */
+    .why-us-section {
+      padding: 96px 0;
+      background: var(--white);
+    }
+
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .why-us-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-top: 32px;
+    }
+
+    .why-us-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .why-us-check {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-color: var(--accent-light);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .why-us-item h4 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .why-us-item p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .why-us-img-box {
+      aspect-ratio: 4/3;
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Reviews Section */
+    .reviews-section {
+      padding: 96px 0;
+      background: var(--bg-light);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+    }
+
+    .review-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .review-quote {
+      color: var(--text-dark);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .author-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: #E2E8F0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .author-info h5 {
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    .author-info p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact Section */
+    .contact-section {
+      padding: 96px 0;
+      background-color: var(--white);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-sm);
+      background-color: var(--accent-light);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-item h4 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-item p, .contact-item a {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .contact-item a:hover {
+      color: var(--accent);
+    }
+
+    .map-container {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-height: 380px;
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 300px;
+      border: none;
+      flex-grow: 1;
+    }
+
+    .map-btn-wrapper {
+      padding: 16px;
+      background: var(--white);
+      border-top: 1px solid var(--border);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--primary);
+      color: var(--white);
+      padding: 64px 0 32px 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    .footer-brand .logo {
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+
+    .footer-brand p {
+      color: #94A3B8;
+      font-size: 0.95rem;
+      max-width: 360px;
+    }
+
+    .footer-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-links a {
+      color: #94A3B8;
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    .footer-bottom {
+      padding-top: 32px;
+      border-top: 1px solid var(--primary-light);
+      text-align: center;
+      color: #64748B;
+      font-size: 0.85rem;
+    }
+
+    /* Mobile Sticky CTA */
+    .mobile-sticky-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: var(--white);
+      padding: 12px 20px;
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+      z-index: 999;
+      border-top: 1px solid var(--border);
+    }
+
+    .mobile-sticky-bar .btn {
+      width: 100%;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 992px) {
+      .why-us-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 73px;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        flex-direction: column;
+        padding: 24px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+        clip-path: circle(0% at 100% 0);
+        transition: clip-path 0.4s ease-in-out;
+      }
+
+      .nav-links.active {
+        clip-path: circle(140% at 100% 0);
+      }
+
+      .nav-cta .btn-text {
+        display: none;
+      }
+
+      .nav-cta .btn {
+        padding: 10px 14px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding-top: 20px;
+      }
+
+      .hero-decorative-badge {
+        bottom: 10px;
+        left: 10px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .mobile-sticky-bar {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 60px;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- Sticky Header Nav -->
+  <div class="header-wrapper">
+    <header>
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5.172C10 3.782 8.423 2.679 6.5 3c-2 0-3.5 1.5-3.5 3.5 0 3 2.5 4 4.5 4 1 0 2.5-.5 2.5-5.328z"/><path d="M14 5.172C14 3.782 15.577 2.679 17.5 3c2 0 3.5 1.5 3.5 3.5 0 3-2.5 4-4.5 4-1 0-2.5-.5-2.5-5.328z"/><path d="M8.5 14c-1.5 0-3 1.2-3 3 0 2.5 2.5 4 5 4s5-1.5 5-4c0-1.8-1.5-3-3-3h-4z"/></svg>
+        </div>
+        <div class="logo-text">
+          Pamelek<span>.</span>
+          <span class="logo-sub">Sklep Zoologiczny</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#uslugi" onclick="closeMenu()">Usługi</a></li>
+        <li><a href="#cennik" onclick="closeMenu()">Cennik</a></li>
+        <li><a href="#dlaczego-my" onclick="closeMenu()">Dlaczego my</a></li>
+        <li><a href="#opinie" onclick="closeMenu()">Opinie</a></li>
+        <li><a href="#kontakt" onclick="closeMenu()">Kontakt</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="tel:502448824" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span class="btn-text">502 448 824</span>
+        </a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <span class="section-badge">Sklep Zoologiczny • Warszawa</span>
+        <h1 class="hero-title">
+          Wszystko dla zdrowia i szczęścia Twojego <span class="accent-italic">pupila</span>
+        </h1>
+        <p class="hero-description">
+          Szeroki wybór pełnowartościowych karm, przysmaków oraz wysokiej jakości akcesoriów dla psów, kotów i małych zwierząt przy ul. Jana Pawła II 15C.
+        </p>
+        <div class="hero-buttons">
+          <a href="tel:502448824" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-secondary">
+            Poznaj ofertę
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="img-placeholder hero-img-box">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          <span class="img-placeholder-text">Miejsce na Twoje zdjęcie</span>
+        </div>
+        <div class="hero-decorative-badge">
+          <div class="badge-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div>
+            <strong style="display:block; font-size:0.9rem;">Sprawdzone produkty</strong>
+            <span style="font-size:0.8rem; color:var(--text-muted);">Najwyższa jakość w Warszawie</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section" id="uslugi">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-badge">Nasze Artykuły</span>
+        <h2 class="section-title">Co znajdziesz w sklepie Pamelek?</h2>
+        <p class="section-subtitle">Dbamy o pełne wyposażenie dla Twoich domowych ulubieńców. Oferujemy starannie dobrany asortyment najwyższej jakości.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Pełnowartościowe karmy</h3>
+          <p>Karmy suche i mokre od cenionych producentów, dopasowane do wieku, rasy i specjalnych potrzeb żywieniowych zwierząt.</p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.72-8.72 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Przysmaki i gryzaki</h3>
+          <p>Zdrowe przekąski, naturalne gryzaki i smakołyki treningowe, które zachwycą każdego psa i kota.</p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          </div>
+          <h3>Akcesoria i zabawki</h3>
+          <p>Smycze, obroże, szelki, legowiska, zabawki edukacyjne oraz piłki i gryzaki stymulujące aktywność.</p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Pielęgnacja i higiena</h3>
+          <p>Szampony, odżywki, szczotki, żwirki dla kotów oraz preparaty pielęgnacyjne dla zdrowej sierści i skóry.</p>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Dla małych zwierząt i ptaków</h3>
+          <p>Siana, zioła, trociny, mieszanki ziaren oraz wyposażenie klatek dla gryzoni, królików i ptaków.</p>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3>Doradztwo na miejscu</h3>
+          <p>Chętnie pomożemy w wyboże odpowiedniego żywienia i akcesoriów dostosowanych do indywidualnych potrzeb Twojego pupila.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="pricing-section" id="cennik">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-badge">Przykładowy Cennik</span>
+        <h2 class="section-title">Orientacyjne ceny produktów</h2>
+        <p class="section-subtitle">Sprawdź przykładowy przedział cenowy naszego podstawowego asortymentu w sklepie stacjonarnym.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-info">
+            <h4>Karma sucha dla psa / kota</h4>
+            <p>Opakowania od 1 kg</p>
+          </div>
+          <div class="pricing-price">od 25 zł</div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-info">
+            <h4>Karma mokra i saszetki</h4>
+            <p>Wysokomięsne puszki i saszetki</p>
+          </div>
+          <div class="pricing-price">od 4 zł</div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-info">
+            <h4>Przysmaki i gryzaki naturalne</h4>
+            <p>Smakołyki treningowe i dentystyczne</p>
+          </div>
+          <div class="pricing-price">od 6 zł</div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-info">
+            <h4>Szelki, obroże i smycze</h4>
+            <p>Różne rozmiary i materiały</p>
+          </div>
+          <div class="pricing-price">od 29 zł</div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-info">
+            <h4>Legowiska i drapaki</h4>
+            <p>Wygodne posłania i legowiska</p>
+          </div>
+          <div class="pricing-price">od 45 zł</div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-info">
+            <h4>Żwirki i artykuły higieniczne</h4>
+            <p>Żwirki zbrylające, drewniane, silikatowe</p>
+          </div>
+          <div class="pricing-price">od 18 zł</div>
+        </div>
+      </div>
+
+      <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+    </div>
+  </section>
+
+  <!-- Why Us Section -->
+  <section class="why-us-section" id="dlaczego-my">
+    <div class="container">
+      <div class="why-us-grid">
+        <div>
+          <span class="section-badge">Dlaczego Pamelek</span>
+          <h2 class="section-title">Lokalny sklep z pasją do zwierząt</h2>
+          <p style="color: var(--text-muted); font-size: 1.05rem;">
+            Prowadząca sklep Elżbieta Jarzuchowska-Ciepły dba o to, by każdy klient i jego pupilek czuli się u nas wyjątkowo.
+          </p>
+
+          <div class="why-us-list">
+            <div class="why-us-item">
+              <div class="why-us-check">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <h4>Starannie dobrany asortyment</h4>
+                <p>Oferujemy wyłącznie sprawdzone i bezpieczne marki karm oraz trwałe akcesoria.</p>
+              </div>
+            </div>
+
+            <div class="why-us-item">
+              <div class="why-us-check">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <h4>Indywidualne doradztwo</h4>
+                <p>Zawsze z chęcią podpowiemy, jaka karma lub akcesoria będą najlepsze dla Twojego zwierzęcia.</p>
+              </div>
+            </div>
+
+            <div class="why-us-item">
+              <div class="why-us-check">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <h4>Świetna lokalizacja w Warszawie</h4>
+                <p>Wygodne zakupy w centrum miasta przy ul. Jana Pawła II 15C.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="img-placeholder why-us-img-box">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          <span class="img-placeholder-text">Miejsce na Twoje zdjęcie</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews-section" id="opinie">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+        <h2 class="section-title">Co mówią nasi klienci?</h2>
+        <p class="section-subtitle">Poznaj opinie opiekunów zwierząt, którzy odwiedzają nasz sklep zoologiczny w Warszawie.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <p class="review-quote">"Bardzo dobrze zaopatrzony sklep stacjonarny. Pani Elżbieta zawsze serdecznie doradzi w wyborze karmy dla psa z alergicznym żołądkiem."</p>
+          <div class="review-author">
+            <div class="author-avatar">M</div>
+            <div class="author-info">
+              <h5>Małgorzata K.</h5>
+              <p>Klientka stacjonarna</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <p class="review-quote">"Świetny wybór naturalnych przysmaków dla psów i bogata oferta karm. Bardzo miła obsługa i dogodny punkt w Warszawie!"</p>
+          <div class="review-author">
+            <div class="author-avatar">P</div>
+            <div class="author-info">
+              <h5>Piotr W.</h5>
+              <p>Opiekun psa</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <p class="review-quote">"Kupuję tu regularnie żwirek i akcesoria dla moich dwóch kotów. Zawsze miła atmosfera i konkurencyjne ceny. Polecam serdecznie."</p>
+          <div class="review-author">
+            <div class="author-avatar">A</div>
+            <div class="author-info">
+              <h5>Anna M.</h5>
+              <p>Klientka stacjonarna</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="kontakt">
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <span class="section-badge">Kontakt</span>
+          <h2 class="section-title">Odwiedź nasz sklep</h2>
+          <p style="color: var(--text-muted); font-size: 1.05rem;"> Zapraszamy na zakupy stacjonarne lub do kontaktu telefonicznego i mailowego.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <h4>Telefon</h4>
+                <p><a href="tel:502448824">502 448 824</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <h4>E-mail</h4>
+                <p><a href="mailto:elajarzuchowska@gmail.com">elajarzuchowska@gmail.com</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4>Adres</h4>
+                <p>ul. Jana Pawła II 15C, Warszawa</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <div>
+                <h4>Właściciel firmy</h4>
+                <p style="font-size: 1rem; color: var(--text-dark);">Elżbieta Jarzuchowska-Ciepły</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-container">
+          <iframe 
+            src="https://www.google.com/maps?q=ul.%20Jana%20Paw%C5%82a%20II%2015C%2C%20Warszawa%2C%20Warszawa&output=embed" 
+            loading="lazy" 
+            allowfullscreen="" 
+            title="Lokalizacja Pamelek Sklep Zoologiczny">
+          </iframe>
+          <div class="map-btn-wrapper">
+            <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Jana%20Paw%C5%82a%20II%2015C%2C%20Warszawa%2C%20Warszawa" 
+               target="_blank" 
+               rel="noopener" 
+               class="btn btn-secondary" 
+               style="width: 100%;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 5.172C10 3.782 8.423 2.679 6.5 3c-2 0-3.5 1.5-3.5 3.5 0 3 2.5 4 4.5 4 1 0 2.5-.5 2.5-5.328z"/><path d="M14 5.172C14 3.782 15.577 2.679 17.5 3c2 0 3.5 1.5 3.5 3.5 0 3-2.5 4-4.5 4-1 0-2.5-.5-2.5-5.328z"/><path d="M8.5 14c-1.5 0-3 1.2-3 3 0 2.5 2.5 4 5 4s5-1.5 5-4c0-1.8-1.5-3-3-3h-4z"/></svg>
+            </div>
+            Pamelek<span>.</span>
+          </div>
+          <p>Pamelek Sklep Zoologiczny Elżbieta Jarzuchowska-Ciepły. Kompleksowe artykuły zoologiczne, karmy i akcesoria dla zwierząt w Warszawie.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Nawigacja</h4>
+          <ul class="footer-links">
+            <li><a href="#uslugi">Usługi</a></li>
+            <li><a href="#cennik">Cennik</a></li>
+            <li><a href="#dlaczego-my">Dlaczego my</a></li>
+            <li><a href="#opinie">Opinie</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Dane firmy</h4>
+          <ul class="footer-links" style="color: #94A3B8; font-size: 0.9rem;">
+            <li>Pamelek Sklep Zoologiczny</li>
+            <li>Elżbieta Jarzuchowska-Ciepły</li>
+            <li>ul. Jana Pawła II 15C</li>
+            <li>Warszawa</li>
+            <li>Tel: 502 448 824</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; Pamelek Sklep Zoologiczny Elżbieta Jarzuchowska-Ciepły. Wszelkie prawa zastrzeżone.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Mobile Call Button -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:502448824" class="btn btn-primary">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Zadzwoń: 502 448 824
+    </a>
+  </div>
+
+  <script>
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburgerBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    function closeMenu() {
+      navLinks.classList.remove('active');
+    }
+  </script>
+</body>
+</html>
