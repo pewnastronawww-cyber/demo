@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projektant Zdrowia - Dietetyk Izabela Gandecka | Gdańsk</title>
+  <meta name="description" content="Gabinet dietetyczny w Gdańsku. Indywidualne porady dietetyczne, profesjonalne plany żywieniowe i stałe wsparcie dietetyka klinicznego Izabeli Gandeckiej.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,500;0,700;0,800;1,700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    :root {
+      --bg-main: #0B0F17;
+      --bg-surface: #111827;
+      --bg-card: #162032;
+      --bg-card-hover: #1E2B42;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-hover: rgba(16, 185, 129, 0.4);
+      --accent: #10B981;
+      --accent-glow: rgba(16, 185, 129, 0.2);
+      --accent-light: #34D399;
+      --text-main: #F9FAFB;
+      --text-muted: #9CA3AF;
+      --text-dim: #6B7280;
+      --font-heading: 'Plus Jakarta Sans', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --shadow-card: 0 16px 36px -8px rgba(0, 0, 0, 0.5);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-xl: 30px;
+    }
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.6;
+    }
+    body {
+      overflow-x: hidden;
+      width: 100%;
+      min-height: 100vh;
+      background: radial-gradient(circle at 85% 15%, rgba(16, 185, 129, 0.08) 0%, transparent 40%),
+                  radial-gradient(circle at 15% 55%, rgba(17, 24, 39, 0.8) 0%, transparent 50%),
+                  var(--bg-main);
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+    button, input, textarea {
+      font-family: inherit;
+    }
+
+    /* TYPOGRAPHY */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      color: var(--text-main);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: var(--accent-light);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 10px var(--accent);
+    }
+    .section-title-wrap {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 52px;
+    }
+    .section-title {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      margin-top: 8px;
+      letter-spacing: -0.02em;
+    }
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-top: 14px;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+      color: #FFFFFF;
+      box-shadow: 0 8px 24px rgba(16, 185, 129, 0.3);
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #34D399 0%, #10B981 100%);
+      box-shadow: 0 10px 30px rgba(16, 185, 129, 0.45);
+      transform: translateY(-2px);
+      color: #FFFFFF;
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-main);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(10px);
+    }
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+      color: #FFFFFF;
+    }
+    .btn-sm {
+      padding: 10px 18px;
+      font-size: 0.88rem;
+    }
+
+    /* HEADER & NAV */
+    .site-header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(11, 15, 23, 0.85);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+      width: 100%;
+    }
+    header.site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+      position: relative;
+    }
+    .brand-logo {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+    .brand-title {
+      font-family: var(--font-heading);
+      font-size: 1.22rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .brand-title span {
+      color: var(--accent-light);
+    }
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+    }
+    .nav-links a {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      font-weight: 500;
+      text-decoration: none;
+      position: relative;
+    }
+    .nav-links a:hover {
+      color: var(--accent-light);
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background: var(--accent);
+      transition: width 0.2s ease;
+    }
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .hamburger-btn {
+      display: none;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 10px;
+      cursor: pointer;
+      color: var(--text-main);
+    }
+
+    /* MOBILE NAV OVERLAY */
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      background: #0E1420;
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 24px;
+      gap: 18px;
+      box-shadow: 0 20px 30px rgba(0, 0, 0, 0.6);
+    }
+    .mobile-menu.active {
+      display: flex;
+    }
+    .mobile-menu a {
+      color: var(--text-main);
+      font-size: 1.05rem;
+      font-weight: 600;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      text-decoration: none;
+    }
+    .mobile-menu a:hover {
+      color: var(--accent-light);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px 84px;
+    }
+    .hero-content h1 {
+      font-size: clamp(2.6rem, 5.2vw, 4.2rem);
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 22px;
+    }
+    .hero-content h1 span.accent-italic {
+      color: var(--accent-light);
+      font-style: italic;
+      font-weight: 800;
+      position: relative;
+      display: inline-block;
+    }
+    .hero-content h1 span.accent-italic::after {
+      content: '';
+      position: absolute;
+      bottom: 4px;
+      left: 0;
+      width: 100%;
+      height: 5px;
+      background: rgba(16, 185, 129, 0.35);
+      border-radius: 4px;
+      z-index: -1;
+    }
+    .hero-lead {
+      color: var(--text-muted);
+      font-size: 1.15rem;
+      max-width: 530px;
+      margin-bottom: 34px;
+      line-height: 1.65;
+    }
+    .hero-cta-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* PLACEHOLDER PHOTO CARDS */
+    .photo-placeholder {
+      width: 100%;
+      position: relative;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, rgba(22, 32, 50, 0.75) 0%, rgba(13, 20, 32, 0.9) 100%);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 30px;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      transition: all 0.35s ease;
+    }
+    .photo-placeholder:hover {
+      border-color: var(--border-hover);
+      box-shadow: 0 20px 40px -10px rgba(16, 185, 129, 0.25);
+      transform: translateY(-3px);
+    }
+    .photo-placeholder::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at center, rgba(16, 185, 129, 0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .photo-placeholder.ratio-3-4 {
+      aspect-ratio: 3 / 4;
+      max-height: 540px;
+    }
+    .photo-placeholder.ratio-4-3 {
+      aspect-ratio: 4 / 3;
+      min-height: 280px;
+    }
+    .placeholder-icon-wrap {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-light);
+      margin-bottom: 16px;
+      transition: transform 0.3s ease;
+    }
+    .photo-placeholder:hover .placeholder-icon-wrap {
+      transform: scale(1.08);
+      background: rgba(16, 185, 129, 0.18);
+    }
+    .placeholder-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+    .placeholder-tag {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* HERO BADGE FLOATER */
+    .hero-media-wrap {
+      position: relative;
+    }
+    .hero-decor-badge {
+      position: absolute;
+      bottom: -18px;
+      left: -18px;
+      background: rgba(17, 24, 39, 0.92);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--accent);
+      padding: 14px 20px;
+      border-radius: var(--radius-md);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .hero-decor-badge .icon-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--accent-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .hero-decor-badge h4 {
+      font-size: 0.92rem;
+      margin-bottom: 2px;
+    }
+    .hero-decor-badge p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* COMMON SECTION STYLES */
+    section {
+      padding: 96px 24px;
+      position: relative;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* SERVICES SECTION */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 28px;
+    }
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 34px 28px;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--border-hover);
+      box-shadow: var(--shadow-card);
+      background: var(--bg-card-hover);
+    }
+    .service-card:hover::after {
+      opacity: 1;
+    }
+    .service-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-light);
+      margin-bottom: 22px;
+    }
+    .service-card h3 {
+      font-size: 1.28rem;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    .service-tag {
+      font-size: 0.78rem;
+      color: var(--accent-light);
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* PRICING SECTION */
+    .pricing-section {
+      background: linear-gradient(180deg, var(--bg-main) 0%, rgba(17, 24, 39, 0.6) 100%);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-bottom: 28px;
+    }
+    .pricing-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 30px 24px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+    .pricing-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card);
+    }
+    .pricing-card.featured {
+      border-color: rgba(16, 185, 129, 0.5);
+      background: linear-gradient(165deg, rgba(22, 32, 50, 0.9) 0%, rgba(16, 185, 129, 0.08) 100%);
+    }
+    .pricing-badge {
+      position: absolute;
+      top: -12px;
+      right: 20px;
+      background: var(--accent);
+      color: #064E3B;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      letter-spacing: 0.05em;
+    }
+    .pricing-card h3 {
+      font-size: 1.18rem;
+      margin-bottom: 8px;
+    }
+    .pricing-desc {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-bottom: 20px;
+      min-height: 42px;
+    }
+    .pricing-price {
+      font-family: var(--font-heading);
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+    .pricing-price span.prefix {
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    .pricing-list {
+      list-style: none;
+      margin-bottom: 26px;
+      flex-grow: 1;
+    }
+    .pricing-list li {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      padding: 7px 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .pricing-list li svg {
+      color: var(--accent-light);
+      flex-shrink: 0;
+    }
+    .pricing-disclaimer {
+      text-align: center;
+      color: var(--text-dim);
+      font-size: 0.86rem;
+      font-style: italic;
+      margin-top: 14px;
+    }
+
+    /* WHY US SECTION */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .why-points {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .why-item {
+      display: flex;
+      gap: 20px;
+      background: rgba(22, 32, 50, 0.45);
+      border: 1px solid var(--border-subtle);
+      padding: 22px;
+      border-radius: var(--radius-md);
+      transition: all 0.25s ease;
+    }
+    .why-item:hover {
+      border-color: var(--border-hover);
+      background: rgba(22, 32, 50, 0.8);
+      transform: translateX(4px);
+    }
+    .why-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      color: var(--accent-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-family: var(--font-heading);
+      flex-shrink: 0;
+    }
+    .why-item-content h3 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+    .why-item-content p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    /* REVIEWS SECTION */
+    .reviews-section {
+      border-top: 1px solid var(--border-subtle);
+      background: radial-gradient(circle at 50% 100%, rgba(16, 185, 129, 0.05) 0%, transparent 60%);
+    }
+    .reviews-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      color: var(--accent-light);
+      border: 1px dashed rgba(16, 185, 129, 0.4);
+      padding: 4px 12px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .review-card:hover {
+      border-color: rgba(255, 255, 255, 0.15);
+      box-shadow: var(--shadow-card);
+    }
+    .review-quote-icon {
+      color: rgba(16, 185, 129, 0.3);
+      margin-bottom: 16px;
+    }
+    .review-text {
+      color: var(--text-main);
+      font-size: 0.95rem;
+      line-height: 1.65;
+      font-style: italic;
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 18px;
+    }
+    .author-avatar-placeholder {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--accent-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    .author-info h4 {
+      font-size: 0.92rem;
+    }
+    .author-info span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* CONTACT SECTION */
+    .contact-section {
+      border-top: 1px solid var(--border-subtle);
+      background: #0B101A;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .contact-info-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .contact-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      transition: all 0.2s ease;
+    }
+    .contact-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+    }
+    .contact-card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      color: var(--accent-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .contact-card-content h3 {
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .contact-card-content a, .contact-card-content p {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+    .contact-card-content a:hover {
+      color: var(--accent-light);
+    }
+    .map-wrapper {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+    }
+    .map-frame-container {
+      width: 100%;
+      height: 380px;
+      position: relative;
+    }
+    .map-frame-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      filter: invert(90%) hue-rotate(180deg) contrast(90%);
+    }
+    .map-action-bar {
+      padding: 18px 24px;
+      background: var(--bg-surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    /* FOOTER */
+    footer.site-footer {
+      border-top: 1px solid var(--border-subtle);
+      background: #080C14;
+      padding: 48px 24px 32px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 24px auto 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      color: var(--text-dim);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* STICKY MOBILE PHONE CTA */
+    .mobile-sticky-cta {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 999;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+    }
+
+    /* RESPONSIVENESS */
+    @media (max-width: 992px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 48px 20px 64px;
+      }
+      .why-us-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .hero-decor-badge {
+        left: 10px;
+        bottom: -10px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links, .nav-actions .btn-desktop {
+        display: none;
+      }
+      .hamburger-btn {
+        display: flex;
+      }
+      section {
+        padding: 64px 18px;
+      }
+      .hero-container {
+        padding: 36px 18px 54px;
+      }
+      .hero-content h1 {
+        font-size: clamp(2.2rem, 8vw, 3.2rem);
+      }
+      .hero-cta-group {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .hero-cta-group .btn {
+        width: 100%;
+      }
+      .mobile-sticky-cta {
+        display: block;
+      }
+      .map-action-bar {
+        flex-direction: column;
+        gap: 14px;
+        align-items: flex-start;
+      }
+      .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- HEADER -->
+  <div class="site-header-wrapper">
+    <header class="site-header">
+      <a href="#" class="brand-logo" aria-label="Strona główna">
+        <span class="brand-title">PROJEKTANT<span>ZDROWIA</span></span>
+        <span class="brand-sub">Dietetyk Izabela Gandecka</span>
+      </a>
+
+      <nav aria-label="Główne menu">
+        <ul class="nav-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:669466404" class="btn btn-primary btn-sm btn-desktop">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+          669 466 404
+        </a>
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Otwórz menu mobilne">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+
+      <!-- Mobile drawer -->
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#uslugi" class="mobile-nav-link">Usługi</a>
+        <a href="#cennik" class="mobile-nav-link">Cennik</a>
+        <a href="#dlaczego-my" class="mobile-nav-link">Dlaczego my</a>
+        <a href="#opinie" class="mobile-nav-link">Opinie</a>
+        <a href="#kontakt" class="mobile-nav-link">Kontakt</a>
+        <a href="tel:669466404" class="btn btn-primary" style="margin-top: 10px;">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+          Zadzwoń: 669 466 404
+        </a>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Dietetyk kliniczny • Gdańsk
+        </div>
+        <h1>Świadome odżywianie i trwałe rezultaty dla Twojego <span class="accent-italic">zdrowia</span>.</h1>
+        <p class="hero-lead">
+          Indywidualne plany żywieniowe, specjalistyczne poradnictwo dietetyczne oraz profesjonalne wsparcie w gabinecie w Gdańsku.
+        </p>
+        <div class="hero-cta-group">
+          <a href="tel:669466404" class="btn btn-primary">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-secondary">
+            Poznaj ofertę
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-media-wrap">
+        <div class="photo-placeholder ratio-3-4">
+          <div class="placeholder-icon-wrap">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+          </div>
+          <span class="placeholder-title">Miejsce na Twoje zdjęcie</span>
+          <span class="placeholder-tag">Gabinet / Portret Dietetyka</span>
+        </div>
+        <div class="hero-decor-badge">
+          <div class="icon-box">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <div>
+            <h4>Projektant Zdrowia</h4>
+            <p>Gabinet dietetyczny w Gdańsku</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="uslugi">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge">Oferta gabinetu</div>
+        <h2 class="section-title">Kompleksowe wsparcie dietetyczne</h2>
+        <p class="section-subtitle">Dopasowane metody współpracy oparte na rzetelnej wiedzy medycznej, analizie nawyków i Twoich celach.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
+          </div>
+          <h3>Pierwsza konsultacja dietetyczna</h3>
+          <p>Szczegółowy wywiad żywieniowo-zdrowotny, wnikliwa analiza dotychczasowych nawyków oraz ustalenie realnego planu działania.</p>
+          <span class="service-tag">Spotkanie wstępne &rarr;</span>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          </div>
+          <h3>Indywidualne plany żywieniowe</h3>
+          <p>Jadłospisy skomponowane pod Twój styl życia, preferencje smakowe, budżet i możliwości czasowe na przygotowywanie posiłków.</p>
+          <span class="service-tag">Jadłospis szyty na miarę &rarr;</span>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h3>Dietoterapia w chorobach</h3>
+          <p>Wsparcie żywieniowe przy problemach metabolicznych, insulinooporności, zaburzeniach tarczycy czy dolegliwościach układu pokarmowego.</p>
+          <span class="service-tag">Żywienie kliniczne &rarr;</span>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3>Redukcja masy ciała</h3>
+          <p>Skuteczne i bezpieczne odchudzanie bez restrykcyjnych głodówek, z naciskiem na zachowanie energii i brak efektu jojo.</p>
+          <span class="service-tag">Trwała zmiana sylwetki &rarr;</span>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <h3>Wizyty kontrolne i monitoring</h3>
+          <p>Ocena postępów, modyfikacje planu żywieniowego, analiza samopoczucia oraz stała motywacja w dążeniu do zamierzonego celu.</p>
+          <span class="service-tag">Bieżąca opieka &rarr;</span>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+          </div>
+          <h3>Edukacja żywieniowa</h3>
+          <p>Praktyczna nauka czytania etykiet produktów, mądrego planowania zakupów i podejmowania świadomych decyzji przy stole na co dzień.</p>
+          <span class="service-tag">Wiedza na całe życie &rarr;</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <section class="pricing-section" id="cennik">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge">Przejrzyste zasady</div>
+        <h2 class="section-title">Cennik usług dietetycznych</h2>
+        <p class="section-subtitle">Wybierz formę współpracy dostosowaną do Twoich aktualnych potrzeb.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>Konsultacja wstępna</h3>
+          <p class="pricing-desc">Wywiad zdrowotny, wstępne zalecenia i określenie celów.</p>
+          <div class="pricing-price"><span class="prefix">od</span> 180 zł</div>
+          <ul class="pricing-list">
+            <li>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Szczegółowy wywiad zdrowotny
+            </li>
+            <li>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Analiza dotychczasowych nawyków
+            </li>
+            <li>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Wstępne wskazówki żywieniowe
+            </li>
+          </ul>
+          <a href="tel:669466404" class="btn btn-secondary btn-sm" style="width: 100%;">Umów wizytę</a>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="pricing-badge">Popularny wybór</div>
+          <h3>Plan żywieniowy 7 dni</h3>
+          <p class="pricing-desc">Kompletny tygodniowy jadłospis z listą zakupów i przepisami.</p>
+          <div class="pricing-price"><span class="prefix">od</span> 220 zł</div>
+          <ul class="pricing-list">
+            <li>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Pełny jadłospis na 7 dni
+            </li>
+            <li>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Proste i smaczne receptury
+            </li>
+            <li>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Wygodna lista zakupowa
+            </li>
+          </ul>
+          <a href="tel:669466404" class="btn btn-primary btn-sm" style="width: 100%;">Wybierz plan</a>
+        </div>
+
+        <div class="pricing-card">
+          <h3>Plan żywieniowy 14 dni</h3>
+          <p class="pricing-desc">Rozbudowane menu zapewniające dużą różnorodność posiłków.</p>
+          <div class="pricing-price"><span class="prefix">od</span> 340 zł</div>
+          <ul class="pricing-list">
+            <li>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Jadłospis na 14 dni
+            </li>
+            <li>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Szeroki wachlarz zamienników
+            </li>
+            <li>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Wskazówki kulinarne
+            </li>
+          </ul>
+          <a href="tel:669466404" class="btn btn-secondary btn-sm" style="width: 100%;">Wybierz plan</a>
+        </div>
+
+        <div class="pricing-card">
+          <h3>Konsultacja kontrolna</h3>
+          <p class="pricing-desc">Monitoring efektów i ewentualne korekty jadłospisu.</p>
+          <div class="pricing-price"><span class="prefix">od</span> 120 zł</div>
+          <ul class="pricing-list">
+            <li>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Ocena postępów i pomiarów
+            </li>
+            <li>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Korekta zaleceń żywieniowych
+            </li>
+            <li>
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Bieżące wsparcie i motywacja
+            </li>
+          </ul>
+          <a href="tel:669466404" class="btn btn-secondary btn-sm" style="width: 100%;">Umów wizytę</a>
+        </div>
+      </div>
+
+      <p class="pricing-disclaimer">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+    </div>
+  </section>
+
+  <!-- WHY US SECTION -->
+  <section id="dlaczego-my">
+    <div class="container">
+      <div class="why-us-grid">
+        <div>
+          <div class="badge">Zasady współpracy</div>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 24px;">Dlaczego warto zaufać Projektantowi Zdrowia?</h2>
+          <p style="color: var(--text-muted); margin-bottom: 32px; font-size: 1.05rem;">
+            W gabinecie dietetycznym Izabeli Gandeckiej stawiamy na partnerstwo, empatię i metody, które sprawdzają się w prawdziwym życiu.
+          </p>
+
+          <div class="why-points">
+            <div class="why-item">
+              <div class="why-num">01</div>
+              <div class="why-item-content">
+                <h3>Indywidualne podejście do każdego organizmu</h3>
+                <p>Każdy przypadek analizujemy odrębnie, biorąc pod uwagę stan zdrowia, tryb pracy, plan dnia i realne możliwości.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <div class="why-num">02</div>
+              <div class="why-item-content">
+                <h3>Brak rygorystycznych diet i głodówek</h3>
+                <p>Uczymy, jak jeść smacznie i do syta. Zdrowe odżywianie ma być przyjemnością i nowym standardem życia, a nie udręką.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <div class="why-num">03</div>
+              <div class="why-item-content">
+                <h3>Spokojna atmosfera w gabinecie w Gdańsku</h3>
+                <p>Komfortowe miejsce do szczerej rozmowy o zdrowiu, bez pośpiechu i bez oceniania Twoich dotychczasowych wyborów.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <div class="why-num">04</div>
+              <div class="why-item-content">
+                <h3>Budowanie trwałych nawyków żywieniowych</h3>
+                <p>Dążymy do tego, aby wypracowane podczas współpracy rezultaty pozostały z Tobą na stałe.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="photo-placeholder ratio-4-3" style="min-height: 440px;">
+            <div class="placeholder-icon-wrap">
+              <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <span class="placeholder-title">Miejsce na Twoje zdjęcie</span>
+            <span class="placeholder-tag">Wnętrze gabinetu w Gdańsku</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS SECTION -->
+  <section class="reviews-section" id="opinie">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="reviews-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+        <h2 class="section-title">Co mówią pacjenci gabinetu?</h2>
+        <p class="section-subtitle">Zobacz, jak zmiana nawyków żywieniowych wpływa na samopoczucie i codzienne funkcjonowanie.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-quote-icon">
+            <svg width="32" height="32" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+          </div>
+          <p class="review-text">
+            "Najbardziej doceniam to, że jadłospis był ułożony z produktów, które naprawdę lubię i łatwo kupić w każdym sklepie. Bez skomplikowanych potraw i stania godzinami w kuchni. Bardzo polecam panią Izabelę!"
+          </p>
+          <div class="review-author">
+            <div class="author-avatar-placeholder">MK</div>
+            <div class="author-info">
+              <h4>Marta K.</h4>
+              <span>Konsultacja i plan 14-dniowy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-quote-icon">
+            <svg width="32" height="32" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+          </div>
+          <p class="review-text">
+            "Profesjonalne podejście i mnóstwo cierpliwości przy wyjaśnianiu wyników badań. Dzięki wdrożonym zmianom skończyły się moje popołudniowe spadki energii. Gabinet w Gdańsku bardzo przytulny i sprzyjający rozmowie."
+          </p>
+          <div class="review-author">
+            <div class="author-avatar-placeholder">PN</div>
+            <div class="author-info">
+              <h4>Piotr N.</h4>
+              <span>Dietoterapia i wsparcie kontrolne</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-quote-icon">
+            <svg width="32" height="32" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+          </div>
+          <p class="review-text">
+            "Zależało mi na racjonalnej zmianie nawyków bez głodzenia się i liczenia każdej kalorii z kalkulatorem. Pani Izabela pomogła mi poukładać posiłki w zgodzie z nieregularnym trybem pracy."
+          </p>
+          <div class="review-author">
+            <div class="author-avatar-placeholder">AW</div>
+            <div class="author-info">
+              <h4>Anna W.</h4>
+              <span>Edukacja żywieniowa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" id="kontakt">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge">Kontakt i lokalizacja</div>
+        <h2 class="section-title">Zapraszamy do gabinetu</h2>
+        <p class="section-subtitle">Skontaktuj się telefonicznie lub mailowo, aby umówić dogodny termin wizyty.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-panel">
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            </div>
+            <div class="contact-card-content">
+              <h3>Telefon</h3>
+              <a href="tel:669466404">669 466 404</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <div class="contact-card-content">
+              <h3>Adres e-mail</h3>
+              <a href="mailto:izagandecka22@gmail.com">izagandecka22@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <div class="contact-card-content">
+              <h3>Adres gabinetu</h3>
+              <p>ul. Rodakowskiego 1a lok. 28<br>80-304 Gdańsk</p>
+            </div>
+          </div>
+
+          <div class="contact-card" style="background: rgba(16, 185, 129, 0.05); border-color: rgba(16, 185, 129, 0.2);">
+            <div class="contact-card-icon" style="background: var(--accent); color: #042F24;">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div class="contact-card-content">
+              <h3>Rejestracja wizyt</h3>
+              <p style="font-size: 0.95rem; font-weight: normal; color: var(--text-muted);">
+                Zadzwoń lub napisz, aby ustalić dogodny termin konsultacji stacjonarnej.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <div class="map-frame-container">
+            <iframe
+              src="https://www.google.com/maps?q=ul.%20Rodakowskiego%201a%20lok.%2028%2C%2080-304%20Gda%C5%84sk%2C%20Gda%C5%84sk&output=embed"
+              loading="lazy"
+              allowfullscreen
+              title="Lokalizacja gabinetu Projektant Zdrowia w Gdańsku">
+            </iframe>
+          </div>
+          <div class="map-action-bar">
+            <div>
+              <strong style="color: var(--text-main); font-size: 0.95rem; display: block;">Projektant Zdrowia - Dietetyk</strong>
+              <span style="color: var(--text-muted); font-size: 0.85rem;">ul. Rodakowskiego 1a lok. 28, 80-304 Gdańsk</span>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Rodakowskiego%201a%20lok.%2028%2C%2080-304%20Gda%C5%84sk%2C%20Gda%C5%84sk" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <div class="brand-title" style="margin-bottom: 6px;">PROJEKTANT<span>ZDROWIA</span></div>
+        <p style="color: var(--text-muted); font-size: 0.88rem; max-width: 380px;">
+          Dietetyk Izabela Gandecka • Gabinet dietetyczny, porady dietetyczne i indywidualne plany żywieniowe w Gdańsku.
+        </p>
+      </div>
+
+      <nav aria-label="Nawigacja w stopce">
+        <ul style="display: flex; gap: 20px; list-style: none; flex-wrap: wrap;">
+          <li><a href="#uslugi" style="color: var(--text-muted);">Usługi</a></li>
+          <li><a href="#cennik" style="color: var(--text-muted);">Cennik</a></li>
+          <li><a href="#dlaczego-my" style="color: var(--text-muted);">Dlaczego my</a></li>
+          <li><a href="#opinie" style="color: var(--text-muted);">Opinie</a></li>
+          <li><a href="#kontakt" style="color: var(--text-muted);">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; Projektant Zdrowia - Dietetyk Izabela Gandecka. Wszelkie prawa zastrzeżone.</div>
+      <div>Gdańsk, ul. Rodakowskiego 1a lok. 28</div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY CALL BUTTON -->
+  <div class="mobile-sticky-cta">
+    <a href="tel:669466404" class="btn btn-primary" aria-label="Zadzwoń do gabinetu">
+      <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+      Zadzwoń
+    </a>
+  </div>
+
+  <script>
+    // Mobile navigation toggle
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+    hamburgerBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
