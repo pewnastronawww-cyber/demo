@@ -1,0 +1,2312 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kancelaria Podatkowa Marta Skoczylas, Karolina Podlasek S.C. | Kamienna Góra</title>
+  <meta name="description" content="Biuro rachunkowe i kancelaria podatkowa w Kamiennej Górze. Usługi księgowe i rachunkowe, rozliczenia podatkowe oraz doradztwo podatkowe. pl. Browarowy 2.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f1f3d;
+      --navy-soft: #1a3059;
+      --emerald: #0b735a;
+      --emerald-dark: #085945;
+      --emerald-tint: #ebf5f1;
+      --emerald-border: #c3e2d7;
+      --bg: #ffffff;
+      --surface: #f5f7fa;
+      --surface-alt: #eef2f6;
+      --border: #dce3ec;
+      --text: #1e293b;
+      --muted: #526071;
+      --muted-light: #6b7a8c;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --shadow-sm: 0 2px 10px rgba(15, 31, 61, 0.04);
+      --shadow-md: 0 12px 32px rgba(15, 31, 61, 0.07);
+      --shadow-lg: 0 20px 50px rgba(15, 31, 61, 0.1);
+      --font-serif: 'DM Serif Display', Georgia, serif;
+      --font-sans: 'DM Sans', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 88px;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg, iframe {
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    h1, h2, h3, h4, p, ul, figure {
+      margin: 0;
+    }
+
+    ul {
+      padding: 0;
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Ledger Grid Texture */
+    .ledger-bg {
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(to right, rgba(15, 31, 61, 0.038) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 31, 61, 0.038) 1px, transparent 1px);
+      background-size: 38px 38px;
+    }
+
+    .ledger-surface {
+      background-color: var(--surface);
+      background-image:
+        linear-gradient(to right, rgba(15, 31, 61, 0.032) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 31, 61, 0.032) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.25s ease;
+    }
+
+    .site-header.scrolled {
+      box-shadow: 0 6px 24px rgba(15, 31, 61, 0.06);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--navy);
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(15, 31, 61, 0.16);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.18;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      letter-spacing: -0.01em;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .desktop-nav a {
+      text-decoration: none;
+      color: var(--navy);
+      font-size: 0.92rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+
+    .desktop-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--emerald);
+      transition: width 0.25s ease;
+      border-radius: 2px;
+    }
+
+    .desktop-nav a:hover {
+      color: var(--emerald);
+    }
+
+    .desktop-nav a:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .nav-phone-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 600;
+      white-space: nowrap;
+      text-decoration: none;
+      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .nav-phone-btn:hover {
+      background: var(--emerald);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(11, 115, 90, 0.22);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--navy);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 0;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .menu-toggle:hover {
+      background: var(--surface);
+      border-color: var(--navy);
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      padding: 12px 24px 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 12px 4px;
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: var(--navy);
+      text-decoration: none;
+      border-bottom: 1px solid var(--surface-alt);
+    }
+
+    .mobile-drawer a:last-child {
+      border-bottom: none;
+    }
+
+    .mobile-drawer a:hover {
+      color: var(--emerald);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 26px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      font-weight: 600;
+      line-height: 1;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: all 0.22s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--emerald);
+      color: #ffffff;
+      box-shadow: 0 8px 22px rgba(11, 115, 90, 0.22);
+    }
+
+    .btn-primary:hover {
+      background: var(--emerald-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(11, 115, 90, 0.28);
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--navy);
+      border-color: var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--navy);
+      background: var(--surface);
+      transform: translateY(-2px);
+    }
+
+    .btn-navy {
+      background: var(--navy);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(15, 31, 61, 0.16);
+    }
+
+    .btn-navy:hover {
+      background: var(--navy-soft);
+      transform: translateY(-2px);
+    }
+
+    /* Hero */
+    .hero-section {
+      position: relative;
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .hero-section::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at 82% 24%, rgba(11, 115, 90, 0.08), transparent 45%),
+                  radial-gradient(circle at 12% 85%, rgba(15, 31, 61, 0.045), transparent 42%);
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--emerald-tint);
+      border: 1px solid var(--emerald-border);
+      color: var(--emerald-dark);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      font-weight: 400;
+      line-height: 1.03;
+      letter-spacing: -0.025em;
+      color: var(--navy);
+      margin-bottom: 22px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--emerald);
+      font-weight: 400;
+    }
+
+    .hero-desc {
+      font-size: 1.08rem;
+      line-height: 1.72;
+      color: var(--muted);
+      max-width: 540px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+      color: var(--navy);
+    }
+
+    .hero-meta-item svg {
+      color: var(--emerald);
+      flex-shrink: 0;
+    }
+
+    /* Hero Right Visual */
+    .hero-visual {
+      position: relative;
+      padding: 10px 0 18px;
+    }
+
+    .photo-placeholder {
+      position: relative;
+      width: 100%;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background:
+        linear-gradient(145deg, #f8fafc 0%, #eaf1f0 52%, #e6ecf5 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 28px;
+      text-align: center;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .photo-placeholder::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border-radius: calc(var(--radius-lg) - 8px);
+      border: 1px dashed rgba(15, 31, 61, 0.16);
+      pointer-events: none;
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 24px 56px rgba(15, 31, 61, 0.13);
+      border-color: var(--emerald-border);
+    }
+
+    .photo-placeholder-hero {
+      aspect-ratio: 3 / 4;
+      max-height: 540px;
+    }
+
+    .photo-placeholder-4x3 {
+      aspect-ratio: 4 / 3;
+    }
+
+    .photo-placeholder-1x1 {
+      aspect-ratio: 1 / 1;
+    }
+
+    .placeholder-grid-art {
+      position: absolute;
+      inset: 0;
+      opacity: 0.45;
+      pointer-events: none;
+      background-image:
+        linear-gradient(to right, rgba(11, 115, 90, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 31, 61, 0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    .placeholder-icon-wrap {
+      position: relative;
+      z-index: 1;
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      color: var(--navy);
+      box-shadow: var(--shadow-sm);
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    .photo-placeholder:hover .placeholder-icon-wrap {
+      color: var(--emerald);
+      transform: scale(1.06);
+    }
+
+    .placeholder-label {
+      position: relative;
+      z-index: 1;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+      letter-spacing: 0.02em;
+    }
+
+    .placeholder-sub {
+      position: relative;
+      z-index: 1;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    /* Decorative SVG chart card overlapping hero frame cleanly */
+    .hero-chart-card {
+      position: absolute;
+      left: -18px;
+      bottom: 32px;
+      z-index: 3;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px 12px;
+      box-shadow: var(--shadow-md);
+      width: 210px;
+      max-width: calc(100% - 24px);
+    }
+
+    .hero-chart-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .hero-chart-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+    }
+
+    .hero-doc-badge {
+      position: absolute;
+      top: 28px;
+      right: -12px;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 10px 14px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .hero-doc-badge svg {
+      color: var(--emerald);
+    }
+
+    /* Section Dividers */
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-divider::before,
+    .section-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--border), transparent);
+    }
+
+    .divider-glyph {
+      color: var(--emerald);
+      display: flex;
+      align-items: center;
+      opacity: 0.75;
+    }
+
+    /* General Sections */
+    .section {
+      padding: 88px 0;
+      position: relative;
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 52px;
+    }
+
+    .section-header.center {
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 400;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+      margin-bottom: 16px;
+    }
+
+    .section-title span.accent-underline {
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title span.accent-underline::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 4px;
+      height: 7px;
+      background: rgba(11, 115, 90, 0.16);
+      z-index: -1;
+      border-radius: 3px;
+    }
+
+    .section-lead {
+      font-size: 1.03rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      position: relative;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 34px 28px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--emerald-border);
+    }
+
+    .service-card-bg {
+      position: absolute;
+      right: -14px;
+      bottom: -14px;
+      color: var(--navy);
+      opacity: 0.038;
+      pointer-events: none;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+
+    .service-card:hover .service-card-bg {
+      transform: scale(1.06) rotate(-3deg);
+      opacity: 0.065;
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--emerald-tint);
+      border: 1px solid var(--emerald-border);
+      color: var(--emerald);
+      display: grid;
+      place-items: center;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.48rem;
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--navy);
+    }
+
+    .service-card p {
+      font-size: 0.96rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .service-list {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--surface-alt);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .service-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 0.89rem;
+      color: var(--navy);
+    }
+
+    .service-list li svg {
+      color: var(--emerald);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    /* Pricing */
+    .pricing-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .pricing-card-wrap {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .pricing-top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 28px;
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .pricing-top-title {
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      letter-spacing: -0.01em;
+    }
+
+    .pricing-top-tag {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #b7e6d7;
+      white-space: nowrap;
+    }
+
+    .pricing-rows {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pricing-row {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr auto;
+      gap: 20px;
+      align-items: center;
+      padding: 22px 28px;
+      border-bottom: 1px solid var(--surface-alt);
+      transition: background 0.2s ease;
+    }
+
+    .pricing-row:last-child {
+      border-bottom: none;
+    }
+
+    .pricing-row:hover {
+      background: #f9fbfc;
+    }
+
+    .pricing-name {
+      font-size: 1.04rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 3px;
+    }
+
+    .pricing-desc {
+      font-size: 0.89rem;
+      color: var(--muted);
+    }
+
+    .pricing-scope {
+      font-size: 0.83rem;
+      font-weight: 500;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 999px;
+      justify-self: start;
+      white-space: nowrap;
+    }
+
+    .pricing-price {
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .pricing-amount {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      color: var(--emerald);
+      line-height: 1.1;
+    }
+
+    .pricing-unit {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--muted-light);
+      font-weight: 500;
+    }
+
+    .pricing-note {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 22px;
+      border-radius: var(--radius-md);
+      background: var(--emerald-tint);
+      border: 1px solid var(--emerald-border);
+      font-size: 0.92rem;
+      color: var(--navy);
+    }
+
+    .pricing-note-text {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 500;
+    }
+
+    .pricing-note-text svg {
+      color: var(--emerald);
+      flex-shrink: 0;
+    }
+
+    /* Why Us */
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-points {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .why-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .why-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--emerald-border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .why-num {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      color: var(--emerald);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .why-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 7px;
+    }
+
+    .why-card p {
+      font-size: 0.89rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .gallery-mosaic {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .gallery-mosaic .wide-tile {
+      grid-column: span 2;
+    }
+
+    /* Line-art illustration strip inside Why Us */
+    .lineart-strip {
+      margin-top: 22px;
+      padding: 18px 22px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .lineart-strip-text {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .lineart-strip-text strong {
+      display: block;
+      color: var(--navy);
+      font-size: 0.95rem;
+      margin-bottom: 2px;
+    }
+
+    /* Testimonials */
+    .demo-banner {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-top: 8px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .review-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 30px 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--emerald-border);
+    }
+
+    .quote-mark {
+      font-family: var(--font-serif);
+      font-size: 3rem;
+      line-height: 0.7;
+      color: var(--emerald);
+      opacity: 0.55;
+    }
+
+    .review-text {
+      font-size: 0.96rem;
+      line-height: 1.72;
+      color: var(--text);
+      font-style: italic;
+    }
+
+    .review-author {
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 1px solid var(--surface-alt);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .author-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .author-name {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .author-role {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 38px 34px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .contact-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+      pointer-events: none;
+    }
+
+    .contact-card-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-card .section-label {
+      color: #7ee0c1;
+    }
+
+    .contact-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.95rem;
+      font-weight: 400;
+      line-height: 1.18;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    .contact-card-lead {
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 28px;
+    }
+
+    .contact-items {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .contact-item-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      display: grid;
+      place-items: center;
+      color: #7ee0c1;
+      flex-shrink: 0;
+    }
+
+    .contact-item-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: rgba(255, 255, 255, 0.62);
+      margin-bottom: 2px;
+    }
+
+    .contact-item-value {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #ffffff;
+      word-break: break-word;
+    }
+
+    .contact-item-value a {
+      color: #ffffff;
+      text-decoration: underline;
+      text-decoration-color: rgba(126, 224, 193, 0.55);
+      text-underline-offset: 4px;
+      transition: color 0.2s ease;
+    }
+
+    .contact-item-value a:hover {
+      color: #7ee0c1;
+    }
+
+    .contact-cta-group {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .map-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .map-frame-wrap {
+      width: 100%;
+      flex: 1;
+      min-height: 360px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .map-frame-wrap iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+    }
+
+    .map-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 2px 4px;
+    }
+
+    .map-address-short {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .map-address-short svg {
+      color: var(--emerald);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0b162c;
+      color: rgba(255, 255, 255, 0.76);
+      padding: 56px 0 32px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      color: #ffffff;
+      margin-bottom: 10px;
+      line-height: 1.28;
+    }
+
+    .footer-desc {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: rgba(255, 255, 255, 0.68);
+      max-width: 380px;
+    }
+
+    .footer-heading {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #7ee0c1;
+      margin-bottom: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.78);
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.56);
+    }
+
+    /* Mobile Sticky CTA */
+    .mobile-sticky-cta {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 95;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -6px 24px rgba(15, 31, 61, 0.08);
+    }
+
+    .mobile-sticky-cta .btn {
+      width: 100%;
+      padding: 13px 20px;
+    }
+
+    /* Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .desktop-nav {
+        gap: 18px;
+      }
+
+      .desktop-nav a {
+        font-size: 0.86rem;
+      }
+
+      .services-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .why-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-chart-card {
+        left: 10px;
+        bottom: 18px;
+      }
+
+      .hero-doc-badge {
+        right: 10px;
+        top: 16px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .desktop-nav {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        padding: 14px 16px;
+        gap: 10px;
+      }
+
+      .brand-name {
+        font-size: 0.96rem;
+      }
+
+      .brand-sub {
+        font-size: 0.64rem;
+      }
+
+      .brand-mark {
+        width: 36px;
+        height: 36px;
+      }
+
+      .nav-phone-btn {
+        padding: 9px 13px;
+        font-size: 0.8rem;
+        gap: 6px;
+      }
+
+      .nav-phone-label-long {
+        display: none;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 34px;
+        padding: 40px 20px 52px;
+      }
+
+      .hero-title {
+        font-size: clamp(2.5rem, 11vw, 3.4rem);
+      }
+
+      .hero-actions {
+        gap: 10px;
+      }
+
+      .hero-actions .btn {
+        flex: 1 1 auto;
+        padding: 13px 18px;
+        font-size: 0.9rem;
+      }
+
+      .hero-placeholder-wrap {
+        max-width: 420px;
+        margin: 0 auto;
+      }
+
+      .hero-chart-card {
+        left: 12px;
+        bottom: 14px;
+        width: 175px;
+        padding: 10px 12px;
+      }
+
+      .hero-doc-badge {
+        right: 12px;
+        top: 14px;
+        padding: 8px 11px;
+        font-size: 0.72rem;
+      }
+
+      .section {
+        padding: 64px 0;
+      }
+
+      .container {
+        padding: 0 20px;
+      }
+
+      .services-grid,
+      .reviews-grid,
+      .why-points,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .pricing-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 20px;
+      }
+
+      .pricing-price {
+        text-align: left;
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+      }
+
+      .pricing-top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        padding: 18px 20px;
+      }
+
+      .contact-card {
+        padding: 28px 22px;
+      }
+
+      .map-frame-wrap,
+      .map-frame-wrap iframe {
+        min-height: 290px;
+      }
+
+      .lineart-strip {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .mobile-sticky-cta {
+        display: block;
+      }
+
+      .site-footer {
+        padding-bottom: 92px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      * {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Kancelaria Podatkowa Marta Skoczylas, Karolina Podlasek S.C.">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 20h16"/>
+            <rect x="6" y="12" width="3" height="8" rx="0.5"/>
+            <rect x="10.5" y="8" width="3" height="12" rx="0.5"/>
+            <rect x="15" y="4" width="3" height="16" rx="0.5" stroke="#7ee0c1"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Kancelaria Podatkowa</span>
+          <span class="brand-sub">Skoczylas &amp; Podlasek S.C.</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Nawigacja główna">
+        <a href="#uslugi">Usługi</a>
+        <a href="#cennik">Cennik</a>
+        <a href="#dlaczego-my">Dlaczego my</a>
+        <a href="#opinie">Opinie</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#kontakt" class="nav-phone-btn" aria-label="Przejdź do kontaktu telefonicznego">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.66 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.23a2 2 0 0 1 2.11-.45c.83.32 1.71.54 2.61.66A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="nav-phone-label-long">Kontakt telefoniczny</span>
+          <span class="nav-phone-label-short">Telefon</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg id="iconOpen" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <svg id="iconClose" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none;">
+            <line x1="6" y1="6" x2="18" y2="18"/>
+            <line x1="18" y1="6" x2="6" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobilne">
+      <a href="#uslugi">Usługi</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#dlaczego-my">Dlaczego my</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero-section ledger-bg">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Biuro rachunkowe • Kamienna Góra</span>
+          </div>
+
+          <h1 class="hero-title">
+            Pewne <em>finanse</em> dla Twojej firmy
+          </h1>
+
+          <p class="hero-desc">
+            Kancelaria Podatkowa Marta Skoczylas, Karolina Podlasek S.C. zapewnia uporządkowane usługi księgowe i rachunkowe, rzetelne rozliczenia podatkowe oraz praktyczne doradztwo podatkowe dla przedsiębiorców z Kamiennej Góry i okolic.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#kontakt" class="btn btn-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.66 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.23a2 2 0 0 1 2.11-.45c.83.32 1.71.54 2.61.66A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Zadzwoń teraz</span>
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">
+              <span>Poznaj ofertę</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="hero-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>pl. Browarowy 2, Kamienna Góra</span>
+            </span>
+            <span class="hero-meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <a href="mailto:podatkowasp@gmail.com">podatkowasp@gmail.com</a>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-placeholder-wrap" style="position:relative;">
+            <div class="photo-placeholder photo-placeholder-hero" role="img" aria-label="Miejsce na Twoje zdjęcie - Kancelaria Podatkowa">
+              <div class="placeholder-grid-art" aria-hidden="true"></div>
+              <div class="placeholder-icon-wrap" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+              <span class="placeholder-sub">Portret wspólniczek lub biuro (3:4)</span>
+            </div>
+
+            <!-- Decorative line-art badge -->
+            <div class="hero-doc-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <path d="M14 2v6h6"/>
+                <path d="M9 15h6"/>
+                <path d="M9 11h2"/>
+              </svg>
+              <span>Księgowość &amp; Podatki</span>
+            </div>
+
+            <!-- Decorative SVG Bar Chart & Trend Line -->
+            <div class="hero-chart-card" aria-hidden="true">
+              <div class="hero-chart-head">
+                <span>Bilans &amp; Analiza</span>
+                <span class="hero-chart-dot"></span>
+              </div>
+              <svg viewBox="0 0 180 68" width="100%" height="62" fill="none">
+                <line x1="6" y1="60" x2="174" y2="60" stroke="#dce3ec" stroke-width="1"/>
+                <line x1="6" y1="36" x2="174" y2="36" stroke="#eef2f6" stroke-width="1" stroke-dasharray="3 3"/>
+                <rect x="16" y="38" width="16" height="22" rx="3" fill="#dce3ec"/>
+                <rect x="44" y="30" width="16" height="30" rx="3" fill="#c7d3e3"/>
+                <rect x="72" y="34" width="16" height="26" rx="3" fill="#b4c6dc"/>
+                <rect x="100" y="21" width="16" height="39" rx="3" fill="#0f1f3d" fill-opacity="0.82"/>
+                <rect x="128" y="16" width="16" height="44" rx="3" fill="#0b735a" fill-opacity="0.78"/>
+                <rect x="156" y="9" width="16" height="51" rx="3" fill="#0b735a"/>
+                <path d="M24 34L52 26L80 29L108 17L136 12L164 5" stroke="#0f1f3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="164" cy="5" r="3" fill="#0b735a" stroke="#ffffff" stroke-width="1.5"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="uslugi">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Zakres działalności</span>
+          <h2 class="section-title">Kompleksowe <span class="accent-underline">usługi księgowe</span> i podatkowe</h2>
+          <p class="section-lead">
+            Wspieramy przedsiębiorców w codziennym prowadzeniu rachunkowości, terminowych rozliczeniach oraz podejmowaniu świadomych decyzji podatkowych.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                <path d="M9 7h6"/>
+                <path d="M9 11h6"/>
+              </svg>
+            </div>
+            <h3>Usługi księgowe i rachunkowe</h3>
+            <p>
+              Rzetelne prowadzenie ewidencji księgowej zgodnie z obowiązującymi przepisami oraz przejrzysta obsługa dokumentów firmowych.
+            </p>
+            <ul class="service-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Księga Przychodów i Rozchodów (KPiR)</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Ewidencja ryczałtu ewidencjonowanego</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Prowadzenie ksiąg handlowych i sprawozdawczości</span>
+              </li>
+            </ul>
+            <svg class="service-card-bg" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+              <rect x="4" y="2" width="16" height="20" rx="2"/>
+              <line x1="8" y1="7" x2="16" y2="7"/>
+              <line x1="8" y1="11" x2="16" y2="11"/>
+              <line x1="8" y1="15" x2="12" y2="15"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="2" width="16" height="20" rx="2"/>
+                <line x1="8" y1="6" x2="16" y2="6"/>
+                <line x1="8" y1="10" x2="10" y2="10"/>
+                <line x1="14" y1="10" x2="16" y2="10"/>
+                <line x1="8" y1="14" x2="10" y2="14"/>
+                <line x1="14" y1="14" x2="16" y2="14"/>
+                <line x1="8" y1="18" x2="16" y2="18"/>
+              </svg>
+            </div>
+            <h3>Rozliczenia podatkowe</h3>
+            <p>
+              Terminowe sporządzanie deklaracji oraz plików JPK, bieżąca weryfikacja zobowiązań podatkowych i kontrola poprawności dokumentacji.
+            </p>
+            <ul class="service-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Deklaracje miesięczne i kwartalne VAT / JPK</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Zaliczki i zeznania roczne PIT oraz CIT</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Kontrola ewidencji i rejestrów sprzedaży</span>
+              </li>
+            </ul>
+            <svg class="service-card-bg" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+              <rect x="4" y="2" width="16" height="20" rx="2"/>
+              <rect x="7" y="5" width="10" height="4" rx="1"/>
+              <circle cx="9" cy="13" r="1"/>
+              <circle cx="15" cy="13" r="1"/>
+              <circle cx="9" cy="17" r="1"/>
+              <circle cx="15" cy="17" r="1"/>
+            </svg>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/>
+                <path d="m19 9-5 5-4-4-3 3"/>
+              </svg>
+            </div>
+            <h3>Doradztwo podatkowe</h3>
+            <p>
+              Wsparcie merytoryczne przy wyborze formy opodatkowania, ocenie skutków podatkowych planowanych działań oraz interpretacji przepisów.
+            </p>
+            <ul class="service-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Dobór korzystnej formy opodatkowania</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Bieżące konsultacje podatkowe dla firm</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Analiza zdarzeń gospodarczych i ryzyk</span>
+              </li>
+            </ul>
+            <svg class="service-card-bg" width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+              <path d="M3 3v18h18"/>
+              <rect x="6" y="12" width="3" height="6"/>
+              <rect x="11" y="9" width="3" height="9"/>
+              <rect x="16" y="5" width="3" height="13"/>
+            </svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="divider-glyph">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="7" y="7" width="10" height="10" transform="rotate(45 12 12)"/>
+        </svg>
+      </span>
+    </div>
+
+    <!-- Pricing -->
+    <section class="section ledger-surface" id="cennik">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-label">Przejrzyste zasady</span>
+          <h2 class="section-title">Orientacyjny <span class="accent-underline">cennik</span> usług</h2>
+          <p class="section-lead">
+            Zakres obsługi dopasowujemy do formy prawnej, liczby dokumentów oraz specyfiki prowadzonej działalności.
+          </p>
+        </div>
+
+        <div class="pricing-card-wrap reveal">
+          <div class="pricing-top-bar">
+            <span class="pricing-top-title">Podstawowy zakres obsługi rachunkowej i podatkowej</span>
+            <span class="pricing-top-tag">Oferta dla firm</span>
+          </div>
+
+          <div class="pricing-rows">
+            <div class="pricing-row">
+              <div>
+                <div class="pricing-name">Ewidencja ryczałtu ewidencjonowanego</div>
+                <div class="pricing-desc">Prowadzenie ewidencji przychodów, wyliczanie podatku i obsługa deklaracji</div>
+              </div>
+              <span class="pricing-scope">Jednoosobowa działalność</span>
+              <div class="pricing-price">
+                <span class="pricing-amount">od 200 zł</span>
+                <span class="pricing-unit">miesięcznie</span>
+              </div>
+            </div>
+
+            <div class="pricing-row">
+              <div>
+                <div class="pricing-name">Księga Przychodów i Rozchodów (KPiR)</div>
+                <div class="pricing-desc">Bieżąca księgowość uproszczona wraz z rejestrami VAT i plikami JPK</div>
+              </div>
+              <span class="pricing-scope">KPiR / VAT</span>
+              <div class="pricing-price">
+                <span class="pricing-amount">od 300 zł</span>
+                <span class="pricing-unit">miesięcznie</span>
+              </div>
+            </div>
+
+            <div class="pricing-row">
+              <div>
+                <div class="pricing-name">Pełna księgowość (księgi handlowe)</div>
+                <div class="pricing-desc">Prowadzenie ksiąg rachunkowych, rozliczenia podatkowe i zestawienia okresowe</div>
+              </div>
+              <span class="pricing-scope">Spółki i większe podmioty</span>
+              <div class="pricing-price">
+                <span class="pricing-amount">od 950 zł</span>
+                <span class="pricing-unit">miesięcznie</span>
+              </div>
+            </div>
+
+            <div class="pricing-row">
+              <div>
+                <div class="pricing-name">Rozliczenie roczne PIT</div>
+                <div class="pricing-desc">Przygotowanie i weryfikacja rocznego zeznania podatkowego</div>
+              </div>
+              <span class="pricing-scope">Rozliczenie jednorazowe</span>
+              <div class="pricing-price">
+                <span class="pricing-amount">od 150 zł</span>
+                <span class="pricing-unit">za zeznanie</span>
+              </div>
+            </div>
+
+            <div class="pricing-row">
+              <div>
+                <div class="pricing-name">Konsultacja i doradztwo podatkowe</div>
+                <div class="pricing-desc">Analiza zagadnień podatkowych, wybór formy opodatkowania lub ocena ryzyk</div>
+              </div>
+              <span class="pricing-scope">Spotkanie / analiza</span>
+              <div class="pricing-price">
+                <span class="pricing-amount">od 250 zł</span>
+                <span class="pricing-unit">za konsultację</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-note reveal">
+          <span class="pricing-note-text">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" y1="16" x2="12" y2="12"/>
+              <line x1="12" y1="8" x2="12.01" y2="8"/>
+            </svg>
+            <span>Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</span>
+          </span>
+          <a href="#kontakt" class="btn btn-navy" style="padding: 11px 20px; font-size: 0.88rem;">Zapytaj o wycenę</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="divider-glyph">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="7" y="7" width="10" height="10" transform="rotate(45 12 12)"/>
+        </svg>
+      </span>
+    </div>
+
+    <!-- Why Us -->
+    <section class="section" id="dlaczego-my">
+      <div class="container">
+        <div class="why-grid">
+          <div class="reveal">
+            <span class="section-label">Dlaczego my</span>
+            <h2 class="section-title">Porządek w liczbach, <span class="accent-underline">spokój</span> w biznesie</h2>
+            <p class="section-lead" style="margin-bottom: 30px;">
+              Stawiamy na bezpośredni kontakt, przejrzyste zasady współpracy i dokładność w każdym rozliczeniu.
+            </p>
+
+            <div class="why-points">
+              <div class="why-card">
+                <div class="why-num">01</div>
+                <h3>Indywidualne podejście</h3>
+                <p>Dopasowujemy zakres usług księgowych i podatkowych do modelu działania oraz bieżących potrzeb Twojej firmy.</p>
+              </div>
+
+              <div class="why-card">
+                <div class="why-num">02</div>
+                <h3>Jasna komunikacja</h3>
+                <p>Złożone zagadnienia podatkowe tłumaczymy zrozumiałym językiem, aby ułatwić podejmowanie decyzji biznesowych.</p>
+              </div>
+
+              <div class="why-card">
+                <div class="why-num">03</div>
+                <h3>Rzetelność i terminowość</h3>
+                <p>Dbamy o porządek w dokumentacji oraz składanie deklaracji i rozliczeń podatkowych zgodnie z harmonogramem.</p>
+              </div>
+
+              <div class="why-card">
+                <div class="why-num">04</div>
+                <h3>Lokalna kancelaria</h3>
+                <p>Jesteśmy na miejscu przy pl. Browarowym 2 w Kamiennej Górze, zapewniając wygodny kontakt osobisty i telefoniczny.</p>
+              </div>
+            </div>
+
+            <div class="lineart-strip">
+              <div class="lineart-strip-text">
+                <strong>Usługi księgowe i doradztwo w jednym miejscu</strong>
+                Spójna obsługa dokumentów, ewidencji podatkowych i konsultacji.
+              </div>
+              <svg width="96" height="44" viewBox="0 0 96 44" fill="none" aria-hidden="true" style="flex-shrink:0;">
+                <rect x="2" y="8" width="24" height="32" rx="3" stroke="#0f1f3d" stroke-width="1.5"/>
+                <line x1="7" y1="16" x2="21" y2="16" stroke="#0b735a" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="7" y1="22" x2="21" y2="22" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="7" y1="28" x2="16" y2="28" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M32 24h10m0 0-3-3m3 3-3 3" stroke="#0b735a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="48" y="4" width="46" height="36" rx="4" stroke="#0f1f3d" stroke-width="1.5"/>
+                <rect x="55" y="24" width="6" height="10" rx="1" fill="#dce3ec"/>
+                <rect x="65" y="18" width="6" height="16" rx="1" fill="#0f1f3d" fill-opacity="0.75"/>
+                <rect x="75" y="14" width="6" height="20" rx="1" fill="#0b735a"/>
+                <path d="M56 17l10-5 10-3 10-2" stroke="#0b735a" stroke-width="1.4" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="gallery-mosaic reveal">
+            <div class="photo-placeholder photo-placeholder-4x3 wide-tile" role="img" aria-label="Miejsce na Twoje zdjęcie - wnętrze biura">
+              <div class="placeholder-grid-art" aria-hidden="true"></div>
+              <div class="placeholder-icon-wrap" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+              <span class="placeholder-sub">Wnętrze kancelarii (4:3)</span>
+            </div>
+
+            <div class="photo-placeholder photo-placeholder-1x1" role="img" aria-label="Miejsce na Twoje zdjęcie - stanowisko pracy">
+              <div class="placeholder-grid-art" aria-hidden="true"></div>
+              <div class="placeholder-icon-wrap" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+              <span class="placeholder-sub">Konsultacje (1:1)</span>
+            </div>
+
+            <div class="photo-placeholder photo-placeholder-1x1" role="img" aria-label="Miejsce na Twoje zdjęcie - dokumentacja i rachunkowość">
+              <div class="placeholder-grid-art" aria-hidden="true"></div>
+              <div class="placeholder-icon-wrap" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">Miejsce na Twoje zdjęcie</span>
+              <span class="placeholder-sub">pl. Browarowy 2 (1:1)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="divider-glyph">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="7" y="7" width="10" height="10" transform="rotate(45 12 12)"/>
+        </svg>
+      </span>
+    </div>
+
+    <!-- Testimonials -->
+    <section class="section ledger-surface" id="opinie">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-label">Opinie klientów</span>
+          <h2 class="section-title">Jak oceniają nas <span class="accent-underline">przedsiębiorcy</span></h2>
+          <div class="demo-banner">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" y1="8" x2="12" y2="12"/>
+              <line x1="12" y1="16" x2="12.01" y2="16"/>
+            </svg>
+            <span>Przykładowe opinie (wersja demonstracyjna)</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+            <p class="review-text">
+              Bardzo konkretna i uporządkowana obsługa księgowa. Wszystkie kwestie podatkowe są tłumaczone w jasny sposób, bez zbędnego żargonu, dzięki czemu dokładnie wiem, na czym stoję.
+            </p>
+            <div class="review-author">
+              <div class="author-avatar" aria-hidden="true">M</div>
+              <div>
+                <div class="author-name">Michał K.</div>
+                <div class="author-role">Właściciel firmy usługowej</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+            <p class="review-text">
+              Doceniam spokój i rzetelność w prowadzeniu dokumentów oraz rozliczeń podatkowych. Dużym ułatwieniem jest także możliwość bezpośredniego spotkania w centrum Kamiennej Góry.
+            </p>
+            <div class="review-author">
+              <div class="author-avatar" aria-hidden="true">A</div>
+              <div>
+                <div class="author-name">Anna W.</div>
+                <div class="author-role">Działalność handlowa</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+            <p class="review-text">
+              Przejrzysta współpraca i bardzo dobra komunikacja przy bieżących sprawach rachunkowych. Konsultacja podatkowa pomogła nam sprawnie uporządkować formalności w firmie.
+            </p>
+            <div class="review-author">
+              <div class="author-avatar" aria-hidden="true">T</div>
+              <div>
+                <div class="author-name">Tomasz R.</div>
+                <div class="author-role">Małe przedsiębiorstwo</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="divider-glyph">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="7" y="7" width="10" height="10" transform="rotate(45 12 12)"/>
+        </svg>
+      </span>
+    </div>
+
+    <!-- Contact -->
+    <section class="section" id="kontakt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Kontakt</span>
+          <h2 class="section-title">Porozmawiajmy o <span class="accent-underline">Twojej księgowości</span></h2>
+          <p class="section-lead">
+            Zapraszamy do kontaktu w sprawie obsługi księgowej, rozliczeń podatkowych oraz doradztwa podatkowego.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-card-inner">
+              <span class="section-label">Dane kancelarii</span>
+              <h3>Kancelaria Podatkowa Marta Skoczylas, Karolina Podlasek S.C.</h3>
+              <p class="contact-card-lead">
+                Biuro rachunkowe obsługujące przedsiębiorców oraz osoby prywatne w zakresie księgowości i podatków.
+              </p>
+
+              <div class="contact-items">
+                <div class="contact-item">
+                  <div class="contact-item-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.66 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.23a2 2 0 0 1 2.11-.45c.83.32 1.71.54 2.61.66A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-item-label">Telefon</div>
+                    <div class="contact-item-value">Kontakt telefoniczny</div>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-item-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect width="20" height="16" x="2" y="4" rx="2"/>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-item-label">E-mail</div>
+                    <div class="contact-item-value">
+                      <a href="mailto:podatkowasp@gmail.com">podatkowasp@gmail.com</a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-item-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                      <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-item-label">Adres kancelarii</div>
+                    <div class="contact-item-value">pl. Browarowy 2<br>58-400 Kamienna Góra</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-cta-group">
+              <a href="mailto:podatkowasp@gmail.com" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                <span>Napisz wiadomość</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-card reveal">
+            <div class="map-frame-wrap">
+              <iframe
+                title="Mapa dojazdu - pl. Browarowy 2, 58-400 Kamienna Góra"
+                src="https://www.google.com/maps?q=pl.%20Browarowy%202%2C%2058-400%20Kamienna%20G%C3%B3ra%2C%20Kamienna%20G%C3%B3ra&output=embed"
+                loading="lazy"
+                allowfullscreen></iframe>
+            </div>
+
+            <div class="map-footer">
+              <span class="map-address-short">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span>pl. Browarowy 2, 58-400 Kamienna Góra</span>
+              </span>
+              <a href="https://www.google.com/maps/search/?api=1&query=pl.%20Browarowy%202%2C%2058-400%20Kamienna%20G%C3%B3ra%2C%20Kamienna%20G%C3%B3ra" target="_blank" rel="noopener" class="btn btn-secondary" style="padding: 10px 18px; font-size: 0.88rem;">
+                <span>Otwórz w Mapach Google</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"/>
+                  <path d="M7 7h10v10"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">Kancelaria Podatkowa<br>Marta Skoczylas, Karolina Podlasek S.C.</div>
+          <p class="footer-desc">
+            Biuro rachunkowe w Kamiennej Górze. Usługi księgowe i rachunkowe, rozliczenia podatkowe oraz doradztwo podatkowe.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Nawigacja</div>
+          <div class="footer-links">
+            <a href="#uslugi">Usługi</a>
+            <a href="#cennik">Cennik</a>
+            <a href="#dlaczego-my">Dlaczego my</a>
+            <a href="#opinie">Opinie</a>
+            <a href="#kontakt">Kontakt</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-heading">Kontakt</div>
+          <div class="footer-links">
+            <span>pl. Browarowy 2</span>
+            <span>58-400 Kamienna Góra</span>
+            <a href="mailto:podatkowasp@gmail.com">podatkowasp@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2025 Kancelaria Podatkowa Marta Skoczylas, Karolina Podlasek S.C.</span>
+        <span>Biuro rachunkowe • Kamienna Góra</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Phone Button -->
+  <div class="mobile-sticky-cta">
+    <a href="#kontakt" class="btn btn-primary">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.66 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.23a2 2 0 0 1 2.11-.45c.83.32 1.71.54 2.61.66A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Zadzwoń teraz</span>
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      const header = document.getElementById('siteHeader');
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const iconOpen = document.getElementById('iconOpen');
+      const iconClose = document.getElementById('iconClose');
+
+      function setMenuState(isOpen) {
+        mobileDrawer.classList.toggle('open', isOpen);
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        iconOpen.style.display = isOpen ? 'none' : 'block';
+        iconClose.style.display = isOpen ? 'block' : 'none';
+      }
+
+      menuToggle.addEventListener('click', function () {
+        const isOpen = !mobileDrawer.classList.contains('open');
+        setMenuState(isOpen);
+      });
+
+      mobileDrawer.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          setMenuState(false);
+        });
+      });
+
+      window.addEventListener('scroll', function () {
+        header.classList.toggle('scrolled', window.scrollY > 12);
+      }, { passive: true });
+
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add('visible');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
