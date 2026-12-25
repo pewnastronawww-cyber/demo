@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pracownia Krawiecka Nadiia Myzhivnyk – Szycie na miarę i przeróbki | Piaseczno</title>
+  <meta name="description" content="Profesjonalna pracownia krawiecka w Piasecznie. Szycie odzieży na miarę oraz precyzyjne przeróbki krawieckie. Odwiedź nas przy ul. Tadeusza Kościuszki 33/114.">
+  
+  <!-- Google Fonts: Cormorant Garamond & Jost -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-cream: #FDFBF7;
+      --bg-linen: #F5F0E6;
+      --bg-card: #FFFFFF;
+      --dark-green: #1C2D24;
+      --dark-green-hover: #132019;
+      --brass: #B5874A;
+      --brass-light: #D4AF37;
+      --brass-subtle: #EFE6D8;
+      --text-main: #2C2621;
+      --text-muted: #6B6257;
+      --border-light: #E6DFD3;
+      --shadow-soft: 0 12px 32px rgba(28, 45, 36, 0.05);
+      --shadow-hover: 0 20px 40px rgba(28, 45, 36, 0.1);
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Jost', sans-serif;
+      --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    /* TYPOGRAPHY */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      color: var(--dark-green);
+      line-height: 1.15;
+    }
+
+    .accent-text {
+      color: var(--brass);
+      font-style: italic;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--brass);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 4px;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+      transition: var(--transition);
+      cursor: pointer;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--dark-green);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(28, 45, 36, 0.15);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--brass);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(181, 135, 74, 0.25);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--dark-green);
+      border-color: var(--dark-green);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--brass-subtle);
+      border-color: var(--brass);
+      color: var(--brass);
+      transform: translateY(-2px);
+    }
+
+    .btn-phone {
+      background-color: var(--brass);
+      color: #FFFFFF;
+      padding: 10px 20px;
+      font-size: 0.9rem;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+    }
+
+    .btn-phone:hover {
+      background-color: var(--dark-green);
+      color: #FFFFFF;
+    }
+
+    /* STITCH DIVIDER DECORATION */
+    .stitch-divider {
+      width: 100%;
+      height: 20px;
+      background-image: repeating-linear-gradient(90deg, var(--brass) 0, var(--brass) 10px, transparent 10px, transparent 20px);
+      background-size: 100% 2px;
+      background-position: center;
+      background-repeat: repeat-x;
+      opacity: 0.4;
+      margin: 40px 0;
+    }
+
+    /* HEADER */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(253, 251, 247, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px dashed var(--border-light);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--dark-green);
+    }
+
+    .logo-icon {
+      width: 34px;
+      height: 34px;
+      color: var(--brass);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-title {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 0.5px;
+    }
+
+    .logo-subtitle {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--brass);
+      margin-top: 2px;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 400;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 1px;
+      background-color: var(--brass);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--brass);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--dark-green);
+      padding: 6px;
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      padding: 64px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-description {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      max-width: 520px;
+      font-weight: 300;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* PLACEHOLDER CARD */
+    .image-placeholder {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: linear-gradient(135deg, var(--bg-linen) 0%, #EAE2D3 100%);
+      border-radius: 16px;
+      border: 1px solid var(--border-light);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      color: var(--text-muted);
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+    }
+
+    .image-placeholder::before {
+      content: '';
+      position: absolute;
+      inset: 12px;
+      border: 1px dashed var(--brass);
+      border-radius: 10px;
+      opacity: 0.5;
+      pointer-events: none;
+    }
+
+    .image-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .placeholder-icon {
+      width: 48px;
+      height: 48px;
+      color: var(--brass);
+    }
+
+    .placeholder-text {
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+    }
+
+    /* MEASURING TAPE DECORATIVE STRIP */
+    .tape-strip {
+      background-color: var(--brass-subtle);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+      padding: 12px 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .tape-inner {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      animation: marquee 25s linear infinite;
+    }
+
+    .tape-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      color: var(--dark-green);
+      font-weight: 600;
+    }
+
+    .tape-item svg {
+      width: 16px;
+      height: 16px;
+      color: var(--brass);
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* SECTIONS COMMON */
+    .section-padding {
+      padding: 96px 24px;
+    }
+
+    .section-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 60px auto;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 16px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    /* USŁUGI (SERVICES) */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+    }
+
+    .service-card {
+      background-color: var(--bg-card);
+      border-radius: 12px;
+      padding: 36px 28px;
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      position: relative;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--brass);
+    }
+
+    .service-icon-wrapper {
+      width: 56px;
+      height: 56px;
+      background-color: var(--bg-linen);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      color: var(--brass);
+      border: 1px solid var(--border-light);
+    }
+
+    .service-icon-wrapper svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .service-title {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+
+    .service-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* CENNIK (PRICING) */
+    .pricing-wrapper {
+      background-color: var(--bg-linen);
+      border-radius: 16px;
+      padding: 48px 36px;
+      border: 1px solid var(--border-light);
+      max-width: 900px;
+      margin: 0 auto;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .pricing-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .pricing-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px dashed var(--border-light);
+    }
+
+    .pricing-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .pricing-name {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--dark-green);
+    }
+
+    .pricing-dots {
+      flex-grow: 1;
+      border-bottom: 1px dotted var(--brass);
+      opacity: 0.4;
+      margin: 0 12px;
+    }
+
+    .pricing-price {
+      font-weight: 600;
+      font-size: 1.15rem;
+      color: var(--brass);
+      white-space: nowrap;
+    }
+
+    .pricing-note {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* DLACZEGO MY (WHY US) */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .why-us-features {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .feature-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .feature-num {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--brass);
+      line-height: 1;
+      background-color: var(--brass-subtle);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .feature-title {
+      font-size: 1.35rem;
+      margin-bottom: 6px;
+    }
+
+    .feature-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* OPINIE (REVIEWS) */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+
+    .review-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .review-quote-icon {
+      width: 36px;
+      height: 36px;
+      color: var(--brass-subtle);
+      position: absolute;
+      top: 24px;
+      right: 24px;
+    }
+
+    .review-text {
+      color: var(--text-main);
+      font-size: 0.98rem;
+      font-style: italic;
+      margin-bottom: 24px;
+      position: relative;
+      z-index: 1;
+      line-height: 1.6;
+    }
+
+    .review-author {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--dark-green);
+    }
+
+    .demo-badge {
+      display: inline-block;
+      background-color: var(--brass-subtle);
+      color: var(--brass);
+      font-size: 0.8rem;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-top: 12px;
+      font-weight: 500;
+    }
+
+    /* KONTAKT (CONTACT) */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-info-card {
+      background-color: var(--bg-linen);
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      padding: 40px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      margin-top: 24px;
+    }
+
+    .contact-detail-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 24px;
+      height: 24px;
+      color: var(--brass);
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-value {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: var(--dark-green);
+      text-decoration: none;
+    }
+
+    a.contact-value:hover {
+      color: var(--brass);
+    }
+
+    .map-container {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      background-color: var(--bg-card);
+    }
+
+    .map-iframe {
+      width: 100%;
+      height: 360px;
+      border: none;
+    }
+
+    .map-action {
+      padding: 16px;
+      background-color: var(--bg-card);
+      text-align: center;
+      border-top: 1px solid var(--border-light);
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background-color: var(--dark-green);
+      color: #FFFFFF;
+      padding: 60px 24px 30px 24px;
+      border-top: 3px solid var(--brass);
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 32px;
+    }
+
+    .footer-logo {
+      color: #FFFFFF;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .footer-title {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+
+    .footer-sub {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--brass);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .footer-links a {
+      color: #E2E8E4;
+      text-decoration: none;
+      transition: var(--transition);
+      font-size: 0.95rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--brass-light);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      width: 100%;
+      padding-top: 24px;
+      margin-top: 12px;
+      font-size: 0.85rem;
+      color: #A3B3AA;
+    }
+
+    /* STICKY PHONE MOBILE */
+    .sticky-phone-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background-color: var(--dark-green);
+      padding: 12px 16px;
+      z-index: 999;
+      box-shadow: 0 -4px 16px rgba(0,0,0,0.15);
+      border-top: 2px solid var(--brass);
+    }
+
+    .sticky-phone-btn {
+      width: 100%;
+      background-color: var(--brass);
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 12px;
+      border-radius: 6px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 900px) {
+      .why-us-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 40px 20px;
+      }
+
+      .hero-content {
+        align-items: flex-start;
+      }
+
+      .mobile-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--bg-cream);
+        flex-direction: column;
+        padding: 24px;
+        gap: 16px;
+        border-bottom: 1px solid var(--border-light);
+        box-shadow: var(--shadow-soft);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .main-nav .btn-phone {
+        display: none;
+      }
+
+      .sticky-phone-bar {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 60px;
+      }
+
+      .pricing-wrapper {
+        padding: 32px 20px;
+      }
+
+      .pricing-name {
+        font-size: 1.15rem;
+      }
+
+      .pricing-price {
+        font-size: 1rem;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- HEADER NAVIGATION -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo-container">
+        <!-- SVG Scissors Logo -->
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="6" cy="6" r="3"/>
+          <circle cx="6" cy="18" r="3"/>
+          <line x1="20" y1="4" x2="8.12" y2="15.88"/>
+          <line x1="14.47" y1="14.47" x2="20" y2="20"/>
+          <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-title">Nadiia Myzhivnyk</span>
+          <span class="logo-subtitle">Pracownia Krawiecka</span>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+
+        <a href="tel:731483454" class="btn-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>731 483 454</span>
+        </a>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Otwórz menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <div class="section-label">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>
+        Pracownia Krawiecka • Piaseczno
+      </div>
+      <h1 class="hero-title">
+        Perfekcyjne dopasowanie i <span class="accent-text">szycie</span> na miarę.
+      </h1>
+      <p class="hero-description">
+        Oferujemy kompleksowe usługi krawieckie w Piasecznie. Od precyzyjnych poprawek i skracania, po realizację indywidualnych projektów odzieży z najwyższą dbałością o detale.
+      </p>
+      <div class="hero-actions">
+        <a href="tel:731483454" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Zadzwoń teraz
+        </a>
+        <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
+      </div>
+    </div>
+
+    <div class="hero-image-wrapper">
+      <div class="image-placeholder" style="aspect-ratio: 4 / 5;">
+        <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+          <circle cx="12" cy="13" r="4"/>
+        </svg>
+        <span class="placeholder-text">Miejsce na Twoje zdjęcie</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEASURING TAPE STRIP -->
+  <div class="tape-strip">
+    <div class="tape-inner">
+      <div class="tape-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        SZYCIE NA MIARĘ
+      </div>
+      <div class="tape-item">•</div>
+      <div class="tape-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3v18M18 3v18M6 12h12"/></svg>
+        PRZERÓBKI KRAWIECKIE
+      </div>
+      <div class="tape-item">•</div>
+      <div class="tape-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/></svg>
+        PRECYZJA & ELEGANCJA
+      </div>
+      <div class="tape-item">•</div>
+      <div class="tape-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+        PIASECZNO UL. KOŚCIUSZKI 33/114
+      </div>
+      <div class="tape-item">•</div>
+      <!-- Duplicate for seamless scroll -->
+      <div class="tape-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        SZYCIE NA MIARĘ
+      </div>
+      <div class="tape-item">•</div>
+      <div class="tape-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3v18M18 3v18M6 12h12"/></svg>
+        PRZERÓBKI KRAWIECKIE
+      </div>
+      <div class="tape-item">•</div>
+    </div>
+  </div>
+
+  <!-- USŁUGI (SERVICES) -->
+  <section id="uslugi" class="section-padding">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-label">Oferta Pracowni</div>
+        <h2 class="section-title">Usługi Krawieckie</h2>
+        <p class="section-subtitle">Dbamy o każdy detal Twojej garderoby, łącząc tradycyjne rzemiosło z indywidualnym podejściem.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-icon-wrapper">
+            <!-- Needle & Thread SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z" opacity="0.2"/>
+              <path d="M6 21l12-12"/>
+              <path d="M16 5l3 3"/>
+              <circle cx="17.5" cy="6.5" r="1.5"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Szycie na miarę</h3>
+          <p class="service-desc">Tworzenie unikalnych ubrań idealnie dopasowanych do Twojej sylwetki. Sukienki, spódnice, bluzki oraz odzież wizytowa.</p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div class="service-icon-wrapper">
+            <!-- Scissors SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="6" cy="6" r="3"/>
+              <circle cx="6" cy="18" r="3"/>
+              <line x1="20" y1="4" x2="8.12" y2="15.88"/>
+              <line x1="14.47" y1="14.47" x2="20" y2="20"/>
+              <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Przeróbki i poprawki</h3>
+          <p class="service-desc">Skracanie, dopasowywanie i zwężanie spodni, marynarek, płaszczy oraz sukienek. Przywracamy Twoim ubraniom nienaganny leżący fason.</p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-icon-wrapper">
+            <!-- Zipper / Repair SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 2v20M8 6h8M8 10h8M8 14h8M8 18h8"/>
+              <rect x="10" y="8" width="4" height="6" rx="1" fill="currentColor" opacity="0.3"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Wymiana zamków i naprawy</h3>
+          <p class="service-desc">Szybka i estetyczna wymiana uszkodzonych zamków błyskawicznych, łatanie, przyszywanie guzików oraz naprawa rozdarć.</p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card">
+          <div class="service-icon-wrapper">
+            <!-- Hanger SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 7a3 3 0 1 0-3-3"/>
+              <path d="M2 17l10-10 10 10a2 2 0 0 1-1.5 3.3H3.5A2 2 0 0 1 2 17z"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Dopasowywanie sukien</h3>
+          <p class="service-desc">Specjalistyczne korekty sukni wieczorowych oraz wizytowych. Dbamy o wyjątkową wygodę i perfekcyjny wygląd w ważnych momentach.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stitch-divider"></div>
+
+  <!-- CENNIK (PRICING) -->
+  <section id="cennik" class="section-padding" style="background-color: var(--bg-cream);">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-label">Przejrzyste warunki</div>
+        <h2 class="section-title">Orientacyjny Cennik</h2>
+        <p class="section-subtitle">Sprawdź przykładowe ceny podstawowych usług krawieckich.</p>
+      </div>
+
+      <div class="pricing-wrapper">
+        <div class="pricing-list">
+          <div class="pricing-item">
+            <span class="pricing-name">Skracanie spodni / spódnic</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 35 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-name">Zwężanie / poszerzanie odzieży</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 45 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-name">Wymiana zamka błyskawicznego</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 40 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-name">Drobne naprawy (łatanie, przyszywanie)</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 25 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-name">Szycie spódnicy na miarę</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 250 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-name">Szycie sukienki / koszuli na miarę</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 350 zł</span>
+          </div>
+        </div>
+        <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DLACZEGO MY (WHY US) -->
+  <section id="dlaczego-my" class="section-padding">
+    <div class="section-container">
+      <div class="why-us-grid">
+        <div class="why-us-content">
+          <div class="section-label">Standardy pracy</div>
+          <h2 class="section-title" style="margin-bottom: 24px;">Dlaczego warto wybrać naszą pracownię?</h2>
+          
+          <div class="why-us-features">
+            <div class="feature-item">
+              <div class="feature-num">1</div>
+              <div>
+                <h3 class="feature-title">Precyzja wykonania</h3>
+                <p class="feature-desc">Każdy szew, wykończenie i detale realizujemy z największą dokładnością i mistrzowskim kunsztem.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-num">2</div>
+              <div>
+                <h3 class="feature-title">Indywidualne podejście</h3>
+                <p class="feature-desc">Słuchamy Twoich potrzeb i dopasowujemy kroje tak, aby podkreślały walory sylwetki i gwarantowały pełen komfort.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-num">3</div>
+              <div>
+                <h3 class="feature-title">Lokalna pracownia w Piasecznie</h3>
+                <p class="feature-desc">Wygodna lokalizacja w centrum Piaseczna pozwala na sprawne przymiarki oraz szybki kontakt.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-us-image">
+          <div class="image-placeholder" style="aspect-ratio: 1 / 1;">
+            <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+              <circle cx="12" cy="13" r="4"/>
+            </svg>
+            <span class="placeholder-text">Miejsce na Twoje zdjęcie</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stitch-divider"></div>
+
+  <!-- OPINIE (REVIEWS) -->
+  <section id="opinie" class="section-padding" style="background-color: var(--bg-linen);">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-label">Głos klientów</div>
+        <h2 class="section-title">Opinie o naszej pracy</h2>
+        <div>
+          <span class="demo-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <svg class="review-quote-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+          <p class="review-text">"Pani Nadiia uratowała moją ulubioną sukienkę! Skracanie i poprawki wykonane idealnie, ścieg jest całkowicie niewidoczny. Bardzo profesjonalna obsługa."</p>
+          <div class="review-author">Marta W.</div>
+        </div>
+
+        <div class="review-card">
+          <svg class="review-quote-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+          <p class="review-text">"Szycie spódnicy na miarę wyszło znakomicie. Materiał układa się idealnie, a wszystkie poprawki podczas przymiarek były realizowane bezproblemowo."</p>
+          <div class="review-author">Katarzyna Z.</div>
+        </div>
+
+        <div class="review-card">
+          <svg class="review-quote-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+          <p class="review-text">"Wymiana zamków w kurtce i zwężenie spodni wykonane błyskawicznie i bardzo solidnie. Świetna pracownia w Piasecznie, na pewno wrócę!"</p>
+          <div class="review-author">Piotr K.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT (CONTACT) -->
+  <section id="kontakt" class="section-padding">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-label">Odwiedź nas</div>
+        <h2 class="section-title">Kontakt i Lokalizacja</h2>
+        <p class="section-subtitle">Zapraszamy do pracowni w Piasecznie. Skontaktuj się z nami telefonicznie lub e-mailowo.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <div>
+            <h3 style="font-size: 1.8rem; margin-bottom: 8px;">Dane Pracowni</h3>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">Pracownia Krawiecka Nadiia Myzhivnyk</p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <div class="contact-label">Adres</div>
+                  <div class="contact-value">ul. Tadeusza Kościuszki 33/114<br>05-500 Piaseczno</div>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div>
+                  <div class="contact-label">Telefon</div>
+                  <a href="tel:731483454" class="contact-value">731 483 454</a>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <div>
+                  <div class="contact-label">E-mail</div>
+                  <a href="mailto:mizivniknadiia@gmail.com" class="contact-value" style="word-break: break-all;">mizivniknadiia@gmail.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 36px;">
+            <a href="tel:731483454" class="btn btn-primary" style="width: 100%;">
+              Zadzwoń do pracowni
+            </a>
+          </div>
+        </div>
+
+        <div class="map-container">
+          <iframe 
+            class="map-iframe"
+            src="https://www.google.com/maps?q=ul.%20Tadeusza%20Ko%C5%9Bciuszki%2033%2F114%2C%2005-500%20Piaseczno%2C%20Piaseczno&output=embed"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+          <div class="map-action">
+            <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Tadeusza%20Ko%C5%9Bciuszki%2033%2F114%2C%2005-500%20Piaseczno%2C%20Piaseczno" 
+               target="_blank" 
+               rel="noopener" 
+               class="btn btn-secondary" 
+               style="width: 100%;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <a href="#" class="footer-logo">
+        <span class="footer-title">Pracownia Krawiecka</span>
+        <span class="footer-sub">Nadiia Myzhivnyk • Piaseczno</span>
+      </a>
+
+      <ul class="footer-links">
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+
+      <div class="footer-bottom">
+        &copy; Pracownia Krawiecka Nadiia Myzhivnyk. Wszelkie prawa zastrzeżone.
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY PHONE BAR -->
+  <div class="sticky-phone-bar">
+    <a href="tel:731483454" class="sticky-phone-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Zadzwoń teraz: 731 483 454
+    </a>
+  </div>
+
+  <script>
+    // Mobile navigation toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    mobileToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Close menu when link is clicked
+    document.querySelectorAll('#navLinks a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
