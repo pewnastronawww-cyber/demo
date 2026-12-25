@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mak - Mar Biuro Rachunkowe Marianna Makuch | Księgowość Gryfino</title>
+  <meta name="description" content="Biuro usług księgowych i doradztwo podatkowe w Gryfinie. Marianna Makuch - profesjonalna obsługa Twojej firmy przy ul. Szczecińskiej 46 m. 1.">
+  
+  <!-- Google Fonts: Manrope + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-navy: #0f172a;
+      --navy-light: #1e293b;
+      --accent-emerald: #059669;
+      --accent-emerald-hover: #047857;
+      --emerald-light: #ecfdf5;
+      --emerald-border: #a7f3d0;
+      --bg-gray: #f8fafc;
+      --bg-card: #ffffff;
+      --border-color: #e2e8f0;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --shadow-sm: 0 2px 4px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 20px 30px -10px rgba(15, 23, 42, 0.12);
+      --radius: 16px;
+      --radius-sm: 8px;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-gray);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Manrope', sans-serif;
+      color: var(--primary-navy);
+      line-height: 1.2;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* SVG Accounting Grid Pattern */
+    .bg-grid-pattern {
+      background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-emerald);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(5, 150, 105, 0.3);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-emerald-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(5, 150, 105, 0.4);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background-color: #ffffff;
+      color: var(--primary-navy);
+      border-color: var(--border-color);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-gray);
+      border-color: var(--primary-navy);
+      transform: translateY(-2px);
+      color: var(--primary-navy);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--primary-navy);
+      border: 1px solid var(--border-color);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-emerald);
+      color: var(--accent-emerald);
+      background-color: var(--emerald-light);
+    }
+
+    /* Sticky Header Layout */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .logo-badge {
+      width: 44px;
+      height: 44px;
+      background: var(--primary-navy);
+      color: #ffffff;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 1.2rem;
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.2);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-title {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--primary-navy);
+      letter-spacing: -0.02em;
+    }
+
+    .logo-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-emerald);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .phone-btn-header {
+      padding: 10px 18px;
+      font-size: 0.9rem;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      flex-direction: column;
+      gap: 5px;
+      z-index: 1001;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--primary-navy);
+      transition: var(--transition);
+    }
+
+    /* Hero Layout */
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background-color: var(--emerald-light);
+      border: 1px solid var(--emerald-border);
+      border-radius: 50px;
+      color: var(--accent-emerald-hover);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--accent-emerald);
+      border-radius: 50%;
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 7vw, 4.8rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 24px;
+    }
+
+    .hero-title .highlight {
+      color: var(--accent-emerald);
+      font-style: italic;
+      font-weight: inherit;
+    }
+
+    .hero-desc {
+      font-size: 1.125rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 540px;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Styled Image Placeholders */
+    .photo-placeholder {
+      width: 100%;
+      background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+      border: 2px dashed #cbd5e1;
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 24px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: var(--shadow-md);
+    }
+
+    .photo-placeholder:hover {
+      border-color: var(--accent-emerald);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .photo-placeholder-hero {
+      aspect-ratio: 4 / 4.5;
+    }
+
+    .photo-placeholder-icon {
+      width: 56px;
+      height: 56px;
+      background-color: #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-emerald);
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .photo-placeholder-text {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--primary-navy);
+      margin-bottom: 4px;
+    }
+
+    .photo-placeholder-sub {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Floating Decor Card in Hero */
+    .hero-decor-card {
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      right: 24px;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      box-shadow: var(--shadow-md);
+      text-align: left;
+    }
+
+    .hero-decor-icon {
+      width: 40px;
+      height: 40px;
+      background-color: var(--emerald-light);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-emerald);
+      flex-shrink: 0;
+    }
+
+    /* Section Components */
+    section {
+      padding: 80px 24px;
+    }
+
+    .section-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 48px;
+    }
+
+    .section-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 700;
+      color: var(--accent-emerald);
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-top: 12px;
+      max-width: 600px;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 36px 28px;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .service-card:hover {
+      border-color: var(--accent-emerald);
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      background-color: var(--emerald-light);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-emerald);
+      margin-bottom: 24px;
+    }
+
+    .service-card h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* Pricing Section */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .pricing-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition);
+    }
+
+    .pricing-card:hover {
+      border-color: var(--accent-emerald);
+      box-shadow: var(--shadow-md);
+    }
+
+    .pricing-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin-bottom: 8px;
+    }
+
+    .pricing-price {
+      font-size: 2rem;
+      font-weight: 800;
+      font-family: 'Manrope', sans-serif;
+      color: var(--accent-emerald);
+      margin-bottom: 16px;
+    }
+
+    .pricing-price span {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .pricing-features {
+      list-style: none;
+      border-top: 1px solid var(--border-color);
+      padding-top: 16px;
+      margin-top: auto;
+    }
+
+    .pricing-features li {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pricing-disclaimer {
+      margin-top: 32px;
+      padding: 16px;
+      background-color: #ffffff;
+      border-radius: var(--radius-sm);
+      border-left: 4px solid var(--accent-emerald);
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Why Us Section */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-us-features {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .why-us-item {
+      display: flex;
+      gap: 20px;
+      background: var(--bg-card);
+      padding: 24px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-color);
+      transition: var(--transition);
+    }
+
+    .why-us-item:hover {
+      border-color: var(--accent-emerald);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .why-us-number {
+      width: 40px;
+      height: 40px;
+      background-color: var(--primary-navy);
+      color: #ffffff;
+      font-weight: 800;
+      font-family: 'Manrope', sans-serif;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Testimonials Section */
+    .demo-badge {
+      display: inline-block;
+      background-color: #fef3c7;
+      color: #92400e;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-top: 8px;
+      border: 1px solid #fde68a;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .testimonial-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .testimonial-quote {
+      font-size: 0.95rem;
+      color: var(--text-main);
+      margin-bottom: 24px;
+      font-style: italic;
+    }
+
+    .testimonial-author {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--primary-navy);
+    }
+
+    .testimonial-sub {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 48px;
+    }
+
+    .contact-card-info {
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      border: 1px solid var(--border-color);
+      padding: 40px 32px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      background-color: var(--emerald-light);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-emerald);
+      flex-shrink: 0;
+    }
+
+    .contact-detail-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .contact-detail-value {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin-top: 2px;
+    }
+
+    .map-container {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      background-color: #ffffff;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-iframe {
+      width: 100%;
+      height: 380px;
+      border: 0;
+    }
+
+    .map-action {
+      padding: 16px;
+      background-color: #ffffff;
+      border-top: 1px solid var(--border-color);
+      text-align: center;
+    }
+
+    /* Mobile Sticky Phone Button */
+    .mobile-sticky-btn {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 999;
+      background-color: var(--accent-emerald);
+      color: #ffffff;
+      padding: 14px 22px;
+      border-radius: 50px;
+      box-shadow: 0 10px 25px rgba(5, 150, 105, 0.4);
+      font-weight: 700;
+      font-size: 0.95rem;
+      align-items: center;
+      gap: 10px;
+      border: none;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--primary-navy);
+      color: #ffffff;
+      padding: 48px 24px 32px 24px;
+      border-top: 1px solid var(--navy-light);
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--navy-light);
+    }
+
+    .footer-brand {
+      max-width: 360px;
+    }
+
+    .footer-title {
+      font-family: 'Manrope', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .footer-text {
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      align-items: center;
+    }
+
+    .footer-links a {
+      color: #94a3b8;
+      transition: var(--transition);
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-emerald);
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      color: #64748b;
+      font-size: 0.85rem;
+    }
+
+    /* Mobile Responsive Logic */
+    @media (max-width: 992px) {
+      .why-us-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        padding: 40px 24px;
+        gap: 36px;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #ffffff;
+        flex-direction: column;
+        padding: 24px;
+        border-bottom: 1px solid var(--border-color);
+        box-shadow: var(--shadow-lg);
+        display: none;
+        gap: 20px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-phone span {
+        display: none;
+      }
+
+      .nav-phone {
+        padding: 10px;
+      }
+
+      .mobile-sticky-btn {
+        display: flex;
+      }
+
+      section {
+        padding: 56px 24px;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body class="bg-grid-pattern">
+
+  <!-- Sticky Header Bar -->
+  <header class="header-wrapper">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <div class="logo-badge">MM</div>
+        <div class="logo-text">
+          <span class="logo-title">Mak - Mar</span>
+          <span class="logo-sub">Biuro Rachunkowe</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:914164864" class="btn btn-outline nav-phone">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <span>91 416 48 64</span>
+        </a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span> Księgowość &bull; Gryfino
+          </div>
+          <h1 class="hero-title">
+            Spokój i podatkowe <span class="highlight">bezpieczeństwo</span> Twojego biznesu.
+          </h1>
+          <p class="hero-desc">
+            Biuro Rachunkowe "Mak - Mar" Marianna Makuch świadczy rzetelne usługi księgowe oraz doradztwo podatkowe w Gryfinie. Przejmij kontrolę nad finansami z lokalnym partnerem.
+          </p>
+          <div class="hero-btns">
+            <a href="tel:914164864" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="photo-placeholder photo-placeholder-hero">
+            <div class="photo-placeholder-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+            </div>
+            <div class="photo-placeholder-text">Miejsce na Twoje zdjęcie</div>
+            <div class="photo-placeholder-sub">Biuro Rachunkowe Gryfino</div>
+
+            <!-- Floating Decorative Line Art Widget -->
+            <div class="hero-decor-card">
+              <div class="hero-decor-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+              </div>
+              <div>
+                <div style="font-size: 0.85rem; font-weight: 700; color: var(--primary-navy);">Terminowość &amp; Precyzja</div>
+                <div style="font-size: 0.75rem; color: var(--text-muted);">Pełna obsługa rozliczeń</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="uslugi">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-label">Oferta</span>
+          <h2 class="section-title">Usługi księgowe i podatkowe</h2>
+          <p class="section-desc">Zapewniamy kompleksowe wsparcie finansowo-księgowe dopasowane do specyfiki Twojej działalności.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            </div>
+            <h3>Księga Przychodów i Rozchodów (KPiR)</h3>
+            <p>Prowadzenie podatkowej księgi przychodów i rozchodów dla osób fizycznych oraz spółek cywilnych.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="18"></line><path d="M16 10h.01"></path><path d="M12 10h.01"></path><path d="M8 10h.01"></path><path d="M12 14h.01"></path><path d="M8 14h.01"></path><path d="M12 18h.01"></path><path d="M8 18h.01"></path></svg>
+            </div>
+            <h3>Ryczałt Ewidencjonowany</h3>
+            <p>Ewidencja przychodów dla podatników rozliczających się w formie ryczałtu od przychodów ewidencjonowanych.</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+            </div>
+            <h3>Pełna Księgowość (Księgi Handlowe)</h3>
+            <p>Kompleksowe prowadzenie ksiąg handlowych dla spółek z ograniczoną odpowiedzialnością i innych podmiotów.</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3>Obsługa Kadr i Płac</h3>
+            <p>Sporządzanie list płac, prowadzenie akt osobowych pracowników, rozliczenia z ZUS oraz US.</p>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+            </div>
+            <h3>Doradztwo Podatkowe</h3>
+            <p>Wsparcie w wyborze optymalnej formy opodatkowania oraz bieżące konsultacje przepisów podatkowych.</p>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+            <h3>Rozliczenia Roczne PIT / CIT</h3>
+            <p>Przygotowywanie i wysyłka rocznych deklaracji podatkowych dla osób prywatnych oraz podmiotów gospodarczych.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="cennik" style="background-color: #ffffff;">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-label">Przejrzystość</span>
+          <h2 class="section-title">Cennik usług</h2>
+          <p class="section-desc">Orientacyjne stawki za wybrane usługi księgowe. Ostateczny koszt ustalamy indywidualnie na podstawie skali działalności.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="pricing-title">Ryczałt ewidencjonowany</div>
+            <div class="pricing-price">od 150 zł <span>/ mies.</span></div>
+            <ul class="pricing-features">
+              <li>Ewidencja przychodów</li>
+              <li>Deklaracje ZUS i podatkowe</li>
+              <li>Wsparcie telefoniczne</li>
+            </ul>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-title">Księga Przychodów (KPiR)</div>
+            <div class="pricing-price">od 200 zł <span>/ mies.</span></div>
+            <ul class="pricing-features">
+              <li>Ewidencja KPiR oraz VAT</li>
+              <li>Rozliczenia z US i ZUS</li>
+              <li>Ewidencja środków trwałych</li>
+            </ul>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-title">Księgi Handlowe</div>
+            <div class="pricing-price">od 600 zł <span>/ mies.</span></div>
+            <ul class="pricing-features">
+              <li>Pełna księgowość podmiotu</li>
+              <li>Sporządzanie sprawozdań</li>
+              <li>Ewidencja majątku i rachunków</li>
+            </ul>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-title">Kadry i Płace</div>
+            <div class="pricing-price">od 40 zł <span>/ pracownik</span></div>
+            <ul class="pricing-features">
+              <li>Prowadzenie akt osobowych</li>
+              <li>Listy płac i deklaracje ZUS</li>
+              <li>Rozliczenia umów cywilnych</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pricing-disclaimer">
+          <strong>Ważna informacja:</strong> Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="dlaczego-my">
+      <div class="section-container">
+        <div class="why-us-grid">
+          <div>
+            <div class="section-header" style="margin-bottom: 32px;">
+              <span class="section-label">Atuty</span>
+              <h2 class="section-title">Dlaczego warto wybrać nasze biuro?</h2>
+              <p class="section-desc">Stawiamy na jasne zasady, stały kontakt i pełną odpowiedzialność za powierzone dokumenty.</p>
+            </div>
+
+            <div class="why-us-features">
+              <div class="why-us-item">
+                <div class="why-us-number">1</div>
+                <div>
+                  <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 4px;">Indywidualne podejście</h4>
+                  <p style="font-size: 0.9rem; color: var(--text-muted);">Każda firma traktowana jest z uwzględnieniem specyfiki branży i jej potrzeb.</p>
+                </div>
+              </div>
+
+              <div class="why-us-item">
+                <div class="why-us-number">2</div>
+                <div>
+                  <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 4px;">Skrupulatność i terminowość</h4>
+                  <p style="font-size: 0.9rem; color: var(--text-muted);">Dbamy o bezwzględne dotrzymywanie ustawowych terminów rozliczeń z urzędami.</p>
+                </div>
+              </div>
+
+              <div class="why-us-item">
+                <div class="why-us-number">3</div>
+                <div>
+                  <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 4px;">Lokalne biuro w Gryfinie</h4>
+                  <p style="font-size: 0.9rem; color: var(--text-muted);">Wygodna lokalizacja przy ul. Szczecińskiej ułatwia bezpośredni kontakt i przekazywanie dokumentów.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="photo-placeholder" style="aspect-ratio: 4/3;">
+              <div class="photo-placeholder-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+              </div>
+              <div class="photo-placeholder-text">Miejsce na Twoje zdjęcie</div>
+              <div class="photo-placeholder-sub">Siedziba Biura Rachunkowego Mak - Mar</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="opinie" style="background-color: #ffffff;">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-label">Opinie</span>
+          <h2 class="section-title">Co mówią nasi Klienci</h2>
+          <span class="demo-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              "Bardzo rzetelna i terminowa obsługa księgowa. Panuje tu pełen profesjonalizm, a sprawy podatkowe są zawsze rzetelnie wyjaśnione."
+            </div>
+            <div>
+              <div class="testimonial-author">Przedsiębiorca z Gryfina</div>
+              <div class="testimonial-sub">Usługi KPiR</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              "Współpraca z biurem Mak - Mar to gwarancja spokoju podczas rozliczeń z ZUS i Urzędem Skarbowym. Serdecznie polecam wszystkim lokalnym firmom."
+            </div>
+            <div>
+              <div class="testimonial-author">Lokalny Usługodawca</div>
+              <div class="testimonial-sub">Pełna księgowość &amp; Kadry</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-quote">
+              "Pani Marianna Makuch cechuje się wielką życzliwością i wyrozumiałością. Zawsze służy fachową poradą podatkową."
+            </div>
+            <div>
+              <div class="testimonial-author">Właściciel Sklepu</div>
+              <div class="testimonial-sub">Ryczałt ewidencjonowany</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontakt">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-label">Kontakt</span>
+          <h2 class="section-title">Zapraszamy do kontaktu</h2>
+          <p class="section-desc">Masz pytania dotyczące księgowości? Skontaktuj się telefonicznie lub odwiedź nasze biuro w Gryfinie.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card-info">
+            <h3 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 24px; color: var(--primary-navy);">
+              "Mak - Mar" Biuro Rachunkowe<br>
+              <span style="font-weight: 600; font-size: 1.1rem; color: var(--accent-emerald);">Marianna Makuch</span>
+            </h3>
+
+            <div class="contact-detail">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div>
+                <div class="contact-detail-title">Adres biura</div>
+                <div class="contact-detail-value">
+                  ul. Szczecińska 46 m. 1<br>
+                  74-100 Gryfino
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div>
+                <div class="contact-detail-title">Telefon</div>
+                <div class="contact-detail-value">
+                  <a href="tel:914164864" style="color: inherit;">91 416 48 64</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-detail" style="margin-bottom: 0;">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div>
+                <div class="contact-detail-title">E-mail</div>
+                <div class="contact-detail-value">
+                  <a href="mailto:podatkimagnolia@gmail.com" style="color: inherit; word-break: break-all;">podatkimagnolia@gmail.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-container">
+            <iframe class="map-iframe" src="https://www.google.com/maps?q=ul.%20Szczeci%C5%84ska%2046%20m.%201%2C%2074-100%20Gryfino%2C%20Gryfino&amp;output=embed" loading="lazy" allowfullscreen=""></iframe>
+            <div class="map-action">
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=ul.%20Szczeci%C5%84ska%2046%20m.%201%2C%2074-100%20Gryfino%2C%20Gryfino" target="_blank" rel="noopener" class="btn btn-secondary" style="width: 100%;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+                Otwórz w Mapach Google
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Sticky Phone Button -->
+  <a href="tel:914164864" class="mobile-sticky-btn" aria-label="Zadzwoń do biura">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+    Zadzwoń teraz
+  </a>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-title">"Mak - Mar" Biuro Rachunkowe</div>
+        <p class="footer-text">Marianna Makuch &bull; Profesjonalne usługi księgowe i doradztwo podatkowe dla firm w Gryfinie.</p>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; Biuro Rachunkowe "Mak - Mar" Marianna Makuch. Wszystkie prawa zastrzeżone.</div>
+      <div>Gryfino, ul. Szczecińska 46 m. 1</div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Hamburger Menu Toggle
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburgerBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Close mobile menu when link is clicked
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
