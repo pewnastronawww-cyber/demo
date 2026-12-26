@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robert Wróbel Mechanika Samochodowa | Bieruń</title>
+  <meta name="description" content="Profescjonalna mechanika samochodowa w Bieruniu przy ul. Bojszowskiej 79. Diagnostyka, naprawy bieżące, układ hamulcowy, serwis olejowy. Zadzwoń: 730 920 662.">
+  
+  <!-- Czcionki Google Fonts: Chakra Petch + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,500;0,600;0,700;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* RESET & ZMIENNE BASE */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    :root {
+      --asphalt-dark: #0f172a;
+      --asphalt-card: #1e293b;
+      --steel-gray: #475569;
+      --steel-light: #f1f5f9;
+      --steel-border: #e2e8f0;
+      --text-main: #334155;
+      --text-dark: #0f172a;
+      --bg-light: #f8fafc;
+      --bg-white: #ffffff;
+      --accent-red: #dc2626;
+      --accent-red-hover: #b91c1c;
+      --accent-red-glow: rgba(220, 38, 38, 0.15);
+      
+      --font-heading: 'Chakra Petch', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 4px 6px -1px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 20px 30px -10px rgba(15, 23, 42, 0.12);
+      
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-main);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    /* TYPOGRAFIA & PRZYCISKI */
+    h1, h2, h3, h4, .font-heading {
+      font-family: var(--font-heading);
+      color: var(--text-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+      cursor: pointer;
+      border: 2px solid transparent;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-red);
+      color: #ffffff !important;
+      box-shadow: 0 4px 14px var(--accent-red-glow);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-red-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(220, 38, 38, 0.3);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      border-color: var(--asphalt-dark);
+      color: var(--asphalt-dark) !important;
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--asphalt-dark);
+      color: #ffffff !important;
+      transform: translateY(-2px);
+    }
+
+    .btn-icon {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    /* DEKORACJE TŁA (CARBON / PASY STRIPE) */
+    .bg-racing-stripes {
+      background-image: repeating-linear-gradient(
+        -45deg,
+        rgba(15, 23, 42, 0.02),
+        rgba(15, 23, 42, 0.02) 15px,
+        transparent 15px,
+        transparent 30px
+      );
+    }
+
+    .section-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background-color: rgba(220, 38, 38, 0.08);
+      border: 1px solid rgba(220, 38, 38, 0.2);
+      border-radius: 50px;
+      color: var(--accent-red);
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.825rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .section-badge-dot {
+      width: 6px;
+      height: 6px;
+      background-color: var(--accent-red);
+      border-radius: 50%;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 50px auto;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--steel-gray);
+      font-size: 1.05rem;
+    }
+
+    .section-divider {
+      width: 60px;
+      height: 4px;
+      background: var(--accent-red);
+      margin: 16px auto 0 auto;
+      border-radius: 2px;
+    }
+
+    /* STICKY HEADER */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--steel-border);
+      width: 100%;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .logo-icon {
+      width: 38px;
+      height: 38px;
+      background-color: var(--asphalt-dark);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-red);
+      flex-shrink: 0;
+    }
+
+    .logo-text-main {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--asphalt-dark);
+      line-height: 1.1;
+      display: block;
+    }
+
+    .logo-text-sub {
+      font-size: 0.725rem;
+      font-weight: 600;
+      letter-spacing: 1.2px;
+      color: var(--accent-red);
+      display: block;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 600;
+      font-size: 0.95rem;
+      font-family: var(--font-heading);
+      letter-spacing: 0.5px;
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: var(--accent-red);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-red);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      color: var(--asphalt-dark);
+    }
+
+    /* MOBILE NAV DROPDOWN */
+    .mobile-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background-color: var(--bg-white);
+      border-bottom: 2px solid var(--accent-red);
+      padding: 20px 24px;
+      box-shadow: var(--shadow-lg);
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .mobile-menu.active {
+      display: flex;
+    }
+
+    .mobile-menu a {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--asphalt-dark);
+      padding: 8px 0;
+      border-bottom: 1px solid var(--steel-border);
+    }
+
+    .mobile-menu a:hover {
+      color: var(--accent-red);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      padding: 64px 0;
+      position: relative;
+      background: linear-gradient(135deg, rgba(255,255,255,1) 0%, rgba(241,245,249,0.8) 100%);
+    }
+
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.5rem, 5.5vw, 4.2rem);
+      line-height: 1.05;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: var(--asphalt-dark);
+    }
+
+    .hero-content h1 em {
+      font-style: italic;
+      color: var(--accent-red);
+      position: relative;
+    }
+
+    .hero-desc {
+      font-size: 1.125rem;
+      color: var(--steel-gray);
+      margin-bottom: 36px;
+      max-width: 540px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+
+    /* ZAŚLEPKA NA ZDJĘCIE (PLACEHOLDER) */
+    .img-placeholder {
+      width: 100%;
+      background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%);
+      border-radius: var(--radius-lg);
+      border: 2px solid var(--steel-border);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+      transition: var(--transition);
+    }
+
+    .img-placeholder:hover {
+      border-color: var(--accent-red);
+      transform: translateY(-4px);
+    }
+
+    .img-placeholder::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.03) 0,
+        rgba(255, 255, 255, 0.03) 10px,
+        transparent 10px,
+        transparent 20px
+      );
+      pointer-events: none;
+    }
+
+    .hero-img-box {
+      aspect-ratio: 4/5;
+      max-height: 520px;
+    }
+
+    .placeholder-icon {
+      width: 54px;
+      height: 54px;
+      color: var(--accent-red);
+      margin-bottom: 16px;
+      filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));
+    }
+
+    .placeholder-title {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      color: #ffffff;
+      font-size: 1.15rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .placeholder-sub {
+      color: #94a3b8;
+      font-size: 0.875rem;
+    }
+
+    .hero-badge-overlay {
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      right: 24px;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 16px 20px;
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-align: left;
+    }
+
+    .hero-badge-overlay svg {
+      width: 28px;
+      height: 28px;
+      color: var(--accent-red);
+      flex-shrink: 0;
+    }
+
+    .hero-badge-overlay div span {
+      display: block;
+    }
+
+    .hero-badge-title {
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      font-family: var(--font-heading);
+    }
+
+    .hero-badge-text {
+      color: #94a3b8;
+      font-size: 0.8rem;
+    }
+
+    /* SEKCJA USŁUGI */
+    .services-section {
+      padding: 96px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--bg-white);
+      border: 1px solid var(--steel-border);
+      border-radius: var(--radius-md);
+      padding: 36px 28px;
+      transition: var(--transition);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(220, 38, 38, 0.4);
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 4px;
+      background-color: var(--accent-red);
+      border-top-left-radius: var(--radius-md);
+      border-top-right-radius: var(--radius-md);
+      transition: var(--transition);
+    }
+
+    .service-card:hover::before {
+      width: 100%;
+    }
+
+    .service-icon-box {
+      width: 60px;
+      height: 60px;
+      background-color: var(--steel-light);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      color: var(--accent-red);
+      transition: var(--transition);
+    }
+
+    .service-card:hover .service-icon-box {
+      background-color: var(--asphalt-dark);
+      color: #ffffff;
+    }
+
+    .service-icon-box svg {
+      width: 32px;
+      height: 32px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .service-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--steel-gray);
+      font-size: 0.975rem;
+      line-height: 1.6;
+    }
+
+    /* SEKCJA CENNIK */
+    .pricing-section {
+      background-color: var(--asphalt-dark);
+      color: #ffffff;
+      padding: 96px 24px;
+      position: relative;
+    }
+
+    .pricing-section .section-header h2 {
+      color: #ffffff;
+    }
+
+    .pricing-section .section-header p {
+      color: #94a3b8;
+    }
+
+    .pricing-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .pricing-card {
+      background: var(--asphalt-card);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      transition: var(--transition);
+    }
+
+    .pricing-card:hover {
+      border-color: var(--accent-red);
+      transform: translateY(-3px);
+      background: rgba(30, 41, 59, 0.9);
+    }
+
+    .pricing-title {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: #ffffff;
+    }
+
+    .pricing-price {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--accent-red);
+      white-space: nowrap;
+      background: rgba(220, 38, 38, 0.12);
+      padding: 6px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(220, 38, 38, 0.25);
+    }
+
+    .pricing-disclaimer {
+      text-align: center;
+      color: #94a3b8;
+      font-size: 0.9rem;
+      font-style: italic;
+      margin-top: 24px;
+    }
+
+    /* SEKCJA DLACZEGO MY */
+    .why-section {
+      padding: 96px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-features {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 20px;
+      background: var(--bg-white);
+      padding: 24px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--steel-border);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .why-item:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent-red);
+    }
+
+    .why-num {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: var(--accent-red);
+      background: var(--steel-light);
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-text h3 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .why-text p {
+      color: var(--steel-gray);
+      font-size: 0.925rem;
+    }
+
+    .why-img-box {
+      aspect-ratio: 4/3;
+      width: 100%;
+    }
+
+    /* SEKCJA OPINIE */
+    .reviews-section {
+      padding: 96px 24px;
+      background-color: var(--steel-light);
+    }
+
+    .reviews-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .demo-tag {
+      display: inline-block;
+      background: var(--asphalt-dark);
+      color: #ffffff;
+      font-family: var(--font-heading);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 4px;
+      margin-top: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .review-card {
+      background: var(--bg-white);
+      border: 1px solid var(--steel-border);
+      border-radius: var(--radius-md);
+      padding: 32px 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .review-quote-mark {
+      position: absolute;
+      top: 20px;
+      right: 24px;
+      font-size: 4rem;
+      line-height: 1;
+      color: var(--steel-light);
+      font-family: Georgia, serif;
+      pointer-events: none;
+    }
+
+    .review-text {
+      font-style: italic;
+      color: var(--text-main);
+      margin-bottom: 24px;
+      position: relative;
+      z-index: 1;
+      font-size: 0.975rem;
+    }
+
+    .review-author {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      color: var(--asphalt-dark);
+      font-size: 1rem;
+      border-top: 1px solid var(--steel-border);
+      padding-top: 16px;
+    }
+
+    /* SEKCJA KONTAKT */
+    .contact-section {
+      padding: 96px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .contact-card {
+      background: var(--bg-white);
+      border: 1px solid var(--steel-border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--asphalt-dark);
+      color: var(--accent-red);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-icon svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    .contact-details h3 {
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+
+    .contact-details p, .contact-details a {
+      color: var(--steel-gray);
+      font-size: 1rem;
+    }
+
+    .contact-details a:hover {
+      color: var(--accent-red);
+    }
+
+    .map-wrapper {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--steel-border);
+      box-shadow: var(--shadow-md);
+      background: var(--bg-white);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 340px;
+      border: 0;
+    }
+
+    .map-action {
+      padding: 16px;
+      background: var(--bg-white);
+      text-align: center;
+      border-top: 1px solid var(--steel-border);
+    }
+
+    .map-action .btn {
+      width: 100%;
+    }
+
+    /* STOPKA */
+    footer {
+      background: var(--asphalt-dark);
+      color: #94a3b8;
+      padding: 64px 24px 32px 24px;
+      border-top: 3px solid var(--accent-red);
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    .footer-brand p {
+      margin-top: 16px;
+      font-size: 0.925rem;
+      max-width: 360px;
+    }
+
+    .footer-col h4 {
+      color: #ffffff;
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-col a {
+      color: #94a3b8;
+      font-size: 0.925rem;
+    }
+
+    .footer-col a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-top: 32px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      text-align: center;
+      font-size: 0.875rem;
+    }
+
+    /* STICKY PHONE MOBILE */
+    .mobile-sticky-call {
+      display: none;
+      position: fixed;
+      bottom: 16px;
+      left: 16px;
+      right: 16px;
+      z-index: 999;
+      box-shadow: 0 10px 25px rgba(220, 38, 38, 0.4);
+    }
+
+    /* MEDIA QUERIES (RESPONSYWNOŚĆ) */
+    @media (max-width: 992px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 14px 20px;
+      }
+
+      .nav-links, .header-phone-btn {
+        display: none;
+      }
+
+      .hamburger {
+        display: block;
+      }
+
+      .hero-section {
+        padding: 40px 0;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-buttons .btn {
+        width: 100%;
+      }
+
+      .mobile-sticky-call {
+        display: flex;
+      }
+      
+      .services-section, .pricing-section, .why-section, .reviews-section, .contact-section {
+        padding: 60px 20px;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- STICKY HEADER NAV -->
+  <div class="header-wrapper">
+    <header>
+      <a href="#" class="logo" aria-label="Strona główna">
+        <div class="logo-icon">
+          <!-- Własny SVG - klucz i koło zębate line-art -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+          </svg>
+        </div>
+        <div>
+          <span class="logo-text-main">ROBERT WRÓBEL</span>
+          <span class="logo-text-sub">MECHANIKA SAMOCHODOWA</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:730920662" class="btn btn-primary header-phone-btn">
+          <svg class="btn-icon" viewBox="0 0 24 24">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          730 920 662
+        </a>
+        
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- MOBILE MENU DROPDOWN -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#uslugi" class="mobile-link">Usługi</a>
+      <a href="#cennik" class="mobile-link">Cennik</a>
+      <a href="#dlaczego-my" class="mobile-link">Dlaczego my</a>
+      <a href="#opinie" class="mobile-link">Opinie</a>
+      <a href="#kontakt" class="mobile-link">Kontakt</a>
+      <a href="tel:730920662" class="btn btn-primary" style="margin-top: 10px;">
+        Zadzwoń: 730 920 662
+      </a>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section bg-racing-stripes">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="section-badge">
+          <span class="section-badge-dot"></span>
+          MECHANIKA SAMOCHODOWA • BIERUŃ
+        </div>
+        <h1>
+          Kompleksowa naprawa i serwis z gwarancją <em>niezawodności</em>.
+        </h1>
+        <p class="hero-desc">
+          Szukasz rzetelnego mechanika w Bieruniu? Oferujemy profesjonalną diagnostykę komputerową, naprawy zawieszenia, serwis układu hamulcowego oraz przeglądy eksploatacyjne.
+        </p>
+        <div class="hero-buttons">
+          <a href="tel:730920662" class="btn btn-primary">
+            <svg class="btn-icon" viewBox="0 0 24 24">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-secondary">
+            Poznaj ofertę
+          </a>
+        </div>
+      </div>
+
+      <!-- ZAŚLEPKA NA ZDJĘCIE HERO -->
+      <div class="img-placeholder hero-img-box">
+        <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+          <circle cx="12" cy="13" r="4"></circle>
+        </svg>
+        <div class="placeholder-title">Miejsce na Twoje zdjęcie</div>
+        <div class="placeholder-sub">Zdjęcie stanowiska warsztatowego lub auta</div>
+        
+        <div class="hero-badge-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <div>
+            <span class="hero-badge-title">Bieruń, ul. Bojszowska 79</span>
+            <span class="hero-badge-text">Zapraszamy do warsztatu</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA USŁUGI -->
+  <section class="services-section" id="uslugi">
+    <div class="section-header">
+      <div class="section-badge">
+        <span class="section-badge-dot"></span>
+        ZAKRES OBSŁUGI
+      </div>
+      <h2>Usługi Mechaniczne</h2>
+      <p>Świadczymy pełen zakres napraw bieżących i diagnostyki samochodów osobowych oraz dostawczych.</p>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="services-grid">
+      <!-- Karta 1 -->
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg viewBox="0 0 24 24">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+            <line x1="8" y1="21" x2="16" y2="21"></line>
+            <line x1="12" y1="17" x2="12" y2="21"></line>
+          </svg>
+        </div>
+        <h3>Diagnostyka Komputerowa</h3>
+        <p>Odczyt i kasowanie błędów, analiza parametrów pracy silnika w czasie rzeczywistym oraz precyzyjne lokalizowanie usterek elektronicznych.</p>
+      </div>
+
+      <!-- Karta 2 -->
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"></circle>
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="4.93" y1="4.93" x2="9.17" y2="9.17"></line>
+            <line x1="14.83" y1="14.83" x2="19.07" y2="19.07"></line>
+          </svg>
+        </div>
+        <h3>Układ Hamulcowy</h3>
+        <p>Kompleksowa wymiana tarcz, klocków hamulcowych, przewodów oraz płynu hamulcowego. Dbałość o bezpieczeństwo Twoje i Twoich bliskich.</p>
+      </div>
+
+      <!-- Karta 3 -->
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2v6m0 0l-3-3m3 3l3-3"></path>
+            <path d="M19 13v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-6"></path>
+            <path d="M12 8a7 7 0 0 0-7 7v1h14v-1a7 7 0 0 0-7-7z"></path>
+          </svg>
+        </div>
+        <h3>Serwis Olejowy i Filtry</h3>
+        <p>Okresowa wymiana oleju silnikowego oraz kompletów filtrów (oleju, powietrza, paliwa, kabinowych) zgodnie z zaleceniami producenta.</p>
+      </div>
+
+      <!-- Karta 4 -->
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+        </div>
+        <h3>Zawieszenie i Układ Kierowniczy</h3>
+        <p>Wymiana amortyzatorów, sprężyn, wahaczy, sworzni oraz końcówek drążków. Wyciszenie stuków i poprawa prowadzenia pojazdu.</p>
+      </div>
+
+      <!-- Karta 5 -->
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </div>
+        <h3>Naprawy Silnika i Osprzętu</h3>
+        <p>Wymiana rozrządu, paska klinowego, alternatora, rozrusznika, uszczelnienia wycieków oraz bieżąca obsługa jednostki napędowej.</p>
+      </div>
+
+      <!-- Karta 6 -->
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg viewBox="0 0 24 24">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+          </svg>
+        </div>
+        <h3>Układ Wydechowy i Przeglądy</h3>
+        <p>Wymiana tłumików, naprawa nieszczelności wydechu oraz ogólne przeglądy stanu technicznego samochodu przed zakupem lub przed trasą.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA CENNIK -->
+  <section class="pricing-section bg-racing-stripes" id="cennik">
+    <div class="pricing-container">
+      <div class="section-header">
+        <div class="section-badge" style="background: rgba(220, 38, 38, 0.2); border-color: rgba(220, 38, 38, 0.4);">
+          <span class="section-badge-dot"></span>
+          PRZEJRZYSTE ZASADY
+        </div>
+        <h2>Orientacyjny Cennik</h2>
+        <p>Przykładowe ceny podstawowych usług mechanicznych świadczonych w naszym warsztacie.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <span class="pricing-title">Wymiana oleju i komplet filtrów</span>
+          <span class="pricing-price">od 100 zł</span>
+        </div>
+
+        <div class="pricing-card">
+          <span class="pricing-title">Diagnostyka komputerowa silnika</span>
+          <span class="pricing-price">od 120 zł</span>
+        </div>
+
+        <div class="pricing-card">
+          <span class="pricing-title">Wymiana klocków hamulcowych (oś)</span>
+          <span class="pricing-price">od 140 zł</span>
+        </div>
+
+        <div class="pricing-card">
+          <span class="pricing-title">Wymiana tarcz i klocków (oś)</span>
+          <span class="pricing-price">od 200 zł</span>
+        </div>
+
+        <div class="pricing-card">
+          <span class="pricing-title">Serwis układu zawieszenia (element)</span>
+          <span class="pricing-price">od 150 zł</span>
+        </div>
+
+        <div class="pricing-card">
+          <span class="pricing-title">Przegląd ogólny stanu pojazdu</span>
+          <span class="pricing-price">od 150 zł</span>
+        </div>
+      </div>
+
+      <p class="pricing-disclaimer">
+        * Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.
+      </p>
+    </div>
+  </section>
+
+  <!-- SEKCJA DLACZEGO MY -->
+  <section class="why-section" id="dlaczego-my">
+    <div class="why-grid">
+      <div>
+        <div class="section-badge">
+          <span class="section-badge-dot"></span>
+          WARSZTAT BIERUŃ
+        </div>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 2.5rem); margin-bottom: 24px;">Dlaczego Warto Nam Zaufać?</h2>
+        
+        <div class="why-features">
+          <div class="why-item">
+            <div class="why-num">01</div>
+            <div class="why-text">
+              <h3>Rzetelne podejście do usterek</h3>
+              <p>Każde auto diagnozujemy wnikliwie. Nie wymieniamy części w ciemno – skupiamy się na faktycznym źródle problemu.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-num">02</div>
+            <div class="why-text">
+              <h3>Jasna komunikacja i ustalenia</h3>
+              <p>O kosztach i zakresie prac informujemy przed przystąpieniem do naprawy. Bez niespodzianek przy odbiorze pojazdu.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-num">03</div>
+            <div class="why-text">
+              <h3>Dobrej jakości części</h3>
+              <p>Korzystamy ze sprawdzonych zamienników lub części oryginalnych zgodnie z Twoim wyborem i budżetem.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ZAŚLEPKA NA ZDJĘCIE 2 -->
+      <div class="img-placeholder why-img-box">
+        <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+          <circle cx="12" cy="13" r="4"></circle>
+        </svg>
+        <div class="placeholder-title">Miejsce na Twoje zdjęcie</div>
+        <div class="placeholder-sub">Zdjęcie warsztatu / mechanika przy pracy</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA OPINIE -->
+  <section class="reviews-section" id="opinie">
+    <div class="reviews-container">
+      <div class="section-header">
+        <div class="section-badge">
+          <span class="section-badge-dot"></span>
+          REPUTACJA
+        </div>
+        <h2>Opinie Klientów</h2>
+        <span class="demo-tag">Przykładowe opinie (wersja demonstracyjna)</span>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-quote-mark">“</div>
+          <p class="review-text">
+            Szybka diagnoza stukania w zawieszeniu i sprawna naprawa. Samochód prowadzi się idealnie. Konkretny kontakt i uczciwa wycena na miejscu.
+          </p>
+          <div class="review-author">Marek K. (Bieruń)</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-quote-mark">“</div>
+          <p class="review-text">
+            Wymiana kompletu hamulców wykonana terminowo i bez żadnych zastrzeżeń. Pan Robert wycenił wszystko precyzyjnie przed rozpoczęciem pracy.
+          </p>
+          <div class="review-author">Tomasz W.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-quote-mark">“</div>
+          <p class="review-text">
+            Bardzo dobry warsztat w Bieruniu. Zawsze pomocni, bez naciągania na dodatkowe koszty. Auto odebrane w umówionym czasie. Polecam z czystym sumieniem.
+          </p>
+          <div class="review-author">Piotr G.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA KONTAKT -->
+  <section class="contact-section" id="kontakt">
+    <div class="section-header">
+      <div class="section-badge">
+        <span class="section-badge-dot"></span>
+        SKONTAKTUJ SIĘ
+      </div>
+      <h2>Kontakt i Lokalizacja</h2>
+      <p>Zapraszamy do kontaktu telefonicznego oraz wizyty w warsztacie.</p>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+          </div>
+          <div class="contact-details">
+            <h3>Telefon</h3>
+            <p><a href="tel:730920662" style="font-weight: 700; color: var(--asphalt-dark);">730 920 662</a></p>
+            <p style="font-size: 0.85rem;">Zadzwoń, aby dopytać o termin</p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div class="contact-details">
+            <h3>Adres Warsztatu</h3>
+            <p><strong>Robert Wróbel Mechanika Samochodowa</strong></p>
+            <p>ul. Bojszowska 79</p>
+            <p>43-150 Bieruń</p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </div>
+          <div class="contact-details">
+            <h3>E-mail</h3>
+            <p><a href="mailto:robwro.sb@gmail.com">robwro.sb@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAPA GOOGLE -->
+      <div class="map-wrapper">
+        <iframe 
+          class="map-frame"
+          src="https://www.google.com/maps?q=ul.%20Bojszowska%2079%2C%2043-150%20Bieru%C5%84%2C%20Bieru%C5%84&output=embed" 
+          loading="lazy" 
+          allowfullscreen>
+        </iframe>
+        <div class="map-action">
+          <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Bojszowska%2079%2C%2043-150%20Bieru%C5%84%2C%20Bieru%C5%84" 
+             target="_blank" 
+             rel="noopener" 
+             class="btn btn-secondary">
+            Otwórz w Mapach Google
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STOPKA -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#" class="logo" style="margin-bottom: 12px;">
+          <div class="logo-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+            </svg>
+          </div>
+          <div>
+            <span class="logo-text-main" style="color: #ffffff;">ROBERT WRÓBEL</span>
+            <span class="logo-text-sub">MECHANIKA SAMOCHODOWA</span>
+          </div>
+        </a>
+        <p>Warsztat mechaniki pojazdowej w Bieruniu. Naprawy bieżące, diagnostyka, hamulce, zawieszenie.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Nawigacja</h4>
+        <ul>
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <ul>
+          <li>Bieruń, ul. Bojszowska 79</li>
+          <li>Tel: <a href="tel:730920662" style="color: #ffffff;">730 920 662</a></li>
+          <li>Email: robwro.sb@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Robert Wróbel Mechanika Samochodowa. Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <!-- PRZYCISK TEL DLA MOBILNYCH (STICKY BOTTOM) -->
+  <a href="tel:730920662" class="btn btn-primary mobile-sticky-call">
+    <svg class="btn-icon" viewBox="0 0 24 24">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+    </svg>
+    Zadzwoń: 730 920 662
+  </a>
+
+  <!-- SKRYPT MENU MOBILE -->
+  <script>
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    hamburgerBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
