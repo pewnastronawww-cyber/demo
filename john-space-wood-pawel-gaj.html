@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>John Space&amp;Wood Paweł Gaj — Stolarstwo i Budownictwo | Stara Wiśniewka</title>
+  <meta name="description" content="John Space&amp;Wood Paweł Gaj w Starej Wiśniewce — profesjonalne stolarstwo i roboty budowlane. Meble na wymiar, konstrukcje drewniane, remonty i wykończenia wnętrz.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-beige: #f6f1e8;
+      --bg-sand: #ede4d4;
+      --bg-card: #fcfaf6;
+      --oak: #8c5a32;
+      --oak-light: #b8875a;
+      --oak-pale: #dfd0bc;
+      --forest: #1f3a2e;
+      --forest-mid: #2c4f3f;
+      --anthracite: #1e2220;
+      --text-muted: #525853;
+      --border: #d8ccba;
+      --radius-sm: 10px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+      --shadow-soft: 0 10px 30px rgba(30, 34, 32, 0.06);
+      --shadow-hover: 0 18px 40px rgba(31, 58, 46, 0.11);
+      --font-display: 'Young Serif', serif;
+      --font-body: 'Manrope', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--anthracite);
+      background-color: var(--bg-beige);
+      line-height: 1.65;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle wood grain backdrop pattern */
+    .wood-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='160' height='120' viewBox='0 0 160 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%238c5a32' stroke-opacity='0.065' stroke-width='1.2'%3E%3Cpath d='M-10 18 C35 4, 70 30, 115 16 S160 12, 175 18'/%3E%3Cpath d='M-10 42 C40 54, 78 24, 122 40 S158 50, 175 38'/%3E%3Cpath d='M-10 70 C28 58, 66 86, 118 68 S154 62, 175 72'/%3E%3Cpath d='M-10 98 C45 112, 85 82, 130 96 S162 106, 175 94'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 240px 180px;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      line-height: 1.12;
+      margin: 0;
+      color: var(--anthracite);
+    }
+
+    p {
+      margin: 0;
+      color: var(--text-muted);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img, svg, iframe {
+      max-width: 100%;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 14px 26px;
+      border-radius: 999px;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background-color: var(--forest);
+      color: var(--bg-card);
+      box-shadow: 0 8px 20px rgba(31, 58, 46, 0.2);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--forest-mid);
+      box-shadow: 0 12px 26px rgba(31, 58, 46, 0.26);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--anthracite);
+      border-color: var(--oak);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--oak);
+      color: var(--bg-card);
+    }
+
+    .btn-compact {
+      padding: 10px 18px;
+      font-size: 0.875rem;
+    }
+
+    /* Header (Critical horizontal flex layout) */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(246, 241, 232, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(216, 204, 186, 0.7);
+      width: 100%;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      color: var(--anthracite);
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background-color: var(--forest);
+      color: var(--oak-pale);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.05;
+    }
+
+    .brand-sub {
+      font-family: var(--font-body);
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--oak);
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--anthracite);
+      font-size: 0.92rem;
+      font-weight: 600;
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--oak);
+      transition: width 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--forest);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background-color: var(--bg-card);
+      color: var(--anthracite);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .mobile-drawer {
+      display: none;
+      background-color: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px 24px;
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-drawer ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 12px 4px;
+      font-weight: 600;
+      color: var(--anthracite);
+      text-decoration: none;
+      border-bottom: 1px solid var(--bg-sand);
+    }
+
+    /* Hero (Critical 2-column grid) */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, var(--bg-beige) 0%, var(--bg-sand) 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px 76px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-deco-tools {
+      position: absolute;
+      right: 4%;
+      bottom: 14px;
+      opacity: 0.11;
+      pointer-events: none;
+      z-index: 1;
+      color: var(--forest);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--oak);
+      margin-bottom: 20px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 1.5px;
+      background-color: var(--oak);
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 7vw, 4.9rem);
+      letter-spacing: -0.02em;
+      line-height: 1.02;
+      margin-bottom: 24px;
+      color: var(--anthracite);
+    }
+
+    .hero-title .accent-word {
+      color: var(--forest);
+      font-style: italic;
+      display: inline-block;
+      position: relative;
+    }
+
+    .hero-title .accent-word::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 4px;
+      height: 6px;
+      background-color: rgba(184, 135, 90, 0.35);
+      border-radius: 3px;
+      z-index: -1;
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      max-width: 52ch;
+      margin-bottom: 34px;
+      color: var(--text-muted);
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .hero-meta-line {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 28px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .hero-meta-line svg {
+      color: var(--oak);
+      flex-shrink: 0;
+    }
+
+    /* Photo placeholder component */
+    .photo-placeholder {
+      position: relative;
+      border-radius: var(--radius-lg);
+      border: 1.5px solid var(--oak-pale);
+      background:
+        radial-gradient(circle at 20% 20%, rgba(184, 135, 90, 0.22), transparent 55%),
+        radial-gradient(circle at 85% 80%, rgba(31, 58, 46, 0.16), transparent 55%),
+        linear-gradient(145deg, #f3ebde 0%, #e4d6c1 100%);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 24px;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .photo-placeholder::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border-radius: calc(var(--radius-lg) - 10px);
+      border: 1px dashed rgba(140, 90, 50, 0.38);
+      pointer-events: none;
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--oak-light);
+    }
+
+    .photo-placeholder .cam-badge {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background-color: rgba(252, 250, 246, 0.85);
+      border: 1px solid var(--oak-pale);
+      display: grid;
+      place-items: center;
+      color: var(--forest);
+      transition: transform 0.35s ease, background-color 0.35s ease;
+    }
+
+    .photo-placeholder:hover .cam-badge {
+      transform: scale(1.06);
+      background-color: var(--forest);
+      color: var(--bg-card);
+    }
+
+    .photo-placeholder span {
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--anthracite);
+      position: relative;
+      z-index: 1;
+    }
+
+    .photo-placeholder small {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--oak);
+      font-weight: 700;
+    }
+
+    .ratio-3-4 {
+      aspect-ratio: 3 / 4;
+      width: 100%;
+    }
+
+    .ratio-4-3 {
+      aspect-ratio: 4 / 3;
+      width: 100%;
+    }
+
+    .ratio-1-1 {
+      aspect-ratio: 1 / 1;
+      width: 100%;
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-visual-tag {
+      position: absolute;
+      left: -14px;
+      bottom: 28px;
+      background-color: var(--forest);
+      color: var(--bg-card);
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 12px 26px rgba(31, 58, 46, 0.22);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      z-index: 3;
+    }
+
+    /* Dovetail dividers */
+    .dovetail-divider {
+      width: 100%;
+      line-height: 0;
+      overflow: hidden;
+    }
+
+    .dovetail-divider svg {
+      display: block;
+      width: 100%;
+      height: 22px;
+    }
+
+    /* Sections */
+    .section {
+      padding: 88px 0;
+      position: relative;
+    }
+
+    .section-sand {
+      background-color: var(--bg-sand);
+    }
+
+    .section-forest {
+      background-color: var(--forest);
+      color: var(--bg-card);
+    }
+
+    .section-forest h2,
+    .section-forest h3 {
+      color: var(--bg-card);
+    }
+
+    .section-forest p {
+      color: rgba(246, 241, 232, 0.82);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 52px;
+    }
+
+    .section-header.centered {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-variant: small-caps;
+      color: var(--oak);
+      margin-bottom: 12px;
+    }
+
+    .section-forest .section-label {
+      color: var(--oak-pale);
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      letter-spacing: -0.015em;
+      margin-bottom: 16px;
+    }
+
+    .section-title .u-accent {
+      border-bottom: 3px solid var(--oak-light);
+      padding-bottom: 2px;
+    }
+
+    .section-lead {
+      font-size: 1.05rem;
+    }
+
+    /* Services grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .service-card::after {
+      content: "";
+      position: absolute;
+      right: -18px;
+      bottom: -18px;
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 10px solid rgba(140, 90, 50, 0.055);
+      pointer-events: none;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--oak-light);
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background-color: var(--bg-sand);
+      color: var(--forest);
+      display: grid;
+      place-items: center;
+      margin-bottom: 22px;
+      border: 1px solid var(--oak-pale);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .service-card:hover .service-icon {
+      background-color: var(--forest);
+      color: var(--oak-pale);
+    }
+
+    .service-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      font-size: 0.95rem;
+    }
+
+    /* Pricing */
+    .pricing-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .price-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px 28px;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .price-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--oak);
+    }
+
+    .price-info h3 {
+      font-size: 1.22rem;
+      margin-bottom: 6px;
+    }
+
+    .price-info p {
+      font-size: 0.9rem;
+    }
+
+    .price-value {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      color: var(--forest);
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background-color: var(--bg-sand);
+      border: 1px solid var(--oak-pale);
+    }
+
+    .pricing-note {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* Why Us */
+    .why-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 52px;
+      align-items: center;
+    }
+
+    .why-points {
+      display: grid;
+      gap: 22px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 22px 24px;
+      background-color: rgba(252, 250, 246, 0.06);
+      border: 1px solid rgba(223, 208, 188, 0.22);
+      border-radius: var(--radius-md);
+      transition: background-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .why-item:hover {
+      background-color: rgba(252, 250, 246, 0.11);
+      transform: translateX(4px);
+    }
+
+    .why-num {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      color: var(--oak-pale);
+      line-height: 1;
+      padding-top: 3px;
+      flex-shrink: 0;
+      min-width: 28px;
+    }
+
+    .why-item h3 {
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+
+    .why-item p {
+      font-size: 0.94rem;
+    }
+
+    .gallery-strip {
+      margin-top: 52px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .section-forest .photo-placeholder {
+      background:
+        radial-gradient(circle at 20% 20%, rgba(184, 135, 90, 0.24), transparent 55%),
+        linear-gradient(145deg, #274839 0%, #1a3127 100%);
+      border-color: rgba(223, 208, 188, 0.3);
+    }
+
+    .section-forest .photo-placeholder::before {
+      border-color: rgba(223, 208, 188, 0.28);
+    }
+
+    .section-forest .photo-placeholder span {
+      color: var(--bg-card);
+    }
+
+    .section-forest .photo-placeholder small {
+      color: var(--oak-pale);
+    }
+
+    /* Reviews */
+    .demo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--bg-sand);
+      border: 1px solid var(--oak-pale);
+      color: var(--oak);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .review-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .quote-mark {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      line-height: 0.6;
+      color: var(--oak-light);
+      margin-bottom: 8px;
+    }
+
+    .review-text {
+      font-size: 0.98rem;
+      color: var(--anthracite);
+      font-style: italic;
+    }
+
+    .review-author {
+      border-top: 1px solid var(--bg-sand);
+      padding-top: 14px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--forest);
+    }
+
+    .review-author span {
+      display: block;
+      font-weight: 500;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 36px;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .contact-items {
+      display: grid;
+      gap: 22px;
+    }
+
+    .contact-row {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background-color: var(--bg-sand);
+      color: var(--forest);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      border: 1px solid var(--oak-pale);
+    }
+
+    .contact-row small {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-weight: 700;
+      color: var(--oak);
+      margin-bottom: 3px;
+    }
+
+    .contact-row strong,
+    .contact-row a {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--anthracite);
+      word-break: break-word;
+    }
+
+    .contact-row a:hover {
+      color: var(--forest);
+      text-decoration: underline;
+    }
+
+    .map-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .map-frame {
+      width: 100%;
+      min-height: 360px;
+      flex: 1;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background-color: var(--bg-card);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--anthracite);
+      color: rgba(246, 241, 232, 0.78);
+      padding: 46px 0 34px;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      border-bottom: 1px solid rgba(223, 208, 188, 0.16);
+      padding-bottom: 24px;
+      margin-bottom: 20px;
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--bg-card);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .footer-links a {
+      color: rgba(246, 241, 232, 0.8);
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--oak-pale);
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: rgba(246, 241, 232, 0.56);
+    }
+
+    /* Mobile sticky call button */
+    .sticky-call-mobile {
+      display: none;
+      position: fixed;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      z-index: 90;
+    }
+
+    .sticky-call-mobile .btn {
+      width: 100%;
+      box-shadow: 0 14px 30px rgba(31, 58, 46, 0.35);
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .services-grid,
+      .reviews-grid,
+      .gallery-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .why-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .pricing-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        padding: 14px 18px;
+        gap: 12px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .header-actions .btn-compact {
+        padding: 9px 14px;
+        font-size: 0.82rem;
+      }
+
+      .brand {
+        font-size: 1rem;
+      }
+
+      .brand-mark {
+        width: 30px;
+        height: 30px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 40px 20px 56px;
+      }
+
+      .hero-visual-tag {
+        left: 12px;
+        bottom: 14px;
+      }
+
+      .section {
+        padding: 64px 0;
+      }
+
+      .services-grid,
+      .reviews-grid,
+      .gallery-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .price-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .sticky-call-mobile {
+        display: block;
+      }
+
+      .site-footer {
+        padding-bottom: 92px;
+      }
+
+      .hero-deco-tools {
+        display: none;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="John Space&amp;Wood Paweł Gaj — strona główna">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 20h18"/>
+            <path d="M5 20V8l7-5 7 5v12"/>
+            <path d="M9 20v-7h6v7"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span>John Space&amp;Wood</span>
+          <span class="brand-sub">Paweł Gaj</span>
+        </span>
+      </a>
+
+      <nav aria-label="Główna nawigacja">
+        <ul class="nav-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#kontakt" class="btn btn-primary btn-compact">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Zadzwoń
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul>
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero-section wood-pattern">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">Stolarstwo &amp; Budownictwo &middot; Stara Wiśniewka</div>
+          <h1 class="hero-title">
+            Drewno i solidna <span class="accent-word">budowa</span> na lata
+          </h1>
+          <p class="hero-desc">
+            John Space&amp;Wood Paweł Gaj — rzemieślnicze stolarstwo oraz rzetelne roboty budowlane dla domów i przestrzeni użytkowych w Starej Wiśniewce i okolicach.
+          </p>
+          <div class="hero-buttons">
+            <a href="#kontakt" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
+          </div>
+          <div class="hero-meta-line">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Stara Wiśniewka 57, 77-411 Stara Wiśniewka</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-placeholder ratio-3-4" role="img" aria-label="Miejsce na Twoje zdjęcie — realizacja stolarska">
+            <div class="cam-badge" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <span>Miejsce na Twoje zdjęcie</span>
+            <small>Stolarstwo &middot; Realizacja</small>
+          </div>
+          <div class="hero-visual-tag">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+            </svg>
+            <span>Rzemiosło &amp; budownictwo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Line-art hand plane, chisel and saw -->
+      <svg class="hero-deco-tools" width="280" height="90" viewBox="0 0 280 90" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <!-- Hand saw -->
+        <path d="M10 38h100l-12 22h-7l-4-6-4 6-4-6-4 6-4-6-4 6-4-6-4 6-4-6-4 6-4-6-4 6-4-6-4 6-4-6-4 6H24L10 38z"/>
+        <path d="M10 38c-6 0-8 22 4 22"/>
+        <!-- Chisel -->
+        <path d="M140 22h28l8 5v6l-8 5h-28v-16z"/>
+        <path d="M176 30h40l8-3v6l-8-3"/>
+        <!-- Hand plane (heblarka) -->
+        <rect x="196" y="60" width="70" height="16" rx="2"/>
+        <path d="M214 60l10-22h10l-10 22"/>
+        <path d="M248 60c4-10 10-12 14-8"/>
+      </svg>
+    </section>
+
+    <!-- Dovetail divider: beige -> sand/card -->
+    <div class="dovetail-divider" style="background: var(--bg-sand);" aria-hidden="true">
+      <svg viewBox="0 0 240 22" preserveAspectRatio="none">
+        <path d="M0 0h240v4l-14 18h-20L192 4h-24l-14 18h-20L120 4H96L82 22H62L48 4H24L10 22H0V0z" fill="#f6f1e8" opacity="0.55"/>
+        <path d="M0 0h24l12 20h18L66 0h36l12 20h18L144 0h36l12 20h18L222 0h18" fill="none" stroke="#8c5a32" stroke-opacity="0.28" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <!-- Services -->
+    <section class="section" id="uslugi">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Zakres prac</span>
+          <h2 class="section-title">Usługi <span class="u-accent">stolarskie</span> i budowlane</h2>
+          <p class="section-lead">Łączymy precyzję pracy w drewnie z praktycznym doświadczeniem w pracach budowlanych i wykończeniowych.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <!-- Saw line art -->
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 8h18l-2 9h-2l-2-3-2 3-2-3-2 3-2-3-2 3H5L3 8z"/>
+                <path d="M3 8C1.5 11 2 17 5 17"/>
+              </svg>
+            </div>
+            <h3>Meble na wymiar</h3>
+            <p>Zabudowy kuchenne, szafy wnękowe, regały i stoły dopasowane dokładnie do wymiarów oraz charakteru wnętrza.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <!-- Chisel line art -->
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="9" width="8" height="6" rx="1"/>
+                <path d="M11 11h8l2 1-2 1h-8"/>
+              </svg>
+            </div>
+            <h3>Schody i elementy drewniane</h3>
+            <p>Wykonanie oraz montaż schodów, balustrad, parapetów i okładzin z litego drewna oraz materiałów drewnopochodnych.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <!-- Plane (heblarka) line art -->
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="13" width="20" height="6" rx="1.5"/>
+                <path d="M8 13l4-7h3l-3 7"/>
+                <path d="M18 13c1-2.5 2-4 3-3"/>
+              </svg>
+            </div>
+            <h3>Konstrukcje drewniane</h3>
+            <p>Tarasy, pergole, wiaty, zadaszenia i altany ogrodowe budowane z myślą o trwałości oraz estetyce otoczenia domu.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5L12 3l9 7.5"/>
+                <path d="M5 10v10h14V10"/>
+                <path d="M9 20v-6h6v6"/>
+              </svg>
+            </div>
+            <h3>Roboty budowlane i remonty</h3>
+            <p>Prace ogólnobudowlane, modernizacje pomieszczeń, ścianki działowe oraz przygotowanie przestrzeni pod dalsze wykończenie.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                <path d="M3 12h18"/>
+                <path d="M12 4v8"/>
+                <path d="M8 12v8"/>
+                <path d="M16 12v8"/>
+              </svg>
+            </div>
+            <h3>Zabudowy GK i wykończenia</h3>
+            <p>Sufity podwieszane, zabudowy poddaszy, układanie paneli, desek podłogowych oraz listew przypodłogowych.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3>Naprawy i renowacje</h3>
+            <p>Renowacja drewnianych drzwi, schodów, mebli oraz drobne prace naprawcze i montażowe w domu i firmie.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dovetail divider -->
+    <div class="dovetail-divider" style="background: var(--bg-sand);" aria-hidden="true">
+      <svg viewBox="0 0 240 22" preserveAspectRatio="none">
+        <path d="M0 0h24l12 20h18L66 0h36l12 20h18L144 0h36l12 20h18L222 0h18" fill="#f6f1e8"/>
+        <path d="M0 0h24l12 20h18L66 0h36l12 20h18L144 0h36l12 20h18L222 0h18" fill="none" stroke="#8c5a32" stroke-opacity="0.32" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <!-- Pricing -->
+    <section class="section section-sand wood-pattern" id="cennik">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-label">Orientacyjny kosztorys</span>
+          <h2 class="section-title">Przykładowy <span class="u-accent">cennik</span></h2>
+          <p class="section-lead">Koszt realizacji zależy od zakresu prac, wybranych materiałów i warunków montażu. Poniżej przedstawiamy typowe stawki wyjściowe.</p>
+        </div>
+
+        <div class="pricing-list">
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Montaż paneli / deski podłogowej</h3>
+              <p>Przygotowanie podłoża i precyzyjne ułożenie (za m&sup2;)</p>
+            </div>
+            <div class="price-value">od 45 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Zabudowa z płyt GK</h3>
+              <p>Ścianki działowe, sufity lub zabudowa poddasza (za m&sup2;)</p>
+            </div>
+            <div class="price-value">od 110 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Montaż drzwi wewnętrznych</h3>
+              <p>Osadzenie ościeżnicy, skrzydła i regulacja (za komplet)</p>
+            </div>
+            <div class="price-value">od 320 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Taras drewniany</h3>
+              <p>Wykonanie konstrukcji nośnej i ułożenie desek (za m&sup2;)</p>
+            </div>
+            <div class="price-value">od 380 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Szafa lub zabudowa na wymiar</h3>
+              <p>Projekt, wykonanie i montaż w wybranym wykończeniu (za mb)</p>
+            </div>
+            <div class="price-value">od 1 600 zł</div>
+          </div>
+
+          <div class="price-card reveal">
+            <div class="price-info">
+              <h3>Roboty remontowo-budowlane</h3>
+              <p>Indywidualny zakres prac ogólnobudowlanych i montażowych</p>
+            </div>
+            <div class="price-value">od 250 zł</div>
+          </div>
+        </div>
+
+        <p class="pricing-note reveal">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+      </div>
+    </section>
+
+    <!-- Dovetail divider into Forest -->
+    <div class="dovetail-divider" style="background: var(--forest);" aria-hidden="true">
+      <svg viewBox="0 0 240 22" preserveAspectRatio="none">
+        <path d="M0 0h24l12 20h18L66 0h36l12 20h18L144 0h36l12 20h18L222 0h18" fill="#ede4d4"/>
+        <path d="M0 0h24l12 20h18L66 0h36l12 20h18L144 0h36l12 20h18L222 0h18" fill="none" stroke="#b8875a" stroke-opacity="0.5" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <!-- Why Us -->
+    <section class="section section-forest" id="dlaczego-my">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Standard pracy</span>
+          <h2 class="section-title">Dlaczego <span class="u-accent">John Space&amp;Wood</span>?</h2>
+          <p class="section-lead">Każde zlecenie traktujemy jako wizytówkę naszej pracy — od pierwszego pomiaru po staranne wykończenie detalu.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="photo-placeholder ratio-4-3 reveal" role="img" aria-label="Miejsce na Twoje zdjęcie — warsztat lub realizacja">
+            <div class="cam-badge" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <span>Miejsce na Twoje zdjęcie</span>
+            <small>Warsztat &amp; Detale</small>
+          </div>
+
+          <div class="why-points">
+            <div class="why-item reveal">
+              <div class="why-num">01</div>
+              <div>
+                <h3>Dokładność i dbałość o detal</h3>
+                <p>Zwracamy uwagę na dopasowanie łączeń, równość płaszczyzn oraz estetyczne wykończenie każdej powierzchni.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <div class="why-num">02</div>
+              <div>
+                <h3>Indywidualne podejście</h3>
+                <p>Rozmawiamy o potrzebach, budżecie i możliwościach technicznych, aby zaproponować praktyczne i trwałe rozwiązania.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <div class="why-num">03</div>
+              <div>
+                <h3>Stolarstwo i budownictwo w jednym miejscu</h3>
+                <p>Łączymy prace konstrukcyjne, remontowe i stolarskie, co ułatwia sprawną realizację całego projektu.</p>
+              </div>
+            </div>
+
+            <div class="why-item reveal">
+              <div class="why-num">04</div>
+              <div>
+                <h3>Lokalny wykonawca</h3>
+                <p>Działamy ze Starej Wiśniewki — zapewniamy bezpośredni kontakt oraz jasne ustalenia przed rozpoczęciem prac.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery placeholders -->
+        <div class="gallery-strip">
+          <div class="photo-placeholder ratio-1-1 reveal" role="img" aria-label="Miejsce na Twoje zdjęcie — meble na wymiar">
+            <div class="cam-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <span>Miejsce na Twoje zdjęcie</span>
+            <small>Meble na wymiar</small>
+          </div>
+
+          <div class="photo-placeholder ratio-1-1 reveal" role="img" aria-label="Miejsce na Twoje zdjęcie — konstrukcja drewniana">
+            <div class="cam-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <span>Miejsce na Twoje zdjęcie</span>
+            <small>Konstrukcje z drewna</small>
+          </div>
+
+          <div class="photo-placeholder ratio-1-1 reveal" role="img" aria-label="Miejsce na Twoje zdjęcie — wykończenie wnętrz">
+            <div class="cam-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <span>Miejsce na Twoje zdjęcie</span>
+            <small>Prace budowlane</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dovetail divider out of Forest -->
+    <div class="dovetail-divider" style="background: var(--bg-beige);" aria-hidden="true">
+      <svg viewBox="0 0 240 22" preserveAspectRatio="none">
+        <path d="M0 0h24l12 20h18L66 0h36l12 20h18L144 0h36l12 20h18L222 0h18" fill="#1f3a2e"/>
+        <path d="M0 0h24l12 20h18L66 0h36l12 20h18L144 0h36l12 20h18L222 0h18" fill="none" stroke="#8c5a32" stroke-opacity="0.32" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <!-- Reviews (Demo marked, no scores/averages/counts) -->
+    <section class="section" id="opinie">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <div class="demo-badge">Przykładowe opinie (wersja demonstracyjna)</div>
+          <h2 class="section-title">Co mówią <span class="u-accent">klienci</span></h2>
+          <p class="section-lead">Poniższe wpisy mają charakter demonstracyjny i prezentują docelowy układ sekcji z opiniami.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="review-text">Wszystkie elementy zabudowy zostały dopasowane bardzo starannie. Dobry kontakt na każdym etapie prac i porządek po zakończeniu montażu.</p>
+            </div>
+            <div class="review-author">
+              Marek K.
+              <span>Przykładowy wpis</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="review-text">Zleciliśmy wykonanie prac wykończeniowych oraz montaż drzwi. Wszystko zostało dokładnie omówione i solidnie zrealizowane.</p>
+            </div>
+            <div class="review-author">
+              Anna W.
+              <span>Przykładowy wpis</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="review-text">Fachowe podejście do drewna i konstrukcji tarasu. Konkretne ustalenia, przejrzysty zakres prac i estetyczny efekt końcowy.</p>
+            </div>
+            <div class="review-author">
+              Tomasz N.
+              <span>Przykładowy wpis</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dovetail divider -->
+    <div class="dovetail-divider" style="background: var(--bg-sand);" aria-hidden="true">
+      <svg viewBox="0 0 240 22" preserveAspectRatio="none">
+        <path d="M0 0h24l12 20h18L66 0h36l12 20h18L144 0h36l12 20h18L222 0h18" fill="#f6f1e8"/>
+        <path d="M0 0h24l12 20h18L66 0h36l12 20h18L144 0h36l12 20h18L222 0h18" fill="none" stroke="#8c5a32" stroke-opacity="0.32" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <!-- Contact -->
+    <section class="section section-sand wood-pattern" id="kontakt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Porozmawiajmy o projekcie</span>
+          <h2 class="section-title">Kontakt i <span class="u-accent">dojazd</span></h2>
+          <p class="section-lead">Chcesz omówić zlecenie stolarskie lub roboty budowlane? Napisz wiadomość lub umów się na rozmowę telefoniczną.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-items">
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <small>Telefon</small>
+                  <strong>Kontakt telefoniczny</strong>
+                  <p style="font-size: 0.85rem; margin-top: 2px;">Napisz przez e-mail, aby ustalić szczegóły rozmowy.</p>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="m22 7-10 7L2 7"/>
+                  </svg>
+                </div>
+                <div>
+                  <small>E-mail</small>
+                  <a href="mailto:gajpawel9101@gmail.com">gajpawel9101@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <small>Adres firmy</small>
+                  <strong>Stara Wiśniewka 57<br>77-411 Stara Wiśniewka</strong>
+                </div>
+              </div>
+            </div>
+
+            <a href="mailto:gajpawel9101@gmail.com" class="btn btn-primary" style="width: 100%;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-10 7L2 7"/>
+              </svg>
+              Napisz wiadomość e-mail
+            </a>
+          </div>
+
+          <div class="map-wrapper reveal">
+            <div class="map-frame">
+              <iframe
+                title="Mapa dojazdu — John Space&amp;Wood Paweł Gaj, Stara Wiśniewka 57"
+                src="https://www.google.com/maps?q=Stara%20Wi%C5%9Bniewka%2057%2C%2077-411%20Stara%20Wi%C5%9Bniewka%2C%20Stara%20Wi%C5%9Bniewka&output=embed"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <div>
+              <a href="https://www.google.com/maps/search/?api=1&query=Stara%20Wi%C5%9Bniewka%2057%2C%2077-411%20Stara%20Wi%C5%9Bniewka%2C%20Stara%20Wi%C5%9Bniewka" target="_blank" rel="noopener" class="btn btn-secondary">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+                Otwórz w Mapach Google
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">John Space&amp;Wood Paweł Gaj</div>
+          <div style="margin-top: 4px; font-size: 0.85rem;">Stolarstwo i roboty budowlane &middot; Stara Wiśniewka 57, 77-411 Stara Wiśniewka</div>
+        </div>
+        <div class="footer-links">
+          <a href="#uslugi">Usługi</a>
+          <a href="#cennik">Cennik</a>
+          <a href="#dlaczego-my">Dlaczego my</a>
+          <a href="#opinie">Opinie</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 John Space&amp;Wood Paweł Gaj</span>
+        <span>gajpawel9101@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile button -->
+  <div class="sticky-call-mobile">
+    <a href="#kontakt" class="btn btn-primary">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Zadzwoń teraz
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('menuToggle');
+      var drawer = document.getElementById('mobileDrawer');
+
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var isOpen = drawer.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+
+        drawer.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && reveals.length) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        reveals.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        reveals.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
