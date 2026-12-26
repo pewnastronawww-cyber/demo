@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Ney Usługi Budowlane | Remonty i Wykończenia Gdańsk</title>
+    <meta name="description" content="Profesjonalne usługi budowlane i remontowe w Gdańsku. Kompleksowe wykończenia wnętrz, remonty mieszkań i domów. Solidne wykonanie i indywidualne podejście.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --bg-main: #141619;
+            --bg-card: #1E2228;
+            --bg-card-hover: #262B33;
+            --bg-light: #2A2F38;
+            --accent: #D96B00;
+            --accent-hover: #F57C00;
+            --accent-glow: rgba(217, 107, 0, 0.25);
+            --text-main: #F8FAFC;
+            --text-muted: #94A3B8;
+            --text-dim: #64748B;
+            --border-color: rgba(255, 255, 255, 0.08);
+            --border-accent: rgba(217, 107, 0, 0.4);
+            --font-head: 'Barlow Condensed', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            font-family: var(--font-body);
+            font-size: 16px;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        body {
+            overflow-x: hidden;
+            width: 100%;
+            position: relative;
+        }
+
+        /* Tło z techniczną siatką */
+        .blueprint-bg {
+            background-image: 
+                linear-gradient(rgba(217, 107, 0, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(217, 107, 0, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        /* Paski ostrzegawcze - akcent dekoracyjny */
+        .hazard-stripe {
+            height: 4px;
+            width: 100%;
+            background: repeating-linear-gradient(
+                -45deg,
+                var(--accent),
+                var(--accent) 12px,
+                #141619 12px,
+                #141619 24px
+            );
+        }
+
+        /* Header & Nav */
+        .header-wrapper {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(20, 22, 25, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 18px 24px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        .logo-icon {
+            width: 38px;
+            height: 38px;
+            background: var(--accent);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+        }
+
+        .logo-text {
+            font-family: var(--font-head);
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            line-height: 1.1;
+        }
+
+        .logo-sub {
+            display: block;
+            font-size: 0.7rem;
+            font-family: var(--font-body);
+            color: var(--accent);
+            letter-spacing: 1.5px;
+            font-weight: 600;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.25s ease;
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: var(--text-main);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.25s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .btn-header {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--accent);
+            color: #ffffff;
+            padding: 10px 20px;
+            border-radius: var(--radius-sm);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.25s ease;
+            border: 1px solid transparent;
+            box-shadow: 0 4px 14px var(--accent-glow);
+            white-space: nowrap;
+        }
+
+        .btn-header:hover {
+            background: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        /* Hamburger Toggle */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            color: var(--text-main);
+        }
+
+        /* Common Buttons */
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: var(--accent);
+            color: #ffffff;
+            padding: 14px 28px;
+            border-radius: var(--radius-sm);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.25s ease;
+            border: 1px solid var(--accent);
+            box-shadow: 0 6px 20px var(--accent-glow);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            border-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-main);
+            padding: 14px 28px;
+            border-radius: var(--radius-sm);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.25s ease;
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--text-muted);
+            transform: translateY(-2px);
+        }
+
+        /* Layout Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 24px;
+        }
+
+        .section-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: var(--font-head);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .section-tag::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: var(--accent);
+            border-radius: 2px;
+        }
+
+        .section-title {
+            font-family: var(--font-head);
+            font-size: clamp(2rem, 4vw, 3rem);
+            line-height: 1.1;
+            font-weight: 700;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .section-subtitle {
+            color: var(--text-muted);
+            max-width: 600px;
+            font-size: 1.05rem;
+            margin-bottom: 48px;
+        }
+
+        /* HERO SECTION */
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 48px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 64px 24px 80px 24px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(217, 107, 0, 0.12);
+            border: 1px solid var(--border-accent);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: var(--accent);
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .hero-title {
+            font-family: var(--font-head);
+            font-size: clamp(2.6rem, 5.5vw, 4.8rem);
+            line-height: 1.05;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+            letter-spacing: 0.5px;
+        }
+
+        .hero-title .accent {
+            color: var(--accent);
+            font-style: italic;
+        }
+
+        .hero-desc {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 36px;
+            max-width: 540px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* Photo Placeholders */
+        .photo-placeholder {
+            background: linear-gradient(145deg, var(--bg-card), var(--bg-light));
+            border: 2px dashed rgba(255, 255, 255, 0.15);
+            border-radius: var(--radius-md);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 32px;
+            text-align: center;
+            min-height: 420px;
+            transition: border-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .photo-placeholder::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: radial-gradient(rgba(217, 107, 0, 0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+            pointer-events: none;
+        }
+
+        .photo-placeholder:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+
+        .placeholder-icon {
+            width: 64px;
+            height: 64px;
+            background: rgba(217, 107, 0, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            margin-bottom: 16px;
+            border: 1px solid var(--border-accent);
+        }
+
+        .placeholder-text {
+            font-family: var(--font-head);
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+        }
+
+        .placeholder-subtext {
+            font-size: 0.85rem;
+            color: var(--text-dim);
+            margin-top: 4px;
+        }
+
+        /* USŁUGI SECTION */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        .service-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 32px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 0;
+            background: var(--accent);
+            transition: height 0.3s ease;
+        }
+
+        .service-card:hover {
+            background: var(--bg-card-hover);
+            transform: translateY(-4px);
+            border-color: rgba(255, 255, 255, 0.15);
+        }
+
+        .service-card:hover::before {
+            height: 100%;
+        }
+
+        .service-icon {
+            width: 52px;
+            height: 52px;
+            background: rgba(217, 107, 0, 0.1);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            margin-bottom: 20px;
+            border: 1px solid var(--border-accent);
+        }
+
+        .service-title {
+            font-family: var(--font-head);
+            font-size: 1.4rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+        }
+
+        .service-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* CENNIK SECTION */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .pricing-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 24px 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            transition: border-color 0.25s ease;
+        }
+
+        .pricing-card:hover {
+            border-color: var(--border-accent);
+        }
+
+        .pricing-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pricing-name {
+            font-family: var(--font-head);
+            font-size: 1.25rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .pricing-unit {
+            font-size: 0.85rem;
+            color: var(--text-dim);
+        }
+
+        .pricing-price {
+            font-family: var(--font-head);
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--accent);
+            white-space: nowrap;
+        }
+
+        .pricing-note {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-sm);
+            padding: 16px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-top: 24px;
+        }
+
+        /* DLACZEGO MY SECTION */
+        .why-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .why-list {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .why-item {
+            display: flex;
+            gap: 20px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            padding: 24px;
+            border-radius: var(--radius-md);
+        }
+
+        .why-num {
+            font-family: var(--font-head);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent);
+            line-height: 1;
+        }
+
+        .why-title {
+            font-family: var(--font-head);
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .why-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* OPINIE SECTION */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .review-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .review-quote-mark {
+            font-family: var(--font-head);
+            font-size: 4rem;
+            color: var(--accent);
+            opacity: 0.3;
+            line-height: 1;
+            position: absolute;
+            top: 12px;
+            right: 20px;
+        }
+
+        .review-text {
+            color: var(--text-muted);
+            font-style: italic;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+            font-size: 0.95rem;
+        }
+
+        .review-author {
+            font-family: var(--font-head);
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-main);
+            border-top: 1px solid var(--border-color);
+            padding-top: 14px;
+        }
+
+        .review-location {
+            font-size: 0.8rem;
+            color: var(--accent);
+            font-family: var(--font-body);
+            font-style: normal;
+        }
+
+        /* KONTAKT SECTION */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .contact-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            transition: border-color 0.25s ease;
+        }
+
+        .contact-box:hover {
+            border-color: var(--border-accent);
+        }
+
+        .contact-box-icon {
+            width: 52px;
+            height: 52px;
+            background: rgba(217, 107, 0, 0.1);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            flex-shrink: 0;
+            border: 1px solid var(--border-accent);
+        }
+
+        .contact-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: var(--text-dim);
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .contact-value {
+            font-family: var(--font-head);
+            font-size: 1.3rem;
+            color: var(--text-main);
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        .contact-value:hover {
+            color: var(--accent);
+        }
+
+        .map-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .map-container {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            height: 340px;
+            width: 100%;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            filter: grayscale(0.8) invert(0.9) contrast(1.2);
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0D0E10;
+            border-top: 1px solid var(--border-color);
+            padding: 40px 24px;
+            text-align: center;
+            color: var(--text-dim);
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+
+        /* MOBILE STICKY BAR */
+        .mobile-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(20, 22, 25, 0.96);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid var(--border-accent);
+            padding: 12px 16px;
+            z-index: 999;
+        }
+
+        .mobile-bar .btn-primary {
+            width: 100%;
+            padding: 12px;
+            font-size: 0.95rem;
+        }
+
+        /* RESPONSIVE MEDIA QUERIES */
+        @media (max-width: 992px) {
+            .why-wrapper,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-wrapper {
+                position: sticky;
+            }
+
+            header {
+                padding: 14px 20px;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 67px;
+                left: 0;
+                right: 0;
+                background: #141619;
+                border-bottom: 1px solid var(--border-color);
+                flex-direction: column;
+                padding: 24px;
+                gap: 20px;
+                transform: translateY(-150%);
+                transition: transform 0.3s ease;
+                z-index: 999;
+            }
+
+            .nav-menu.active {
+                transform: translateY(0);
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .btn-header {
+                display: none;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                padding: 40px 20px;
+                text-align: center;
+            }
+
+            .hero-desc {
+                margin: 0 auto 28px auto;
+            }
+
+            .hero-actions {
+                justify-content: center;
+            }
+
+            .photo-placeholder {
+                min-height: 300px;
+            }
+
+            .container {
+                padding: 50px 20px;
+            }
+
+            .mobile-bar {
+                display: block;
+            }
+
+            body {
+                padding-bottom: 60px;
+            }
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body class="blueprint-bg">
+
+    <div class="hazard-stripe"></div>
+
+    <!-- HEADER / NAV -->
+    <div class="header-wrapper">
+        <header>
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <!-- Inline SVG: Kask budowlany -->
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 15V6a2 2 0 0 1 2-2h0a2 2 0 0 1 2 2v9"/><path d="M4 15a8 8 0 0 1 16 0"/></svg>
+                </div>
+                <div>
+                    <span class="logo-text">Daniel Ney</span>
+                    <span class="logo-sub">USŁUGI BUDOWLANE</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Otwórz menu">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+                <li><a href="#cennik" class="nav-link">Cennik</a></li>
+                <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+                <li><a href="#opinie" class="nav-link">Opinie</a></li>
+                <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+            </ul>
+
+            <a href="tel:666614717" class="btn-header">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                666 614 717
+            </a>
+        </header>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero-grid">
+        <div class="hero-left">
+            <div class="hero-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Budownictwo & Remonty • Gdańsk
+            </div>
+            <h1 class="hero-title">Solidne wykończenia i <span class="accent">remonty</span> bez kompromisów</h1>
+            <p class="hero-desc">Kompleksowe usługi budowlano-remontowe w Gdańsku. Dbamy o dokładność rzemiosła, czystość na budowie i niezawodne wykonanie na każdym etapie prac.</p>
+            <div class="hero-actions">
+                <a href="tel:666614717" class="btn-primary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Zadzwoń teraz
+                </a>
+                <a href="#uslugi" class="btn-secondary">Poznaj ofertę</a>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="photo-placeholder">
+                <div class="placeholder-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                </div>
+                <div class="placeholder-text">Miejsce na Twoje zdjęcie</div>
+                <div class="placeholder-subtext">Przykładowa realizacja / wizualizacja</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- USŁUGI SECTION -->
+    <section id="uslugi" class="container">
+        <div class="section-tag">Nasza specjalizacja</div>
+        <h2 class="section-title">Co możemy dla Ciebie wykonać</h2>
+        <p class="section-subtitle">Oferujemy szeroki zakres prac budowlanych i wykończeniowych z zachowaniem najwyższych standardów technicznych.</p>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <!-- Kielnia / Remonty -->
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                </div>
+                <h3 class="service-title">Remonty Kompleksowe</h3>
+                <p class="service-desc">Pełne modernizacje mieszkań, domów i lokali użytkowych od stanu surowego lub deweloperskiego pod klucz.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <!-- Glazura / Cegła -->
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v6M15 9v6M9 15v6"/></svg>
+                </div>
+                <h3 class="service-title">Układanie Glazury i Terakoty</h3>
+                <p class="service-desc">Precyzyjne układanie płytek wielkoformatowych, gresu, glazury i mozaiki z dbałością o idealne linie i spoiny.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <!-- Pędzel / Malowanie -->
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18.37 2.63a2.12 2.12 0 0 1 3 3L11 16l-4 1 1-4Z"/><path d="M8 14s-1.5 2-4 2 2 3 2 3.5v2.5a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-2.5c0-.5 4-1.5 4-1.5"/></svg>
+                </div>
+                <h3 class="service-title">Szpachlowanie i Malowanie</h3>
+                <p class="service-desc">Gładzie gipsowe, natryskowe lub ręczne oraz profesjonalne malowanie powierzchni z użyciem trwałych farb.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <!-- Zabudowy G-K -->
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v18H3z"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg>
+                </div>
+                <h3 class="service-title">Zabudowy G-K i Sufity</h3>
+                <p class="service-desc">Montaż ścian działowych, sufitów podwieszanych oraz nietypowych konstrukcji z płyt gipsowo-kartonowych.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <!-- Instalacje -->
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </div>
+                <h3 class="service-title">Prace Adaptacyjne</h3>
+                <p class="service-desc">Przeróbki instalacyjne, wyburzenia ścian działowych oraz przygotowanie pomieszczeń pod nowe aranżacje.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <!-- Posadzki / Wykończenia -->
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M5 16h14M8 12h8M11 8h2"/></svg>
+                </div>
+                <h3 class="service-title">Prace Podłogowe</h3>
+                <p class="service-desc">Układanie paneli podłogowych, deski berlineckiej, listwowanie oraz przygotowywanie podłoży pod wykończenie.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CENNIK SECTION -->
+    <section id="cennik" class="container">
+        <div class="section-tag">Przejrzyste warunki</div>
+        <h2 class="section-title">Orientacyjny cennik usług</h2>
+        <p class="section-subtitle">Każdy projekt wyceniamy indywidualnie po darmowych oględzinach, poniżej prezentujemy stawki bazowe.</p>
+
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div class="pricing-info">
+                    <span class="pricing-name">Szpachlowanie i malowanie</span>
+                    <span class="pricing-unit">Cena za m² powierzchni</span>
+                </div>
+                <div class="pricing-price">od 35 zł</div>
+            </div>
+
+            <div class="pricing-card">
+                <div class="pricing-info">
+                    <span class="pricing-name">Układanie glazury / gresu</span>
+                    <span class="pricing-unit">Cena za m² powierzchni</span>
+                </div>
+                <div class="pricing-price">od 90 zł</div>
+            </div>
+
+            <div class="pricing-card">
+                <div class="pricing-info">
+                    <span class="pricing-name">Montaż płyt G-K (zabudowy)</span>
+                    <span class="pricing-unit">Cena za m² konstrukcji</span>
+                </div>
+                <div class="pricing-price">od 65 zł</div>
+            </div>
+
+            <div class="pricing-card">
+                <div class="pricing-info">
+                    <span class="pricing-name">Wykończenie łazienki</span>
+                    <span class="pricing-unit">Kompleksowa usługa</span>
+                </div>
+                <div class="pricing-price">od 2600 zł</div>
+            </div>
+
+            <div class="pricing-card">
+                <div class="pricing-info">
+                    <span class="pricing-name">Układanie paneli podłogowych</span>
+                    <span class="pricing-unit">Cena za m² wraz z podkładem</span>
+                </div>
+                <div class="pricing-price">od 35 zł</div>
+            </div>
+
+            <div class="pricing-card">
+                <div class="pricing-info">
+                    <span class="pricing-name">Prace rozbiórkowe</span>
+                    <span class="pricing-unit">Stawka godzinowa / za m²</span>
+                </div>
+                <div class="pricing-price">od 45 zł</div>
+            </div>
+        </div>
+
+        <div class="pricing-note">
+            💡 <strong>Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</strong> Ostateczny koszt zależy od stanu technicznego pomieszczeń oraz specyfiki użytych materiałów.
+        </div>
+    </section>
+
+    <!-- DLACZEGO MY SECTION -->
+    <section id="dlaczego-my" class="container">
+        <div class="why-wrapper">
+            <div>
+                <div class="section-tag">Dlaczego warto nam zaufać</div>
+                <h2 class="section-title">Rzetelność na pierwszym miejscu</h2>
+                <p class="section-subtitle">Stawiamy na jasną komunikację z inwestorem, solidne wykonanie i estetykę prac na każdym kroku.</p>
+
+                <div class="why-list">
+                    <div class="why-item">
+                        <div class="why-num">01</div>
+                        <div>
+                            <h3 class="why-title">Czystość i porządek</h3>
+                            <p class="why-desc">Szanujemy Twoją przestrzeń. Po każdym dniu prac dbamy o zabezpieczenie materiałów i utrzymanie porządku.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-num">02</div>
+                        <div>
+                            <h3 class="why-title">Dbałość o detale</h3>
+                            <p class="why-desc">Dobra praca budowlana tkwi w szczegółach. Kąty, proste linie i równe spoiny to dla nas standard.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-item">
+                        <div class="why-num">03</div>
+                        <div>
+                            <h3 class="why-title">Bezpośredni kontakt</h3>
+                            <p class="why-desc">Rozmawiasz bezpośrednio z wykonawcą. Bez pośredników, ukrytych ustaleń i zbędnych nieporozumień.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="photo-placeholder">
+                <div class="placeholder-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                </div>
+                <div class="placeholder-text">Miejsce na Twoje zdjęcie</div>
+                <div class="placeholder-subtext">Zdjęcie podczas prac / zaplecze sprzętowe</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OPINIE SECTION -->
+    <section id="opinie" class="container">
+        <div class="section-tag">Przykładowe opinie (wersja demonstracyjna)</div>
+        <h2 class="section-title">Co mówią nasi klienci</h2>
+        <p class="section-subtitle">Poniżej przedstawiamy przykładowe recenzje dotyczące realizowanych prac budowlano-remontowych.</p>
+
+        <div class="reviews-grid">
+            <div class="review-card">
+                <span class="review-quote-mark">“</span>
+                <p class="review-text">Remont łazienki oraz malowanie całego mieszkania przebiegły sprawnie i terminowo. Bardzo dobra jakość wykonania płytek i czystość po zakończonej pracy.</p>
+                <div>
+                    <div class="review-author">Marek K.</div>
+                    <div class="review-location">Gdańsk Wrzeszcz</div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <span class="review-quote-mark">“</span>
+                <p class="review-text">Pan Daniel doradził odpowiednie materiały i wykonał gładzie gipsowe idealnie prosto. Pełen profesjonalizm i świetny kontakt przez cały czas trwania remontu.</p>
+                <div>
+                    <div class="review-author">Anna i Piotr</div>
+                    <div class="review-location">Gdańsk Oliwa</div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <span class="review-quote-mark">“</span>
+                <p class="review-text">Solidne wykonanie zabudowy z płyt G-K i ułożenie paneli. Praca zrobiona bez zbędnego przeciągania terminów. Szczerze polecam w Gdańsku!</p>
+                <div>
+                    <div class="review-author">Tomasz W.</div>
+                    <div class="review-location">Gdańsk Zaspa</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAKT SECTION -->
+    <section id="kontakt" class="container">
+        <div class="section-tag">Skontaktuj się</div>
+        <h2 class="section-title">Zapraszamy do współpracy</h2>
+        <p class="section-subtitle">Chcesz omówić zakres prac lub umówić się na bezpłatną wycenę w Gdańsku? Skontaktuj się telefonicznie lub mailowo.</p>
+
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="contact-box">
+                    <div class="contact-box-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <div>
+                        <div class="contact-label">Telefon kontaktowy</div>
+                        <a href="tel:666614717" class="contact-value">666 614 717</a>
+                    </div>
+                </div>
+
+                <div class="contact-box">
+                    <div class="contact-box-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </div>
+                    <div>
+                        <div class="contact-label">Adres E-mail</div>
+                        <a href="mailto:daniel.ney.amer@gmail.com" class="contact-value">daniel.ney.amer@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-box">
+                    <div class="contact-box-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <div>
+                        <div class="contact-label">Siedziba firmy</div>
+                        <div class="contact-value">ul. Jesionowa 14c/115<br>80-261 Gdańsk</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-wrapper">
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps?q=ul.%20Jesionowa%2014c%2F115%2C%2080-261%20Gda%C5%84sk%2C%20Gda%C5%84sk&amp;output=embed" loading="lazy" allowfullscreen title="Lokalizacja firmy"></iframe>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=ul.%20Jesionowa%2014c%2F115%2C%2080-261%20Gda%C5%84sk%2C%20Gda%C5%84sk" target="_blank" rel="noopener" class="btn-secondary" style="text-align: center; justify-content: center;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    Otwórz w Mapach Google
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 15V6a2 2 0 0 1 2-2h0a2 2 0 0 1 2 2v9"/><path d="M4 15a8 8 0 0 1 16 0"/></svg>
+                </div>
+                <div>
+                    <span class="logo-text" style="font-size: 1.2rem;">Daniel Ney</span>
+                </div>
+            </div>
+            <p>Daniel Ney Usługi Budowlane • ul. Jesionowa 14c/115, 80-261 Gdańsk • Tel: 666 614 717</p>
+            <p style="font-size: 0.8rem; color: var(--text-dim);">&copy; 2025 Daniel Ney Usługi Budowlane. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <!-- STICKY MOBILE CALL BAR -->
+    <div class="mobile-bar">
+        <a href="tel:666614717" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Zadzwoń: 666 614 717
+        </a>
+    </div>
+
+    <!-- SIMPLE JAVASCRIPT FOR MOBILE MENU -->
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
