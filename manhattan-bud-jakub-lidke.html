@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manhattan-bud Jakub Lidke | Budownictwo i Remonty Dąbrowa Górnicza</title>
+  <meta name="description" content="Manhattan-bud Jakub Lidke – kompleksowa budowa oraz wykończenia wnętrz pod klucz w Dąbrowie Górniczej i okolicach. Solidne remonty i prace budowlane.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #111317;
+      --bg-card: #191c23;
+      --bg-surface: #212530;
+      --concrete-gray: #8e96a5;
+      --concrete-border: rgba(255, 255, 255, 0.1);
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --accent-orange: #ff6b00;
+      --accent-orange-hover: #e05e00;
+      --accent-glow: rgba(255, 107, 0, 0.2);
+      --font-heading: 'Barlow Condensed', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      overflow-x: hidden;
+    }
+
+    body {
+      width: 100%;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* Paski ostrzegawcze - motyw budowlany */
+    .hazard-stripe {
+      height: 6px;
+      width: 100%;
+      background: repeating-linear-gradient(
+        -45deg,
+        var(--accent-orange),
+        var(--accent-orange) 15px,
+        #111317 15px,
+        #111317 30px
+      );
+    }
+
+    /* Tło z rzutem technicznym */
+    .blueprint-pattern {
+      background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    /* Header */
+    .header-sticky-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(17, 19, 23, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--concrete-border);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .logo-title {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: #ffffff;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    .logo-title span {
+      color: var(--accent-orange);
+    }
+
+    .logo-sub {
+      font-size: 0.75rem;
+      color: var(--concrete-gray);
+      letter-spacing: 2px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: var(--transition);
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-orange);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: var(--accent-orange);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 24px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+
+    .btn-accent {
+      background-color: var(--accent-orange);
+      color: #ffffff;
+      box-shadow: 0 4px 20px var(--accent-glow);
+    }
+
+    .btn-accent:hover {
+      background-color: var(--accent-orange-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(255, 107, 0, 0.35);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text-main);
+      border: 1px solid var(--concrete-border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-orange);
+      color: var(--accent-orange);
+      background: rgba(255, 107, 0, 0.05);
+      transform: translateY(-2px);
+    }
+
+    .btn-lg {
+      padding: 16px 32px;
+      font-size: 1.05rem;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 28px;
+      height: 20px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      z-index: 1100;
+    }
+
+    .hamburger span {
+      width: 100%;
+      height: 3px;
+      background-color: var(--text-main);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 64px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background: rgba(255, 107, 0, 0.1);
+      border: 1px solid rgba(255, 107, 0, 0.3);
+      border-radius: 50px;
+      color: var(--accent-orange);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--accent-orange);
+      border-radius: 50%;
+    }
+
+    .hero-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2.6rem, 5.5vw, 4.8rem);
+      line-height: 1.05;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 24px;
+    }
+
+    .hero-title .highlight {
+      color: var(--accent-orange);
+      font-style: italic;
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      color: var(--concrete-gray);
+      margin-bottom: 36px;
+      max-width: 540px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .image-placeholder {
+      width: 100%;
+      aspect-ratio: 4/5;
+      background: linear-gradient(135deg, #191c23 0%, #252a36 100%);
+      border: 1px solid var(--concrete-border);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+      transition: var(--transition);
+    }
+
+    .image-placeholder:hover {
+      border-color: rgba(255, 107, 0, 0.4);
+      transform: translateY(-4px);
+    }
+
+    .image-placeholder::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(var(--accent-orange) 1px, transparent 1px);
+      background-size: 24px 24px;
+      opacity: 0.07;
+    }
+
+    .placeholder-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 24px;
+    }
+
+    .placeholder-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 16px;
+      stroke: var(--accent-orange);
+      stroke-width: 1.5;
+      fill: none;
+      background: rgba(255, 107, 0, 0.1);
+      padding: 12px;
+      border-radius: 50%;
+    }
+
+    .placeholder-text {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .placeholder-sub {
+      font-size: 0.85rem;
+      color: var(--concrete-gray);
+    }
+
+    /* General Section Styling */
+    section {
+      padding: 96px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 56px;
+      text-align: left;
+    }
+
+    .section-tag {
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      color: var(--accent-orange);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .section-tag::before {
+      content: '';
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--accent-orange);
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      font-weight: 800;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    /* Usługi Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--concrete-border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      transition: var(--transition);
+      position: relative;
+      top: 0;
+    }
+
+    .service-card:hover {
+      top: -6px;
+      border-color: rgba(255, 107, 0, 0.5);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(255, 107, 0, 0.1);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      color: var(--accent-orange);
+    }
+
+    .service-icon svg {
+      width: 26px;
+      height: 26px;
+      stroke: var(--accent-orange);
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .service-title {
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .service-desc {
+      color: var(--concrete-gray);
+      font-size: 0.95rem;
+    }
+
+    /* Cennik */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .pricing-card {
+      background: var(--bg-card);
+      border: 1px solid var(--concrete-border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      transition: var(--transition);
+    }
+
+    .pricing-card:hover {
+      border-color: var(--accent-orange);
+    }
+
+    .pricing-header {
+      margin-bottom: 20px;
+    }
+
+    .pricing-name {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .pricing-price {
+      font-family: var(--font-heading);
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--accent-orange);
+    }
+
+    .pricing-price span {
+      font-size: 1rem;
+      font-family: var(--font-body);
+      color: var(--concrete-gray);
+      font-weight: 400;
+    }
+
+    .pricing-disclaimer {
+      margin-top: 40px;
+      padding: 16px 20px;
+      background: rgba(255, 255, 255, 0.02);
+      border-left: 3px solid var(--accent-orange);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      color: var(--concrete-gray);
+      font-size: 0.9rem;
+    }
+
+    /* Dlaczego My */
+    .why-us-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-us-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .why-us-item {
+      display: flex;
+      gap: 20px;
+      background: var(--bg-card);
+      padding: 24px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--concrete-border);
+    }
+
+    .why-us-num {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--accent-orange);
+      line-height: 1;
+    }
+
+    .why-us-text h3 {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .why-us-text p {
+      color: var(--concrete-gray);
+      font-size: 0.95rem;
+    }
+
+    .aspect-square {
+      aspect-ratio: 1/1;
+    }
+
+    /* Opinie */
+    .reviews-badge {
+      display: inline-block;
+      padding: 4px 12px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--concrete-border);
+      border-radius: 4px;
+      font-size: 0.8rem;
+      color: var(--concrete-gray);
+      margin-top: 8px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--concrete-border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .review-quote {
+      color: var(--text-main);
+      font-size: 0.95rem;
+      font-style: italic;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    .review-author {
+      font-weight: 600;
+      color: var(--accent-orange);
+      font-size: 0.9rem;
+    }
+
+    /* Kontakt */
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(255, 107, 0, 0.1);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-icon svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--accent-orange);
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .contact-label {
+      font-size: 0.85rem;
+      color: var(--concrete-gray);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text-main);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    a.contact-value:hover {
+      color: var(--accent-orange);
+    }
+
+    .map-wrapper {
+      width: 100%;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--concrete-border);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .map-wrapper iframe {
+      width: 100%;
+      height: 320px;
+      border: 0;
+      filter: grayscale(0.8) invert(0.9) contrast(1.2);
+    }
+
+    /* Mobile Floating Call CTA */
+    .mobile-sticky-btn {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      z-index: 999;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Footer */
+    footer {
+      background-color: #0b0c0e;
+      border-top: 1px solid var(--concrete-border);
+      padding: 40px 24px;
+      text-align: center;
+      color: var(--concrete-gray);
+      font-size: 0.9rem;
+    }
+
+    footer p {
+      margin-bottom: 8px;
+    }
+
+    /* Scroll Animations */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 48px 24px;
+        text-align: center;
+      }
+
+      .hero-desc {
+        margin: 0 auto 36px auto;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .why-us-container,
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+
+      .image-placeholder {
+        aspect-ratio: 16/9;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hamburger {
+        display: flex;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 73px;
+        left: 0;
+        right: 0;
+        background: #15181f;
+        flex-direction: column;
+        padding: 32px;
+        gap: 24px;
+        border-bottom: 1px solid var(--concrete-border);
+        transform: translateY(-150%);
+        transition: var(--transition);
+        z-index: 1000;
+      }
+
+      .nav-links.active {
+        transform: translateY(0);
+      }
+
+      .header-right .btn {
+        display: none;
+      }
+
+      .mobile-sticky-btn {
+        display: flex;
+      }
+
+      section {
+        padding: 64px 20px;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body class="blueprint-pattern">
+
+  <div class="hazard-stripe"></div>
+
+  <!-- Nawigacja -->
+  <div class="header-sticky-wrapper">
+    <header>
+      <a href="#" class="logo">
+        <span class="logo-title">Manhattan<span style="color: var(--accent-orange);">-bud</span></span>
+        <span class="logo-sub">Jakub Lidke</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+
+      <div class="header-right">
+        <a href="tel:794647085" class="btn btn-accent">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>794 647 085</span>
+        </a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-left fade-in">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Budownictwo & Remonty • Dąbrowa Górnicza
+      </div>
+      <h1 class="hero-title">
+        Budujemy i wykańczamy z <span class="highlight">precyzją</span> pod klucz.
+      </h1>
+      <p class="hero-desc">
+        Kompleksowe usługi budowlane i wykończeniowe na terenie Dąbrowy Górniczej i Śląska. Postaw na solidność, czystość wykonania i nowoczesne rozwiązania.
+      </p>
+      <div class="hero-buttons">
+        <a href="tel:794647085" class="btn btn-accent btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Zadzwoń teraz
+        </a>
+        <a href="#uslugi" class="btn btn-outline btn-lg">Poznaj ofertę</a>
+      </div>
+    </div>
+    
+    <div class="hero-right fade-in">
+      <div class="image-placeholder">
+        <div class="placeholder-content">
+          <svg class="placeholder-icon" viewBox="0 0 24 24">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+            <circle cx="12" cy="13" r="4"/>
+          </svg>
+          <div class="placeholder-text">Miejsce na Twoje zdjęcie</div>
+          <div class="placeholder-sub">Realizacja inwestycji / Projekt pod klucz</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usługi -->
+  <section id="uslugi">
+    <div class="section-header fade-in">
+      <div class="section-tag">Zakres prac</div>
+      <h2 class="section-title">Co możemy dla Ciebie zrobić</h2>
+    </div>
+
+    <div class="services-grid">
+      <!-- 1 -->
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3 class="service-title">Wykończenia Pod Klucz</h3>
+        <p class="service-desc">Kompleksowe doprowadzenie mieszkań i domów ze stanu deweloperskiego do gotowego do zamieszkania.</p>
+      </div>
+      <!-- 2 -->
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <!-- Kielnia / Prace glazurnicze -->
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18 M9 21V9"/></svg>
+        </div>
+        <h3 class="service-title">Glazurnictwo i Łazienki</h3>
+        <p class="service-desc">Precyzyjne układanie gresu, glazury i terakoty. Kompleksowa modernizacja i remonty łazienek.</p>
+      </div>
+      <!-- 3 -->
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <!-- Kask line art -->
+          <svg viewBox="0 0 24 24"><path d="M2 18h20M4 18v-4a8 8 0 0 1 16 0v4M12 2v4"/></svg>
+        </div>
+        <h3 class="service-title">Prace Remontowe</h3>
+        <p class="service-desc">Wyburzenia, ścianki działowe, przeróbki pomieszczeń oraz modernizacje istniejących obiektów.</p>
+      </div>
+      <!-- 4 -->
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="service-title">Zabudowy G-K i Sufity</h3>
+        <p class="service-desc">Montaż płyt gipsowo-kartonowych, sufitów podwieszanych, ścianek instalacyjnych oraz zabudów dekoracyjnych.</p>
+      </div>
+      <!-- 5 -->
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M18.36 6.64a9 9 0 1 1-12.73 0M12 2v10"/></svg>
+        </div>
+        <h3 class="service-title">Szpachlowanie i Malowanie</h3>
+        <p class="service-desc">Idealnie gładkie ściany, gruntowanie, malowanie hydrodynamiczne oraz tradycyjne wykończenia powierzchni.</p>
+      </div>
+      <!-- 6 -->
+      <div class="service-card fade-in">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        </div>
+        <h3 class="service-title">Montaż i Instalacje</h3>
+        <p class="service-desc">Prace instalacyjne, montaż drzwi, podłóg, paneli, armatury oraz białego montażu w obiektach.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cennik -->
+  <section id="cennik">
+    <div class="section-header fade-in">
+      <div class="section-tag">Orientacyjne stawki</div>
+      <h2 class="section-title">Przykładowy cennik usług</h2>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card fade-in">
+        <div class="pricing-header">
+          <div class="pricing-name">Szpachlowanie & Malowanie</div>
+          <div class="pricing-price">od 35 zł <span>/ m²</span></div>
+        </div>
+        <p style="color: var(--concrete-gray); font-size: 0.9rem;">Przygotowanie podłoża, nakładanie gładzi, szlifowanie i dwukrotne malowanie.</p>
+      </div>
+
+      <div class="pricing-card fade-in">
+        <div class="pricing-header">
+          <div class="pricing-name">Układanie Płytek / Glazura</div>
+          <div class="pricing-price">od 90 zł <span>/ m²</span></div>
+        </div>
+        <p style="color: var(--concrete-gray); font-size: 0.9rem;">Formaty standardowe i wielkoformatowe, ukryte odpływy, hydroizolacja.</p>
+      </div>
+
+      <div class="pricing-card fade-in">
+        <div class="pricing-header">
+          <div class="pricing-name">Zabudowa G-K / Sufity</div>
+          <div class="pricing-price">od 65 zł <span>/ m²</span></div>
+        </div>
+        <p style="color: var(--concrete-gray); font-size: 0.9rem;">Sufity podwieszane, ścianki działowe, obudowy rur i stelaże.</p>
+      </div>
+
+      <div class="pricing-card fade-in">
+        <div class="pricing-header">
+          <div class="pricing-name">Wykończenia Pod Klucz</div>
+          <div class="pricing-price">od 190 zł <span>/ m²</span></div>
+        </div>
+        <p style="color: var(--concrete-gray); font-size: 0.9rem;">Kompleksowy zakres prac wykończeniowych dla stanu deweloperskiego.</p>
+      </div>
+    </div>
+
+    <div class="pricing-disclaimer fade-in">
+      <strong>Uwaga:</strong> Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie po zapoznaniu się z zakresem prac i oględzinach miejsca realizacji.
+    </div>
+  </section>
+
+  <!-- Dlaczego My -->
+  <section id="dlaczego-my">
+    <div class="section-header fade-in">
+      <div class="section-tag">Dlaczego Manhattan-bud</div>
+      <h2 class="section-title">Solidne fundamenty współpracy</h2>
+    </div>
+
+    <div class="why-us-container">
+      <div class="why-us-list">
+        <div class="why-us-item fade-in">
+          <div class="why-us-num">01</div>
+          <div class="why-us-text">
+            <h3>Precyzja i Jakość</h3>
+            <p>Stawiamy na dokładność wykonania na każdym etapie – od prac przygotowawczych po końcowy montaż detali.</p>
+          </div>
+        </div>
+
+        <div class="why-us-item fade-in">
+          <div class="why-us-num">02</div>
+          <div class="why-us-text">
+            <h3>Czystość i Porządek</h3>
+            <p>Szanujemy przestrzeń inwestora. Ddbamy o właściwe zabezpieczenie materiałów i utrzymanie porządku na miejscu prac.</p>
+          </div>
+        </div>
+
+        <div class="why-us-item fade-in">
+          <div class="why-us-num">03</div>
+          <div class="why-us-text">
+            <h3>Jasne Ustalenia</h3>
+            <p>Działamy w oparciu o przejrzyste wyceny i bezpośredni kontakt bez ukrytych kosztów w trakcie realizacji.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="fade-in">
+        <div class="image-placeholder aspect-square">
+          <div class="placeholder-content">
+            <svg class="placeholder-icon" viewBox="0 0 24 24">
+              <rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+              <path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            <div class="placeholder-text">Miejsce na Twoje zdjęcie</div>
+            <div class="placeholder-sub">Zdjęcie z placu budowy / detale</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Opinie -->
+  <section id="opinie">
+    <div class="section-header fade-in">
+      <div class="section-tag">Głos klientów</div>
+      <h2 class="section-title">Co mówią o naszej pracy</h2>
+      <div class="reviews-badge">Przykładowe opinie (wersja demonstracyjna)</div>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card fade-in">
+        <div class="review-quote">
+          "Remont mieszkania przebiegł sprawnie i bez niespodzianek. Płytki w łazience ułożone idealnie równo. Szczerze polecam w Dąbrowie."
+        </div>
+        <div class="review-author">— Pan Tomasz, Dąbrowa Górnicza</div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-quote">
+          "Wykończenie stanu deweloperskiego zrobione pod klucz w ustalonym terminie. Bardzo dobry kontakt z Panem Jakubem i porządek po pracach."
+        </div>
+        <div class="review-author">— Pani Katarzyna</div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-quote">
+          "Solidna firma budowlano-remontowa. Ściany zrobione na gładko, malowanie bez żadnych zacieków. Fachowe podejście do tematu."
+        </div>
+        <div class="review-author">— Pan Michał</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="kontakt">
+    <div class="section-header fade-in">
+      <div class="section-tag">Kontakt</div>
+      <h2 class="section-title">Porozmawiajmy o Twoim projekcie</h2>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-info fade-in">
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Telefon</div>
+            <a href="tel:794647085" class="contact-value">794 647 085</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Adres e-mail</div>
+            <a href="mailto:jakublidke@gmail.com" class="contact-value">jakublidke@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Siedziba firmy</div>
+            <div class="contact-value" style="font-weight: 500;">
+              Manhattan-bud Jakub Lidke<br>
+              ul. Długa 41a<br>
+              41-303 Dąbrowa Górnicza
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-map fade-in">
+        <div class="map-wrapper">
+          <iframe 
+            src="https://www.google.com/maps?q=ul.%20D%C5%82uga%2041a%2C%2041-303%20D%C4%85browa%20G%C3%B3rnicza%2C%20D%C4%85browa%20G%C3%B3rnicza&output=embed" 
+            loading="lazy" 
+            allowfullscreen 
+            title="Lokalizacja firmy Manhattan-bud Jakub Lidke">
+          </iframe>
+          <a href="https://www.google.com/maps/search/?api=1&query=ul.%20D%C5%82uga%2041a%2C%2041-303%20D%C4%85browa%20G%C3%B3rnicza%2C%20D%C4%85browa%20G%C3%B3rnicza" 
+             target="_blank" 
+             rel="noopener" 
+             class="btn btn-outline" 
+             style="width: 100%; text-align: center;">
+            Otwórz w Mapach Google
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky mobile CTA -->
+  <a href="tel:794647085" class="btn btn-accent btn-lg mobile-sticky-btn">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Zadzwoń: 794 647 085
+  </a>
+
+  <!-- Stopka -->
+  <footer>
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <p><strong>Manhattan-bud Jakub Lidke</strong> – Budownictwo & Remonty</p>
+      <p>ul. Długa 41a, 41-303 Dąbrowa Górnicza</p>
+      <p style="margin-top: 16px; font-size: 0.8rem; color: #6b7280;">&copy; Wszystkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Navigation Toggle
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburgerBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Close mobile nav when clicking a link
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+
+    // Scroll Fade-in Animation
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.fade-in').forEach(element => {
+      observer.observe(element);
+    });
+  </script>
+</body>
+</html>
