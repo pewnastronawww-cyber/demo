@@ -1,0 +1,2028 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ganc Czysto Mariola Marcinkowska | Usługi Sprzątające Cieszyn</title>
+  <meta name="description" content="Profesjonalne usługi sprzątania budynków i obiektów w Cieszynie i okolicach. Ganc Czysto Mariola Marcinkowska – precyzja, świeżość i nieskazitelna czystość.">
+
+  <!-- Google Fonts: Outfit + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-white: #ffffff;
+      --bg-light: #f8fafc;
+      --bg-soft-blue: #f0f9ff;
+      --bg-soft-mint: #f0fdf4;
+      --text-navy: #0f172a;
+      --text-muted: #475569;
+      --text-light: #64748b;
+      --mint-primary: #059669;
+      --mint-hover: #047857;
+      --mint-light: #a7f3d0;
+      --sky-primary: #0284c7;
+      --sky-light: #e0f2fe;
+      --sky-border: #bae6fd;
+      --border-color: #e2e8f0;
+      --card-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 0 8px 10px -6px rgba(15, 23, 42, 0.03);
+      --card-shadow-hover: 0 20px 30px -10px rgba(2, 132, 199, 0.12), 0 10px 15px -5px rgba(5, 150, 105, 0.08);
+      --radius-sm: 10px;
+      --radius-md: 18px;
+      --radius-lg: 28px;
+      --transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background-color: var(--bg-white);
+      color: var(--text-navy);
+      line-height: 1.6;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Outfit', sans-serif;
+      color: var(--text-navy);
+      line-height: 1.15;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    /* BACKGROUND DECORATIONS */
+    .bg-blobs {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(70px);
+      opacity: 0.55;
+    }
+
+    .blob-1 {
+      top: 40px;
+      right: -80px;
+      width: 450px;
+      height: 450px;
+      background: var(--sky-light);
+    }
+
+    .blob-2 {
+      top: 450px;
+      left: -100px;
+      width: 400px;
+      height: 400px;
+      background: var(--bg-soft-mint);
+    }
+
+    /* HEADER & NAV */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      z-index: 1000;
+      border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+      transition: var(--transition);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .logo-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-navy);
+    }
+
+    .logo-icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--sky-light), var(--bg-soft-mint));
+      border: 1px solid var(--sky-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--sky-primary);
+      flex-shrink: 0;
+    }
+
+    .logo-text-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-navy);
+      line-height: 1.1;
+    }
+
+    .logo-title span {
+      color: var(--mint-primary);
+    }
+
+    .logo-subtitle {
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-light);
+      font-weight: 600;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-navy);
+      text-decoration: none;
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .nav-link:hover {
+      color: var(--mint-primary);
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--mint-primary);
+      border-radius: 2px;
+      transition: width 0.25s ease;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .nav-right-cluster {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .btn-header-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--bg-soft-mint);
+      color: var(--mint-primary);
+      border: 1px solid var(--mint-light);
+      padding: 10px 18px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-header-phone:hover {
+      background: var(--mint-primary);
+      color: #ffffff;
+      border-color: var(--mint-primary);
+      transform: translateY(-1px);
+    }
+
+    .btn-header-phone svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 8px;
+      cursor: pointer;
+      color: var(--text-navy);
+      width: 42px;
+      height: 42px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      transition: var(--transition);
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--mint-primary);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(5, 150, 105, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: var(--mint-hover);
+      box-shadow: 0 6px 20px rgba(5, 150, 105, 0.45);
+      transform: translateY(-2px);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--text-navy);
+      border-color: var(--border-color);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-light);
+      border-color: var(--sky-border);
+      color: var(--sky-primary);
+      transform: translateY(-2px);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      position: relative;
+      padding: 40px 0 70px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--sky-light);
+      color: var(--sky-primary);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 22px;
+      border: 1px solid var(--sky-border);
+    }
+
+    .hero-tag-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--mint-primary);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 5.5vw, 4.4rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--text-navy);
+      margin-bottom: 22px;
+      line-height: 1.08;
+    }
+
+    .hero-title .accent-word {
+      color: var(--mint-primary);
+      font-style: italic;
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero-title .accent-word svg {
+      position: absolute;
+      top: -12px;
+      right: -16px;
+      width: 24px;
+      height: 24px;
+      color: var(--sky-primary);
+    }
+
+    .hero-description {
+      font-size: 1.12rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+      margin-bottom: 34px;
+      max-width: 530px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    /* PLACEHOLDERS */
+    .placeholder-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      border: 2px dashed #cbd5e1;
+      background: linear-gradient(145deg, #ffffff, #f1f8fc);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 32px;
+      transition: var(--transition);
+      box-shadow: var(--card-shadow);
+    }
+
+    .placeholder-card:hover {
+      border-color: var(--sky-primary);
+      box-shadow: var(--card-shadow-hover);
+      transform: translateY(-4px);
+    }
+
+    .placeholder-hero {
+      min-height: 480px;
+      width: 100%;
+      background: linear-gradient(135deg, rgba(224, 242, 254, 0.45) 0%, rgba(240, 253, 244, 0.75) 100%);
+      border: 2px solid rgba(186, 230, 253, 0.8);
+    }
+
+    .placeholder-decorations {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .bubble {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(186, 230, 253, 0.6);
+      box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.9);
+      animation: float 6s ease-in-out infinite alternate;
+    }
+
+    .bubble-1 { width: 55px; height: 55px; top: 18%; left: 14%; animation-delay: 0s; }
+    .bubble-2 { width: 38px; height: 38px; bottom: 22%; right: 12%; animation-delay: 1.5s; }
+    .bubble-3 { width: 26px; height: 26px; top: 60%; left: 20%; animation-delay: 3s; }
+
+    @keyframes float {
+      0% { transform: translateY(0px) rotate(0deg); }
+      100% { transform: translateY(-16px) rotate(8deg); }
+    }
+
+    .placeholder-inner {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .placeholder-icon-circle {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 1px solid var(--sky-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--sky-primary);
+      margin-bottom: 16px;
+      box-shadow: 0 10px 20px rgba(2, 132, 199, 0.08);
+      transition: var(--transition);
+    }
+
+    .placeholder-card:hover .placeholder-icon-circle {
+      transform: scale(1.08);
+      color: var(--mint-primary);
+      border-color: var(--mint-light);
+    }
+
+    .placeholder-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text-navy);
+      margin-bottom: 4px;
+    }
+
+    .placeholder-sub {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      max-width: 220px;
+    }
+
+    /* BADGE OVERLAY */
+    .hero-badge-card {
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      background: #ffffff;
+      padding: 12px 18px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+      border: 1px solid var(--border-color);
+      z-index: 3;
+    }
+
+    .hero-badge-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--bg-soft-mint);
+      color: var(--mint-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-badge-title {
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--text-navy);
+      line-height: 1.2;
+    }
+
+    .hero-badge-sub {
+      font-size: 0.74rem;
+      color: var(--text-light);
+    }
+
+    /* WAVE DIVIDER */
+    .wave-divider {
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+      color: var(--bg-light);
+    }
+
+    .wave-divider svg {
+      display: block;
+      width: 100%;
+      height: 48px;
+    }
+
+    /* SECTION BASICS */
+    .section-wrap {
+      padding: 90px 24px;
+      position: relative;
+    }
+
+    .section-wrap.bg-alt {
+      background-color: var(--bg-light);
+    }
+
+    .section-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 56px;
+    }
+
+    .section-label {
+      display: inline-block;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--sky-primary);
+      background: var(--sky-light);
+      padding: 5px 14px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 3.8vw, 2.9rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+    }
+
+    /* SERVICES GRID */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: #ffffff;
+      border-radius: var(--radius-md);
+      padding: 34px 28px;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--card-shadow);
+      transition: var(--transition);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      border-color: var(--sky-border);
+      box-shadow: var(--card-shadow-hover);
+      transform: translateY(-5px);
+    }
+
+    .service-icon-box {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      background: var(--sky-light);
+      color: var(--sky-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+      transition: var(--transition);
+    }
+
+    .service-card:hover .service-icon-box {
+      background: var(--mint-primary);
+      color: #ffffff;
+      transform: scale(1.05);
+    }
+
+    .service-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--text-navy);
+    }
+
+    .service-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      flex-grow: 1;
+    }
+
+    .service-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 18px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--mint-primary);
+    }
+
+    /* PRICING */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-bottom: 30px;
+    }
+
+    .pricing-card {
+      background: #ffffff;
+      border-radius: var(--radius-md);
+      padding: 30px 26px;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--card-shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .pricing-card.featured {
+      border-color: var(--mint-primary);
+      background: linear-gradient(180deg, #ffffff 0%, var(--bg-soft-mint) 100%);
+    }
+
+    .featured-tag {
+      position: absolute;
+      top: -12px;
+      right: 20px;
+      background: var(--mint-primary);
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 12px;
+      border-radius: 50px;
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--card-shadow-hover);
+      border-color: var(--mint-primary);
+    }
+
+    .pricing-header {
+      margin-bottom: 18px;
+    }
+
+    .pricing-name {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text-navy);
+    }
+
+    .pricing-desc {
+      font-size: 0.9rem;
+      color: var(--text-light);
+    }
+
+    .pricing-cost {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      margin: 16px 0 20px;
+      padding: 14px 0;
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .pricing-from {
+      font-size: 0.95rem;
+      color: var(--text-light);
+      font-weight: 500;
+    }
+
+    .pricing-amount {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--mint-primary);
+      line-height: 1;
+    }
+
+    .pricing-features {
+      list-style: none;
+      margin-bottom: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .pricing-features li {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pricing-features li svg {
+      width: 16px;
+      height: 16px;
+      color: var(--mint-primary);
+      flex-shrink: 0;
+    }
+
+    .pricing-disclaimer {
+      text-align: center;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: 50px;
+      padding: 12px 24px;
+      max-width: 580px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    /* WHY US SECTION */
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .why-points {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      transition: var(--transition);
+    }
+
+    .why-item:hover {
+      border-color: var(--sky-border);
+      box-shadow: var(--card-shadow);
+      transform: translateX(6px);
+    }
+
+    .why-icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--bg-soft-mint);
+      color: var(--mint-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-item-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: var(--text-navy);
+    }
+
+    .why-item-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .gallery-preview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .placeholder-gallery {
+      aspect-ratio: 1 / 1;
+      border-radius: var(--radius-md);
+    }
+
+    .placeholder-gallery:first-child {
+      grid-column: span 2;
+      aspect-ratio: 16 / 9;
+    }
+
+    /* REVIEWS SECTION */
+    .reviews-badge-note {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-light);
+      background: var(--bg-light);
+      border: 1px solid var(--border-color);
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 26px;
+    }
+
+    .review-card {
+      background: #ffffff;
+      border-radius: var(--radius-md);
+      padding: 30px;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--card-shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .quote-icon {
+      color: var(--sky-light);
+      width: 40px;
+      height: 40px;
+      margin-bottom: 12px;
+    }
+
+    .review-text {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      font-style: italic;
+      line-height: 1.65;
+      margin-bottom: 22px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border-top: 1px solid var(--border-color);
+      padding-top: 16px;
+    }
+
+    .author-avatar-placeholder {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--sky-light), var(--bg-soft-mint));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-family: 'Outfit', sans-serif;
+      color: var(--sky-primary);
+    }
+
+    .author-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text-navy);
+    }
+
+    .author-city {
+      font-size: 0.78rem;
+      color: var(--text-light);
+    }
+
+    /* CONTACT SECTION */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: stretch;
+    }
+
+    .contact-card-info {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 40px 36px;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--card-shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .contact-item-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+
+    .contact-icon-box {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      background: var(--bg-soft-mint);
+      color: var(--mint-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-light);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .contact-val {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-navy);
+      line-height: 1.35;
+    }
+
+    .contact-val a:hover {
+      color: var(--mint-primary);
+    }
+
+    .contact-map-wrapper {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--card-shadow);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-frame-container {
+      width: 100%;
+      height: 380px;
+      position: relative;
+    }
+
+    .map-frame-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    .map-actions {
+      padding: 16px 20px;
+      background: #ffffff;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      justify-content: center;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #0f172a;
+      color: #94a3b8;
+      padding: 60px 24px 30px;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    .footer-logo {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .footer-logo span {
+      color: var(--mint-primary);
+    }
+
+    .footer-about {
+      font-size: 0.9rem;
+      color: #94a3b8;
+      max-width: 360px;
+      line-height: 1.6;
+    }
+
+    .footer-heading {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.05rem;
+      color: #ffffff;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 28px;
+      font-size: 0.82rem;
+      color: #64748b;
+    }
+
+    /* STICKY MOBILE CALL BUTTON */
+    .mobile-sticky-bar {
+      display: none;
+      position: fixed;
+      bottom: 16px;
+      left: 16px;
+      right: 16px;
+      z-index: 999;
+    }
+
+    .mobile-call-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      background: var(--mint-primary);
+      color: #ffffff;
+      padding: 15px 20px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1rem;
+      box-shadow: 0 10px 25px rgba(5, 150, 105, 0.45);
+      border: none;
+      text-decoration: none;
+    }
+
+    /* MOBILE NAV OVERLAY */
+    .mobile-nav-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(4px);
+      z-index: 1050;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .mobile-nav-drawer {
+      position: fixed;
+      top: 0;
+      right: -320px;
+      width: 290px;
+      height: 100%;
+      background: #ffffff;
+      z-index: 1100;
+      padding: 30px 24px;
+      box-shadow: -10px 0 30px rgba(0,0,0,0.15);
+      transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .mobile-nav-drawer.open {
+      right: 0;
+    }
+
+    .mobile-nav-overlay.open {
+      display: block;
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mobile-drawer-close {
+      align-self: flex-end;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--text-navy);
+      padding: 4px;
+    }
+
+    .mobile-nav-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .mobile-nav-list a {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-navy);
+      text-decoration: none;
+    }
+
+    .mobile-nav-list a:hover {
+      color: var(--mint-primary);
+    }
+
+    /* RESPONSIVENESS */
+    @media (max-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        padding: 40px 24px;
+        gap: 40px;
+      }
+
+      .placeholder-hero {
+        min-height: 380px;
+      }
+
+      .why-grid, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+
+      .hero-section {
+        padding-top: 10px;
+      }
+
+      .hero-grid {
+        padding: 24px 20px 40px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .mobile-sticky-bar {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 74px; /* Space for sticky bar */
+      }
+
+      .btn-header-phone span {
+        display: none;
+      }
+
+      .btn-header-phone {
+        padding: 10px;
+        border-radius: 12px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- Decorative Blurred Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <div class="header-wrapper">
+    <header>
+      <a href="#" class="logo-link" aria-label="Ganc Czysto - Strona Główna">
+        <div class="logo-icon-box">
+          <!-- Sparkle & Spray Line-Art Icon -->
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v3m0 12v3M3 12h3m12 0h3M7.05 7.05l2.12 2.12m5.66 5.66l2.12 2.12M7.05 16.95l2.12-2.12m5.66-5.66l2.12-2.12"/>
+          </svg>
+        </div>
+        <div class="logo-text-group">
+          <span class="logo-title">Ganc<span>Czysto</span></span>
+          <span class="logo-subtitle">Mariola Marcinkowska</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Nawigacja główna">
+        <ul class="nav-menu">
+          <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+          <li><a href="#cennik" class="nav-link">Cennik</a></li>
+          <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+          <li><a href="#opinie" class="nav-link">Opinie</a></li>
+          <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right cluster: Phone button & Mobile hamburger -->
+      <div class="nav-right-cluster">
+        <a href="tel:517360317" class="btn-header-phone" title="Zadzwoń do nas">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+          <span>517 360 317</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Otwórz menu mobilne">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-nav-overlay" id="mobileOverlay"></div>
+  <div class="mobile-nav-drawer" id="mobileDrawer">
+    <div>
+      <button class="mobile-drawer-close" id="drawerClose" aria-label="Zamknij menu">&times;</button>
+      <div class="logo-text-group" style="margin-top: 10px;">
+        <span class="logo-title">Ganc<span>Czysto</span></span>
+        <span class="logo-subtitle">Cieszyn i okolice</span>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#uslugi" class="mobile-link">Usługi</a></li>
+        <li><a href="#cennik" class="mobile-link">Cennik</a></li>
+        <li><a href="#dlaczego-my" class="mobile-link">Dlaczego my</a></li>
+        <li><a href="#opinie" class="mobile-link">Opinie</a></li>
+        <li><a href="#kontakt" class="mobile-link">Kontakt</a></li>
+      </ul>
+    </div>
+    <div>
+      <a href="tel:517360317" class="btn btn-primary" style="width: 100%;">
+        Zadzwoń: 517 360 317
+      </a>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span class="hero-tag-dot"></span>
+          Usługi Sprzątające • Cieszyn
+        </div>
+        <h1 class="hero-title">
+          Perfekcyjna <span class="accent-word">czystość
+            <!-- Twinkle SVG accent -->
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/></svg>
+          </span> Twojej przestrzeni
+        </h1>
+        <p class="hero-description">
+          Zadbaj o ład, higienę i świeżość w swoim domu, biurze lub obiekcie użytkowym. Rzetelne sprzątanie budynków realizowane z najwyższą dokładnością w Cieszynie.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:517360317" class="btn btn-primary">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-secondary">
+            Poznaj ofertę
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Visual: Styled Design Placeholder -->
+      <div class="placeholder-card placeholder-hero">
+        <div class="placeholder-decorations">
+          <div class="bubble bubble-1"></div>
+          <div class="bubble bubble-2"></div>
+          <div class="bubble bubble-3"></div>
+        </div>
+
+        <div class="placeholder-inner">
+          <div class="placeholder-icon-circle">
+            <!-- Camera / Photo SVG Icon -->
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+              <circle cx="12" cy="13" r="4"/>
+            </svg>
+          </div>
+          <div class="placeholder-title">Miejsce na Twoje zdjęcie</div>
+          <div class="placeholder-sub">Prezentacja lśniących wnętrz po profesjonalnym sprzątaniu</div>
+        </div>
+
+        <!-- Float Badge -->
+        <div class="hero-badge-card">
+          <div class="hero-badge-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+          </div>
+          <div>
+            <div class="hero-badge-title">Gwarancja czystości</div>
+            <div class="hero-badge-sub">Dbamy o każdy zakątek</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAVE DIVIDER -->
+  <div class="wave-divider">
+    <svg viewBox="0 0 1440 48" fill="none" preserveAspectRatio="none">
+      <path d="M0,24 C320,48 480,0 800,24 C1120,48 1280,10 1440,24 L1440,48 L0,48 Z" fill="currentColor"/>
+    </svg>
+  </div>
+
+  <!-- USŁUGI (SERVICES) -->
+  <section class="section-wrap bg-alt" id="uslugi">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-label">Co oferujemy</span>
+        <h2 class="section-title">Usługi sprzątania w Cieszynie</h2>
+        <p class="section-subtitle">Dopasowujemy zakres prac do specyfiki każdego obiektu, gwarantując nienaganną świeżość i porządek.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-icon-box">
+            <!-- House Icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Sprzątanie mieszkań i domów</h3>
+          <p class="service-desc">Dokładne odkurzanie, mycie podłóg, ścieranie kurzu z powierzchni, mycie armatury łazienkowej oraz czyszczenie kuchni.</p>
+          <div class="service-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14 10L24 12L14 14L12 24L10 14L0 12L10 10L12 0Z"/></svg>
+            Precyzja w każdym pokoju
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div class="service-icon-box">
+            <!-- Office Icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Biura i lokale użytkowe</h3>
+          <p class="service-desc">Utrzymanie ładu w przestrzeniach firmowych, gabinetach i lokalach handlowo-usługowych. Czyste środowisko sprzyjające pracy.</p>
+          <div class="service-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14 10L24 12L14 14L12 24L10 14L0 12L10 10L12 0Z"/></svg>
+            Dla lokalnego biznesu
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-icon-box">
+            <!-- Construction/Renovation Icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Sprzątanie po remontach</h3>
+          <p class="service-desc">Usuwanie pyłu poremontowego, resztek farb, folii ochronnych oraz doczyszczanie powierzchni po pracach budowlano-wykończeniowych.</p>
+          <div class="service-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14 10L24 12L14 14L12 24L10 14L0 12L10 10L12 0Z"/></svg>
+            Usuwanie trudnych zabrudzeń
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card">
+          <div class="service-icon-box">
+            <!-- Window Icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="12" y1="3" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Mycie okien i przeszkleń</h3>
+          <p class="service-desc">Mycie szyb, ram okiennych oraz parapetów bez smug i zacieków. Dbamy o okna w budynkach prywatnych oraz witryny sklepowe.</p>
+          <div class="service-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14 10L24 12L14 14L12 24L10 14L0 12L10 10L12 0Z"/></svg>
+            Krystaliczny blask
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card">
+          <div class="service-icon-box">
+            <!-- Calendar / Recurring Icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Cykliczny serwis porządkowy</h3>
+          <p class="service-desc">Regularna opieka nad obiektami w ustalonych odstępach czasu (tygodniowo, dwutygodniowo, miesięcznie) z pełnym zakresem prac.</p>
+          <div class="service-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14 10L24 12L14 14L12 24L10 14L0 12L10 10L12 0Z"/></svg>
+            Stały spokój i czystość
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card">
+          <div class="service-icon-box">
+            <!-- Sparkle / Deep clean Icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Doczyszczanie gruntowne</h3>
+          <p class="service-desc">Specjalistyczne mycie powierzchni twardych, kafelków, fug, a także odtłuszczanie i gruntowne odświeżanie całych obiektów.</p>
+          <div class="service-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14 10L24 12L14 14L12 24L10 14L0 12L10 10L12 0Z"/></svg>
+            Głęboka higiena
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENNIK (PRICING) -->
+  <section class="section-wrap" id="cennik">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-label">Przejrzyste zasady</span>
+        <h2 class="section-title">Orientacyjny cennik usług</h2>
+        <p class="section-subtitle">Każde zlecenie traktujemy indywidualnie. Poniżej przedstawiamy orientacyjne stawki bazowe dla Cieszyna i okolic.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Item 1 -->
+        <div class="pricing-card">
+          <div>
+            <div class="pricing-header">
+              <h3 class="pricing-name">Mieszkania i domy</h3>
+              <p class="pricing-desc">Standardowe sprzątanie bieżące pomieszczeń mieszkalnych</p>
+            </div>
+            <div class="pricing-cost">
+              <span class="pricing-from">od</span>
+              <span class="pricing-amount">180 zł</span>
+            </div>
+            <ul class="pricing-features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Odkurzanie i mycie posadzek
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Mycie armatury łazienkowej
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Ścieranie kurzu z blatów i mebli
+              </li>
+            </ul>
+          </div>
+          <a href="tel:517360317" class="btn btn-secondary" style="width: 100%;">Zapytaj o wycenę</a>
+        </div>
+
+        <!-- Item 2 (Featured) -->
+        <div class="pricing-card featured">
+          <div class="featured-tag">Popularne</div>
+          <div>
+            <div class="pricing-header">
+              <h3 class="pricing-name">Biura i lokale</h3>
+              <p class="pricing-desc">Kompleksowa obsługa czystościowa przestrzeni biurowych</p>
+            </div>
+            <div class="pricing-cost">
+              <span class="pricing-from">od</span>
+              <span class="pricing-amount">220 zł</span>
+            </div>
+            <ul class="pricing-features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Stanowiska pracy i biurka
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Zaplecze socjalne i sanitariaty
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Wyrzucanie śmieci i dezynfekcja
+              </li>
+            </ul>
+          </div>
+          <a href="tel:517360317" class="btn btn-primary" style="width: 100%;">Zapytaj o wycenę</a>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="pricing-card">
+          <div>
+            <div class="pricing-header">
+              <h3 class="pricing-name">Po remoncie</h3>
+              <p class="pricing-desc">Doczyszczanie po pracach budowlanych i montażowych</p>
+            </div>
+            <div class="pricing-cost">
+              <span class="pricing-from">od</span>
+              <span class="pricing-amount">350 zł</span>
+            </div>
+            <ul class="pricing-features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Usuwanie trudnego pyłu i osadów
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Usuwanie zabrudzeń poremontowych
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Przygotowanie do zamieszkania
+              </li>
+            </ul>
+          </div>
+          <a href="tel:517360317" class="btn btn-secondary" style="width: 100%;">Zapytaj o wycenę</a>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="pricing-card">
+          <div>
+            <div class="pricing-header">
+              <h3 class="pricing-name">Mycie okien</h3>
+              <p class="pricing-desc">Przeszklenia standardowe, balkonowe i witryny</p>
+            </div>
+            <div class="pricing-cost">
+              <span class="pricing-from">od</span>
+              <span class="pricing-amount">35 zł <span style="font-size: 0.95rem; font-weight: 500; color: var(--text-light);">/ szt.</span></span>
+            </div>
+            <ul class="pricing-features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Mycie szyb z obu stron
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Czyszczenie ram i parapetów
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                Powierzchnie bez smug
+              </li>
+            </ul>
+          </div>
+          <a href="tel:517360317" class="btn btn-secondary" style="width: 100%;">Zapytaj o wycenę</a>
+        </div>
+      </div>
+
+      <div class="pricing-disclaimer">
+        <!-- Info SVG -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--sky-primary); flex-shrink: 0;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        <span>Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DLACZEGO MY (WHY US) -->
+  <section class="section-wrap bg-alt" id="dlaczego-my">
+    <div class="section-inner">
+      <div class="why-grid">
+        <div class="why-text-col">
+          <span class="section-label">Solidne podejście</span>
+          <h2 class="section-title">Dlaczego warto wybrać Ganc Czysto?</h2>
+          <p class="section-subtitle" style="margin-bottom: 32px;">
+            Stawiamy na uczciwą pracę, staranność i indywidualne podejście do każdego powierzonego nam budynku czy wnętrza.
+          </p>
+
+          <div class="why-points">
+            <!-- Point 1 -->
+            <div class="why-item">
+              <div class="why-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="why-item-title">Skrupulatność i dbałość o każdy detal</h4>
+                <p class="why-item-desc">Nie pomijamy trudno dostępnych miejsc, zakamarków i listew. Sprzątamy tak, jak sami chcielibyśmy mieszkać.</p>
+              </div>
+            </div>
+
+            <!-- Point 2 -->
+            <div class="why-item">
+              <div class="why-icon-box">
+                <!-- Spray Bottle / Tools Line-art -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 2v3m4-3v3M4 10h16M7 10v10a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V10"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="why-item-title">Sprawdzone środki i odpowiedni sprzęt</h4>
+                <p class="why-item-desc">Wykorzystujemy preparaty dobrane do rodzaju czyszczonych powierzchni, zapewniając bezpieczeństwo materiałów i higienę.</p>
+              </div>
+            </div>
+
+            <!-- Point 3 -->
+            <div class="why-item">
+              <div class="why-icon-box">
+                <!-- Clock / Punctuality -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="why-item-title">Elastyczność i punktualność w działaniu</h4>
+                <p class="why-item-desc">Szanujemy Twój czas. Harmonogram prac ustalamy tak, aby sprzątanie nie zakłócało Twojego rytmu dnia ani pracy biura.</p>
+              </div>
+            </div>
+
+            <!-- Point 4 -->
+            <div class="why-item">
+              <div class="why-icon-box">
+                <!-- User Check / Relationship -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="8.5" cy="7" r="4"/>
+                  <polyline points="17 11 19 13 23 9"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="why-item-title">Indywidualne podejście do każdego zlecenia</h4>
+                <p class="why-item-desc">Słuchamy Twoich wskazówek i precyzyjnie ustalamy priorytety – od jednorazowego doczyszczenia po stałą współpracę.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery / Visual Placeholders -->
+        <div class="gallery-preview-grid">
+          <div class="placeholder-card placeholder-gallery">
+            <div class="placeholder-icon-circle" style="width: 54px; height: 54px; margin-bottom: 8px;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <div class="placeholder-title" style="font-size: 0.95rem;">Miejsce na Twoje zdjęcie</div>
+            <div class="placeholder-sub" style="font-size: 0.78rem;">Sprzątanie obiektów i biur</div>
+          </div>
+
+          <div class="placeholder-card placeholder-gallery">
+            <div class="placeholder-icon-circle" style="width: 48px; height: 48px; margin-bottom: 8px;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <div class="placeholder-title" style="font-size: 0.9rem;">Miejsce na Twoje zdjęcie</div>
+            <div class="placeholder-sub" style="font-size: 0.75rem;">Lśniące podłogi</div>
+          </div>
+
+          <div class="placeholder-card placeholder-gallery">
+            <div class="placeholder-icon-circle" style="width: 48px; height: 48px; margin-bottom: 8px;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <div class="placeholder-title" style="font-size: 0.9rem;">Miejsce na Twoje zdjęcie</div>
+            <div class="placeholder-sub" style="font-size: 0.75rem;">Czystość okien</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIE (REVIEWS) -->
+  <section class="section-wrap" id="opinie">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="reviews-badge-note">Przykładowe opinie (wersja demonstracyjna)</div>
+        <h2 class="section-title">Co mówią nasi klienci</h2>
+        <p class="section-subtitle">Zobacz, jak oceniana jest staranność i kultura pracy firmy sprzątającej Ganc Czysto.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <div>
+            <!-- Quote SVG -->
+            <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+            </svg>
+            <p class="review-text">
+              „Mieszkanie po pracach wykończeniowych zostało doprowadzone do nienagannego porządku. Każdy kąt i wszystkie ramy okienne wyczyszczone niezwykle starannie. Zdecydowanie polecam w Cieszynie.”
+            </p>
+          </div>
+          <div class="review-author">
+            <div class="author-avatar-placeholder">AK</div>
+            <div>
+              <div class="author-name">Anna K.</div>
+              <div class="author-city">Cieszyn</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+          <div>
+            <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+            </svg>
+            <p class="review-text">
+              „Regularna opieka nad czystością w naszym lokalu biurowym przebiega bez zarzutu. Zawsze punktualnie, czysto i z kulturą. Duża ulga i komfort dla całego zespołu.”
+            </p>
+          </div>
+          <div class="review-author">
+            <div class="author-avatar-placeholder">MP</div>
+            <div>
+              <div class="author-name">Michał P.</div>
+              <div class="author-city">Cieszyn</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+          <div>
+            <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+            </svg>
+            <p class="review-text">
+              „Bardzo dokładne mycie okien i gruntowne doczyszczenie łazienki. Pani Mariola wkłada mnóstwo serca w to, co robi, a efekt mówi sam za siebie – po prostu ganc czysto!”
+            </p>
+          </div>
+          <div class="review-author">
+            <div class="author-avatar-placeholder">KW</div>
+            <div>
+              <div class="author-name">Katarzyna W.</div>
+              <div class="author-city">Cieszyn</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT (CONTACT) -->
+  <section class="section-wrap bg-alt" id="kontakt">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-label">Skontaktuj się</span>
+        <h2 class="section-title">Porozmawiajmy o czystości</h2>
+        <p class="section-subtitle">Chętnie odpowiemy na pytania, omówimy zakres zlecenia i przygotujemy indywidualną ofertę.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Details Card -->
+        <div class="contact-card-info">
+          <div>
+            <div class="logo-title" style="margin-bottom: 24px; font-size: 1.6rem;">
+              Ganc<span>Czysto</span>
+              <div style="font-size: 0.95rem; font-weight: 500; color: var(--text-light); margin-top: 4px;">
+                Mariola Marcinkowska Firma sprzątająca
+              </div>
+            </div>
+
+            <!-- Address Item -->
+            <div class="contact-item-row">
+              <div class="contact-icon-box">
+                <!-- Location Pin -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-label">Adres siedziby</div>
+                <div class="contact-val">
+                  ul. Górna 34 lok. 14<br>
+                  43-400 Cieszyn
+                </div>
+              </div>
+            </div>
+
+            <!-- Phone Item -->
+            <div class="contact-item-row">
+              <div class="contact-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-label">Numer telefonu</div>
+                <div class="contact-val">
+                  <a href="tel:517360317">517 360 317</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Email Item -->
+            <div class="contact-item-row" style="margin-bottom: 0;">
+              <div class="contact-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-label">Poczta e-mail</div>
+                <div class="contact-val">
+                  <a href="mailto:gancczysto@gmail.com">gancczysto@gmail.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 32px;">
+            <a href="tel:517360317" class="btn btn-primary" style="width: 100%;">
+              Zadzwoń: 517 360 317
+            </a>
+          </div>
+        </div>
+
+        <!-- Google Map Card -->
+        <div class="contact-map-wrapper">
+          <div class="map-frame-container">
+            <iframe
+              src="https://www.google.com/maps?q=ul.%20G%C3%B3rna%2034%20lok.%2014%2C%2043-400%20Cieszyn%2C%20Cieszyn&output=embed"
+              loading="lazy"
+              allowfullscreen
+              title="Lokalizacja Ganc Czysto Mariola Marcinkowska w Cieszynie">
+            </iframe>
+          </div>
+          <div class="map-actions">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=ul.%20G%C3%B3rna%2034%20lok.%2014%2C%2043-400%20Cieszyn%2C%20Cieszyn"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-secondary"
+              style="width: 100%; border-radius: 12px; font-size: 0.9rem; padding: 12px 20px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STOPKA (FOOTER) -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <div class="footer-logo">Ganc<span>Czysto</span></div>
+          <p class="footer-about">
+            Mariola Marcinkowska Firma sprzątająca. Profesjonalne usługi sprzątania budynków, mieszkań i obiektów biurowych na terenie Cieszyna oraz okolic.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Nawigacja</h4>
+          <ul class="footer-links">
+            <li><a href="#uslugi">Usługi</a></li>
+            <li><a href="#cennik">Cennik</a></li>
+            <li><a href="#dlaczego-my">Dlaczego my</a></li>
+            <li><a href="#opinie">Opinie</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Dane firmy</h4>
+          <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 8px;">
+            ul. Górna 34 lok. 14<br>
+            43-400 Cieszyn
+          </p>
+          <p style="font-size: 0.9rem; line-height: 1.6;">
+            Tel: <a href="tel:517360317" style="color: #ffffff; font-weight: 600;">517 360 317</a><br>
+            Email: <a href="mailto:gancczysto@gmail.com" style="color: #ffffff;">gancczysto@gmail.com</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; <span id="currentYear"></span> Ganc Czysto Mariola Marcinkowska. Wszelkie prawa zastrzeżone.
+        </div>
+        <div>
+          Usługi sprzątania budynków i obiektów • Cieszyn
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY PHONE BUTTON -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:517360317" class="mobile-call-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/>
+      </svg>
+      <span>Zadzwoń: 517 360 317</span>
+    </a>
+  </div>
+
+  <!-- JAVASCRIPT: Mobile Navigation & Year -->
+  <script>
+    // Set dynamic current year in footer
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Mobile drawer toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const drawerClose = document.getElementById('drawerClose');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileOverlay = document.getElementById('mobileOverlay');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    function openDrawer() {
+      mobileDrawer.classList.add('open');
+      mobileOverlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDrawer() {
+      mobileDrawer.classList.remove('open');
+      mobileOverlay.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    if (menuToggle) menuToggle.addEventListener('click', openDrawer);
+    if (drawerClose) drawerClose.addEventListener('click', closeDrawer);
+    if (mobileOverlay) mobileOverlay.addEventListener('click', closeDrawer);
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', closeDrawer);
+    });
+  </script>
+</body>
+</html>
