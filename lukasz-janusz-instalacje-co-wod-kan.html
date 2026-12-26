@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Łukasz Janusz Instalacje CO WOD-KAN - profesjonalne usługi hydrauliczne, instalacje centralnego ogrzewania, wodno-kanalizacyjne i gazowe w Grybowie.">
+    <title>Łukasz Janusz Instalacje CO WOD-KAN | Grybów</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --color-navy: #0B192C;
+            --color-navy-light: #1E2E45;
+            --color-white: #FFFFFF;
+            --color-gray-bg: #F8FAFC;
+            --color-gray-card: #F1F5F9;
+            --color-steel: #64748B;
+            --color-border: #E2E8F0;
+            --color-accent: #0284C7;
+            --color-accent-hover: #0369A1;
+            --color-accent-light: #E0F2FE;
+
+            --font-heading: 'Space Grotesk', sans-serif;
+            --font-body: 'Inter', sans-serif;
+
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+
+            --shadow-sm: 0 2px 8px rgba(11, 25, 44, 0.04);
+            --shadow-md: 0 12px 24px -4px rgba(11, 25, 44, 0.08);
+            --shadow-lg: 0 20px 32px -8px rgba(11, 25, 44, 0.12);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-white);
+            color: var(--color-navy);
+            line-height: 1.6;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        /* Technical Grid Pattern Overlay */
+        .bg-grid-pattern {
+            background-image: radial-gradient(var(--color-border) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        /* Typography Helpers */
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            color: var(--color-navy);
+            line-height: 1.15;
+            font-weight: 700;
+        }
+
+        .section-label {
+            display: inline-block;
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--color-accent);
+            background-color: var(--color-accent-light);
+            padding: 6px 14px;
+            border-radius: 100px;
+            margin-bottom: 16px;
+        }
+
+        /* Header Navigation */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--color-border);
+            width: 100%;
+        }
+
+        .header-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 18px 24px;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--color-navy);
+        }
+
+        .brand-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--color-navy);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent);
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-name {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.1rem;
+            line-height: 1.2;
+            color: var(--color-navy);
+        }
+
+        .brand-tag {
+            font-size: 0.75rem;
+            color: var(--color-steel);
+            font-weight: 500;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--color-navy);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--color-accent);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px 24px;
+            border-radius: var(--radius-sm);
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            border: none;
+            white-space: nowrap;
+        }
+
+        .btn-primary {
+            background-color: var(--color-accent);
+            color: var(--color-white);
+            box-shadow: 0 4px 14px rgba(2, 132, 199, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(2, 132, 199, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: var(--color-gray-card);
+            color: var(--color-navy);
+            border: 1px solid var(--color-border);
+        }
+
+        .btn-secondary:hover {
+            background-color: #E2E8F0;
+            color: var(--color-navy);
+            transform: translateY(-2px);
+        }
+
+        .btn-phone {
+            background-color: var(--color-navy);
+            color: var(--color-white);
+        }
+
+        .btn-phone:hover {
+            background-color: var(--color-navy-light);
+            color: var(--color-white);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            color: var(--color-navy);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            background-color: var(--color-white);
+            padding: 64px 0 80px 0;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 48px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .hero-content {
+            z-index: 2;
+        }
+
+        .hero-title {
+            font-size: clamp(2.6rem, 5.5vw, 4.5rem);
+            margin-bottom: 20px;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-title em {
+            font-style: italic;
+            color: var(--color-accent);
+            font-weight: 700;
+        }
+
+        .hero-description {
+            font-size: 1.125rem;
+            color: var(--color-steel);
+            margin-bottom: 32px;
+            max-width: 540px;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* Image Placeholder Cards */
+        .img-placeholder {
+            width: 100%;
+            background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-navy-light) 100%);
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 24px;
+            color: var(--color-white);
+            text-align: center;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .img-placeholder:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 24px 40px -10px rgba(11, 25, 44, 0.2);
+        }
+
+        .img-placeholder-hero {
+            aspect-ratio: 3 / 4;
+            max-height: 520px;
+        }
+
+        .img-placeholder-landscape {
+            aspect-ratio: 4 / 3;
+        }
+
+        .img-placeholder-square {
+            aspect-ratio: 1 / 1;
+        }
+
+        .img-placeholder-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: rgba(2, 132, 199, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+            color: var(--color-accent);
+            border: 1px solid rgba(2, 132, 199, 0.3);
+        }
+
+        .img-placeholder-text {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            color: #F1F5F9;
+        }
+
+        .img-placeholder-subtext {
+            font-size: 0.85rem;
+            color: var(--color-steel);
+            margin-top: 6px;
+        }
+
+        /* Technical SVG Line Decorator overlay on placeholders */
+        .tech-lines {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            opacity: 0.15;
+        }
+
+        /* Section Dividers */
+        .divider-wave {
+            width: 100%;
+            height: 48px;
+            color: var(--color-gray-bg);
+            display: block;
+        }
+
+        .divider-wave-inverted {
+            width: 100%;
+            height: 48px;
+            color: var(--color-white);
+            display: block;
+            background-color: var(--color-gray-bg);
+        }
+
+        /* Common Section Layout */
+        .section-padding {
+            padding: 80px 24px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 640px;
+            margin: 0 auto 56px auto;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            margin-top: 8px;
+        }
+
+        /* Services Grid */
+        .services-bg {
+            background-color: var(--color-gray-bg);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+        }
+
+        .service-card {
+            background-color: var(--color-white);
+            border-radius: var(--radius-md);
+            padding: 36px 28px;
+            border: 1px solid var(--color-border);
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+            position: relative;
+            top: 0;
+        }
+
+        .service-card:hover {
+            top: -6px;
+            box-shadow: var(--shadow-md);
+            border-color: var(--color-accent-light);
+        }
+
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: var(--radius-sm);
+            background-color: var(--color-accent-light);
+            color: var(--color-accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .service-title {
+            font-size: 1.35rem;
+            margin-bottom: 12px;
+        }
+
+        .service-desc {
+            color: var(--color-steel);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Pricing Section */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .pricing-card {
+            background-color: var(--color-white);
+            border-radius: var(--radius-md);
+            padding: 28px;
+            border: 1px solid var(--color-border);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: border-color 0.2s ease;
+        }
+
+        .pricing-card:hover {
+            border-color: var(--color-accent);
+        }
+
+        .pricing-header {
+            margin-bottom: 20px;
+        }
+
+        .pricing-name {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .pricing-sub {
+            font-size: 0.875rem;
+            color: var(--color-steel);
+        }
+
+        .pricing-price {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--color-accent);
+        }
+
+        .pricing-disclaimer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--color-steel);
+            background-color: var(--color-gray-card);
+            padding: 16px;
+            border-radius: var(--radius-sm);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Why Us Section */
+        .why-bg {
+            background-color: var(--color-gray-bg);
+        }
+
+        .why-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .why-features {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .why-item {
+            display: flex;
+            gap: 20px;
+            background: var(--color-white);
+            padding: 24px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--color-border);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .why-num {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background-color: var(--color-navy);
+            color: var(--color-white);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .why-content h4 {
+            font-size: 1.15rem;
+            margin-bottom: 6px;
+        }
+
+        .why-content p {
+            color: var(--color-steel);
+            font-size: 0.95rem;
+        }
+
+        /* Reviews Section */
+        .reviews-badge {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--color-steel);
+            background: var(--color-gray-card);
+            padding: 4px 12px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .review-card {
+            background-color: var(--color-white);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            padding: 32px 24px;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .review-text {
+            color: var(--color-navy);
+            font-style: italic;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .review-author {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--color-navy);
+            border-top: 1px solid var(--color-border);
+            padding-top: 16px;
+        }
+
+        /* Contact Section */
+        .contact-bg {
+            background-color: var(--color-navy);
+            color: var(--color-white);
+        }
+
+        .contact-bg h2 {
+            color: var(--color-white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: start;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .contact-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-md);
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .contact-icon-box {
+            width: 52px;
+            height: 52px;
+            border-radius: var(--radius-sm);
+            background-color: var(--color-accent);
+            color: var(--color-white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-label {
+            font-size: 0.85rem;
+            color: var(--color-steel);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .contact-value {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--color-white);
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        .contact-value:hover {
+            color: var(--color-accent-light);
+        }
+
+        .map-container {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: var(--shadow-lg);
+            background: rgba(255, 255, 255, 0.05);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .map-iframe {
+            width: 100%;
+            height: 320px;
+            border: none;
+            display: block;
+        }
+
+        .map-btn-wrapper {
+            padding: 16px;
+            background: rgba(15, 23, 42, 0.8);
+            text-align: center;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: #07101D;
+            color: var(--color-steel);
+            padding: 32px 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            font-size: 0.9rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        /* Sticky Mobile Call Bar */
+        .mobile-call-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--color-navy);
+            padding: 12px 16px;
+            box-shadow: 0 -4px 20px rgba(0,0,0,0.2);
+            z-index: 999;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .mobile-call-btn {
+            width: 100%;
+            padding: 14px;
+            font-size: 1rem;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 992px) {
+            .why-layout,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--color-white);
+                flex-direction: column;
+                padding: 24px;
+                gap: 20px;
+                border-bottom: 1px solid var(--color-border);
+                box-shadow: var(--shadow-md);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            .header-phone-btn {
+                display: none;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+                padding-top: 20px;
+                gap: 36px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .img-placeholder-hero {
+                aspect-ratio: 4 / 3;
+                max-height: none;
+            }
+
+            .mobile-call-bar {
+                display: block;
+            }
+
+            body {
+                padding-bottom: 70px;
+            }
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body class="bg-grid-pattern">
+
+    <!-- Header Navigation -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="#" class="brand-logo">
+                <div class="brand-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2v6m0 0l-3-3m3 3l3-3"/>
+                        <path d="M12 14a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/>
+                        <path d="M12 8v6"/>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">Łukasz Janusz</span>
+                    <span class="brand-tag">CO • WOD-KAN • GAZ</span>
+                </div>
+            </a>
+
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+                    <li><a href="#cennik" class="nav-link">Cennik</a></li>
+                    <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+                    <li><a href="#opinie" class="nav-link">Opinie</a></li>
+                    <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:609793551" class="btn btn-phone header-phone-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <span>609 793 551</span>
+                </a>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Otwórz menu">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="section-label">Instalacje i Hydraulika • Grybów</span>
+                <h1 class="hero-title">
+                    Nowoczesne instalacje dla Twojego <em>domu</em>
+                </h1>
+                <p class="hero-description">
+                    Kompleksowe usługi montażu oraz serwisu instalacji centralnego ogrzewania, wodno-kanalizacyjnych i gazowych na terenie Grybowa i okolic. 
+                </p>
+                <div class="hero-buttons">
+                    <a href="tel:609793551" class="btn btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        Zadzwoń teraz
+                    </a>
+                    <a href="#uslugi" class="btn btn-secondary">
+                        Poznaj ofertę
+                    </a>
+                </div>
+            </div>
+
+            <!-- Vertical Placeholder Image Container -->
+            <div class="hero-image-wrapper">
+                <div class="img-placeholder img-placeholder-hero">
+                    <svg class="tech-lines" width="100%" height="100%">
+                        <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                            <path d="M 20 0 L 0 0 0 20" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                        </pattern>
+                        <rect width="100%" height="100%" fill="url(#grid)" />
+                    </svg>
+                    <div class="img-placeholder-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                            <circle cx="12" cy="13" r="4"></circle>
+                        </svg>
+                    </div>
+                    <span class="img-placeholder-text">Miejsce na Twoje zdjęcie</span>
+                    <span class="img-placeholder-subtext">Prezentacja realizowanych instalacji</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider Wave -->
+    <svg class="divider-wave" viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0 48H1440V0C1440 0 1080 48 720 48C360 48 0 0 0 0V48Z" fill="currentColor"/>
+    </svg>
+
+    <!-- Services Section -->
+    <section class="section-padding services-bg" id="uslugi">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Oferta</span>
+                <h2 class="section-title">Jakie usługi realizujemy?</h2>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2v10"></path>
+                            <path d="M18.4 6.6a9 9 0 1 1-12.77 0"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Instalacje Centralnego Ogrzewania</h3>
+                    <p class="service-desc">Montaż nowoczesnych systemów ogrzewania, podłączanie kotłów, instalacje grzejnikowe oraz wymiana starych układów C.O.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Instalacje Wodno-Kanalizacyjne</h3>
+                    <p class="service-desc">Kompleksowe doprowadzenie wody i odprowadzenie ścieków w nowych obiektach oraz modernizacja istniejącej sieci WOD-KAN.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Instalacje Gazowe</h3>
+                    <p class="service-desc">Bezpieczne podłączenia instalacji gazowych, montaż przyłączy oraz serwis i weryfikacja szczelności układów.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M2 12h20"></path>
+                            <path d="M2 6h20"></path>
+                            <path d="M2 18h20"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Ogrzewanie Podłogowe</h3>
+                    <p class="service-desc">Układanie i podłączanie niskoemisyjnych systemów ogrzewania podłogowego gwarantujących komfort cieplny.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                            <line x1="9" y1="9" x2="15" y2="9"></line>
+                            <line x1="9" y1="15" x2="15" y2="15"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Montaż Kotłów i Pieców</h3>
+                    <p class="service-desc">Fachowy montaż i podłączenie urządzeń grzewczych różnego typu z dbałością o najwyższe standardy techniczne.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Serwis i Modernizacja</h3>
+                    <p class="service-desc">Naprawy awaryjne, bieżące przeglądy oraz modernizacja i rozbudowa istniejących instalacji sanitarnych.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider Wave Inverted -->
+    <svg class="divider-wave-inverted" viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0 0H1440V48C1440 48 1080 0 720 0C360 0 0 48 0 48V0Z" fill="currentColor"/>
+    </svg>
+
+    <!-- Pricing Section -->
+    <section class="section-padding" id="cennik">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Cennik</span>
+                <h2 class="section-title">Orientacyjne ceny usług</h2>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Punkt WOD-KAN</div>
+                        <div class="pricing-sub">Wykonanie podejścia wodno-kanalizacyjnego</div>
+                    </div>
+                    <div class="pricing-price">od 150 zł</div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Ogrzewanie podłogowe</div>
+                        <div class="pricing-sub">Układanie pętli (cena za m²)</div>
+                    </div>
+                    <div class="pricing-price">od 45 zł</div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Podłączenie kotła C.O.</div>
+                        <div class="pricing-sub">Montaż i spięcie z instalacją</div>
+                    </div>
+                    <div class="pricing-price">od 800 zł</div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Instalacja gazowa</div>
+                        <div class="pricing-sub">Wykonanie podejścia / montaż</div>
+                    </div>
+                    <div class="pricing-price">od 600 zł</div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Montaż / wymiana grzejnika</div>
+                        <div class="pricing-sub">Podłączenie wraz z zaworami</div>
+                    </div>
+                    <div class="pricing-price">od 180 zł</div>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Drobne naprawy hydrauliczne</div>
+                        <div class="pricing-sub">Usunięcie usterki lub nieszczelności</div>
+                    </div>
+                    <div class="pricing-price">od 100 zł</div>
+                </div>
+            </div>
+
+            <div class="pricing-disclaimer">
+                Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie po zapoznaniu się z zakresem prac.
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="section-padding why-bg" id="dlaczego-my">
+        <div class="container">
+            <div class="why-layout">
+                <div class="why-info">
+                    <span class="section-label">Dlaczego my</span>
+                    <h2 class="section-title" style="margin-bottom: 24px;">Rzetelność i staranność wykonania</h2>
+                    
+                    <div class="why-features">
+                        <div class="why-item">
+                            <div class="why-num">1</div>
+                            <div class="why-content">
+                                <h4>Precyzja techniczna</h4>
+                                <p>Każda instalacja wykonywana jest zgodnie z normami bezpieczeństwa i sztuką budowlaną.</p>
+                            </div>
+                        </div>
+
+                        <div class="why-item">
+                            <div class="why-num">2</div>
+                            <div class="why-content">
+                                <h4>Kompleksowe podejście</h4>
+                                <p>Zapewniamy pełną obsługę od doboru rozwiązań, przez montaż, po końcowe próby ciśnieniowe.</p>
+                            </div>
+                        </div>
+
+                        <div class="why-item">
+                            <div class="why-num">3</div>
+                            <div class="why-content">
+                                <h4>Lokalny wykonawca</h4>
+                                <p>Działamy na terenie Grybowa i okolic, co gwarantuje sprawny kontakt i dogodne terminy.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="why-image">
+                    <div class="img-placeholder img-placeholder-square">
+                        <svg class="tech-lines" width="100%" height="100%">
+                            <pattern id="grid2" width="20" height="20" patternUnits="userSpaceOnUse">
+                                <path d="M 20 0 L 0 0 0 20" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                            </pattern>
+                            <rect width="100%" height="100%" fill="url(#grid2)" />
+                        </svg>
+                        <div class="img-placeholder-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                        </div>
+                        <span class="img-placeholder-text">Miejsce na Twoje zdjęcie</span>
+                        <span class="img-placeholder-subtext">Zdjęcie robocze z montażu instalacji</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section-padding" id="opinie">
+        <div class="container">
+            <div class="section-header">
+                <span class="reviews-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+                <h2 class="section-title">Opinie klientów</h2>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <p class="review-text">"Instalacja centralnego ogrzewania wykonana bardzo sprawnie i czysto. Dobry kontakt i fachowe doradztwo na każdym etapie prac."</p>
+                    <div class="review-author">Marek K.</div>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-text">"Pan Łukasz szybko i sprawnie poradził sobie z modernizacją instalacji wod-kan w domu. Prace wykonane terminowo i bez problemów."</p>
+                    <div class="review-author">Piotr W.</div>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-text">"Wszystko podłączone z należytą starannością. Instalacja gazowa przeszła bez uwag wszystkie próby szczelności. Polecam usługę."</p>
+                    <div class="review-author">Tomasz G.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-padding contact-bg" id="kontakt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" style="background: rgba(2, 132, 199, 0.2); color: #7DD3FC;">Kontakt</span>
+                <h2>Skontaktuj się z nami</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="contact-label">Telefon kontaktowy</div>
+                            <a href="tel:609793551" class="contact-value">609 793 551</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="contact-label">Adres e-mail</div>
+                            <a href="mailto:junixxx200@gmail.com" class="contact-value">junixxx200@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="contact-label">Adres firmy</div>
+                            <div class="contact-value">ul. Na Stoku 9<br>33-330 Grybów</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe 
+                        class="map-iframe"
+                        src="https://www.google.com/maps?q=ul.%20Na%20Stoku%209%2C%2033-330%20Gryb%C3%B3w%2C%20Gryb%C3%B3w&output=embed" 
+                        loading="lazy" 
+                        allowfullscreen>
+                    </iframe>
+                    <div class="map-btn-wrapper">
+                        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Na%20Stoku%209%2C%2033-330%20Gryb%C3%B3w%2C%20Gryb%C3%B3w" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%;">
+                            Otwórz w Mapach Google
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div>
+                <strong>Łukasz Janusz Instalacje CO WOD-KAN</strong> | Grybów
+            </div>
+            <div>
+                © Wszystkie prawa zastrzeżone
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Call Sticky Bar -->
+    <div class="mobile-call-bar">
+        <a href="tel:609793551" class="btn btn-primary mobile-call-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            Zadzwoń: 609 793 551
+        </a>
+    </div>
+
+    <!-- Minimal JS for Mobile Menu Toggle -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.getElementById('menuToggle');
+            const navLinks = document.getElementById('navLinks');
+
+            if (menuToggle && navLinks) {
+                menuToggle.addEventListener('click', function() {
+                    navLinks.classList.toggle('active');
+                });
+
+                navLinks.querySelectorAll('a').forEach(function(link) {
+                    link.addEventListener('click', function() {
+                        navLinks.classList.remove('active');
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
