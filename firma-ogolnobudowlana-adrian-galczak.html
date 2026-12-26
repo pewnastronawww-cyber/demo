@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Firma Ogólnobudowlana Adrian Galczak | Budownictwo i Remonty Gdańsk</title>
+  <meta name="description" content="Kompleksowe usługi ogólnobudowlane i remontowe na terenie Gdańska i okolic. Remonty wnętrz, wykończenia, prace budowlane i elewacje. Skontaktuj się z nami: 733 971 122.">
+  
+  <!-- Google Fonts: Barlow Condensed + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #0f172a;        /* Grafit */
+      --primary-light: #334155;  /* Ciemny szary */
+      --accent: #d97706;         /* Bursztynowo-pomarańczowy */
+      --accent-hover: #b45309;   /* Ciemniejszy akcent */
+      --accent-light: #fef3c7;   /* Jasny akcentowe tło */
+      --bg-light: #ffffff;       /* Czysta biel */
+      --bg-concrete: #f8fafc;    /* Betonowy / bardzo jasny szary */
+      --bg-card: #ffffff;        /* Tło kart */
+      --border: #e2e8f0;         /* Jasna szara ramka */
+      --text-main: #1e293b;      /* Główne teksty */
+      --text-muted: #64748b;     /* Stonowany tekst */
+      --font-heading: 'Barlow Condensed', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --shadow-sm: 0 2px 4px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 20px 35px -10px rgba(15, 23, 42, 0.12);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-main);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Paski ostrzegawcze akcentowe */
+    .hazard-stripe {
+      height: 4px;
+      width: 100%;
+      background: repeating-linear-gradient(
+        -45deg,
+        var(--accent),
+        var(--accent) 15px,
+        var(--primary) 15px,
+        var(--primary) 30px
+      );
+    }
+
+    /* Tło z rzutem technicznym (Blueprint) */
+    .blueprint-pattern {
+      background-color: var(--bg-concrete);
+      background-image: 
+        linear-gradient(rgba(217, 119, 6, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(217, 119, 6, 0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    /* === NAGŁÓWEK / STICKY NAV === */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      transition: all 0.3s ease;
+    }
+
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--primary);
+    }
+
+    .brand-logo svg {
+      width: 32px;
+      height: 32px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      line-height: 1;
+      letter-spacing: 0.5px;
+      color: var(--primary);
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--primary-light);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+      position: relative;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: var(--accent);
+      transition: width 0.2s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+    }
+
+    .btn-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-shadow: var(--shadow-sm);
+      white-space: nowrap;
+    }
+
+    .btn-phone svg {
+      width: 18px;
+      height: 18px;
+      color: var(--accent);
+    }
+
+    .btn-phone:hover {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-phone:hover svg {
+      color: #ffffff;
+    }
+
+    .hamburger-btn {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      color: var(--primary);
+    }
+
+    .hamburger-btn svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    /* === HERO SECTION === */
+    .hero-section {
+      position: relative;
+      padding: 64px 0;
+      overflow: hidden;
+    }
+
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--accent-light);
+      color: var(--accent-hover);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      border: 1px solid rgba(217, 119, 6, 0.2);
+    }
+
+    .hero-badge svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .hero-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2.6rem, 5.5vw, 4.8rem);
+      font-weight: 800;
+      line-height: 1.05;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-title .highlight {
+      color: var(--accent);
+      font-style: italic;
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero-description {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      max-width: 540px;
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 16px 32px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: all 0.25 ease;
+      box-shadow: 0 4px 14px rgba(217, 119, 6, 0.35);
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(217, 119, 6, 0.45);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background-color: transparent;
+      color: var(--primary);
+      padding: 16px 28px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      border: 2px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--primary);
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Elementy graficzne / zaślepka obrazka w Hero */
+    .hero-visual {
+      position: relative;
+    }
+
+    .photo-placeholder {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .photo-placeholder:hover {
+      transform: scale(1.01);
+    }
+
+    .placeholder-pattern {
+      position: absolute;
+      inset: 0;
+      background-image: 
+        radial-gradient(rgba(217, 119, 6, 0.15) 1px, transparent 1px);
+      background-size: 20px 20px;
+      opacity: 0.6;
+    }
+
+    .placeholder-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .placeholder-icon {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 16px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+    }
+
+    .placeholder-text {
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      color: #e2e8f0;
+      margin-bottom: 4px;
+    }
+
+    .placeholder-sub {
+      font-size: 0.8rem;
+      color: #94a3b8;
+    }
+
+    .hero-blueprint-accent {
+      position: absolute;
+      bottom: -20px;
+      left: -20px;
+      background: #ffffff;
+      padding: 16px 20px;
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      z-index: 3;
+    }
+
+    .blueprint-icon-box {
+      width: 40px;
+      height: 40px;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* === TYTUŁY SEKCJI === */
+    .section-padding {
+      padding: 88px 24px;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 56px;
+    }
+
+    .section-tag {
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--primary);
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+
+    .section-title span {
+      border-bottom: 3px solid var(--accent);
+      padding-bottom: 2px;
+    }
+
+    .section-desc {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+    }
+
+    /* === SEKCJA USŁUGI === */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      transition: all 0.3s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(217, 119, 6, 0.4);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background: var(--bg-concrete);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      margin-bottom: 24px;
+      transition: all 0.3s ease;
+      border: 1px solid var(--border);
+    }
+
+    .service-card:hover .service-icon {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .service-title {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .service-text {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* === SEKCJA CENNIK === */
+    .pricing-container {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .pricing-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.25s ease;
+    }
+
+    .pricing-card:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pricing-header {
+      margin-bottom: 16px;
+    }
+
+    .pricing-name {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .pricing-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .pricing-price-box {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+
+    .pricing-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .pricing-val {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .pricing-disclaimer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 16px 24px;
+      background: var(--accent-light);
+      border-radius: 8px;
+      color: var(--accent-hover);
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px dashed rgba(217, 119, 6, 0.3);
+    }
+
+    /* === SEKCJA DLACZEGO MY === */
+    .why-us-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-us-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .why-us-item {
+      display: flex;
+      gap: 20px;
+      background: var(--bg-card);
+      padding: 20px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .why-us-item:hover {
+      box-shadow: var(--shadow-sm);
+      border-color: rgba(217, 119, 6, 0.3);
+    }
+
+    .why-us-num {
+      width: 44px;
+      height: 44px;
+      background: var(--primary);
+      color: #ffffff;
+      border-radius: 8px;
+      font-family: var(--font-heading);
+      font-size: 1.4rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-us-content h3 {
+      font-family: var(--font-heading);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .why-us-content p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .why-us-media {
+      position: relative;
+    }
+
+    .media-placeholder {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: linear-gradient(135deg, #334155 0%, #1e293b 100%);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* === SEKCJA OPINIE === */
+    .reviews-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .reviews-badge-wrapper {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .demo-badge {
+      display: inline-block;
+      background: #e2e8f0;
+      color: #475569;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .review-quote-icon {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      width: 32px;
+      height: 32px;
+      color: #e2e8f0;
+    }
+
+    .review-text {
+      font-size: 0.98rem;
+      color: var(--text-main);
+      font-style: italic;
+      margin-bottom: 24px;
+      position: relative;
+      z-index: 1;
+      line-height: 1.7;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+    }
+
+    .avatar-placeholder {
+      width: 42px;
+      height: 42px;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .author-name {
+      font-weight: 600;
+      color: var(--primary);
+      font-size: 0.95rem;
+    }
+
+    .author-location {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* === SEKCJA KONTAKT === */
+    .contact-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+
+    .contact-info-box {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .contact-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      transition: all 0.2s ease;
+    }
+
+    .contact-card:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-details h3 {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .contact-details p, .contact-details a {
+      font-size: 1rem;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .contact-details a:hover {
+      color: var(--accent);
+    }
+
+    .map-wrapper {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .map-iframe-container {
+      width: 100%;
+      height: 320px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .map-iframe-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .btn-map {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--primary);
+      color: #ffffff;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+
+    .btn-map:hover {
+      background: var(--accent);
+    }
+
+    /* === STOPKA === */
+    .site-footer {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 60px 24px 30px;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1.5fr;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .footer-brand h2 {
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .footer-brand p {
+      color: #94a3b8;
+      font-size: 0.92rem;
+      max-width: 400px;
+      line-height: 1.6;
+    }
+
+    .footer-nav h4, .footer-contact h4 {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    .footer-contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+
+    /* STICKY MOBILE CALL BAR */
+    .mobile-call-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--primary);
+      padding: 12px 16px;
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15);
+      z-index: 999;
+      border-top: 2px solid var(--accent);
+    }
+
+    .mobile-call-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 14px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* === RESPONSYWNOŚĆ === */
+    @media (max-width: 992px) {
+      .why-us-container, .contact-container {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .footer-container {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .site-header {
+        position: sticky;
+      }
+
+      .nav-container {
+        padding: 14px 18px;
+      }
+
+      .nav-links {
+        display: none; /* Pokazywane przez JS */
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        flex-direction: column;
+        padding: 24px;
+        gap: 20px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger-btn {
+        display: block;
+      }
+
+      .nav-cta {
+        display: none; /* Na mobile jest w przycisku hamburgera lub sticky barze */
+      }
+
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 32px 18px;
+      }
+
+      .hero-title {
+        font-size: 2.8rem;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .btn-primary, .btn-secondary {
+        width: 100%;
+      }
+
+      .section-padding {
+        padding: 56px 18px;
+      }
+
+      .footer-container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .mobile-call-bar {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 70px; /* Miejsce na dolny sticky bar */
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- Pasek ozdobny górny -->
+  <div class="hazard-stripe"></div>
+
+  <!-- NAGŁÓWEK STRONY -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#" class="brand-logo" aria-label="Strona główna">
+        <!-- SVG Ikona kasku / Budownictwa -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 18h20s-1-2-1-5a7 7 0 0 0-14 0c0 3-1 5-1 5z"></path>
+          <path d="M10 10V5a2 2 0 0 1 4 0v5"></path>
+          <path d="M4 18v2a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-2"></path>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">Adrian Galczak</span>
+          <span class="brand-sub">Firma Ogólnobudowlana</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="tel:733971122" class="btn-phone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>733 971 122</span>
+        </a>
+      </div>
+
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Otwórz menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- SEKCJA HERO -->
+  <section class="hero-section blueprint-pattern">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          Budownictwo i Remonty • Gdańsk
+        </div>
+        
+        <h1 class="hero-title">
+          Solidne wykonanie i <span class="highlight">kompleksowe</span> remonty
+        </h1>
+        
+        <p class="hero-description">
+          Realizujemy usługi ogólnobudowlane, prace wykończeniowe oraz adaptacje wnętrz na terenie Gdańska i okolic. Stawiamy na czystość, terminowość oraz rzetelne wykonanie każdego projektu.
+        </p>
+
+        <div class="hero-actions">
+          <a href="tel:733971122" class="btn-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn-secondary">Poznaj ofertę</a>
+        </div>
+      </div>
+
+      <!-- Zaślepka na zdjęcie w Hero -->
+      <div class="hero-visual">
+        <div class="photo-placeholder">
+          <div class="placeholder-pattern"></div>
+          <div class="placeholder-content">
+            <div class="placeholder-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                <circle cx="12" cy="13" r="4"></circle>
+              </svg>
+            </div>
+            <div class="placeholder-text">Miejsce na Twoje zdjęcie</div>
+            <div class="placeholder-sub">Realizacje budowlane i wykończenia</div>
+          </div>
+        </div>
+
+        <div class="hero-blueprint-accent">
+          <div class="blueprint-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <div>
+            <div style="font-weight: 700; font-size: 0.9rem; color: var(--primary);">Gdańsk i okolice</div>
+            <div style="font-size: 0.8rem; color: var(--text-muted);">Dojazd i wycena u klienta</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA USŁUGI -->
+  <section id="uslugi" class="section-padding">
+    <div class="section-header">
+      <span class="section-tag">Zakres prac</span>
+      <h2 class="section-title"><span>Usługi</span> Ogólnobudowlane</h2>
+      <p class="section-desc">Świadczymy szeroki zakres prac budowlanych i remontowych, dostosowanych do indywidualnych potrzeb inwestora.</p>
+    </div>
+
+    <div class="services-grid">
+      <!-- Usługa 1 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <!-- Kielnia SVG -->
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"></path>
+          </svg>
+        </div>
+        <h3 class="service-title">Remonty i Wykończenia</h3>
+        <p class="service-text">Kompleksowe remonty mieszkań, domów i lokali użytkowych. Układanie glazury, gresu, gładzie gipsowe oraz precyzyjne malowanie ścian.</p>
+      </div>
+
+      <!-- Usługa 2 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <!-- Cegły SVG -->
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+            <path d="M3 9h18"></path>
+            <path d="M3 15h18"></path>
+            <path d="M12 3v6"></path>
+            <path d="M8 9v6"></path>
+            <path d="M16 9v6"></path>
+            <path d="M12 15v6"></path>
+          </svg>
+        </div>
+        <h3 class="service-title">Prace Ogólnobudowlane</h3>
+        <p class="service-text">Murowanie ścianek, prace adaptacyjne, przebudowy wnętrz, wylewki samopoziomujące i przygotowanie powierzchni pod wykończenia.</p>
+      </div>
+
+      <!-- Usługa 3 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <!-- Konstrukcje G-K SVG -->
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+            <path d="M3 12h18"></path>
+            <path d="M12 3v18"></path>
+          </svg>
+        </div>
+        <h3 class="service-title">Zabudowy Gipsowo-Kartionowe</h3>
+        <p class="service-text">Montaż ścian działowych, sufitów podwieszanych oraz nietypowych zabudów dekoracyjnych z płyt G-K wraz z obróbką akustyczną.</p>
+      </div>
+
+      <!-- Usługa 4 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <!-- Elewacje SVG -->
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 21h18"></path>
+            <path d="M5 21V7l7-4 7 4v14"></path>
+            <path d="M9 10h6"></path>
+            <path d="M9 14h6"></path>
+          </svg>
+        </div>
+        <h3 class="service-title">Elewacje i Ocieplenia</h3>
+        <p class="service-text">Prace elewacyjne, docieplenia budynków, nakładanie tynków strukturalnych oraz modernizacja fasad obiektów jednorodzinnych.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA CENNIK -->
+  <section id="cennik" class="section-padding blueprint-pattern" style="border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="section-header">
+      <span class="section-tag">Orientacyjne stawki</span>
+      <h2 class="section-title"><span>Cennik</span> Usług</h2>
+      <p class="section-desc">Poniżej przedstawiamy przykładowy cennik podstawowych prac budowlanych i wykończeniowych.</p>
+    </div>
+
+    <div class="pricing-container">
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Malowanie Ścian i Sufitów</h3>
+            <p class="pricing-desc">Dwukrotne malowanie farbą emulsyjną lub lateksową wraz z gruntowaniem.</p>
+          </div>
+          <div class="pricing-price-box">
+            <span class="pricing-label">Stawka</span>
+            <span class="pricing-val">od 25 zł / m²</span>
+          </div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Gładzie Gipsowe / Szpachlowanie</h3>
+            <p class="pricing-desc">Przygotowanie podłoża, nakładanie gładzi oraz szlifowanie maszynowe/ręczne.</p>
+          </div>
+          <div class="pricing-price-box">
+            <span class="pricing-label">Stawka</span>
+            <span class="pricing-val">od 45 zł / m²</span>
+          </div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Układanie Glazury i Gresu</h3>
+            <p class="pricing-desc">Montaż płytek ceramicznych, gresowych w standardowych formatach z fugowaniem.</p>
+          </div>
+          <div class="pricing-price-box">
+            <span class="pricing-label">Stawka</span>
+            <span class="pricing-val">od 110 zł / m²</span>
+          </div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Ścianki Działowe G-K</h3>
+            <p class="pricing-desc">Montaż stelaża metalowego, wypełnienie wełną mineralną oraz opłytowanie.</p>
+          </div>
+          <div class="pricing-price-box">
+            <span class="pricing-label">Stawka</span>
+            <span class="pricing-val">od 85 zł / m²</span>
+          </div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Ocieplenie Elewacji z Tynkiem</h3>
+            <p class="pricing-desc">Klejenie styropianu, zatapianie siatki, gruntowanie oraz nakładanie tynku.</p>
+          </div>
+          <div class="pricing-price-box">
+            <span class="pricing-label">Stawka</span>
+            <span class="pricing-val">od 140 zł / m²</span>
+          </div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Kompleksowy Remont Łazienki</h3>
+            <p class="pricing-desc">Prace instalacyjne, hydroizolacja, montaż armatury, glazury i białego montażu.</p>
+          </div>
+          <div class="pricing-price-box">
+            <span class="pricing-label">Stawka</span>
+            <span class="pricing-val">od 3500 zł</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pricing-disclaimer">
+        Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA DLACZEGO MY -->
+  <section id="dlaczego-my" class="section-padding">
+    <div class="why-us-container">
+      <div>
+        <span class="section-tag">Nasze atuty</span>
+        <h2 class="section-title" style="text-align: left; margin-bottom: 32px;">Dlaczego warto wybrać <span>nasze usługi</span></h2>
+        
+        <div class="why-us-list">
+          <div class="why-us-item">
+            <div class="why-us-num">01</div>
+            <div class="why-us-content">
+              <h3>Precyzja i Jakość Wykonania</h3>
+              <p>Wszystkie prace realizujemy zgodnie ze sztuką budowlaną, dbając o najwyższy standard detali i wykończenia.</p>
+            </div>
+          </div>
+
+          <div class="why-us-item">
+            <div class="why-us-num">02</div>
+            <div class="why-us-content">
+              <h3>Czystość na Placu Budowy</h3>
+              <p>Zabezpieczamy powierzchnie przed rozpoczęciem robót oraz dbamy o porządek i czystość w trakcie realizacji zamówienia.</p>
+            </div>
+          </div>
+
+          <div class="why-us-item">
+            <div class="why-us-num">03</div>
+            <div class="why-us-content">
+              <h3>Terminowa Realizacja</h3>
+              <p>Szanujemy czas naszych klientów. Prace ustalane są według harmonogramu, którego ściśle przestrzegamy.</p>
+            </div>
+          </div>
+
+          <div class="why-us-item">
+            <div class="why-us-num">04</div>
+            <div class="why-us-content">
+              <h3>Jasna i Przejrzysta Wycena</h3>
+              <p>Przed przystąpieniem do prac przedstawiamy szczegółowy kosztorys bez ukrytych opłat i niespodzianek.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-us-media">
+        <div class="media-placeholder">
+          <div class="placeholder-pattern"></div>
+          <div class="placeholder-content">
+            <div class="placeholder-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                <circle cx="12" cy="13" r="4"></circle>
+              </svg>
+            </div>
+            <div class="placeholder-text">Miejsce na Twoje zdjęcie</div>
+            <div class="placeholder-sub">Precyzja w każdym detalu</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA OPINIE -->
+  <section id="opinie" class="section-padding blueprint-pattern" style="border-top: 1px solid var(--border);">
+    <div class="section-header">
+      <div class="reviews-badge-wrapper">
+        <span class="demo-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+      </div>
+      <h2 class="section-title">Co mówią <span>Klienci</span></h2>
+      <p class="section-desc">Poznaj opinie osób, dla których realizowaliśmy inwestycje budowlane i remontowe.</p>
+    </div>
+
+    <div class="reviews-container">
+      <div class="reviews-grid">
+        <!-- Opinia 1 -->
+        <div class="review-card">
+          <svg class="review-quote-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+          </svg>
+          <p class="review-text">
+            "Remont mieszkania w Gdańsku przebiegł sprawnie i bezbłędnie. Świetny kontakt z panem Adrianem, profesjonalne doradztwo oraz dbałość o każdy szczegół podczas układania gresu."
+          </p>
+          <div class="review-author">
+            <div class="avatar-placeholder">MT</div>
+            <div>
+              <div class="author-name">Marek T.</div>
+              <div class="author-location">Gdańsk</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opinia 2 -->
+        <div class="review-card">
+          <svg class="review-quote-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+          </svg>
+          <p class="review-text">
+            "Prace elewacyjne wykonane bardzo estetycznie i dokładnie w uzgodnionym terminie. Polecam firmę za uczciwe podejście, rzetelną wycenę oraz porządek na placu budowy."
+          </p>
+          <div class="review-author">
+            <div class="avatar-placeholder">KW</div>
+            <div>
+              <div class="author-name">Karolina W.</div>
+              <div class="author-location">Gdańsk Jasień</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opinia 3 -->
+        <div class="review-card">
+          <svg class="review-quote-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+          </svg>
+          <p class="review-text">
+            "Wykończenie łazienki oraz ścianek z płyt kartonowo-gipsowych na najwyższym poziomie. Bardzo sprawna komunikacja i elastyczne podejście do moich wytycznych."
+          </p>
+          <div class="review-author">
+            <div class="avatar-placeholder">PK</div>
+            <div>
+              <div class="author-name">Piotr K.</div>
+              <div class="author-location">Gdańsk Wrzeszcz</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA KONTAKT -->
+  <section id="kontakt" class="section-padding">
+    <div class="section-header">
+      <span class="section-tag">Napisz lub zadzwoń</span>
+      <h2 class="section-title"><span>Kontakt</span> z nami</h2>
+      <p class="section-desc">Zapraszamy do kontaktu w celu omówienia szczegółów planowanych prac oraz ustalenia terminu bezpłatnej wyceny.</p>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-info-box">
+        <!-- Telefon -->
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+          </div>
+          <div class="contact-details">
+            <h3>Telefon</h3>
+            <p><a href="tel:733971122">733 971 122</a></p>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </div>
+          <div class="contact-details">
+            <h3>Adres E-mail</h3>
+            <p><a href="mailto:adriangd538@gmail.com">adriangd538@gmail.com</a></p>
+          </div>
+        </div>
+
+        <!-- Adres -->
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div class="contact-details">
+            <h3>Adres firmy</h3>
+            <p>Firma Ogólnobudowlana Adrian Galczak<br>ul. Ludwika Beethovena 65<br>80-171 Gdańsk</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mapa -->
+      <div class="map-wrapper">
+        <div class="map-iframe-container">
+          <iframe 
+            src="https://www.google.com/maps?q=ul.%20Ludwika%20Beethovena%2065%2C%2080-171%20Gda%C5%84sk%2C%20Gda%C5%84sk&output=embed" 
+            loading="lazy" 
+            allowfullscreen=""
+            title="Lokalizacja firmy Firma Ogólnobudowlana Adrian Galczak w Gdańsku">
+          </iframe>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Ludwika%20Beethovena%2065%2C%2080-171%20Gda%C5%84sk%2C%20Gda%C5%84sk" 
+           target="_blank" 
+           rel="noopener" 
+           class="btn-map">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+            <line x1="9" y1="3" x2="9" y2="18"></line>
+            <line x1="15" y1="6" x2="15" y2="21"></line>
+          </svg>
+          Otwórz w Mapach Google
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STOPKA -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>Adrian Galczak</h2>
+        <p>Firma Ogólnobudowlana z siedzibą w Gdańsku. Oferujemy rzetelne wykonawstwo budowlane, remonty oraz wykończenia wnętrz na terenie Trójmiasta i okolic.</p>
+      </div>
+
+      <div class="footer-nav">
+        <h4>Menu</h4>
+        <ul class="footer-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Dane Kontaktowe</h4>
+        <ul class="footer-contact-list">
+          <li>ul. Ludwika Beethovena 65</li>
+          <li>80-171 Gdańsk</li>
+          <li>Tel: <a href="tel:733971122" style="color: #ffffff; text-decoration: none;">733 971 122</a></li>
+          <li>E-mail: <a href="mailto:adriangd538@gmail.com" style="color: #ffffff; text-decoration: none;">adriangd538@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; 2025 Firma Ogólnobudowlana Adrian Galczak. Wszelkie prawa zastrzeżone.</div>
+      <div>Gdańsk / Budownictwo / Remonty</div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE CALL BAR -->
+  <div class="mobile-call-bar">
+    <a href="tel:733971122" class="mobile-call-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      Zadzwoń teraz: 733 971 122
+    </a>
+  </div>
+
+  <!-- SCRIPT MOBILNEGO MENU -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const hamburgerBtn = document.getElementById('hamburgerBtn');
+      const navLinks = document.getElementById('navLinks');
+
+      hamburgerBtn.addEventListener('click', function() {
+        navLinks.classList.toggle('active');
+      });
+
+      // Zamknij menu po kliknięciu w link
+      const links = navLinks.querySelectorAll('a');
+      links.forEach(link => {
+        link.addEventListener('click', function() {
+          navLinks.classList.remove('active');
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
