@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Damian Zdrzałek Transport | Przewóz Osób i Logistyka Sosnowiec</title>
+  <meta name="description" content="Profesjonalny transport pasażerski oraz usługi transportowe w Sosnowcu i okolicach. Indywidualne podejście, punktualność i komfort. Zadzwoń: 578 489 152.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #080c14;
+      --bg-surface: #0f172a;
+      --bg-card: #162032;
+      --bg-card-hover: #1c2a42;
+      
+      --gold-primary: #d4af37;
+      --gold-light: #f3e5ab;
+      --gold-dark: #99751e;
+      --gold-gradient: linear-gradient(135deg, #f5e49b 0%, #d4af37 50%, #aa7c11 100%);
+      --gold-glow: rgba(212, 175, 55, 0.2);
+      
+      --text-light: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      
+      --border-gold: rgba(212, 175, 55, 0.25);
+      --border-dark: rgba(255, 255, 255, 0.08);
+      
+      --font-heading: 'Outfit', sans-serif;
+      --font-body: 'DM Sans', sans-serif;
+      
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Container & Layout */
+    .section-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 80px 24px;
+    }
+
+    /* Typography Utilities */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    .gold-text {
+      background: var(--gold-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+    .gold-text em {
+      font-style: italic;
+      font-weight: 800;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--gold-primary);
+      margin-bottom: 12px;
+    }
+
+    .section-tag::before {
+      content: '';
+      width: 12px;
+      height: 2px;
+      background: var(--gold-primary);
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 16px;
+      color: var(--text-light);
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      max-width: 600px;
+    }
+
+    .section-header-center {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .section-header-center .section-subtitle {
+      margin: 0 auto;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--gold-gradient);
+      color: #080c14;
+      box-shadow: 0 4px 20px var(--gold-glow);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(212, 175, 55, 0.4);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text-light);
+      border: 1px solid var(--border-gold);
+    }
+
+    .btn-outline:hover {
+      background: rgba(212, 175, 55, 0.1);
+      border-color: var(--gold-primary);
+      color: var(--gold-light);
+    }
+
+    /* Navigation Header */
+    .header-wrapper {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(8, 12, 20, 0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .logo {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--text-light);
+      text-decoration: none;
+      letter-spacing: -0.5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo-badge {
+      width: 10px;
+      height: 10px;
+      background: var(--gold-primary);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--gold-primary);
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .nav-link:hover {
+      color: var(--gold-primary);
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text-light);
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    /* Mobile Nav Drawer */
+    .mobile-nav {
+      position: fixed;
+      top: 73px;
+      left: 0;
+      width: 100%;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-gold);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transform: translateY(-150%);
+      transition: transform 0.4s ease;
+      z-index: 999;
+    }
+
+    .mobile-nav.active {
+      transform: translateY(0);
+    }
+
+    .mobile-nav a {
+      color: var(--text-light);
+      text-decoration: none;
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 600;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      padding-top: 140px;
+      padding-bottom: 80px;
+      position: relative;
+      background: radial-gradient(circle at 80% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 60%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.6rem, 7vw, 4.8rem);
+      margin-bottom: 20px;
+      letter-spacing: -1px;
+    }
+
+    .hero-description {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 540px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Placeholders */
+    .photo-placeholder {
+      width: 100%;
+      aspect-ratio: 4/5;
+      background: linear-gradient(145deg, var(--bg-surface), var(--bg-card));
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      color: var(--text-muted);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      transition: var(--transition);
+    }
+
+    .photo-placeholder::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .photo-placeholder:hover {
+      border-color: var(--gold-primary);
+      transform: translateY(-4px);
+    }
+
+    .photo-placeholder svg {
+      width: 48px;
+      height: 48px;
+      stroke: var(--gold-primary);
+      opacity: 0.8;
+    }
+
+    .photo-placeholder span {
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-family: var(--font-heading);
+      color: var(--gold-light);
+    }
+
+    /* Decorative Divider Line */
+    .gold-divider {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, var(--border-gold) 50%, transparent 100%);
+      margin: 40px 0;
+    }
+
+    /* Services Section */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 36px 28px;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .service-card:hover {
+      border-color: var(--border-gold);
+      transform: translateY(-6px);
+      background: var(--bg-card);
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.3);
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background: rgba(212, 175, 55, 0.1);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+
+    .service-icon svg {
+      width: 28px;
+      height: 28px;
+      stroke: var(--gold-primary);
+    }
+
+    .service-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+      color: var(--text-light);
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Pricing Section */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .pricing-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition);
+    }
+
+    .pricing-card:hover {
+      border-color: var(--gold-primary);
+      box-shadow: 0 10px 30px var(--gold-glow);
+    }
+
+    .pricing-card-title {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+      color: var(--text-light);
+    }
+
+    .pricing-card-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .pricing-price {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--gold-primary);
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .pricing-price span {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: var(--text-dim);
+    }
+
+    .pricing-note {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* Why Us Section */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-us-features {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .feature-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      background: var(--bg-surface);
+      padding: 20px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-dark);
+    }
+
+    .feature-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--gold-gradient);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #080c14;
+    }
+
+    .feature-icon svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .feature-text h4 {
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+      color: var(--text-light);
+    }
+
+    .feature-text p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Reviews Section */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      position: relative;
+    }
+
+    .review-quote-icon {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 32px;
+      height: 32px;
+      opacity: 0.15;
+      fill: var(--gold-primary);
+    }
+
+    .review-text {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+
+    .review-author {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      color: var(--text-light);
+      font-size: 1rem;
+    }
+
+    .review-role {
+      font-size: 0.8rem;
+      color: var(--gold-primary);
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .contact-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .contact-card-icon {
+      width: 50px;
+      height: 50px;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-card-icon svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--gold-primary);
+    }
+
+    .contact-card-text label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-dim);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .contact-card-text a, .contact-card-text p {
+      color: var(--text-light);
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .contact-card-text a:hover {
+      color: var(--gold-primary);
+    }
+
+    .map-container {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .map-iframe-wrapper {
+      width: 100%;
+      height: 300px;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+
+    .map-iframe-wrapper iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      filter: grayscale(0.8) contrast(1.2) invert(0.9) hue-rotate(180deg);
+    }
+
+    /* Footer */
+    footer {
+      background: #04060a;
+      border-top: 1px solid var(--border-dark);
+      padding: 40px 24px;
+      text-align: center;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-copyright {
+      color: var(--text-dim);
+      font-size: 0.85rem;
+    }
+
+    /* Mobile Sticky Call Button */
+    .mobile-call-bar {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      z-index: 998;
+    }
+
+    .mobile-call-btn {
+      width: 100%;
+      padding: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+      font-size: 1.05rem;
+    }
+
+    /* Responsive Styles */
+    @media (max-width: 992px) {
+      .why-us-grid, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        display: none;
+      }
+
+      .hamburger {
+        display: block;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        text-align: center;
+      }
+
+      .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .mobile-call-bar {
+        display: block;
+      }
+
+      .section-container {
+        padding: 56px 20px;
+      }
+      
+      .photo-placeholder {
+        aspect-ratio: 16/10;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- Header Section -->
+  <div class="header-wrapper">
+    <header>
+      <a href="#" class="logo">
+        <span class="logo-badge"></span>
+        Damian Zdrzałek <span class="gold-text">Transport</span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+        <li><a href="#cennik" class="nav-link">Cennik</a></li>
+        <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+        <li><a href="#opinie" class="nav-link">Opinie</a></li>
+        <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+      </ul>
+
+      <div class="header-cta">
+        <a href="tel:578489152" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          578 489 152
+        </a>
+        <button class="hamburger" id="hamburger-toggle" aria-label="Menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-nav" id="mobile-menu">
+    <a href="#uslugi" onclick="toggleMenu()">Usługi</a>
+    <a href="#cennik" onclick="toggleMenu()">Cennik</a>
+    <a href="#dlaczego-my" onclick="toggleMenu()">Dlaczego my</a>
+    <a href="#opinie" onclick="toggleMenu()">Opinie</a>
+    <a href="#kontakt" onclick="toggleMenu()">Kontakt</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="section-tag">Transport i Logistyka • Sosnowiec</div>
+        <h1>Komfortowy i <span class="gold-text"><em>Precyzyjny</em></span> Transport</h1>
+        <p class="hero-description">Profesjonalny przewóz osób oraz indywidualne usługi transportowe. Zapewniamy wysoki standard podróży, dyskrecję i punktualność w każdej trasie.</p>
+        <div class="hero-buttons">
+          <a href="tel:578489152" class="btn btn-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-outline">Poznaj ofertę</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="photo-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+          <span>Miejsce na Twoje zdjęcie</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="gold-divider"></div>
+
+  <!-- Services Section -->
+  <section class="section-container" id="uslugi">
+    <div class="section-header-center">
+      <div class="section-tag">Zakres Działań</div>
+      <h2 class="section-title">Nasze Usługi Transportowe</h2>
+      <p class="section-subtitle">Dostosowujemy ofertę do indywidualnych potrzeb klientów indywidualnych oraz biznesowych.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        </div>
+        <h3>Przewóz Pasażerski</h3>
+        <p>Wygodne przewozy osób na trasach lokalnych oraz dalekobieżnych. Gwarantujemy sprawny i bezpieczny przejazd.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        </div>
+        <h3>Transfery Lotniskowe</h3>
+        <p>Punktualny transport na lotniska (Pyrzowice, Balice i inne). Bezpieczny powrót i bezstresowa podróż na czas.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        </div>
+        <h3>Usługi Transportowe</h3>
+        <p>Przewóz przesyłek i ładunków według indywidualnych ustaleń logistycznych z dbałością o powierzony mienie.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        <h3>Obsługa Wydarzeń</h3>
+        <p>Transport gości okolicznościowych, delegacji firmowych oraz wydarzeń prywatnych z dbałością o najwyższy standard.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+        </div>
+        <h3>Wynajem z Kierowcą</h3>
+        <p>Elastyczne wynajęcie pojazdu wraz z kierowcą w rozliczeniu godzinowym lub za przebytą trasę.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        </div>
+        <h3>Trasy Dedykowane</h3>
+        <p>Planowanie i realizacja specyficznych tras w zależności od preferencji oraz wymogów czasowych klienta.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="section-container" id="cennik">
+    <div class="section-header-center">
+      <div class="section-tag">Przejrzystość</div>
+      <h2 class="section-title">Orientacyjny Cennik Usług</h2>
+      <p class="section-subtitle">Każde zlecenie traktujemy indywidualnie. Poniżej przedstawiamy stawki bazowe.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div>
+          <h3 class="pricing-card-title">Transfer Lotniskowy</h3>
+          <p class="pricing-card-desc">Szybki i wygodny przewóz na lotnisko Pyrzowice lub Balice.</p>
+        </div>
+        <div class="pricing-price">od 180 zł <span>/ kurs</span></div>
+      </div>
+
+      <div class="pricing-card">
+        <div>
+          <h3 class="pricing-card-title">Przejazdy Lokalne</h3>
+          <p class="pricing-card-desc">Transport na terenie Sosnowca i miast Aglomeracji Śląskiej.</p>
+        </div>
+        <div class="pricing-price">od 80 zł <span>/ kurs</span></div>
+      </div>
+
+      <div class="pricing-card">
+        <div>
+          <h3 class="pricing-card-title">Stawka Kilometrowa</h3>
+          <p class="pricing-card-desc">Dla tras krajowych oraz przewozu ładunków na dłuższych dystansach.</p>
+        </div>
+        <div class="pricing-price">od 2,50 zł <span>/ km</span></div>
+      </div>
+
+      <div class="pricing-card">
+        <div>
+          <h3 class="pricing-card-title">Wynajem z Kierowcą</h3>
+          <p class="pricing-card-desc">Dyspozycyjność kierowcy podczas wydarzeń i delegacji.</p>
+        </div>
+        <div class="pricing-price">od 120 zł <span>/ godz.</span></div>
+      </div>
+    </div>
+
+    <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+  </section>
+
+  <!-- Why Us Section -->
+  <section class="section-container" id="dlaczego-my">
+    <div class="why-us-grid">
+      <div class="why-us-features">
+        <div>
+          <div class="section-tag">Standardy Działania</div>
+          <h2 class="section-title">Dlaczego Warto Wybrać Nasz Transport?</h2>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </div>
+          <div class="feature-text">
+            <h4>Bezpieczeństwo i Punktualność</h4>
+            <p>Priorytetem jest dla nas zawsze bezpieczne dotarcie na miejsce zgodnie z ustalonym harmonogramem.</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </div>
+          <div class="feature-text">
+            <h4>Indywidualne Podejście</h4>
+            <p>Dopasowujemy trasy, godziny oraz parametry przejazdu do Twoich indywidualnych potrzeb.</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </div>
+          <div class="feature-text">
+            <h4>Komfort i Dyskrecja</h4>
+            <p>Gwarantujemy czysty, zadbany pojazd oraz pełną dyskrecję podczas przejazdów biznesowych i prywatnych.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-us-image">
+        <div class="photo-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+          <span>Miejsce na Twoje zdjęcie</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="section-container" id="opinie">
+    <div class="section-header-center">
+      <div class="section-tag">Przykładowe opinie (wersja demonstracyjna)</div>
+      <h2 class="section-title">Opinie Naszych Klientów</h2>
+      <p class="section-subtitle">Zobacz, co cenią w nas osoby korzystające z naszych usług przewozowych.</p>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <svg class="review-quote-icon" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+        <p class="review-text">"Usługa transferu na lotnisko zrealizowana perfekcyjnie. Pan Damian był przed czasem, auto bardzo czyste, a jazda płynna i bezpieczna."</p>
+        <div class="review-author">Marek K.</div>
+        <div class="review-role">Klient Indywidualny</div>
+      </div>
+
+      <div class="review-card">
+        <svg class="review-quote-icon" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+        <p class="review-text">"Regularnie zamawiamy przewozy dla naszych partnerów biznesowych. Bezproblemowy kontakt, wysoka kultura osobista i pewność terminów."</p>
+        <div class="review-author">Katarzyna W.</div>
+        <div class="review-role">Obsługa Wydarzeń</div>
+      </div>
+
+      <div class="review-card">
+        <svg class="review-quote-icon" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+        <p class="review-text">"Szybki transport z Sosnowca w atrakcyjnej cenie. Wszystko zgodnie z ustaleniami telefonicznymi. Gorąco polecam każdemu."</p>
+        <div class="review-author">Tomasz P.</div>
+        <div class="review-role">Przejazd Krajowy</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section-container" id="kontakt">
+    <div class="section-header-center">
+      <div class="section-tag">Skontaktuj się</div>
+      <h2 class="section-title">Dane Kontaktowe i Lokalizacja</h2>
+      <p class="section-subtitle">Masz pytania lub chcesz zarezerwować przejazd? Zadzwoń lub napisz do nas.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </div>
+          <div class="contact-card-text">
+            <label>Telefon</label>
+            <a href="tel:578489152">578 489 152</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </div>
+          <div class="contact-card-text">
+            <label>E-mail</label>
+            <a href="mailto:transportzdr@gmail.com">transportzdr@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </div>
+          <div class="contact-card-text">
+            <label>Adres firmy</label>
+            <p>ul. Marszałka Józefa Piłsudskiego 50 lok. 2<br>41-209 Sosnowiec</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-container">
+        <div class="map-iframe-wrapper">
+          <iframe 
+            src="https://www.google.com/maps?q=ul.%20Marsza%C5%82ka%20J%C3%B3zefa%20Pi%C5%82sudskiego%2050%20lok.%202%2C%2041-209%20Sosnowiec%2C%20Sosnowiec&output=embed" 
+            loading="lazy" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Marsza%C5%82ka%20J%C3%B3zefa%20Pi%C5%82sudskiego%2050%20lok.%202%2C%2041-209%20Sosnowiec%2C%20Sosnowiec" 
+           target="_blank" 
+           rel="noopener" 
+           class="btn btn-outline" 
+           style="width: 100%; text-align: center;">
+          Otwórz w Mapach Google
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="logo">
+        <span class="logo-badge"></span>
+        Damian Zdrzałek <span class="gold-text">Transport</span>
+      </div>
+      <p class="footer-copyright">
+        © Damian Zdrzałek Transport. Sosnowiec. Wszelkie prawa zastrzeżone.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Call Bar -->
+  <div class="mobile-call-bar">
+    <a href="tel:578489152" class="btn btn-primary mobile-call-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      Zadzwoń teraz: 578 489 152
+    </a>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('active');
+    }
+
+    document.getElementById('hamburger-toggle').addEventListener('click', toggleMenu);
+  </script>
+</body>
+</html>
