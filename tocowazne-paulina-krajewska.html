@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ToCoWażne Paulina Krajewska | Profesjonalne Usługi Olsztyn</title>
+  <meta name="description" content="ToCoWażne Paulina Krajewska w Olsztynie. Kompleksowe usługi dopasowane do Twoich potrzeb z dbałością o każdy detal. Skontaktuj się z nami już dziś!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #0c121e;
+      --bg-card: #141c2c;
+      --bg-card-hover: #192337;
+      --bg-light: #1b263b;
+      --surface: #ffffff;
+      --gold: #d4af37;
+      --gold-light: #f3e5ab;
+      --gold-dark: #aa8422;
+      --gold-glow: rgba(212, 175, 55, 0.25);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-color: rgba(212, 175, 55, 0.2);
+      --border-light: rgba(255, 255, 255, 0.08);
+      --font-display: 'Fraunces', serif;
+      --font-body: 'Manrope', sans-serif;
+      --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* TŁO I GEOMETRIA */
+    .bg-pattern {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: 
+        radial-gradient(circle at 15% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 85% 70%, rgba(13, 37, 63, 0.5) 0%, transparent 50%);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    /* HEADER */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(12, 18, 30, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .brand-name span {
+      color: var(--gold);
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--gold);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .btn-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      color: #0c121e;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 10px 20px;
+      border-radius: 999px;
+      box-shadow: 0 4px 14px var(--gold-glow);
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-phone:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+      color: #000;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-color);
+      color: var(--gold);
+      padding: 8px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+    .hero-section {
+      position: relative;
+      padding: 32px 0 64px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      width: 100%;
+    }
+
+    .hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid var(--border-color);
+      color: var(--gold);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .hero-label svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+      line-height: 1.12;
+      font-weight: 600;
+      margin-bottom: 24px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--gold);
+      font-family: var(--font-display);
+      font-weight: 500;
+    }
+
+    .hero-description {
+      font-size: 1.125rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 36px;
+      max-width: 520px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      color: #0c121e;
+      font-weight: 700;
+      padding: 15px 30px;
+      border-radius: 999px;
+      text-decoration: none;
+      box-shadow: 0 8px 24px var(--gold-glow);
+      transition: var(--transition);
+      font-size: 1rem;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(212, 175, 55, 0.45);
+      color: #000;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--text-main);
+      border: 1px solid var(--border-color);
+      font-weight: 600;
+      padding: 14px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: var(--transition);
+      font-size: 1rem;
+    }
+
+    .btn-outline:hover {
+      background: rgba(212, 175, 55, 0.1);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* PLACEHOLDER NA ZDJĘCIE */
+    .photo-placeholder {
+      width: 100%;
+      border-radius: 24px;
+      border: 1px solid var(--border-color);
+      background: linear-gradient(145deg, #162032 0%, #0d1522 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      transition: var(--transition);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+      box-shadow: 0 24px 48px rgba(212, 175, 55, 0.15);
+    }
+
+    .photo-placeholder::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 30%, rgba(212, 175, 55, 0.12), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-photo {
+      aspect-ratio: 3 / 4;
+      max-height: 520px;
+    }
+
+    .placeholder-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+
+    .placeholder-text {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-main);
+      letter-spacing: 0.04em;
+    }
+
+    .placeholder-hint {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* GLOBAL SECTION */
+    section {
+      padding: 96px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 56px auto;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.5vw, 2.75rem);
+      line-height: 1.2;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    /* USŁUGI */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: 20px;
+      padding: 32px 28px;
+      position: relative;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--border-color);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+      background: var(--bg-card-hover);
+    }
+
+    .service-icon-box {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      margin-bottom: 22px;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* CENNIK */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-bottom: 28px;
+    }
+
+    .pricing-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: 20px;
+      padding: 32px 24px;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .pricing-card.featured {
+      border-color: var(--gold);
+      background: linear-gradient(180deg, #182236 0%, #121927 100%);
+      box-shadow: 0 12px 30px var(--gold-glow);
+    }
+
+    .pricing-badge {
+      position: absolute;
+      top: -12px;
+      right: 24px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      color: #0c121e;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+    }
+
+    .pricing-name {
+      font-size: 1.2rem;
+      font-family: var(--font-display);
+      margin-bottom: 8px;
+    }
+
+    .pricing-detail {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      min-height: 42px;
+    }
+
+    .pricing-price {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      font-family: var(--font-display);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .pricing-price span {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-family: var(--font-body);
+      font-weight: 400;
+    }
+
+    .pricing-note {
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 16px;
+      font-style: italic;
+    }
+
+    /* DLACZEGO MY */
+    .why-section {
+      background: rgba(20, 28, 44, 0.4);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+      max-width: 100%;
+    }
+
+    .why-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-features {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+    }
+
+    .feature-icon-wrapper {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .feature-item h4 {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .feature-item p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* OPINIE */
+    .reviews-badge-wrapper {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 6px 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px dashed var(--border-color);
+      border-radius: 999px;
+      font-size: 0.78rem;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: 20px;
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .review-quote {
+      color: var(--gold);
+      font-size: 2.2rem;
+      font-family: var(--font-display);
+      line-height: 1;
+      margin-bottom: 12px;
+      opacity: 0.6;
+    }
+
+    .review-text {
+      color: var(--text-main);
+      font-size: 0.98rem;
+      line-height: 1.65;
+      font-style: italic;
+      margin-bottom: 24px;
+    }
+
+    .review-author {
+      font-weight: 700;
+      color: var(--gold-light);
+      font-size: 0.9rem;
+    }
+
+    .review-city {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* KONTAKT & MAPA */
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: stretch;
+    }
+
+    .contact-info {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .contact-card-title {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      margin-bottom: 24px;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .contact-entry {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 2px;
+    }
+
+    .contact-val {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-main);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .contact-val:hover {
+      color: var(--gold);
+    }
+
+    .map-box {
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-card);
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 340px;
+      border: 0;
+    }
+
+    .map-action-bar {
+      padding: 16px 20px;
+      background: #111827;
+      display: flex;
+      justify-content: center;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .btn-map {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      padding: 8px 16px;
+      border-radius: 8px;
+      background: rgba(212, 175, 55, 0.08);
+      border: 1px solid var(--border-color);
+    }
+
+    .btn-map:hover {
+      background: rgba(212, 175, 55, 0.18);
+      color: #fff;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border-light);
+      padding: 48px 24px;
+      background: #090e18;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    /* STICKY MOBILE CALL */
+    .mobile-call-bar {
+      display: none;
+      position: fixed;
+      bottom: 16px;
+      left: 16px;
+      right: 16px;
+      z-index: 999;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      color: #0c121e;
+      text-align: center;
+      padding: 14px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        padding: 48px 20px;
+        gap: 40px;
+      }
+      .why-inner {
+        grid-template-columns: 1fr;
+      }
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #0c121e;
+        flex-direction: column;
+        padding: 24px;
+        gap: 20px;
+        border-bottom: 1px solid var(--border-color);
+        display: none;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .btn-phone {
+        padding: 8px 14px;
+        font-size: 0.8rem;
+      }
+
+      .mobile-call-bar {
+        display: flex;
+      }
+
+      section {
+        padding: 64px 20px;
+      }
+
+      .hero-section {
+        padding-bottom: 32px;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <div class="bg-pattern"></div>
+
+  <!-- HEADER -->
+  <div class="header-wrapper">
+    <header>
+      <a href="#" class="brand">
+        <span class="brand-name">ToCo<span>Ważne</span></span>
+        <span class="brand-sub">Paulina Krajewska</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#uslugi" onclick="closeMenu()">Usługi</a></li>
+          <li><a href="#cennik" onclick="closeMenu()">Cennik</a></li>
+          <li><a href="#dlaczego-my" onclick="closeMenu()">Dlaczego my</a></li>
+          <li><a href="#opinie" onclick="closeMenu()">Opinie</a></li>
+          <li><a href="#kontakt" onclick="closeMenu()">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+48000000000" class="btn-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Zadzwoń</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Otwórz menu nawigacji">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          Usługi • Olsztyn
+        </div>
+        <h1 class="hero-title">Skup się na tym, co <em>naprawdę</em> ważne w Twoim życiu.</h1>
+        <p class="hero-description">Profesjonalna działalność usługowa w Olsztynie pod szyldem ToCoWażne Paulina Krajewska. Indywidualne podejście, rzetelność i dbałość o najwyższe standardy obsługi.</p>
+        <div class="hero-buttons">
+          <a href="tel:+48000000000" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn-outline">Poznaj ofertę</a>
+        </div>
+      </div>
+      
+      <div class="photo-placeholder hero-photo">
+        <div class="placeholder-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+        </div>
+        <div class="placeholder-text">Miejsce na Twoje zdjęcie</div>
+        <div class="placeholder-hint">ToCoWażne • Paulina Krajewska</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- USŁUGI -->
+  <section id="uslugi">
+    <div class="section-header">
+      <span class="section-tag">Nasza Oferta</span>
+      <h2 class="section-title">Usługi skrojone na miarę</h2>
+      <p class="section-desc">Zapewniamy wsparcie dopasowane do Twoich bieżących oczekiwań z gwarancją profesjonalizmu.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h3>Konsultacja i Doradztwo</h3>
+        <p>Wnikliwa analiza Twoich potrzeb i pomoc w wypracowaniu optymalnych rozwiązań na każdym etapie współpracy.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <h3>Usługi Dedykowane</h3>
+        <p>Realizacja zadań specjalnych i niestandardowych zleceń zgodnie z indywidualnymi ustaleniami.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <h3>Koordynacja i Wsparcie</h3>
+        <p>Bieżące monitorowanie przebiegu prac, porządkowanie procesów oraz dbałość o bezproblemowy przebieg zlecenia.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <h3>Partnerstwo i Zaufanie</h3>
+        <p>Pełna poufność, punktualność i jasne zasady współpracy z bezpośrednim kontaktem w Olsztynie.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENNIK -->
+  <section id="cennik">
+    <div class="section-header">
+      <span class="section-tag">Przejrzyste Warunki</span>
+      <h2 class="section-title">Cennik usług</h2>
+      <p class="section-desc">Stawiamy na jasne i klarowne zasady rozliczeń bez ukrytych kosztów.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div>
+          <h3 class="pricing-name">Konsultacja wstępna</h3>
+          <p class="pricing-detail">Rozpoznanie potrzeb, wstępne omówienie zakresu zlecenia i plan działania.</p>
+        </div>
+        <div>
+          <div class="pricing-price">od 120 zł <span>/ spotkanie</span></div>
+        </div>
+      </div>
+
+      <div class="pricing-card featured">
+        <span class="pricing-badge">Popularna</span>
+        <div>
+          <h3 class="pricing-name">Pakiet Indywidualny</h3>
+          <p class="pricing-detail">Kompleksowa realizacja standardowego zakresu usług z bezpośrednią opieką.</p>
+        </div>
+        <div>
+          <div class="pricing-price">od 350 zł <span>/ usługa</span></div>
+        </div>
+      </div>
+
+      <div class="pricing-card">
+        <div>
+          <h3 class="pricing-name">Wsparcie Ciągłe</h3>
+          <p class="pricing-detail">Regularna opieka, stałe konsultacje oraz elastyczna pomoc w bieżących sprawach.</p>
+        </div>
+        <div>
+          <div class="pricing-price">od 700 zł <span>/ miesiąc</span></div>
+        </div>
+      </div>
+
+      <div class="pricing-card">
+        <div>
+          <h3 class="pricing-name">Zadanie Niestandardowe</h3>
+          <p class="pricing-detail">Usługi projektowe lub zadania wymagające spersonalizowanego harmonogramu.</p>
+        </div>
+        <div>
+          <div class="pricing-price">od 200 zł <span>/ roboczogodzina</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+  </section>
+
+  <!-- DLACZEGO MY -->
+  <div class="why-section">
+    <section id="dlaczego-my" style="padding-top: 80px; padding-bottom: 80px;">
+      <div class="why-inner">
+        <div>
+          <span class="section-tag">Nasze Wartości</span>
+          <h2 class="section-title" style="margin-bottom: 24px;">Dlaczego warto wybrać ToCoWażne?</h2>
+          <div class="why-features">
+            <div class="feature-item">
+              <div class="feature-icon-wrapper">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <h4>Indywidualny dialog</h4>
+                <p>Każde zlecenie traktujemy jako osobną historię, wsłuchując się dokładnie w sytuację i cele klienta.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon-wrapper">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <h4>Lokalna obecność w Olsztynie</h4>
+                <p>Działamy na miejscu przy ul. Gołębiej 14, co ułatwia sprawny kontakt i szybką komunikację.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon-wrapper">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <h4>Rzetelność i profesjonalizm</h4>
+                <p>Dotrzymujemy ustaleń, dbamy o sprawny przepływ informacji oraz przejrzyste zasady współpracy.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="photo-placeholder" style="aspect-ratio: 4/3;">
+          <div class="placeholder-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          </div>
+          <div class="placeholder-text">Miejsce na Twoje zdjęcie</div>
+          <div class="placeholder-hint">Prezentacja firmy / gabinetu</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- OPINIE -->
+  <section id="opinie">
+    <div class="section-header">
+      <div class="reviews-badge-wrapper">Przykładowe opinie (wersja demonstracyjna)</div>
+      <h2 class="section-title">Co mówią o nas klienci</h2>
+      <p class="section-desc">Opinie osób korzystających z usług świadczonych przez firmę.</p>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div>
+          <div class="review-quote">“</div>
+          <p class="review-text">Świetne podejście do sprawy, punktualność oraz bezproblemowy kontakt telefoniczny. Bardzo polecam współpracę z panią Pauliną w Olsztynie.</p>
+        </div>
+        <div>
+          <div class="review-author">Katarzyna M.</div>
+          <div class="review-city">Klient z Olsztyna</div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div>
+          <div class="review-quote">“</div>
+          <p class="review-text">Rzetelność i terminowość na najwyższym poziomie. Wszystko zostało omówione jasno i przejrzyście bez zbędnych komplikacji.</p>
+        </div>
+        <div>
+          <div class="review-author">Tomasz W.</div>
+          <div class="review-city">Klient z Olsztyna</div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div>
+          <div class="review-quote">“</div>
+          <p class="review-text">Profesjonalizm w każdym calu. Wspaniale, że w Olsztynie można liczyć na tak serdeczną i skuteczną obsługę.</p>
+        </div>
+        <div>
+          <div class="review-author">Agnieszka S.</div>
+          <div class="review-city">Klient z Olsztyna</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section id="kontakt">
+    <div class="section-header">
+      <span class="section-tag">Nawiąż Kontakt</span>
+      <h2 class="section-title">Porozmawiajmy o współpracy</h2>
+      <p class="section-desc">Jesteśmy do Twojej dyspozycji telefonicznie i mailowo w Olsztynie.</p>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-info">
+        <div>
+          <h3 class="contact-card-title">Dane kontaktowe</h3>
+          <div class="contact-details">
+            <div class="contact-entry">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              </div>
+              <div>
+                <div class="contact-label">Firma</div>
+                <div class="contact-val">ToCoWażne Paulina Krajewska</div>
+              </div>
+            </div>
+
+            <div class="contact-entry">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div>
+                <div class="contact-label">Adres</div>
+                <div class="contact-val">ul. Gołębia 14, 11-041 Olsztyn</div>
+              </div>
+            </div>
+
+            <div class="contact-entry">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="contact-label">Telefon</div>
+                <a href="tel:+48000000000" class="contact-val">Kontakt telefoniczny</a>
+              </div>
+            </div>
+
+            <div class="contact-entry">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div>
+                <div class="contact-label">E-mail</div>
+                <a href="mailto:pkrajewska.tocowazne@gmail.com" class="contact-val">pkrajewska.tocowazne@gmail.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="tel:+48000000000" class="btn-primary" style="width: 100%;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Zadzwoń teraz
+        </a>
+      </div>
+
+      <div class="map-box">
+        <iframe 
+          src="https://www.google.com/maps?q=ul.%20Go%C5%82%C4%99bia%2014%2C%2011-041%20Olsztyn%2C%20Olsztyn&output=embed" 
+          loading="lazy" 
+          allowfullscreen>
+        </iframe>
+        <div class="map-action-bar">
+          <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Go%C5%82%C4%99bia%2014%2C%2011-041%20Olsztyn%2C%20Olsztyn" target="_blank" rel="noopener" class="btn-map">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            Otwórz w Mapach Google
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STOPKA -->
+  <footer>
+    <div class="footer-inner">
+      <div class="brand">
+        <span class="brand-name">ToCo<span>Ważne</span></span>
+        <span class="brand-sub">Paulina Krajewska • Olsztyn</span>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+
+      <p>&copy; ToCoWażne Paulina Krajewska. Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <!-- MOBILNY PRZYCISK TEL -->
+  <a href="tel:+48000000000" class="mobile-call-bar">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Zadzwoń teraz
+  </a>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    function closeMenu() {
+      if (window.innerWidth <= 768) {
+        navLinks.classList.remove('active');
+      }
+    }
+  </script>
+</body>
+</html>
