@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOTYK PIĘKNA Kosmetyka Brzesko | Katarzyna Mucha-Legutko</title>
+  <meta name="description" content="Gabinet kosmetyczny DOTYK PIĘKNA w Brzesku. Profesjonalne zabiegi pielęgnacyjne twarzy i ciała w kameralnej atmosferze. Zadzwoń: 661 392 375.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-cream: #FDFBF7;
+      --bg-rose-light: #F7EAE6;
+      --bg-card: #FFFFFF;
+      --sage-green: #7A8A76;
+      --sage-light: #E8EFE8;
+      --powder-pink: #EBD9D1;
+      --gold-accent: #C5A059;
+      --gold-light: #F4E8D0;
+      --text-dark: #2A2624;
+      --text-muted: #6B635E;
+      --border-color: #E8DFD8;
+      --shadow-soft: 0 12px 32px rgba(122, 138, 118, 0.08);
+      --shadow-hover: 0 20px 40px rgba(197, 160, 89, 0.15);
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'DM Sans', -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--text-dark);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* TYPOGRAPHY HELPERS */
+    h1, h2, h3, .font-heading {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      line-height: 1.15;
+    }
+
+    /* HEADER & NAV */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(253, 251, 247, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(232, 223, 216, 0.6);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+    }
+
+    .brand-logo {
+      text-decoration: none;
+      color: var(--text-dark);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-logo .logo-main {
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--text-dark);
+    }
+
+    .brand-logo .logo-sub {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--sage-green);
+      margin-top: -3px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.25s ease;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0%;
+      height: 1.5px;
+      background-color: var(--gold-accent);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-accent);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      text-decoration: none;
+      background-color: var(--sage-green);
+      color: #FFFFFF !important;
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-weight: 500;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 14px rgba(122, 138, 118, 0.25);
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background-color: #697865;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(122, 138, 118, 0.35);
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      z-index: 101;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background-color: var(--text-dark);
+      margin: 5px 0;
+      transition: all 0.3s ease;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.98rem;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background-color: var(--sage-green);
+      color: #FFFFFF;
+      box-shadow: 0 6px 20px rgba(122, 138, 118, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: #697865;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(122, 138, 118, 0.35);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--text-dark);
+      border-color: var(--gold-accent);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      padding: 40px 0 64px 0;
+    }
+
+    .hero-bg-blob {
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 550px;
+      height: 550px;
+      background: radial-gradient(circle, var(--bg-rose-light) 0%, rgba(253, 251, 247, 0) 70%);
+      z-index: -1;
+      border-radius: 50%;
+    }
+
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      color: var(--sage-green);
+      font-weight: 600;
+      background-color: var(--sage-light);
+      padding: 6px 14px;
+      border-radius: 30px;
+      margin-bottom: 20px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 5.5vw, 4.5rem);
+      color: var(--text-dark);
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-title .accent-italic {
+      font-style: italic;
+      color: var(--gold-accent);
+      font-weight: 400;
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      max-width: 520px;
+      font-weight: 400;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* PHOTO PLACEHOLDER STYLING */
+    .photo-placeholder {
+      width: 100%;
+      position: relative;
+      background: linear-gradient(145deg, #F8F3EE 0%, #EFE5DD 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      box-shadow: var(--shadow-soft);
+      overflow: hidden;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .photo-placeholder-inner {
+      text-align: center;
+      z-index: 2;
+    }
+
+    .photo-placeholder-icon {
+      width: 56px;
+      height: 56px;
+      margin-bottom: 12px;
+      color: var(--gold-accent);
+      opacity: 0.85;
+    }
+
+    .photo-placeholder-text {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    .hero-photo {
+      aspect-ratio: 3 / 4;
+      max-height: 540px;
+    }
+
+    .hero-photo-svg-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.25;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* SECTION TITLES */
+    .section-header {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 52px auto;
+    }
+
+    .section-subtitle {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--gold-accent);
+      font-weight: 600;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      color: var(--text-dark);
+    }
+
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 50px;
+      height: 2px;
+      background-color: var(--gold-accent);
+      margin: 14px auto 0 auto;
+      border-radius: 2px;
+    }
+
+    /* SERVICES SECTION */
+    .services-section {
+      padding: 80px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 36px 28px;
+      transition: all 0.35s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--gold-accent);
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      background-color: var(--bg-rose-light);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+      color: var(--sage-green);
+    }
+
+    .service-card h3 {
+      font-size: 1.45rem;
+      margin-bottom: 12px;
+      color: var(--text-dark);
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* PRICING SECTION */
+    .pricing-section {
+      background-color: rgba(247, 234, 230, 0.4);
+      padding: 88px 24px;
+      position: relative;
+    }
+
+    .pricing-container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .pricing-card {
+      background: var(--bg-card);
+      border-radius: 24px;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-soft);
+      padding: 40px;
+    }
+
+    .pricing-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 20px 0;
+      border-bottom: 1px dashed var(--border-color);
+    }
+
+    .pricing-item:last-child {
+      border-bottom: none;
+    }
+
+    .pricing-name {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--text-dark);
+    }
+
+    .pricing-dots {
+      flex-grow: 1;
+      margin: 0 16px;
+    }
+
+    .pricing-price {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--sage-green);
+      white-space: nowrap;
+    }
+
+    .pricing-note {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* WHY US SECTION */
+    .why-section {
+      padding: 88px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .why-features {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .why-item-icon {
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      background-color: var(--sage-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--sage-green);
+      font-weight: bold;
+    }
+
+    .why-item-text h4 {
+      font-size: 1.2rem;
+      margin-bottom: 4px;
+    }
+
+    .why-item-text p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .why-photo {
+      aspect-ratio: 1 / 1;
+      max-height: 460px;
+    }
+
+    /* REVIEWS SECTION */
+    .reviews-section {
+      background-color: var(--bg-cream);
+      padding: 88px 24px;
+    }
+
+    .reviews-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .review-quote-mark {
+      font-family: var(--font-heading);
+      font-size: 4rem;
+      line-height: 0;
+      color: var(--powder-pink);
+      position: absolute;
+      top: 30px;
+      right: 24px;
+    }
+
+    .review-text {
+      color: var(--text-dark);
+      font-size: 0.98rem;
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+      font-style: italic;
+    }
+
+    .review-author {
+      font-weight: 600;
+      color: var(--sage-green);
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+    }
+
+    /* CONTACT SECTION */
+    .contact-section {
+      padding: 88px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 48px;
+      background: var(--bg-card);
+      border-radius: 28px;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-soft);
+      overflow: hidden;
+    }
+
+    .contact-info {
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .contact-title {
+      font-size: 2.2rem;
+      margin-bottom: 24px;
+    }
+
+    .contact-detail-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .contact-detail-icon {
+      width: 40px;
+      height: 40px;
+      background-color: var(--bg-rose-light);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--sage-green);
+      flex-shrink: 0;
+    }
+
+    .contact-detail-text h5 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-detail-text a, .contact-detail-text p {
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-detail-text a:hover {
+      color: var(--gold-accent);
+    }
+
+    .contact-map-box {
+      width: 100%;
+      min-height: 380px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-map-box iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 340px;
+      border: none;
+      flex-grow: 1;
+    }
+
+    .map-btn-wrapper {
+      padding: 16px;
+      background-color: #FAF6F3;
+      text-align: center;
+      border-top: 1px solid var(--border-color);
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #23201E;
+      color: #D5CECA;
+      padding: 48px 24px 32px 24px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    .footer-brand {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .footer-sub {
+      color: var(--gold-accent);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 24px;
+    }
+
+    .footer-copy {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 24px;
+      color: #8C847E;
+      font-size: 0.85rem;
+    }
+
+    /* STICKY MOBILE CALL BAR */
+    .mobile-sticky-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background-color: rgba(253, 251, 247, 0.96);
+      backdrop-filter: blur(10px);
+      padding: 12px 16px;
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+      z-index: 99;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .mobile-sticky-bar .btn {
+      width: 100%;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 900px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+        padding: 40px 24px;
+      }
+
+      .hero-desc {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-info {
+        padding: 32px 24px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background-color: var(--bg-cream);
+        flex-direction: column;
+        padding: 32px 24px;
+        gap: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        border-bottom: 1px solid var(--border-color);
+        clip-path: circle(0% at 100% 0);
+        transition: clip-path 0.4s ease-in-out;
+      }
+
+      .nav-links.active {
+        clip-path: circle(140% at 100% 0);
+      }
+
+      .nav-cta {
+        display: none;
+      }
+
+      .mobile-sticky-bar {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 70px;
+      }
+
+      .pricing-card {
+        padding: 24px 18px;
+      }
+
+      .pricing-name {
+        font-size: 1rem;
+      }
+
+      .pricing-price {
+        font-size: 1.15rem;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <div class="header-wrapper">
+    <header>
+      <a href="#" class="brand-logo">
+        <span class="logo-main">DOTYK PIĘKNA</span>
+        <span class="logo-sub">Katarzyna Mucha-Legutko</span>
+      </a>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+
+      <a href="tel:661392375" class="nav-cta">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-right: 4px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        661 392 375
+      </a>
+    </header>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-bg-blob"></div>
+    <div class="hero-container">
+      <div class="hero-left">
+        <span class="hero-tag">Kosmetyka • Brzesko</span>
+        <h1 class="hero-title">Rytuały pielęgnacyjne, które wydobędą Twoje <span class="accent-italic">naturalne</span> piękno</h1>
+        <p class="hero-desc">Gabinet kosmetyczny Katarzyny Mucha-Legutko w Brzesku. Odkryj profesjonalne zabiegi pielęgnacyjne twarzy i ciała, stworzone z myślą o Twoim relaksie, zdrowiu i nieskazitelnym wyglądzie skóry.</p>
+        <div class="hero-buttons">
+          <a href="tel:661392375" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="photo-placeholder hero-photo">
+          <svg class="hero-photo-svg-bg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#C5A059" d="M44.7,-58.2C56.6,-47.9,64.2,-33.2,67.8,-17.7C71.3,-2.2,70.8,14.1,64.1,28.4C57.4,42.7,44.5,55,29.8,61.9C15.1,68.8,-1.4,70.3,-18.2,66.8C-35,63.3,-52,54.8,-62.1,40.9C-72.2,27,-75.4,7.7,-72.8,-10.3C-70.2,-28.3,-61.8,-45.1,-48.6,-55.8C-35.4,-66.5,-17.7,-71.1,-0.4,-70.5C16.9,-69.9,32.8,-68.5,44.7,-58.2Z" transform="translate(100 100)" />
+          </svg>
+          <div class="photo-placeholder-inner">
+            <svg class="photo-placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+              <circle cx="12" cy="13" r="4"></circle>
+            </svg>
+            <div class="photo-placeholder-text">Miejsce na Twoje zdjęcie</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USŁUGI -->
+  <section class="services-section" id="uslugi">
+    <div class="section-header">
+      <span class="section-subtitle">Co oferujemy</span>
+      <h2 class="section-title">Zabiegi Pielęgnacyjne</h2>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Pielęgnacja Twarzy</h3>
+        <p>Głęboko nawilżające, oczyszczające i regenerujące zabiegi dostosowane indywidualnie do potrzeób Twojej skóry.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h3>Zabiegi na Ciało</h3>
+        <p>Rytuały odżywcze i ujędrniające, które pomagają zachować gładkość i elastyczność skóry całego ciała.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </div>
+        <h3>Masaże Relaksacyjne</h3>
+        <p>Kojący masaż twarzy i szyi, redukujący napięcie mięśniowe i stymulujący odnowę komórkową.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </div>
+        <h3>Oprawa Oczu & Detale</h3>
+        <p>Dbałość o subtelne szczegóły Twojego wyglądu – henna, stylizacja brwi oraz pielęgnacja delikatnej skóry wokół oczu.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENNIK -->
+  <section class="pricing-section" id="cennik">
+    <div class="section-header">
+      <span class="section-subtitle">Przejrzysta oferta</span>
+      <h2 class="section-title">Cennik Zabiegów</h2>
+    </div>
+
+    <div class="pricing-container">
+      <div class="pricing-card">
+        <div class="pricing-item">
+          <span class="pricing-name">Zabieg nawilżająco-odżywczy twarzy</span>
+          <span class="pricing-price">od 150 zł</span>
+        </div>
+        <div class="pricing-item">
+          <span class="pricing-name">Głębokie oczyszczanie skóry twarzy</span>
+          <span class="pricing-price">od 180 zł</span>
+        </div>
+        <div class="pricing-item">
+          <span class="pricing-name">Rytuał ujędrniający i odżywczy na ciało</span>
+          <span class="pricing-price">od 200 zł</span>
+        </div>
+        <div class="pricing-item">
+          <span class="pricing-name">Masaż pielęgnacyjny twarzy z serami</span>
+          <span class="pricing-price">od 120 zł</span>
+        </div>
+        <div class="pricing-item">
+          <span class="pricing-name">Kompleksowa stylizacja i oprawa oczu</span>
+          <span class="pricing-price">od 70 zł</span>
+        </div>
+      </div>
+      <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+    </div>
+  </section>
+
+  <!-- DLACZEGO MY -->
+  <section class="why-section" id="dlaczego-my">
+    <div class="why-grid">
+      <div class="why-left">
+        <div style="margin-bottom: 24px;">
+          <span class="section-subtitle">Dlaczego warto nas wybrać</span>
+          <h2 class="section-title" style="text-align: left;">Dbałość o każdy detal Twojego relaksu</h2>
+        </div>
+        <div class="why-features">
+          <div class="why-item">
+            <div class="why-item-icon">1</div>
+            <div class="why-item-text">
+              <h4>Indywidualne Podejście</h4>
+              <p>Każdy zabieg dobieram z uwzględnieniem unikalnych potrzeb Twojej skóry oraz oczekiwanych rezultatów.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-item-icon">2</div>
+            <div class="why-item-text">
+              <h4>Kameralny Klimat</h4>
+              <p>Spokojna, wyciszająca atmosfera gabinetu pozwala w pełni uwolnić się od codziennego stresu.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-item-icon">3</div>
+            <div class="why-item-text">
+              <h4>Wyselekcjonowane Kosmetyki</h4>
+              <p>Stosuję wyłącznie sprawdzone, wysokie jakościowo preparaty pielęgnacyjne dla optymalnych efektów.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why-right">
+        <div class="photo-placeholder why-photo">
+          <div class="photo-placeholder-inner">
+            <svg class="photo-placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+              <circle cx="12" cy="13" r="4"></circle>
+            </svg>
+            <div class="photo-placeholder-text">Miejsce na Twoje zdjęcie</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIE KLIENTÓW -->
+  <section class="reviews-section" id="opinie">
+    <div class="reviews-container">
+      <div class="section-header">
+        <span class="section-subtitle">Przykładowe opinie (wersja demonstracyjna)</span>
+        <h2 class="section-title">Co mówią Klientki</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <span class="review-quote-mark">&ldquo;</span>
+          <p class="review-text">Niezwykle profesjonalne podejście i wspaniała, relaksująca atmosfera. Skóra po zabiegu wygląda promiennie i nawilżona. Gorąco polecam każdemu z Brzeska!</p>
+          <span class="review-author">Anna M.</span>
+        </div>
+
+        <div class="review-card">
+          <span class="review-quote-mark">&ldquo;</span>
+          <p class="review-text">Kameralny gabinet, w którym można się naprawdę wyciszyć. Pani Katarzyna dokładnie tłumaczy kolejne etapy pielęgnacji i świetnie dobiera kosmetyki.</p>
+          <span class="review-author">Karolina W.</span>
+        </div>
+
+        <div class="review-card">
+          <span class="review-quote-mark">&ldquo;</span>
+          <p class="review-text">Najlepszy masaż twarzy i pielęgnacja w okolicy. Zawsze wracam z ogromną przyjemnością i czystym sumieniem polecam swoim znajomym.</p>
+          <span class="review-author">Ewa K.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section class="contact-section" id="kontakt">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="section-subtitle">Zapraszamy do kontaktu</span>
+        <h2 class="contact-title font-heading">Gabinet DOTYK PIĘKNA</h2>
+
+        <div class="contact-detail-item">
+          <div class="contact-detail-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="contact-detail-text">
+            <h5>Adres</h5>
+            <p>ul. Legionów Piłsudskiego 2<br>32-800 Brzesko</p>
+          </div>
+        </div>
+
+        <div class="contact-detail-item">
+          <div class="contact-detail-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div class="contact-detail-text">
+            <h5>Telefon</h5>
+            <a href="tel:661392375">661 392 375</a>
+          </div>
+        </div>
+
+        <div class="contact-detail-item">
+          <div class="contact-detail-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="contact-detail-text">
+            <h5>E-mail</h5>
+            <a href="mailto:kasia.mucha89@gmail.com">kasia.mucha89@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-map-box">
+        <iframe 
+          src="https://www.google.com/maps?q=ul.%20Legion%C3%B3w%20Pi%C3%B3lsudskiego%202%2C%2032-800%20Brzesko%2C%20Brzesko&output=embed" 
+          loading="lazy" 
+          allowfullscreen
+          title="Lokalizacja DOTYK PIĘKNA w Brzesku">
+        </iframe>
+        <div class="map-btn-wrapper">
+          <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Legion%C3%B3w%20Pi%C3%B3lsudskiego%202%2C%2032-800%20Brzesko%2C%20Brzesko" target="_blank" rel="noopener" class="btn btn-secondary" style="padding: 10px 20px; font-size: 0.88rem;">
+            Otwórz w Mapach Google
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">DOTYK PIĘKNA</div>
+    <div class="footer-sub">Kosmetyka Katarzyna Mucha-Legutko</div>
+    <div class="footer-copy">
+      &copy; DOTYK PIĘKNA Kosmetyka Katarzyna Mucha-Legutko • Brzesko
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY CALL BUTTON -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:661392375" class="btn btn-primary">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Zadzwoń: 661 392 375
+    </a>
+  </div>
+
+  <script>
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburgerBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // Close mobile menu when clicking a link
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
