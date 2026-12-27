@@ -1,0 +1,1908 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bartosz Kozłowski Gabinet Weterynaryjny — Michałów</title>
+  <meta name="description" content="Bartosz Kozłowski Gabinet Weterynaryjny w Michałowie (Michałów 155b, 28-411 Michałów). Profesjonalna opieka, profilaktyka i leczenie zwierząt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-soft: #f5f9f8;
+      --bg-tint: #ebf4f2;
+      --ink: #102436;
+      --ink-soft: #435769;
+      --ink-muted: #677b8c;
+      --accent: #0e7c6b;
+      --accent-dark: #095d50;
+      --accent-light: #e2f2ef;
+      --border: #dce7e5;
+      --shadow-sm: 0 4px 16px rgba(16, 36, 54, 0.05);
+      --shadow-md: 0 14px 36px rgba(16, 36, 54, 0.08);
+      --shadow-lg: 0 24px 54px rgba(16, 36, 54, 0.11);
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 28px;
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Manrope', sans-serif;
+      --container: 1200px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--ink);
+      background-color: var(--bg);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg, iframe {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(220, 231, 229, 0.85);
+      width: 100%;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+      flex-shrink: 0;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(14, 124, 107, 0.24);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink-soft);
+      font-weight: 600;
+      font-size: 0.93rem;
+      position: relative;
+      padding: 6px 0;
+      transition: color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      border-radius: 2px;
+      transition: width 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn-header-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 6px 18px rgba(16, 36, 54, 0.14);
+    }
+
+    .btn-header-phone:hover {
+      background: var(--accent);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 22px rgba(14, 124, 107, 0.25);
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--ink);
+      cursor: pointer;
+      padding: 0;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .menu-toggle:hover {
+      background: var(--bg-soft);
+      border-color: var(--accent);
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+      padding: 14px 24px 22px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-drawer ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 12px 10px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 0.98rem;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .mobile-drawer a:hover {
+      background: var(--bg-soft);
+      color: var(--accent);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 28px;
+      border-radius: 999px;
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.96rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform 0.22s ease, background 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, color 0.22s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 12px 26px rgba(14, 124, 107, 0.26);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(14, 124, 107, 0.32);
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ink);
+      background: var(--bg-soft);
+      transform: translateY(-2px);
+    }
+
+    /* Hero */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 88% 18%, rgba(14, 124, 107, 0.09) 0%, rgba(14, 124, 107, 0) 42%),
+        radial-gradient(circle at 12% 88%, rgba(16, 36, 54, 0.04) 0%, rgba(16, 36, 54, 0) 40%),
+        #ffffff;
+    }
+
+    .hero-geo {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.5;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--accent-light);
+      color: var(--accent-dark);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      font-weight: 600;
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      margin: 0 0 22px;
+      color: var(--ink);
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .hero-desc {
+      font-size: 1.12rem;
+      line-height: 1.7;
+      color: var(--ink-soft);
+      max-width: 520px;
+      margin: 0 0 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      font-weight: 600;
+    }
+
+    .hero-meta-item svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* Photo Placeholder Cards */
+    .photo-placeholder {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      width: 100%;
+      border-radius: var(--radius-lg);
+      border: 1.5px dashed rgba(14, 124, 107, 0.35);
+      background:
+        linear-gradient(145deg, #f3faf8 0%, #e4f1ee 55%, #edf4f5 100%);
+      color: var(--ink-soft);
+      text-align: center;
+      padding: 28px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .photo-placeholder::before {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border-radius: calc(var(--radius-lg) - 10px);
+      border: 1px solid rgba(14, 124, 107, 0.14);
+      pointer-events: none;
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-4px);
+      border-color: rgba(14, 124, 107, 0.6);
+      box-shadow: 0 28px 60px rgba(16, 36, 54, 0.14);
+    }
+
+    .photo-placeholder-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.45;
+    }
+
+    .photo-icon-wrap {
+      position: relative;
+      z-index: 1;
+      width: 62px;
+      height: 62px;
+      border-radius: 18px;
+      background: #ffffff;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 24px rgba(14, 124, 107, 0.14);
+      transition: transform 0.35s ease;
+    }
+
+    .photo-placeholder:hover .photo-icon-wrap {
+      transform: scale(1.06);
+    }
+
+    .photo-label {
+      position: relative;
+      z-index: 1;
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .photo-sub {
+      position: relative;
+      z-index: 1;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .hero-photo {
+      aspect-ratio: 3 / 4;
+      max-width: 440px;
+      margin-left: auto;
+    }
+
+    .hero-card-badge {
+      position: relative;
+      z-index: 1;
+      margin-top: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-dark);
+    }
+
+    /* Section Dividers */
+    .section-divider {
+      width: 100%;
+      line-height: 0;
+      overflow: hidden;
+      background: transparent;
+    }
+
+    .section-divider svg {
+      width: 100%;
+      height: 40px;
+      display: block;
+    }
+
+    /* Generic Section Layout */
+    .section {
+      padding: 88px 24px;
+      width: 100%;
+    }
+
+    .section-soft {
+      background: var(--bg-soft);
+    }
+
+    .section-inner {
+      max-width: var(--container);
+      margin: 0 auto;
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 52px;
+    }
+
+    .section-head.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      margin: 0 0 16px;
+      color: var(--ink);
+    }
+
+    .section-title .accent-underline {
+      position: relative;
+      display: inline-block;
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .section-title .accent-underline::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 4px;
+      border-radius: 4px;
+      background: rgba(14, 124, 107, 0.25);
+    }
+
+    .section-lead {
+      font-size: 1.05rem;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      position: relative;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .service-card::after {
+      content: "";
+      position: absolute;
+      top: -28px;
+      right: -28px;
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(14, 124, 107, 0.08) 0%, rgba(14, 124, 107, 0) 72%);
+      pointer-events: none;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(14, 124, 107, 0.42);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      background: var(--accent-light);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+      transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+    }
+
+    .service-card:hover .service-icon {
+      background: var(--accent);
+      color: #ffffff;
+      transform: rotate(-4deg) scale(1.04);
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 600;
+      margin: 0 0 10px;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .service-card p {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--ink-soft);
+      line-height: 1.65;
+    }
+
+    /* Pricing */
+    .pricing-wrap {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .price-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 26px 32px;
+      border-bottom: 1px solid var(--border);
+      transition: background 0.2s ease;
+    }
+
+    .price-item:hover {
+      background: var(--bg-soft);
+    }
+
+    .price-item:nth-child(odd) {
+      border-right: 1px solid var(--border);
+    }
+
+    .price-item:nth-last-child(-n+2) {
+      border-bottom: none;
+    }
+
+    .price-info h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 0 0 4px;
+      color: var(--ink);
+    }
+
+    .price-info p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    .price-value {
+      flex-shrink: 0;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--accent-light);
+      color: var(--accent-dark);
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.12rem;
+      white-space: nowrap;
+    }
+
+    .pricing-note {
+      margin: 22px 0 0;
+      text-align: center;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    /* Why Us */
+    .why-layout {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-photo {
+      aspect-ratio: 4 / 3;
+      box-shadow: var(--shadow-md);
+    }
+
+    .why-points {
+      display: grid;
+      gap: 18px;
+    }
+
+    .why-card {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      padding: 22px 24px;
+      border-radius: var(--radius-md);
+      background: #ffffff;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+
+    .why-card:hover {
+      transform: translateX(4px);
+      border-color: rgba(14, 124, 107, 0.4);
+    }
+
+    .why-num {
+      flex-shrink: 0;
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--ink);
+      color: #ffffff;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .why-card h3 {
+      margin: 0 0 6px;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .why-card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+    }
+
+    .gallery-strip {
+      margin-top: 44px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-tile {
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      padding: 20px;
+    }
+
+    .gallery-tile::before {
+      inset: 10px;
+      border-radius: calc(var(--radius-md) - 8px);
+    }
+
+    .gallery-tile .photo-icon-wrap {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+    }
+
+    /* Reviews */
+    .demo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--ink-soft);
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-top: 8px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .review-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .quote-mark {
+      color: var(--accent);
+      opacity: 0.35;
+      margin-bottom: 10px;
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.7;
+      color: var(--ink);
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .author-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent-light);
+      color: var(--accent-dark);
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .author-name {
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .author-meta {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .contact-panel {
+      background: var(--ink);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 40px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 30px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .contact-panel-geo {
+      position: absolute;
+      right: -30px;
+      bottom: -30px;
+      width: 220px;
+      height: 220px;
+      pointer-events: none;
+      opacity: 0.14;
+    }
+
+    .contact-panel h3 {
+      font-family: var(--font-display);
+      font-size: 1.9rem;
+      font-weight: 600;
+      margin: 0 0 12px;
+      line-height: 1.15;
+    }
+
+    .contact-panel > div > p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 0.98rem;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 18px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px 18px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .contact-item-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-item-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: rgba(255, 255, 255, 0.65);
+      margin-bottom: 2px;
+    }
+
+    .contact-item-value {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #ffffff;
+      word-break: break-word;
+    }
+
+    .contact-item-value a {
+      color: #ffffff;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+      transition: border-color 0.2s ease;
+    }
+
+    .contact-item-value a:hover {
+      border-color: #ffffff;
+    }
+
+    .map-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .map-frame-wrap {
+      width: 100%;
+      flex: 1;
+      min-height: 360px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+      display: block;
+    }
+
+    .map-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 2px 6px 4px;
+    }
+
+    .map-address-note {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      padding: 40px 24px 96px;
+    }
+
+    .footer-inner {
+      max-width: var(--container);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer-copy {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+
+    .footer-links a {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Sticky Mobile Phone Bar */
+    .mobile-sticky-cta {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 95;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -8px 24px rgba(16, 36, 54, 0.08);
+    }
+
+    .mobile-sticky-cta a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.96rem;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(14, 124, 107, 0.28);
+    }
+
+    /* Scroll Fade-in */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .nav-links {
+        gap: 18px;
+      }
+      .services-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .why-layout,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        display: none;
+      }
+      .menu-toggle {
+        display: inline-flex;
+      }
+      .brand-name {
+        font-size: 0.96rem;
+      }
+      .brand-sub {
+        font-size: 0.66rem;
+      }
+      .btn-header-phone span.label-long {
+        display: none;
+      }
+      .btn-header-phone {
+        padding: 10px 14px;
+        font-size: 0.82rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        padding: 14px 16px;
+        gap: 10px;
+      }
+      .brand-mark {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+      }
+      .brand-name {
+        max-width: 165px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 40px 20px 52px;
+      }
+      .hero-photo {
+        aspect-ratio: 4 / 3;
+        max-width: 100%;
+        margin: 0 auto;
+      }
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .hero-actions .btn {
+        width: 100%;
+      }
+      .section {
+        padding: 64px 20px;
+      }
+      .section-head {
+        margin-bottom: 36px;
+      }
+      .services-grid,
+      .reviews-grid,
+      .gallery-strip,
+      .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+      .price-item:nth-child(odd) {
+        border-right: none;
+      }
+      .price-item:nth-last-child(-n+2) {
+        border-bottom: 1px solid var(--border);
+      }
+      .price-item:last-child {
+        border-bottom: none;
+      }
+      .price-item {
+        padding: 20px 22px;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .contact-panel {
+        padding: 28px 22px;
+      }
+      .map-frame-wrap,
+      .map-frame-wrap iframe {
+        min-height: 300px;
+      }
+      .mobile-sticky-cta {
+        display: block;
+      }
+    }
+
+    @media (min-width: 769px) {
+      .site-footer {
+        padding-bottom: 40px;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#start" class="brand" aria-label="Bartosz Kozłowski Gabinet Weterynaryjny">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 6v12"/>
+            <path d="M6 12h12"/>
+            <circle cx="12" cy="12" r="9"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Bartosz Kozłowski</span>
+          <span class="brand-sub">Gabinet Weterynaryjny</span>
+        </span>
+      </a>
+
+      <nav aria-label="Menu główne">
+        <ul class="nav-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#kontakt" class="btn-header-phone" aria-label="Kontakt telefoniczny">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="label-long">Zadzwoń teraz</span>
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Otwórz menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul>
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="start">
+    <!-- Hero -->
+    <section class="hero-section">
+      <svg class="hero-geo" viewBox="0 0 1200 680" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+        <circle cx="1040" cy="140" r="190" stroke="#0e7c6b" stroke-width="1.2" stroke-dasharray="6 8"/>
+        <circle cx="1040" cy="140" r="120" stroke="#0e7c6b" stroke-width="0.9"/>
+        <path d="M40 600 Q 320 480 620 560 T 1180 460" stroke="#0e7c6b" stroke-width="1"/>
+        <line x1="0" y1="92" x2="120" y2="92" stroke="#0e7c6b" stroke-width="1.2"/>
+        <circle cx="140" cy="510" r="5" fill="#0e7c6b"/>
+        <circle cx="164" cy="510" r="3" fill="#0e7c6b"/>
+        <circle cx="182" cy="510" r="2" fill="#0e7c6b"/>
+      </svg>
+
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Weterynaria · Michałów
+          </span>
+          <h1 class="hero-title">Troskliwa <em>opieka</em> dla Twojego pupila</h1>
+          <p class="hero-desc">
+            Bartosz Kozłowski Gabinet Weterynaryjny to gabinet i lecznica weterynaryjna w Michałowie świadcząca rzetelną opiekę, profilaktykę oraz leczenie zwierząt w spokojnej atmosferze.
+          </p>
+          <div class="hero-actions">
+            <a href="#kontakt" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Zadzwoń teraz
+            </a>
+            <a href="#uslugi" class="btn btn-secondary">
+              Poznaj ofertę
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span class="hero-meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              Michałów 155b, 28-411 Michałów
+            </span>
+            <span class="hero-meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              gabinetwet.bk@gmail.com
+            </span>
+          </div>
+        </div>
+
+        <div>
+          <div class="photo-placeholder hero-photo" aria-label="Miejsce na zdjęcie gabinetu">
+            <svg class="photo-placeholder-bg" viewBox="0 0 360 480" fill="none" aria-hidden="true">
+              <circle cx="310" cy="70" r="95" stroke="#0e7c6b" stroke-width="1"/>
+              <circle cx="50" cy="410" r="110" stroke="#0e7c6b" stroke-width="1" stroke-dasharray="5 6"/>
+              <path d="M0 320 C 120 270, 240 370, 360 300" stroke="#0e7c6b" stroke-width="0.9"/>
+            </svg>
+            <span class="photo-icon-wrap" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                <circle cx="12" cy="13" r="3.5"/>
+              </svg>
+            </span>
+            <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+            <span class="photo-sub">Np. wnętrze gabinetu lub lekarz z pacjentem</span>
+            <span class="hero-card-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              Lecznica i opieka nad zwierzętami
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 40" preserveAspectRatio="none">
+        <path d="M0,40 L1440,0 L1440,40 Z" fill="#f5f9f8"/>
+      </svg>
+    </div>
+
+    <!-- Services -->
+    <section class="section section-soft" id="uslugi">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <span class="section-kicker">Zakres pomocy</span>
+          <h2 class="section-title">Kompleksowe <span class="accent-underline">usługi</span> weterynaryjne</h2>
+          <p class="section-lead">Każde zwierzę zasługuje na uważne badanie i dopasowany plan opieki — od profilaktyki po leczenie chorób.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/>
+                <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/>
+                <circle cx="20" cy="10" r="2"/>
+              </svg>
+            </span>
+            <h3>Konsultacje i badanie kliniczne</h3>
+            <p>Szczegółowy wywiad z opiekunem, ocena ogólnego stanu zdrowia oraz indywidualne zalecenia dotyczące dalszego postępowania.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m18 2 4 4"/>
+                <path d="m17 7 3-3"/>
+                <path d="M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5"/>
+                <path d="m9 11 4 4"/>
+                <path d="m5 19-3 3"/>
+                <path d="m14 4 6 6"/>
+              </svg>
+            </span>
+            <h3>Szczepienia i profilaktyka</h3>
+            <p>Dobór kalendarza szczepień ochronnych, odrobaczanie, zabezpieczanie przed kleszczami i pchłami oraz okresowe przeglądy zdrowia.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+              </svg>
+            </span>
+            <h3>Leczenie chorób wewnętrznych</h3>
+            <p>Rozpoznawanie i prowadzenie leczenia dolegliwości układu pokarmowego, oddechowego, moczowego oraz problemów skórnych.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 18h8"/>
+                <path d="M3 22h18"/>
+                <path d="M14 22a7 7 0 1 0 0-14h-1"/>
+                <path d="M9 14h2"/>
+                <path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/>
+                <path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/>
+              </svg>
+            </span>
+            <h3>Diagnostyka weterynaryjna</h3>
+            <p>Badania pomocnicze umożliwiające dokładniejsze rozpoznanie przyczyny objawów i bezpieczne monitorowanie przebiegu leczenia.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M12 8v8"/>
+                <path d="M8 12h8"/>
+              </svg>
+            </span>
+            <h3>Zabiegi ambulatoryjne</h3>
+            <p>Opatrywanie ran, usuwanie ciał obcych, zdejmowanie szwów, czyszczenie uszu oraz inne bieżące zabiegi gabinetowe.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="4" r="2"/>
+                <circle cx="18" cy="8" r="2"/>
+                <circle cx="20" cy="16" r="2"/>
+                <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/>
+              </svg>
+            </span>
+            <h3>Opieka nad młodymi i seniorami</h3>
+            <p>Wsparcie żywieniowe, kontrola rozwoju szczeniąt i kociąt oraz regularna opieka nad zwierzętami starszymi i przewlekle chorymi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 40" preserveAspectRatio="none">
+        <path d="M0,0 L1440,0 L0,40 Z" fill="#f5f9f8"/>
+      </svg>
+    </div>
+
+    <!-- Pricing -->
+    <section class="section" id="cennik">
+      <div class="section-inner">
+        <div class="section-head center reveal">
+          <span class="section-kicker">Przejrzyste zasady</span>
+          <h2 class="section-title">Orientacyjny <span class="accent-underline">cennik</span> usług</h2>
+          <p class="section-lead">Poniżej prezentujemy przykładowy koszt najczęściej wykonywanych wizyt i zabiegów gabinetowych.</p>
+        </div>
+
+        <div class="pricing-wrap reveal">
+          <div class="pricing-grid">
+            <div class="price-item">
+              <div class="price-info">
+                <h3>Konsultacja weterynaryjna</h3>
+                <p>Wywiad, badanie kliniczne i plan leczenia</p>
+              </div>
+              <span class="price-value">od 80 zł</span>
+            </div>
+
+            <div class="price-item">
+              <div class="price-info">
+                <h3>Wizyta kontrolna</h3>
+                <p>Ocena postępów terapii i korekta zaleceń</p>
+              </div>
+              <span class="price-value">od 50 zł</span>
+            </div>
+
+            <div class="price-item">
+              <div class="price-info">
+                <h3>Szczepienie przeciwko wściekliźnie</h3>
+                <p>Wraz z wpisem do książeczki zdrowia</p>
+              </div>
+              <span class="price-value">od 55 zł</span>
+            </div>
+
+            <div class="price-item">
+              <div class="price-info">
+                <h3>Szczepienie przeciw chorobom zakaźnym</h3>
+                <p>Dobór szczepionki do wieku i trybu życia</p>
+              </div>
+              <span class="price-value">od 95 zł</span>
+            </div>
+
+            <div class="price-item">
+              <div class="price-info">
+                <h3>Profilaktyka przeciwpasożytnicza</h3>
+                <p>Dobór preparatu i odrobaczanie</p>
+              </div>
+              <span class="price-value">od 35 zł</span>
+            </div>
+
+            <div class="price-item">
+              <div class="price-info">
+                <h3>Zabieg ambulatoryjny i opatrunek</h3>
+                <p>Podstawowe zaopatrzenie ran i pielęgnacja</p>
+              </div>
+              <span class="price-value">od 70 zł</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 40" preserveAspectRatio="none">
+        <path d="M0,40 L1440,0 L1440,40 Z" fill="#f5f9f8"/>
+      </svg>
+    </div>
+
+    <!-- Why Us -->
+    <section class="section section-soft" id="dlaczego-my">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <span class="section-kicker">Podejście do pacjenta</span>
+          <h2 class="section-title">Dlaczego <span class="accent-underline">warto</span> nas wybrać</h2>
+          <p class="section-lead">Stawiamy na spokojny przebieg wizyty, jasną komunikację z opiekunem i rzetelną opiekę medyczną.</p>
+        </div>
+
+        <div class="why-layout">
+          <div class="photo-placeholder why-photo reveal" aria-label="Miejsce na zdjęcie zespołu lub gabinetu">
+            <svg class="photo-placeholder-bg" viewBox="0 0 400 300" fill="none" aria-hidden="true">
+              <circle cx="340" cy="40" r="80" stroke="#0e7c6b" stroke-width="1"/>
+              <path d="M0 240 Q 200 180 400 250" stroke="#0e7c6b" stroke-width="0.9"/>
+            </svg>
+            <span class="photo-icon-wrap" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                <circle cx="12" cy="13" r="3.5"/>
+              </svg>
+            </span>
+            <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+            <span class="photo-sub">Zdjęcie gabinetu lub poczekalni</span>
+          </div>
+
+          <div class="why-points">
+            <div class="why-card reveal">
+              <span class="why-num">01</span>
+              <div>
+                <h3>Spokój i empatia wobec zwierząt</h3>
+                <p>Każde badanie przeprowadzamy bez pośpiechu, dbając o ograniczenie stresu u pacjenta podczas pobytu w gabinecie.</p>
+              </div>
+            </div>
+
+            <div class="why-card reveal">
+              <span class="why-num">02</span>
+              <div>
+                <h3>Jasne wyjaśnienie zaleceń</h3>
+                <p>Omawiamy diagnozę, możliwe kroki leczenia i sposób dalszej opieki w domu zrozumiałym, konkretnym językiem.</p>
+              </div>
+            </div>
+
+            <div class="why-card reveal">
+              <span class="why-num">03</span>
+              <div>
+                <h3>Indywidualne podejście do wizyty</h3>
+                <p>Profilaktykę i terapię dopasowujemy do wieku, rasy, stylu życia oraz aktualnego stanu zdrowia każdego zwierzęcia.</p>
+              </div>
+            </div>
+
+            <div class="why-card reveal">
+              <span class="why-num">04</span>
+              <div>
+                <h3>Lokalny gabinet w Michałowie</h3>
+                <p>Dogodny dojazd pod adres Michałów 155b oraz bezpośredni kontakt z gabinetem w razie pytań dotyczących wizyty.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-strip reveal" aria-label="Miejsce na zdjęcia gabinetu">
+          <div class="photo-placeholder gallery-tile">
+            <span class="photo-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                <circle cx="12" cy="13" r="3.5"/>
+              </svg>
+            </span>
+            <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+          </div>
+          <div class="photo-placeholder gallery-tile">
+            <span class="photo-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                <circle cx="12" cy="13" r="3.5"/>
+              </svg>
+            </span>
+            <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+          </div>
+          <div class="photo-placeholder gallery-tile">
+            <span class="photo-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                <circle cx="12" cy="13" r="3.5"/>
+              </svg>
+            </span>
+            <span class="photo-label">Miejsce na Twoje zdjęcie</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 40" preserveAspectRatio="none">
+        <path d="M0,0 L1440,0 L0,40 Z" fill="#f5f9f8"/>
+      </svg>
+    </div>
+
+    <!-- Reviews -->
+    <section class="section" id="opinie">
+      <div class="section-inner">
+        <div class="section-head center reveal">
+          <span class="section-kicker">Głos opiekunów</span>
+          <h2 class="section-title">Opinie <span class="accent-underline">klientów</span></h2>
+          <span class="demo-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" y1="8" x2="12" y2="12"/>
+              <line x1="12" y1="16" x2="12.01" y2="16"/>
+            </svg>
+            Przykładowe opinie (wersja demonstracyjna)
+          </span>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <svg class="quote-mark" width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11 7H5v6h4c0 2.2-1.8 4-4 4v2c3.3 0 6-2.7 6-6V7zm8 0h-6v6h4c0 2.2-1.8 4-4 4v2c3.3 0 6-2.7 6-6V7z"/>
+              </svg>
+              <p class="review-text">Bardzo spokojne i rzeczowe podejście do naszego psa. Wszystko zostało dokładnie wytłumaczone, a sama wizyta przebiegła bez zbędnego stresu.</p>
+            </div>
+            <div class="review-author">
+              <span class="author-avatar" aria-hidden="true">K</span>
+              <div>
+                <div class="author-name">Karolina W.</div>
+                <div class="author-meta">Opiekunka psa</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <svg class="quote-mark" width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11 7H5v6h4c0 2.2-1.8 4-4 4v2c3.3 0 6-2.7 6-6V7zm8 0h-6v6h4c0 2.2-1.8 4-4 4v2c3.3 0 6-2.7 6-6V7z"/>
+              </svg>
+              <p class="review-text">Przyjechaliśmy z kotem na szczepienie i kontrolę. Czysty gabinet, miła atmosfera i konkretne zalecenia dotyczące profilaktyki na kolejne miesiące.</p>
+            </div>
+            <div class="review-author">
+              <span class="author-avatar" aria-hidden="true">M</span>
+              <div>
+                <div class="author-name">Marcin K.</div>
+                <div class="author-meta">Opiekun kota</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <svg class="quote-mark" width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11 7H5v6h4c0 2.2-1.8 4-4 4v2c3.3 0 6-2.7 6-6V7zm8 0h-6v6h4c0 2.2-1.8 4-4 4v2c3.3 0 6-2.7 6-6V7z"/>
+              </svg>
+              <p class="review-text">Dobrze mieć taki gabinet blisko w Michałowie. Lekarz poświęcił czas na uważne badanie i odpowiedział na wszystkie nasze pytania.</p>
+            </div>
+            <div class="review-author">
+              <span class="author-avatar" aria-hidden="true">A</span>
+              <div>
+                <div class="author-name">Anna Z.</div>
+                <div class="author-meta">Wizyta profilaktyczna</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 40" preserveAspectRatio="none">
+        <path d="M0,40 L1440,0 L1440,40 Z" fill="#f5f9f8"/>
+      </svg>
+    </div>
+
+    <!-- Contact -->
+    <section class="section section-soft" id="kontakt">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <span class="section-kicker">Zapraszamy do kontaktu</span>
+          <h2 class="section-title">Umów wizytę w <span class="accent-underline">Michałowie</span></h2>
+          <p class="section-lead">Skontaktuj się z gabinetem telefonicznie lub mailowo, aby dopytać o szczegóły wizyty albo dojazd.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-panel reveal">
+            <svg class="contact-panel-geo" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+              <circle cx="110" cy="110" r="80" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="6 8"/>
+              <circle cx="110" cy="110" r="48" stroke="#ffffff" stroke-width="1.2"/>
+            </svg>
+
+            <div>
+              <h3>Bartosz Kozłowski<br>Gabinet Weterynaryjny</h3>
+              <p>Gabinet i lecznica weterynaryjna świadcząca opiekę oraz leczenie zwierząt.</p>
+            </div>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-item-label">Telefon</div>
+                  <div class="contact-item-value">Kontakt telefoniczny</div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-item-label">E-mail</div>
+                  <div class="contact-item-value">
+                    <a href="mailto:gabinetwet.bk@gmail.com">gabinetwet.bk@gmail.com</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-item-label">Adres</div>
+                  <div class="contact-item-value">Michałów 155b, 28-411 Michałów</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-card reveal">
+            <div class="map-frame-wrap">
+              <iframe
+                title="Mapa dojazdu do gabinetu w Michałowie"
+                src="https://www.google.com/maps?q=Micha%C5%82%C3%B3w%20155b%2C%2028-411%20Micha%C5%82%C3%B3w%2C%20Micha%C5%82%C3%B3w&output=embed"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="map-actions">
+              <span class="map-address-note">Michałów 155b, 28-411 Michałów</span>
+              <a
+                class="btn btn-primary"
+                href="https://www.google.com/maps/search/?api=1&query=Micha%C5%82%C3%B3w%20155b%2C%2028-411%20Micha%C5%82%C3%B3w%2C%20Micha%C5%82%C3%B3w"
+                target="_blank"
+                rel="noopener">
+                Otwórz w Mapach Google
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-copy">© <span id="yearNow"></span> Bartosz Kozłowski Gabinet Weterynaryjny · Michałów 155b, 28-411 Michałów</p>
+      <div class="footer-links">
+        <a href="#uslugi">Usługi</a>
+        <a href="#cennik">Cennik</a>
+        <a href="#dlaczego-my">Dlaczego my</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-cta">
+    <a href="#kontakt">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Zadzwoń teraz
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      var yearEl = document.getElementById('yearNow');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      var toggle = document.getElementById('menuToggle');
+      var drawer = document.getElementById('mobileDrawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var isOpen = drawer.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+
+        var links = drawer.querySelectorAll('a');
+        links.forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && reveals.length > 0) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        reveals.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        reveals.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
