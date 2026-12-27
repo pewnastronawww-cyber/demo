@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pracownia Krawiecka Edyta Jannasz | Krawiectwo Wojcieszyn</title>
+  <meta name="description" content="Pracownia Krawiecka Edyta Jannasz w Wojcieszynie. Szycie na miarę, profesjonalne przeróbki krawieckie oraz produkcja odzieży. Zadzwoń: 608 436 483.">
+
+  <!-- Google Fonts: Cormorant Garamond + Jost -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-body: #FAF7F2;
+      --bg-card: #FFFFFF;
+      --bg-alt: #F3ECE1;
+      --text-dark: #182320;
+      --text-muted: #5A6460;
+      --accent: #C49A45;
+      --accent-hover: #A57F32;
+      --accent-light: #F7EFDF;
+      --border-color: #E6DFC5;
+      --stitch-color: #B8A88A;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Jost', sans-serif;
+      --shadow-sm: 0 4px 15px rgba(24, 35, 32, 0.04);
+      --shadow-md: 0 10px 30px rgba(24, 35, 32, 0.07);
+      --radius: 16px;
+      --transition: all 0.3s ease;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--bg-body);
+      color: var(--text-dark);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    /* TYPOGRAPHY */
+    h1, h2, h3, .font-serif {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.15;
+    }
+
+    /* STITCH DIVIDER & DECORATIONS */
+    .stitch-divider {
+      position: relative;
+      width: 100%;
+      height: 24px;
+      margin: 40px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stitch-divider::before {
+      content: '';
+      position: absolute;
+      left: 10%;
+      right: 10%;
+      top: 50%;
+      border-top: 2px dashed var(--stitch-color);
+    }
+
+    .stitch-divider-icon {
+      position: relative;
+      background: var(--bg-body);
+      padding: 0 16px;
+      color: var(--accent);
+    }
+
+    /* NAVIGATION */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(250, 247, 242, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px dashed var(--border-color);
+      width: 100%;
+    }
+
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: var(--text-dark);
+    }
+
+    .logo-title {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      line-height: 1;
+    }
+
+    .logo-subtitle {
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-top: 3px;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background-color: var(--accent);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-phone-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--text-dark);
+      color: #FFFFFF !important;
+      text-decoration: none !important;
+      padding: 10px 18px;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .btn-phone-nav:hover {
+      background: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .btn-phone-nav svg {
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+
+    /* HAMBURGER MENU */
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      color: var(--text-dark);
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: var(--transition);
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(196, 154, 69, 0.3);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(196, 154, 69, 0.4);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text-dark);
+      border-color: var(--text-dark);
+    }
+
+    .btn-secondary:hover {
+      background: var(--text-dark);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      padding: 64px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      width: 100%;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background: var(--accent-light);
+      color: var(--accent-hover);
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      border: 1px solid rgba(196, 154, 69, 0.2);
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.6rem, 5vw, 4.2rem);
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-content h1 .highlight {
+      color: var(--accent);
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .hero-description {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      max-width: 520px;
+      font-weight: 300;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* PLACEHOLDER PHOTO CARDS */
+    .photo-placeholder {
+      position: relative;
+      width: 100%;
+      background: linear-gradient(135deg, #F5EFE6 0%, #E8DFD1 100%);
+      border-radius: var(--radius);
+      border: 1px dashed var(--stitch-color);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+      text-align: center;
+      color: var(--text-muted);
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent);
+    }
+
+    .photo-placeholder-hero {
+      aspect-ratio: 4/5;
+      max-height: 520px;
+    }
+
+    .photo-placeholder-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: var(--bg-card);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      color: var(--accent);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .photo-placeholder-text {
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-weight: 500;
+      color: var(--text-dark);
+    }
+
+    /* SECTION HEADER */
+    .section-header {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 48px auto;
+      padding: 0 24px;
+    }
+
+    .section-tag {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-weight: 300;
+      font-size: 1.05rem;
+    }
+
+    /* CONTAINER */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    .section-padding {
+      padding: 72px 0;
+    }
+
+    /* SERVICES SECTION */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      padding: 36px 28px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(230, 223, 197, 0.6);
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+      position: relative;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent);
+    }
+
+    .service-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 12px;
+      background: var(--accent-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      color: var(--accent);
+    }
+
+    .service-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      font-weight: 300;
+      line-height: 1.6;
+    }
+
+    /* PRICING SECTION */
+    .pricing-wrap {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      padding: 36px;
+    }
+
+    .pricing-list {
+      list-style: none;
+    }
+
+    .pricing-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 16px 0;
+      border-bottom: 1px dashed var(--border-color);
+      gap: 16px;
+    }
+
+    .pricing-item:last-child {
+      border-bottom: none;
+    }
+
+    .pricing-title {
+      font-weight: 500;
+      font-size: 1.05rem;
+    }
+
+    .pricing-dots {
+      flex-grow: 1;
+      border-bottom: 1px dotted #D0C8B8;
+      margin: 0 12px;
+      position: relative;
+      top: -4px;
+    }
+
+    .pricing-price {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .pricing-disclaimer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* WHY US SECTION */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-us-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 20px;
+    }
+
+    .why-num {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .why-content h4 {
+      font-size: 1.25rem;
+      margin-bottom: 6px;
+    }
+
+    .why-content p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      font-weight: 300;
+    }
+
+    .photo-placeholder-why {
+      aspect-ratio: 4/3;
+    }
+
+    /* REVIEWS SECTION */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      padding: 32px 24px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .review-text {
+      font-style: italic;
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .review-author {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--text-dark);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* CONTACT SECTION */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .contact-info-card {
+      background: var(--bg-card);
+      padding: 36px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .contact-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--accent-light);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-details h4 {
+      font-size: 1rem;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .contact-details a, .contact-details p {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .contact-details a:hover {
+      color: var(--accent);
+    }
+
+    .map-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 340px;
+      border: 0;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .map-btn-wrap {
+      text-align: center;
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background: var(--text-dark);
+      color: #E2E7E5;
+      padding: 48px 0 28px 0;
+      margin-top: 60px;
+      border-top: 3px solid var(--accent);
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .footer-brand .logo-title {
+      color: #FFFFFF;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .footer-links a {
+      color: #A0AAA6;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 24px;
+      font-size: 0.85rem;
+      color: #808A86;
+    }
+
+    /* STICKY MOBILE CTA BAR */
+    .mobile-sticky-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--bg-card);
+      padding: 12px 20px;
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+      z-index: 999;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .mobile-sticky-bar .btn {
+      width: 100%;
+    }
+
+    /* RESPONSIVE STYLES */
+    @media (max-width: 900px) {
+      .hero-section {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 40px 24px;
+      }
+
+      .why-us-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg-card);
+        flex-direction: column;
+        padding: 24px;
+        gap: 18px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        border-bottom: 1px solid var(--border-color);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .mobile-menu-btn {
+        display: block;
+      }
+
+      .nav-cta .btn-phone-nav {
+        display: none;
+      }
+
+      .mobile-sticky-bar {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 60px;
+      }
+
+      .pricing-wrap {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-title">Edyta Jannasz</span>
+        <span class="logo-subtitle">Pracownia Krawiecka</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="tel:608436483" class="btn-phone-nav">
+          <svg width="16" height="16" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          608 436 483
+        </a>
+
+        <button class="mobile-menu-btn" id="menuBtn" aria-label="Otwórz menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+        KRAWIECTWO • WOJCIESZYN
+      </div>
+      <h1>Mistrzowskie krawiectwo i szycie na <span class="highlight">miarę</span></h1>
+      <p class="hero-description">
+        Profesjonalne usługi krawieckie w Wojcieszynie. Tworzymy z pasją odzież szytą na indywidualne zamówienie, wykonujemy precyzyjne przeróbki oraz podejmujemy się produkcji odzieży.
+      </p>
+      <div class="hero-actions">
+        <a href="tel:608436483" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Zadzwoń teraz
+        </a>
+        <a href="#uslugi" class="btn btn-secondary">Poznaj ofertę</a>
+      </div>
+    </div>
+
+    <div class="hero-media">
+      <div class="photo-placeholder photo-placeholder-hero">
+        <div class="photo-placeholder-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+        </div>
+        <span class="photo-placeholder-text">Miejsce na Twoje zdjęcie</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STITCH DIVIDER DECORATION -->
+  <div class="stitch-divider">
+    <div class="stitch-divider-icon">
+      <!-- Scissors Line-art SVG -->
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+    </div>
+  </div>
+
+  <!-- SERVICES SECTION -->
+  <section id="uslugi" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nasze Specjalizacje</span>
+        <h2 class="section-title">Zakres Usług Krawieckich</h2>
+        <p class="section-subtitle">Dbamy o idealne dopasowanie, najwyższą jakość ściegu oraz dbałość o każdy wykończeniowy detal.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <!-- Needle & Thread SVG -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L9.5 8.5L2 12l7.5 3.5L12 22l2.5-6.5L22 12l-7.5-3.5L12 2z"/></svg>
+          </div>
+          <h3>Szycie na miarę</h3>
+          <p>Realizacja indywidualnych projektów odzieży dopasowanych idealnie do Twojej sylwetki. Kreacje na wyjątkowe okazje oraz codzienna garderoba pełna elegancji.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <!-- Scissors SVG -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+          </div>
+          <h3>Przeróbki krawieckie</h3>
+          <p>Dopasowywanie odzieży, skracanie, zwężanie, poszerzanie oraz wymiana zamków. Przywracamy ubytkowany blask Twoim ulubionym ubraniom.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <!-- Sewing Machine / Cloth SVG -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10"/><path d="M7 12h10"/><path d="M7 16h6"/></svg>
+          </div>
+          <h3>Produkcja odzieży</h3>
+          <p>Kompleksowe usługi szycia odzieży. Seryjna realizacja zleceń i szycie konstrukcyjne z powierzonych materiałów z pełną precyzją wykonania.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <section id="cennik" class="section-padding" style="background: var(--bg-alt);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Przejrzyste Zasady</span>
+        <h2 class="section-title">Orientacyjny Cennik</h2>
+        <p class="section-subtitle">Oferujemy uczciwe stawki dostosowane do zakresu i stopnia skomplikowania prac.</p>
+      </div>
+
+      <div class="pricing-wrap">
+        <ul class="pricing-list">
+          <li class="pricing-item">
+            <span class="pricing-title">Skracanie spodni / spódnicy</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 35 zł</span>
+          </li>
+          <li class="pricing-item">
+            <span class="pricing-title">Zwężanie / dopasowanie odzieży</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 45 zł</span>
+          </li>
+          <li class="pricing-item">
+            <span class="pricing-title">Wymiana zamka (spodnie / kurtka)</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 40 zł</span>
+          </li>
+          <li class="pricing-item">
+            <span class="pricing-title">Szycie spódnicy na miarę</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 200 zł</span>
+          </li>
+          <li class="pricing-item">
+            <span class="pricing-title">Szycie sukienki / żakietu na miarę</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 350 zł</span>
+          </li>
+          <li class="pricing-item">
+            <span class="pricing-title">Drobne naprawy i poprawki</span>
+            <span class="pricing-dots"></span>
+            <span class="pricing-price">od 25 zł</span>
+          </li>
+        </ul>
+        <p class="pricing-disclaimer">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US SECTION -->
+  <section id="dlaczego-my" class="section-padding">
+    <div class="container">
+      <div class="why-us-grid">
+        <div class="why-us-content">
+          <div class="section-header" style="text-align: left; margin: 0 0 32px 0; padding: 0;">
+            <span class="section-tag">Jakość i Rzemiosło</span>
+            <h2 class="section-title">Dlaczego Warto Nas Wybrać</h2>
+          </div>
+
+          <div class="why-us-list">
+            <div class="why-item">
+              <div class="why-num">01</div>
+              <div class="why-content">
+                <h4>Precyzja wykonania</h4>
+                <p>Przykładamy wagę do każdego centymetra materiału, idealnie prostych szwów i estetyki wykończeń.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <div class="why-num">02</div>
+              <div class="why-content">
+                <h4>Indywidualne podejście</h4>
+                <p>Każde zlecenie traktujemy wyjątkowo, słuchając potrzeb klienta i doradzając najlepsze rozwiązania krawieckie.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <div class="why-num">03</div>
+              <div class="why-content">
+                <h4>Kompleksowość usług</h4>
+                <p>Od drobnych poprawek odzieży po zaawansowane szycie na miarę i serię produkcyjną.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-us-media">
+          <div class="photo-placeholder photo-placeholder-why">
+            <div class="photo-placeholder-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            </div>
+            <span class="photo-placeholder-text">Miejsce na Twoje zdjęcie</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS SECTION -->
+  <section id="opinie" class="section-padding" style="background: var(--bg-alt);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Przykładowe opinie (wersja demonstracyjna)</span>
+        <h2 class="section-title">Co Mówią Klienci</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <p class="review-text">"Pani Edyta wykonała niesamowitą pracę przy dopasowywaniu sukni. Wszystko leży idealnie, a ścieg jest niezwykle staranny. Bardzo polecam!"</p>
+          <span class="review-author">— Anna M., Wojcieszyn</span>
+        </div>
+
+        <div class="review-card">
+          <p class="review-text">"Szybkie i niezwykle profesjonalne przeróbki garnituru. Rękawy i nogawki skrócone dokładnie tak, jak prosiłem. Wysoka jakość rzemiosła."</p>
+          <span class="review-author">— Piotr K.</span>
+        </div>
+
+        <div class="review-card">
+          <p class="review-text">"Zamawiałam szycie sukienki na miarę. Efekt końcowy przeszedł moje oczekiwania. Dbałość o detale na najwyższym poziomie."</p>
+          <span class="review-author">— Katarzyna W.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="kontakt" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Zostaw Wiadomość Lub Odwiedź Pracownię</span>
+        <h2 class="section-title">Kontakt i Lokalizacja</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <!-- Location Icon -->
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Adres pracowni</h4>
+              <p>Pracownia Krawiecka Edyta Jannasz<br>ul. Warszawska 633, 05-082 Wojcieszyn</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <!-- Phone Icon -->
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Telefon</h4>
+              <p><a href="tel:608436483">608 436 483</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <!-- Email Icon -->
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-details">
+              <h4>Adres E-mail</h4>
+              <p><a href="mailto:d.ekoszycie@gmail.com">d.ekoszycie@gmail.com</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <iframe 
+            class="map-frame"
+            src="https://www.google.com/maps?q=ul.%20Warszawska%20633%2C%2005-082%20Wojcieszyn%2C%20Wojcieszyn&output=embed"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+          <div class="map-btn-wrap">
+            <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Warszawska%20633%2C%2005-082%20Wojcieszyn%2C%20Wojcieszyn" target="_blank" rel="noopener" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-title">Pracownia Krawiecka Edyta Jannasz</span>
+          <p style="font-size: 0.85rem; color: #9A8F7D; margin-top: 4px;">Szycie na miarę • Przeróbki krawieckie • Produkcja odzieży</p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; Pracownia Krawiecka Edyta Jannasz. Wojcieszyn, ul. Warszawska 633. Wszystkie prawa zastrzeżone.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY CALL BUTTON -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:608436483" class="btn btn-primary">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Zadzwoń teraz: 608 436 483
+    </a>
+  </div>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    if (menuBtn && navLinks) {
+      menuBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+      });
+
+      // Close mobile menu on link click
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+        });
+      });
+    }
+  </script>
+
+</body>
+</html>
