@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kwiaciarnia U Krysi Oltze Marta | Florystyka Warszawa Wawer</title>
+    <meta name="description" content="Kwiaciarnia U Krysi w Warszawie (Wawer). Oferujemy świeże kwiaty cięte, niepowtarzalne bukiety okolicznościowe i autorską florystykę. Zapraszamy na ul. Bysławską 20 lok. 1.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-main: #0d1410;
+            --bg-card: #15201a;
+            --bg-card-hover: #1c2b23;
+            --accent-pink: #e2b6bb;
+            --accent-burgundy: #8c2f3e;
+            --accent-sage: #8ba895;
+            --accent-peach: #f5c4b1;
+            --text-light: #f5f0eb;
+            --text-muted: #9bb0a2;
+            --border-subtle: rgba(226, 182, 187, 0.15);
+            --font-heading: 'Fraunces', serif;
+            --font-body: 'DM Sans', sans-serif;
+            --transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            width: 100%;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-light);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        /* Tła i ozdobne motywy botaniczne SVG */
+        .botanical-bg {
+            position: absolute;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.18;
+        }
+
+        .hero-botanical-left {
+            top: -50px;
+            left: -80px;
+            width: 380px;
+            height: 380px;
+            animation: floatSlightly 12s ease-in-out infinite alternate;
+        }
+
+        .hero-botanical-right {
+            bottom: -40px;
+            right: -60px;
+            width: 320px;
+            height: 320px;
+            animation: floatSlightly 10s ease-in-out infinite alternate-reverse;
+        }
+
+        @keyframes floatSlightly {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(-18px) rotate(4deg); }
+        }
+
+        /* Nawigacja */
+        .header-wrapper {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(13, 20, 16, 0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 18px 24px;
+            width: 100%;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+            color: var(--text-light);
+        }
+
+        .logo-title {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: var(--text-light);
+        }
+
+        .logo-subtitle {
+            font-size: 0.72rem;
+            color: var(--accent-pink);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            list-style: none;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            font-weight: 400;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: var(--accent-pink);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0%;
+            height: 1px;
+            background-color: var(--accent-pink);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .header-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, var(--accent-burgundy), #6b202c);
+            color: var(--text-light);
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: var(--transition);
+            border: 1px solid rgba(226, 182, 187, 0.3);
+            white-space: nowrap;
+        }
+
+        .header-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(140, 47, 62, 0.4);
+            color: #ffffff;
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background-color: var(--text-light);
+            margin: 5px 0;
+            transition: var(--transition);
+        }
+
+        /* Mobile Nav Menu Drawer */
+        .mobile-nav {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background: var(--bg-card);
+            border-bottom: 1px solid var(--border-subtle);
+            padding: 20px 24px;
+            flex-direction: column;
+            gap: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .mobile-nav.active {
+            display: flex;
+        }
+
+        .mobile-nav .nav-link {
+            font-size: 1.05rem;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        /* Layout Hero */
+        .hero-section {
+            position: relative;
+            overflow: hidden;
+            padding: 40px 0 60px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 48px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 64px 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            background: rgba(139, 168, 149, 0.12);
+            border: 1px solid rgba(139, 168, 149, 0.3);
+            border-radius: 30px;
+            color: var(--accent-sage);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .hero-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.6rem, 7vw, 5rem);
+            line-height: 1.1;
+            font-weight: 400;
+            margin-bottom: 24px;
+            color: var(--text-light);
+        }
+
+        .hero-title .highlight {
+            color: var(--accent-pink);
+            font-style: italic;
+            font-weight: 300;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 36px;
+            max-width: 540px;
+            font-weight: 300;
+        }
+
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: linear-gradient(135deg, var(--accent-burgundy), #6b202c);
+            color: var(--text-light);
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: 40px;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: var(--transition);
+            border: 1px solid rgba(226, 182, 187, 0.3);
+            box-shadow: 0 4px 15px rgba(140, 47, 62, 0.25);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(140, 47, 62, 0.45);
+            color: #fff;
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            color: var(--text-light);
+            text-decoration: none;
+            padding: 16px 28px;
+            border-radius: 40px;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: var(--transition);
+            border: 1px solid var(--border-subtle);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(226, 182, 187, 0.08);
+            border-color: var(--accent-pink);
+            color: var(--accent-pink);
+        }
+
+        /* Zaślepka Obrazka / Visual Placeholder Card */
+        .image-placeholder {
+            width: 100%;
+            aspect-ratio: 4/5;
+            background: linear-gradient(145deg, #18261e, #111a14);
+            border: 1px solid var(--border-subtle);
+            border-radius: 24px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            transition: var(--transition);
+        }
+
+        .image-placeholder:hover {
+            border-color: rgba(226, 182, 187, 0.4);
+            transform: translateY(-4px);
+        }
+
+        .placeholder-pattern {
+            position: absolute;
+            inset: 0;
+            opacity: 0.12;
+            background-image: radial-gradient(var(--accent-pink) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .placeholder-icon {
+            width: 64px;
+            height: 64px;
+            background: rgba(226, 182, 187, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+            color: var(--accent-pink);
+            border: 1px solid rgba(226, 182, 187, 0.2);
+            position: relative;
+            z-index: 1;
+        }
+
+        .placeholder-text {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            position: relative;
+            z-index: 1;
+            font-weight: 500;
+        }
+
+        .placeholder-subtext {
+            color: rgba(255,255,255,0.4);
+            font-size: 0.8rem;
+            margin-top: 6px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Sekcje ogólne */
+        section {
+            padding: 90px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 680px;
+            margin: 0 auto 56px;
+        }
+
+        .section-tag {
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--accent-sage);
+            font-weight: 600;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 400;
+            line-height: 1.2;
+            color: var(--text-light);
+        }
+
+        .section-title span {
+            font-style: italic;
+            color: var(--accent-pink);
+        }
+
+        .divider-petals {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+            margin: 20px 0 0;
+            opacity: 0.5;
+        }
+
+        .divider-line {
+            width: 50px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--accent-pink), transparent);
+        }
+
+        /* Usługi Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+        }
+
+        .service-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 20px;
+            padding: 36px 30px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            background: var(--bg-card-hover);
+            transform: translateY(-6px);
+            border-color: rgba(226, 182, 187, 0.3);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+
+        .service-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 14px;
+            background: rgba(139, 168, 149, 0.12);
+            color: var(--accent-sage);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            border: 1px solid rgba(139, 168, 149, 0.2);
+        }
+
+        .service-card:hover .service-icon {
+            background: rgba(226, 182, 187, 0.15);
+            color: var(--accent-pink);
+            border-color: rgba(226, 182, 187, 0.3);
+        }
+
+        .service-title {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            font-weight: 500;
+            margin-bottom: 12px;
+            color: var(--text-light);
+        }
+
+        .service-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Sekcja Cennik */
+        .pricing-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 20px;
+        }
+
+        .pricing-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 24px 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            transition: var(--transition);
+        }
+
+        .pricing-item:hover {
+            background: var(--bg-card-hover);
+            border-color: rgba(226, 182, 187, 0.3);
+        }
+
+        .pricing-info h3 {
+            font-family: var(--font-heading);
+            font-size: 1.15rem;
+            font-weight: 500;
+            color: var(--text-light);
+            margin-bottom: 4px;
+        }
+
+        .pricing-info p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .pricing-price {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--accent-pink);
+            white-space: nowrap;
+        }
+
+        .pricing-note {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* Sekcja Dlaczego My */
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .why-features {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 20px;
+        }
+
+        .feature-number {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--accent-pink);
+            background: rgba(226, 182, 187, 0.1);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 1px solid rgba(226, 182, 187, 0.2);
+        }
+
+        .feature-content h3 {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 500;
+            margin-bottom: 6px;
+            color: var(--text-light);
+        }
+
+        .feature-content p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Opinie */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 28px;
+        }
+
+        .review-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 20px;
+            padding: 32px 28px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .review-quote-mark {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            color: var(--accent-pink);
+            line-height: 1;
+            opacity: 0.3;
+            margin-bottom: -10px;
+        }
+
+        .review-text {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            font-style: italic;
+            margin-bottom: 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .review-author {
+            font-weight: 600;
+            color: var(--accent-sage);
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* Sekcja Kontakt */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 48px;
+            align-items: start;
+        }
+
+        .contact-info-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 24px;
+            padding: 40px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 18px;
+            margin-bottom: 28px;
+        }
+
+        .contact-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-icon-box {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: rgba(226, 182, 187, 0.1);
+            color: var(--accent-pink);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 1px solid rgba(226, 182, 187, 0.2);
+        }
+
+        .contact-details h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+
+        .contact-details p, .contact-details a {
+            color: var(--text-light);
+            font-size: 1.05rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .contact-details a:hover {
+            color: var(--accent-pink);
+        }
+
+        .map-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 380px;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid var(--border-subtle);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            filter: grayscale(0.6) invert(0.92) contrast(1.2) hue-rotate(100deg);
+        }
+
+        .map-btn {
+            align-self: flex-start;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--accent-pink);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            padding: 8px 16px;
+            background: rgba(226, 182, 187, 0.08);
+            border-radius: 20px;
+            border: 1px solid rgba(226, 182, 187, 0.2);
+        }
+
+        .map-btn:hover {
+            background: rgba(226, 182, 187, 0.16);
+            color: #fff;
+            transform: translateX(4px);
+        }
+
+        /* Stopka */
+        footer {
+            background: #080d0a;
+            border-top: 1px solid var(--border-subtle);
+            padding: 40px 24px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+
+        /* Pływający przycisk na mobile */
+        .sticky-mobile-call {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 999;
+            background: linear-gradient(135deg, var(--accent-burgundy), #6b202c);
+            color: white;
+            text-decoration: none;
+            padding: 14px 22px;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            font-weight: 600;
+            font-size: 0.95rem;
+            align-items: center;
+            gap: 10px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        /* Responsywność */
+        @media (max-width: 992px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+                padding: 40px 24px;
+            }
+
+            .hero-description {
+                margin: 0 auto 36px;
+            }
+
+            .hero-actions {
+                justify-content: center;
+            }
+
+            .why-us-grid, .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu, .header-cta {
+                display: none;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .sticky-mobile-call {
+                display: flex;
+            }
+
+            section {
+                padding: 60px 20px;
+            }
+
+            .pricing-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+
+            .pricing-price {
+                align-self: flex-end;
+            }
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+    <!-- SVG Ozdobne Kwiaty/Gałązki (Inline) -->
+    <svg class="botanical-bg hero-botanical-left" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M100 20C90 50 60 70 30 70C60 90 80 120 70 160C100 130 130 150 140 180C140 140 170 120 190 110C150 100 140 60 100 20Z" fill="#e2b6bb" />
+        <path d="M40 30C50 55 30 85 10 90C40 95 55 120 50 150C70 125 95 135 110 150C100 120 125 100 150 90C120 85 105 55 40 30Z" fill="#8ba895" />
+    </svg>
+
+    <svg class="botanical-bg hero-botanical-right" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="70" stroke="#e2b6bb" stroke-width="1" stroke-dasharray="4 4" />
+        <path d="M60 100C60 77.9086 77.9086 60 100 60C122.091 60 140 77.9086 140 100C140 122.091 122.091 140 100 140" stroke="#8ba895" stroke-width="1.5" />
+        <path d="M100 40C100 40 115 70 140 80C115 90 100 120 100 120C100 120 85 90 60 80C85 70 100 40 100 40Z" fill="#e2b6bb" opacity="0.6"/>
+    </svg>
+
+    <!-- Nagłówek Nawigacyjny -->
+    <div class="header-wrapper">
+        <header>
+            <a href="#" class="logo">
+                <span class="logo-title">U Krysi</span>
+                <span class="logo-subtitle">Oltze Marta • Kwiaciarnia</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+                <li><a href="#cennik" class="nav-link">Cennik</a></li>
+                <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+                <li><a href="#opinie" class="nav-link">Opinie</a></li>
+                <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+            </ul>
+
+            <a href="tel:500000000" class="header-cta">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                Zadzwoń do nas
+            </a>
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Menu mobilne -->
+        <nav class="mobile-nav" id="mobileNav">
+            <a href="#uslugi" class="nav-link">Usługi</a>
+            <a href="#cennik" class="nav-link">Cennik</a>
+            <a href="#dlaczego-my" class="nav-link">Dlaczego my</a>
+            <a href="#opinie" class="nav-link">Opinie</a>
+            <a href="#kontakt" class="nav-link">Kontakt</a>
+        </nav>
+    </div>
+
+    <!-- Sekcja Hero -->
+    <section class="hero-section">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="badge">Florystyka • Warszawa Wawer</div>
+                <h1 class="hero-title">Świeże kwiaty i <span class="highlight">wyjątkowe</span> bukiety na każdą okazję</h1>
+                <p class="hero-description">Tworzymy z pasją autorskie kompozycje kwiatowe, bukiety okolicznościowe oraz oprawę florystyczną w Warszawie. Odwiedź nas przy ul. Bysławskiej 20 lok. 1.</p>
+                <div class="hero-actions">
+                    <a href="tel:500000000" class="btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        Zadzwoń teraz
+                    </a>
+                    <a href="#uslugi" class="btn-secondary">Poznaj ofertę</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="image-placeholder">
+                    <div class="placeholder-pattern"></div>
+                    <div class="placeholder-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                    </div>
+                    <span class="placeholder-text">Miejsce na Twoje zdjęcie</span>
+                    <span class="placeholder-subtext">Kwiaciarnia U Krysi</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sekcja Usługi -->
+    <section id="uslugi">
+        <div class="section-header">
+            <span class="section-tag">Nasza Oferta</span>
+            <h2 class="section-title">Florystyka z <span>duszą</span></h2>
+            <div class="divider-petals">
+                <div class="divider-line"></div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--accent-pink)"><path d="M12 2C12 2 14.5 7 17.5 9.5C20.5 12 22 14.5 22 16.5C22 19.5 19.5 22 16.5 22C14.5 22 12.5 20.5 12 19C11.5 20.5 9.5 22 7.5 22C4.5 22 2 19.5 2 16.5C2 14.5 3.5 12 6.5 9.5C9.5 7 12 2 12 2Z"/></svg>
+                <div class="divider-line"></div>
+            </div>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </div>
+                <h3 class="service-title">Kwiaty Cięte</h3>
+                <p class="service-desc">Szeroki wybór świeżych kwiatów ciętych sprowadzanych od sprawdzonych dostawców. Gwarancja trwałości i naturalnego piękna.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.72-8.72 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                </div>
+                <h3 class="service-title">Bukiety Okolicznościowe</h3>
+                <p class="service-desc">Unikalne kompozycje na urodziny, imieniny, rocznice i podziękowania. Tworzone według indywidualnych preferencji kolorystycznych.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+                </div>
+                <h3 class="service-title">Florystyka Ślubna</h3>
+                <p class="service-desc">Dopracowane bukiety ślubne, butonierki oraz subtelne dekoracje kwiatowe, które podkreślą wyjątkowy charakter tego dnia.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                </div>
+                <h3 class="service-title">Kompozycje w Naczyniach</h3>
+                <p class="service-desc">Eleganckie aranżacje kwiatowe w koszach, naczyniach ceramicznych oraz nowoczesnych boxach kwiatowych.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                </div>
+                <h3 class="service-title">Florystyka Pogrzebowa</h3>
+                <p class="service-desc">Wiązanki i wieńce pogrzebowe wykonywane z wyczuciem i powagą. Pomagamy godnie pożegnać bliskich osobistym akcentem.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+                <h3 class="service-title">Oprawa Kwiatowa Wydarzeń</h3>
+                <p class="service-desc">Przygotowanie stylizowanych kompozycji na przyjęcia rodzinne, spotkania okolicznościowe oraz kameralne eventy.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sekcja Cennik -->
+    <section id="cennik">
+        <div class="section-header">
+            <span class="section-tag">Przejrzyste Zasady</span>
+            <h2 class="section-title">Orientacyjny <span>cennik</span></h2>
+            <div class="divider-petals">
+                <div class="divider-line"></div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="var(--accent-pink)"><path d="M12 2C12 2 14.5 7 17.5 9.5C20.5 12 22 14.5 22 16.5C22 19.5 19.5 22 16.5 22C14.5 22 12.5 20.5 12 19C11.5 20.5 9.5 22 7.5 22C4.5 22 2 19.5 2 16.5C2 14.5 3.5 12 6.5 9.5C9.5 7 12 2 12 2Z"/></svg>
+                <div class="divider-line"></div>
+            </div>
+        </div>
+
+        <div class="pricing-container">
+            <div class="pricing-grid">
+                <div class="pricing-item">
+                    <div class="pricing-info">
+                        <h3>Bukiet okolicznościowy</h3>
+                        <p>Dopasowany rozmiarem i doborem kwiatów</p>
+                    </div>
+                    <span class="pricing-price">od 70 zł</span>
+                </div>
+
+                <div class="pricing-item">
+                    <div class="pricing-info">
+                        <h3>Kompozycja w flower boxie</h3>
+                        <p>Trwała aranżacja w eleganckim pudełku</p>
+                    </div>
+                    <span class="pricing-price">od 120 zł</span>
+                </div>
+
+                <div class="pricing-item">
+                    <div class="pricing-info">
+                        <h3>Wiązanka pogrzebowa</h3>
+                        <p>Wiązanka z żywych kwiatów na podkładzie</p>
+                    </div>
+                    <span class="pricing-price">od 100 zł</span>
+                </div>
+
+                <div class="pricing-item">
+                    <div class="pricing-info">
+                        <h3>Wieniec pogrzebowy</h3>
+                        <p>Klasyczny wieniec okazjonalny z szarfą</p>
+                    </div>
+                    <span class="pricing-price">od 250 zł</span>
+                </div>
+
+                <div class="pricing-item">
+                    <div class="pricing-info">
+                        <h3>Bukiet ślubny</h3>
+                        <p>Indywidualny projekt dla Panny Młodej</p>
+                    </div>
+                    <span class="pricing-price">od 200 zł</span>
+                </div>
+
+                <div class="pricing-item">
+                    <div class="pricing-info">
+                        <h3>Kwiaty cięte w bukiecie</h3>
+                        <p>Kameralna kompozycja codzienna</p>
+                    </div>
+                    <span class="pricing-price">od 50 zł</span>
+                </div>
+            </div>
+            <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+        </div>
+    </section>
+
+    <!-- Sekcja Dlaczego My -->
+    <section id="dlaczego-my">
+        <div class="section-header">
+            <span class="section-tag">Nasze Atuty</span>
+            <h2 class="section-title">Dlaczego warto wybrać <span>naszą kwiaciarnię</span></h2>
+        </div>
+
+        <div class="why-us-grid">
+            <div class="why-features">
+                <div class="feature-item">
+                    <div class="feature-number">01</div>
+                    <div class="feature-content">
+                        <h3>Zawsze świeże kwiaty</h3>
+                        <p>Starannie selekcjonujemy materiał roślinny, dbając o to, by trafiały do Państwa wyłącznie kwiaty o najwyższej trwałości.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-number">02</div>
+                    <div class="feature-content">
+                        <h3>Indywidualne podejście</h3>
+                        <p>Każdy bukiet tworzony jest z uwzględnieniem intencji klienta, preferowanych gatunków i okazji.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-number">03</div>
+                    <div class="feature-content">
+                        <h3>Lokalizacja w Wawrze</h3>
+                        <p>Kwiaciarnia zlokalizowana przy ul. Bysławskiej 20 lok. 1 w Warszawie gwarantuje wygodny kontakt i odbiór zamówień.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-number">04</div>
+                    <div class="feature-content">
+                        <h3>Estetyka i wyczucie stylu</h3>
+                        <p>Łączymy klasyczne kanony florystyki z nowoczesnymi trendami kompozycji roślinnych.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="why-visual">
+                <div class="image-placeholder" style="aspect-ratio: 1/1;">
+                    <div class="placeholder-pattern"></div>
+                    <div class="placeholder-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <span class="placeholder-text">Miejsce na Twoje zdjęcie</span>
+                    <span class="placeholder-subtext">Pracownia Florystyczna</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sekcja Opinie -->
+    <section id="opinie">
+        <div class="section-header">
+            <span class="section-tag">Przykładowe opinie (wersja demonstracyjna)</span>
+            <h2 class="section-title">Słowa naszych <span>Klientów</span></h2>
+        </div>
+
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-quote-mark">“</div>
+                <p class="review-text">Przepiękny bukiet przygotowany na rocznicę. Świeże kwiaty utrzymały się wyjątkowo długo, a zestawienie kolorystyczne zachwyciło wszystkich.</p>
+                <span class="review-author">— Anna M.</span>
+            </div>
+
+            <div class="review-card">
+                <div class="review-quote-mark">“</div>
+                <p class="review-text">Bardzo miła obsługa i pełen profesjonalizm. Zamawiałem wiązankę okolicznościową z dostosowaniem kolorów – wyszło dokładnie tak, jak chciałem.</p>
+                <span class="review-author">— Piotr K.</span>
+            </div>
+
+            <div class="review-card">
+                <div class="review-quote-mark">“</div>
+                <p class="review-text">Kwiaciarnia w Wawrze, do której zawsze chętnie wracam. Duży wybór pięknych kwiatów ciętych i niezwykła dbałość o wykończenie bukietu.</p>
+                <span class="review-author">— Katarzyna W.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sekcja Kontakt -->
+    <section id="kontakt">
+        <div class="section-header">
+            <span class="section-tag">Zostaw wiadomość lub odwiedź nas</span>
+            <h2 class="section-title">Kontakt i <span>lokalizacja</span></h2>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info-card">
+                <div class="contact-item">
+                    <div class="contact-icon-box">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Adres</h4>
+                        <p>Kwiaciarnia U Krysi Oltze Marta<br>ul. Bysławska 20 lok. 1<br>Warszawa (Wawer)</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon-box">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Adres E-mail</h4>
+                        <a href="mailto:oltze_marta@wp.pl">oltze_marta@wp.pl</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon-box">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Kontakt telefoniczny</h4>
+                        <p><a href="tel:500000000">Skontaktuj się telefonicznie</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-wrapper">
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps?q=ul.%20Bys%C5%82awska%2020%20lok.%201%2C%20Warszawa%2C%20Warszawa&output=embed" loading="lazy" allowfullscreen></iframe>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Bys%C5%82awska%2020%20lok.%201%2C%20Warszawa%2C%20Warszawa" target="_blank" rel="noopener" class="map-btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                    Otwórz w Mapach Google
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stopka -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <span class="logo-title" style="font-size: 1.1rem;">Kwiaciarnia U Krysi</span>
+                <span class="logo-subtitle">Oltze Marta</span>
+            </div>
+            <p>&copy; Kwiaciarnia U Krysi Oltze Marta. Warszawa, Wawer, ul. Bysławska 20 lok. 1.</p>
+        </div>
+    </footer>
+
+    <!-- Przyklejony przycisk telefonu na mobile -->
+    <a href="tel:500000000" class="sticky-mobile-call">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        Zadzwoń do kwiaciarni
+    </a>
+
+    <!-- Prosty i czysty JavaScript do obsługi menu mobilnego -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const hamburgerBtn = document.getElementById('hamburgerBtn');
+            const mobileNav = document.getElementById('mobileNav');
+
+            if (hamburgerBtn && mobileNav) {
+                hamburgerBtn.addEventListener('click', function() {
+                    mobileNav.classList.toggle('active');
+                });
+
+                // Zamknięcie menu po kliknięciu w odnośnik
+                const navLinks = mobileNav.querySelectorAll('.nav-link');
+                navLinks.forEach(function(link) {
+                    link.addEventListener('click', function() {
+                        mobileNav.classList.remove('active');
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
