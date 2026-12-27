@@ -1,0 +1,1481 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salon Fryzjerski Jaga Chrzanów – Strzyżenie, Koloryzacja i Pielęgnacja</title>
+  <meta name="description" content="Salon Fryzjerski Jaga w Chrzanowie przy ul. gen. Sikorskiego 1c. Kompleksowe usługi fryzjerskie, precyzyjne cięcia, profesjonalna koloryzacja i pielęgnacja włosów.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #FAF6F0;
+      --bg-card: #FFFFFF;
+      --bg-warm-tint: #F3ECE2;
+      --text-dark: #1C1917;
+      --text-muted: #665E57;
+      --copper: #B86B3B;
+      --copper-hover: #9E5629;
+      --copper-light: #F7EDE6;
+      --copper-border: rgba(184, 107, 59, 0.28);
+      --font-display: 'DM Serif Display', Georgia, serif;
+      --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-full: 9999px;
+      --shadow-soft: 0 10px 30px rgba(28, 25, 23, 0.05);
+      --shadow-hover: 0 18px 40px rgba(184, 107, 59, 0.12);
+      --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--text-dark);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* NAGŁÓWEK / NAWIGACJA */
+    .header-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(250, 246, 240, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(184, 107, 59, 0.15);
+      width: 100%;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      position: relative;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      letter-spacing: 0.04em;
+      color: var(--text-dark);
+      line-height: 1;
+    }
+
+    .brand-name span {
+      color: var(--copper);
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-top: 3px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-dark);
+      transition: var(--transition);
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--copper);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--copper);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--copper);
+      color: #FFFFFF !important;
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 10px 22px;
+      border-radius: var(--radius-full);
+      box-shadow: 0 4px 14px rgba(184, 107, 59, 0.25);
+      transition: var(--transition);
+      border: 1px solid var(--copper);
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background-color: var(--copper-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(184, 107, 59, 0.35);
+    }
+
+    .nav-cta svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      color: var(--text-dark);
+    }
+
+    .hamburger svg {
+      width: 26px;
+      height: 26px;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+
+    /* HERO */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(circle at 10% 20%, rgba(184, 107, 59, 0.08) 0%, transparent 40%),
+                  radial-gradient(circle at 90% 70%, rgba(243, 236, 226, 0.9) 0%, transparent 45%);
+    }
+
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--copper);
+      background: var(--copper-light);
+      padding: 6px 16px;
+      border-radius: var(--radius-full);
+      margin-bottom: 24px;
+      border: 1px solid var(--copper-border);
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+      line-height: 1.12;
+      color: var(--text-dark);
+      margin-bottom: 24px;
+      font-weight: 400;
+    }
+
+    .hero-title em {
+      color: var(--copper);
+      font-style: italic;
+      font-family: var(--font-display);
+      position: relative;
+    }
+
+    .hero-desc {
+      font-size: 1.12rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 540px;
+      line-height: 1.65;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--copper);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 15px 32px;
+      border-radius: var(--radius-full);
+      box-shadow: 0 8px 22px rgba(184, 107, 59, 0.3);
+      transition: var(--transition);
+      border: 1px solid var(--copper);
+    }
+
+    .btn-primary:hover {
+      background: var(--copper-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(184, 107, 59, 0.4);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      color: var(--text-dark);
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 15px 30px;
+      border-radius: var(--radius-full);
+      border: 1.5px solid var(--text-dark);
+      transition: var(--transition);
+    }
+
+    .btn-secondary:hover {
+      background: var(--text-dark);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    /* PLACEHOLDER GRAFIKI */
+    .photo-placeholder {
+      position: relative;
+      width: 100%;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, #F5ECE3 0%, #EADBCC 50%, #E3D1BE 100%);
+      border: 1px solid rgba(184, 107, 59, 0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+    }
+
+    .photo-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--copper);
+    }
+
+    .placeholder-ratio-3-4 {
+      aspect-ratio: 3 / 4;
+      max-height: 520px;
+    }
+
+    .placeholder-ratio-4-3 {
+      aspect-ratio: 4 / 3;
+    }
+
+    .placeholder-ratio-1-1 {
+      aspect-ratio: 1 / 1;
+    }
+
+    .ph-dec-curl {
+      position: absolute;
+      stroke: rgba(184, 107, 59, 0.18);
+      fill: none;
+      pointer-events: none;
+    }
+
+    .ph-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--copper);
+      margin-bottom: 14px;
+      border: 1px solid var(--copper-border);
+    }
+
+    .ph-icon svg {
+      width: 26px;
+      height: 26px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.7;
+    }
+
+    .ph-label {
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      letter-spacing: 0.02em;
+    }
+
+    .ph-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    /* DEKORACYJNY DIVIDER SVG */
+    .section-divider {
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+      color: #FFFFFF;
+      background: transparent;
+    }
+
+    .section-divider.reverse {
+      transform: rotate(180deg);
+    }
+
+    .section-divider svg {
+      display: block;
+      width: 100%;
+      height: 38px;
+    }
+
+    /* WSPÓLNE STYLE SEKCJI */
+    section {
+      padding: 80px 24px;
+      position: relative;
+    }
+
+    .section-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 52px auto;
+    }
+
+    .section-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 10px;
+      display: inline-block;
+      position: relative;
+    }
+
+    .section-label::after {
+      content: '';
+      display: block;
+      width: 28px;
+      height: 2px;
+      background: var(--copper);
+      margin: 6px auto 0 auto;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      line-height: 1.2;
+      color: var(--text-dark);
+      margin-top: 8px;
+      font-weight: 400;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-top: 14px;
+    }
+
+    /* USŁUGI */
+    .services-bg {
+      background-color: #FFFFFF;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--bg-cream);
+      border-radius: var(--radius-md);
+      padding: 34px 28px;
+      border: 1px solid rgba(184, 107, 59, 0.16);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      position: relative;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--copper);
+      background: #FFFFFF;
+    }
+
+    .service-icon-wrap {
+      width: 52px;
+      height: 52px;
+      border-radius: var(--radius-sm);
+      background: var(--copper-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+      color: var(--copper);
+    }
+
+    .service-icon-wrap svg {
+      width: 26px;
+      height: 26px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+      color: var(--text-dark);
+      font-weight: 400;
+    }
+
+    .service-card p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* CENNIK */
+    .pricing-bg {
+      background-color: var(--bg-cream);
+    }
+
+    .pricing-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      border: 1px solid rgba(184, 107, 59, 0.2);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .pricing-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pricing-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 18px 0;
+      border-bottom: 1px dashed rgba(184, 107, 59, 0.22);
+      gap: 16px;
+    }
+
+    .pricing-item:last-child {
+      border-bottom: none;
+    }
+
+    .pricing-name {
+      font-weight: 600;
+      font-size: 1.08rem;
+      color: var(--text-dark);
+    }
+
+    .pricing-detail {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      display: block;
+      margin-top: 2px;
+      font-weight: 400;
+    }
+
+    .pricing-dots {
+      flex: 1;
+      border-bottom: 1px dotted rgba(28, 25, 23, 0.15);
+      margin: 0 12px;
+      height: 1px;
+    }
+
+    .pricing-cost {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--copper);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .pricing-note {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* DLACZEGO MY */
+    .why-bg {
+      background: #FFFFFF;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .why-num {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--copper-light);
+      border: 1px solid var(--copper-border);
+      color: var(--copper);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    .why-item h4 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-dark);
+    }
+
+    .why-item p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .why-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    /* OPINIE */
+    .reviews-bg {
+      background-color: var(--bg-cream);
+    }
+
+    .reviews-badge-note {
+      display: inline-block;
+      font-size: 0.75rem;
+      background: rgba(184, 107, 59, 0.12);
+      color: var(--copper);
+      padding: 4px 12px;
+      border-radius: var(--radius-full);
+      margin-bottom: 8px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 28px;
+    }
+
+    .review-card {
+      background: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 32px 28px;
+      border: 1px solid rgba(184, 107, 59, 0.16);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition);
+    }
+
+    .review-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .review-quote-mark {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      line-height: 1;
+      color: var(--copper);
+      opacity: 0.35;
+      margin-bottom: 4px;
+    }
+
+    .review-text {
+      font-size: 0.98rem;
+      color: var(--text-dark);
+      font-style: italic;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-top: 1px solid rgba(184, 107, 59, 0.15);
+      padding-top: 16px;
+    }
+
+    .review-avatar-ph {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--copper-light);
+      color: var(--copper);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .review-author-name {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+    }
+
+    /* KONTAKT */
+    .contact-bg {
+      background: #FFFFFF;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .contact-card {
+      background: var(--bg-cream);
+      padding: 36px;
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(184, 107, 59, 0.2);
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+
+    .contact-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--copper-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--copper);
+      flex-shrink: 0;
+    }
+
+    .contact-icon svg {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+    }
+
+    .contact-detail h5 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--copper);
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+
+    .contact-detail a,
+    .contact-detail p {
+      font-size: 1.05rem;
+      color: var(--text-dark);
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .contact-detail a:hover {
+      color: var(--copper);
+    }
+
+    .map-wrap {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(184, 107, 59, 0.2);
+      background: #FFFFFF;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-wrap iframe {
+      width: 100%;
+      height: 340px;
+      border: none;
+      display: block;
+    }
+
+    .map-actions {
+      padding: 16px 20px;
+      background: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      border-top: 1px solid rgba(184, 107, 59, 0.15);
+    }
+
+    .btn-maps {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--copper);
+      padding: 8px 16px;
+      border-radius: var(--radius-full);
+      background: var(--copper-light);
+      border: 1px solid var(--copper-border);
+      transition: var(--transition);
+    }
+
+    .btn-maps:hover {
+      background: var(--copper);
+      color: #FFFFFF;
+    }
+
+    .btn-maps svg {
+      width: 16px;
+      height: 16px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #191614;
+      color: #FFFFFF;
+      padding: 48px 24px 32px 24px;
+      border-top: 3px solid var(--copper);
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand .brand-name {
+      color: #FFFFFF;
+      font-size: 1.6rem;
+    }
+
+    .footer-brand .brand-sub {
+      color: var(--copper);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      list-style: none;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.92rem;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--copper);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.45);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* FLOATING MOBILE CALL BUTTON */
+    .mobile-float-cta {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 999;
+      background: var(--copper);
+      color: #FFFFFF;
+      font-weight: 600;
+      padding: 14px 22px;
+      border-radius: var(--radius-full);
+      box-shadow: 0 8px 24px rgba(184, 107, 59, 0.4);
+      align-items: center;
+      gap: 10px;
+      font-size: 0.95rem;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .mobile-float-cta svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 900px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 48px 24px;
+        text-align: left;
+      }
+
+      .placeholder-ratio-3-4 {
+        max-height: 420px;
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 14px 20px;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #FAF6F0;
+        padding: 20px 24px;
+        border-bottom: 2px solid var(--copper);
+        box-shadow: 0 16px 30px rgba(0, 0, 0, 0.1);
+        gap: 18px;
+        align-items: flex-start;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: block;
+      }
+
+      .nav-cta {
+        padding: 8px 14px;
+        font-size: 0.85rem;
+      }
+
+      .nav-cta span.btn-label-desktop {
+        display: none;
+      }
+
+      .mobile-float-cta {
+        display: inline-flex;
+      }
+
+      .pricing-wrap {
+        padding: 24px 18px;
+      }
+
+      .pricing-item {
+        flex-direction: column;
+        gap: 4px;
+        align-items: flex-start;
+      }
+
+      .pricing-dots {
+        display: none;
+      }
+
+      .pricing-cost {
+        margin-top: 4px;
+        font-size: 1.15rem;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- NAWIGACJA -->
+  <div class="header-wrap">
+    <header>
+      <a href="#" class="brand" aria-label="Salon Fryzjerski Jaga - Strona główna">
+        <span class="brand-name">JAGA<span>.</span></span>
+        <span class="brand-sub">Salon Fryzjerski</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#uslugi" class="nav-item">Usługi</a></li>
+        <li><a href="#cennik" class="nav-item">Cennik</a></li>
+        <li><a href="#dlaczego-my" class="nav-item">Dlaczego my</a></li>
+        <li><a href="#opinie" class="nav-item">Opinie</a></li>
+        <li><a href="#kontakt" class="nav-item">Kontakt</a></li>
+      </ul>
+
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <a href="tel:325000000" class="nav-cta" aria-label="Zadzwoń do Salonu Jaga">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <span class="btn-label-desktop">Zadzwoń do salonu</span>
+          <span style="display:none;" class="btn-label-mobile">Zadzwoń</span>
+        </a>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu nawigacji">
+          <svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">Fryzjerstwo • Chrzanów</div>
+        <h1 class="hero-title">Odkryj sztukę <em>pięknych</em> włosów w Chrzanowie</h1>
+        <p class="hero-desc">Salon Fryzjerski „Jaga” oferuje kompleksowe usługi fryzjerskie oraz dopracowaną pielęgnację. Dbamy o dobranie fryzury do Twojego charakteru, typu urody i codziennych potrzeb.</p>
+        <div class="hero-actions">
+          <a href="tel:325000000" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn-secondary">Poznaj ofertę</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="photo-placeholder placeholder-ratio-3-4">
+          <!-- Dekoracyjne linie loków -->
+          <svg class="ph-dec-curl" width="220" height="220" viewBox="0 0 100 100" style="top: -20px; right: -20px;">
+            <path d="M10,90 Q50,10 90,50 T30,80" stroke-width="1.5" />
+          </svg>
+          <svg class="ph-dec-curl" width="180" height="180" viewBox="0 0 100 100" style="bottom: -10px; left: -10px;">
+            <path d="M90,10 Q30,60 70,90" stroke-width="1.5" />
+          </svg>
+
+          <div class="ph-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+              <circle cx="12" cy="13" r="4"></circle>
+            </svg>
+          </div>
+          <div class="ph-label">Miejsce na Twoje zdjęcie</div>
+          <div class="ph-sub">Stylizacja & Wnętrze Salonu</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAVE DIVIDER -->
+  <div class="section-divider">
+    <svg viewBox="0 0 1200 60" preserveAspectRatio="none">
+      <path d="M0,0 C300,50 900,10 1200,45 L1200,60 L0,60 Z" fill="#FFFFFF"></path>
+    </svg>
+  </div>
+
+  <!-- USŁUGI -->
+  <section class="services-bg" id="uslugi">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-label">Oferta salonu</span>
+        <h2 class="section-title">Kompleksowe usługi fryzjerskie</h2>
+        <p class="section-desc">Każda usługa rozpoczyna się od rozmowy i analizy stanu włosów, by uzyskać trwały, zdrowy i elegancki rezultat.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Karta 1 -->
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24">
+              <circle cx="6" cy="6" r="3"></circle>
+              <circle cx="6" cy="18" r="3"></circle>
+              <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+              <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+              <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+            </svg>
+          </div>
+          <h3>Precyzyjne strzyżenie</h3>
+          <p>Klasyczne i nowoczesne cięcia damskie oraz męskie, dopasowane do kształtu twarzy, struktury włosa i indywidualnych upodobań.</p>
+        </div>
+
+        <!-- Karta 2 -->
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+            </svg>
+          </div>
+          <h3>Koloryzacja i tonowanie</h3>
+          <p>Jednolite koloryzacje, pokrycie siwizny, refleksy oraz wielowymiarowe techniki rozjaśniania z zachowaniem naturalnego blasku.</p>
+        </div>
+
+        <!-- Karta 3 -->
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+          </div>
+          <h3>Rytuały pielęgnacyjne</h3>
+          <p>Głęboka regeneracja, odżywienie i odbudowa pasm zniszczonych czynnikami zewnętrznymi oraz zabiegami chemicznymi.</p>
+        </div>
+
+        <!-- Karta 4 -->
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24">
+              <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242M12 12v9m-4-4l4 4 4-4"></path>
+            </svg>
+          </div>
+          <h3>Modelowanie i stylizacja</h3>
+          <p>Eleganckie układanie włosów, fale, prostowanie i stylizacja na ważne okazje, zapewniające nienaganny wygląd przez cały dzień.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENNIK -->
+  <section class="pricing-bg" id="cennik">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-label">Przejrzyste zasady</span>
+        <h2 class="section-title">Cennik usług</h2>
+        <p class="section-desc">Poniższe kwoty stanowią punkt wyjścia dla podstawowych wariantów usług fryzjerskich w naszym salonie.</p>
+      </div>
+
+      <div class="pricing-wrap">
+        <ul class="pricing-list">
+          <li class="pricing-item">
+            <div>
+              <span class="pricing-name">Strzyżenie damskie z modelowaniem</span>
+              <span class="pricing-detail">Mycie, cięcie, pielęgnacja podstawowa i stylizacja</span>
+            </div>
+            <div class="pricing-dots"></div>
+            <span class="pricing-cost">od 80 zł</span>
+          </li>
+
+          <li class="pricing-item">
+            <div>
+              <span class="pricing-name">Strzyżenie męskie</span>
+              <span class="pricing-detail">Klasyczne lub nowoczesne cięcie z pielęgnacją skóry głowy</span>
+            </div>
+            <div class="pricing-dots"></div>
+            <span class="pricing-cost">od 50 zł</span>
+          </li>
+
+          <li class="pricing-item">
+            <div>
+              <span class="pricing-name">Koloryzacja jednolita / odrost</span>
+              <span class="pricing-detail">Dobór odcienia, aplikacja koloru, mycie z masażem i modelowanie</span>
+            </div>
+            <div class="pricing-dots"></div>
+            <span class="pricing-cost">od 160 zł</span>
+          </li>
+
+          <li class="pricing-item">
+            <div>
+              <span class="pricing-name">Refleksy / Baleyage / Rozjaśnianie</span>
+              <span class="pricing-detail">Wielowymiarowa koloryzacja z tonowaniem pasm</span>
+            </div>
+            <div class="pricing-dots"></div>
+            <span class="pricing-cost">od 220 zł</span>
+          </li>
+
+          <li class="pricing-item">
+            <div>
+              <span class="pricing-name">Zabieg intensywnie regenerujący</span>
+              <span class="pricing-detail">Rytuał odżywczy dopasowany do porowatości włosa</span>
+            </div>
+            <div class="pricing-dots"></div>
+            <span class="pricing-cost">od 90 zł</span>
+          </li>
+
+          <li class="pricing-item">
+            <div>
+              <span class="pricing-name">Modelowanie i czesanie okolicznościowe</span>
+              <span class="pricing-detail">Fale, upięcia i fryzury na specjalne wyjścia</span>
+            </div>
+            <div class="pricing-dots"></div>
+            <span class="pricing-cost">od 70 zł</span>
+          </li>
+        </ul>
+
+        <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DLACZEGO MY -->
+  <section class="why-bg" id="dlaczego-my">
+    <div class="section-inner">
+      <div class="why-grid">
+        <div>
+          <span class="section-label">Standard pracy</span>
+          <h2 class="section-title">Dlaczego warto odwiedzić Salon Jaga?</h2>
+          <p class="section-desc" style="margin-bottom: 32px;">W salonie przy ul. gen. Sikorskiego 1c stawiamy na rzemiosło fryzjerskie, dbałość o kondycję włosów oraz spokojną atmosferę.</p>
+
+          <div class="why-list">
+            <div class="why-item">
+              <div class="why-num">1</div>
+              <div>
+                <h4>Indywidualne podejście</h4>
+                <p>Nie stosujemy szablonowych rozwiązań. Uważnie słuchamy Twoich oczekiwań i dopasowujemy cięcie do naturalnego układania się włosów.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <div class="why-num">2</div>
+              <div>
+                <h4>Świadoma pielęgnacja</h4>
+                <p>Zabiegi fryzjerskie łączymy z troską o strukturę pasm. Dobieramy preparaty, które wzmacniają włosy od nasady aż po końce.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <div class="why-num">3</div>
+              <div>
+                <h4>Kameralny klimat</h4>
+                <p>Nasz salon to przestrzeń, w której możesz odetchnąć od codziennego pośpiechu i zrelaksować się w trakcie wizyty.</p>
+              </div>
+            </div>
+
+            <div class="why-item">
+              <div class="why-num">4</div>
+              <div>
+                <h4>Wygodna lokalizacja w Chrzanowie</h4>
+                <p>Salon mieści się przy ul. gen. Sikorskiego 1c, co ułatwia sprawny dojazd z każdej części miasta i okolic.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-gallery">
+          <div class="photo-placeholder placeholder-ratio-1-1">
+            <div class="ph-icon">
+              <svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+            </div>
+            <div class="ph-label">Miejsce na zdjęcie</div>
+            <div class="ph-sub">Stanowisko pracy</div>
+          </div>
+
+          <div class="photo-placeholder placeholder-ratio-1-1">
+            <div class="ph-icon">
+              <svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+            </div>
+            <div class="ph-label">Miejsce na zdjęcie</div>
+            <div class="ph-sub">Koloryzacja</div>
+          </div>
+
+          <div class="photo-placeholder placeholder-ratio-1-1">
+            <div class="ph-icon">
+              <svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+            </div>
+            <div class="ph-label">Miejsce na zdjęcie</div>
+            <div class="ph-sub">Stylizacja</div>
+          </div>
+
+          <div class="photo-placeholder placeholder-ratio-1-1">
+            <div class="ph-icon">
+              <svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+            </div>
+            <div class="ph-label">Miejsce na zdjęcie</div>
+            <div class="ph-sub">Pielęgnacja</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIE -->
+  <section class="reviews-bg" id="opinie">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="reviews-badge-note">Przykładowe opinie (wersja demonstracyjna)</span>
+        <h2 class="section-title">Co mówią odwiedzający salon</h2>
+        <p class="section-desc">Głosy klientów korzystających z usług strzyżenia i koloryzacji.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <!-- Opinia 1 -->
+        <div class="review-card">
+          <div class="review-quote-mark">“</div>
+          <p class="review-text">Cięcie dokładnie takie, o jakie prosiłam. Włosy układają się same po umyciu w domu, a kolor po koloryzacji wygląda świeżo i bardzo naturalnie.</p>
+          <div class="review-author">
+            <div class="review-avatar-ph">M</div>
+            <div>
+              <div class="review-author-name">Magdalena K.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opinia 2 -->
+        <div class="review-card">
+          <div class="review-quote-mark">“</div>
+          <p class="review-text">Profesjonalne podejście do męskiego strzyżenia. Sprawnie, precyzyjnie i w miłej atmosferze. Salon Jaga to punkt warty polecenia w Chrzanowie.</p>
+          <div class="review-author">
+            <div class="review-avatar-ph">T</div>
+            <div>
+              <div class="review-author-name">Tomasz W.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opinia 3 -->
+        <div class="review-card">
+          <div class="review-quote-mark">“</div>
+          <p class="review-text">Świetny rytuał pielęgnacyjny – moje przesuszone włosy odzyskały miękkość i blask. Bardzo doceniam fachowe porady dotyczące codziennej pielęgnacji.</p>
+          <div class="review-author">
+            <div class="review-avatar-ph">A</div>
+            <div>
+              <div class="review-author-name">Anna S.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section class="contact-bg" id="kontakt">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-label">Umów wizytę</span>
+        <h2 class="section-title">Kontakt i lokalizacja</h2>
+        <p class="section-desc">Zapraszamy do kontaktu telefonicznego w celu rezerwacji dogodnego terminu wizyty.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <div class="contact-detail">
+              <h5>Adres salonu</h5>
+              <p>ul. gen. Sikorskiego 1c<br>32-500 Chrzanów</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            </div>
+            <div class="contact-detail">
+              <h5>Rezerwacja telefoniczna</h5>
+              <p><a href="tel:325000000">Zadzwoń do nas</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div class="contact-detail">
+              <h5>Adres e-mail</h5>
+              <p><a href="mailto:salon_jaga@wp.pl">salon_jaga@wp.pl</a></p>
+            </div>
+          </div>
+
+          <div style="margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(184, 107, 59, 0.2);">
+            <a href="tel:325000000" class="btn-primary" style="width: 100%;">Zadzwoń i zarezerwuj termin</a>
+          </div>
+        </div>
+
+        <div class="map-wrap">
+          <iframe 
+            src="https://www.google.com/maps?q=ul.%20gen.%20Sikorskiego%201c%2C%2032-500%20Chrzan%C3%B3w%2C%20Chrzan%C3%B3w&output=embed" 
+            loading="lazy" 
+            allowfullscreen 
+            title="Mapa dojazdu do Salon Fryzjerski Jaga w Chrzanowie">
+          </iframe>
+          <div class="map-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=ul.%20gen.%20Sikorskiego%201c%2C%2032-500%20Chrzan%C3%B3w%2C%20Chrzan%C3%B3w" 
+               target="_blank" 
+               rel="noopener" 
+               class="btn-maps">
+              <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STOPKA -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-name">JAGA<span>.</span></div>
+          <div class="brand-sub">Salon Fryzjerski • Chrzanów</div>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; Salon Fryzjerski „Jaga”, ul. gen. Sikorskiego 1c, 32-500 Chrzanów. Wszelkie prawa zastrzeżone.</div>
+        <div>Kompleksowe usługi fryzjerskie i pielęgnacja włosów</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILNY PRZYCISK TELEFONU -->
+  <a href="tel:325000000" class="mobile-float-cta" aria-label="Zadzwoń do Salonu Fryzjerskiego Jaga">
+    <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    <span>Zadzwoń teraz</span>
+  </a>
+
+  <!-- SKRYPT MOBILNEGO MENU -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const hamburger = document.getElementById('hamburgerBtn');
+      const navLinks = document.getElementById('navLinks');
+      const navItems = document.querySelectorAll('.nav-item');
+
+      hamburger.addEventListener('click', function () {
+        navLinks.classList.toggle('active');
+      });
+
+      navItems.forEach(item => {
+        item.addEventListener('click', function () {
+          navLinks.classList.remove('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
