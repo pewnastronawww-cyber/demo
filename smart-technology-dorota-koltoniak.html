@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Technology Dorota Kołtoniak – Doradztwo Gospodarcze Poznań</title>
+  <meta name="description" content="Kompleksowe doradztwo gospodarcze, ekonomiczne i marketingowe dla przedsiębiorstw w Poznaniu. Smart Technology Dorota Kołtoniak – profesjonalne wsparcie Twojego biznesu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,500;0,700;0,800;1,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #FFFFFF;
+      --bg-subtle: #F8FAFC;
+      --bg-card: #FFFFFF;
+      --text-dark: #0F172A;
+      --text-muted: #475569;
+      --text-light: #64748B;
+      --primary-navy: #0B192C;
+      --accent: #2563EB;
+      --accent-hover: #1D4ED8;
+      --accent-soft: rgba(37, 99, 235, 0.08);
+      --border-color: #E2E8F0;
+      --shadow-sm: 0 2px 4px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 20px 30px -10px rgba(15, 23, 42, 0.08);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --font-heading: 'Plus Jakarta Sans', sans-serif;
+      --font-body: 'Inter', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-main);
+      color: var(--text-dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    /* TYPOGRAFIA */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      color: var(--primary-navy);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    p {
+      color: var(--text-muted);
+    }
+
+    /* NAWIGACJA */
+    .top-nav-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      width: 100%;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+    }
+
+    .brand-logo {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: var(--primary-navy);
+    }
+
+    .brand-title {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--primary-navy);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .brand-title span {
+      color: var(--accent);
+    }
+
+    .brand-subtitle {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-light);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+      position: relative;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-call-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(37, 99, 235, 0.2);
+      padding: 9px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-call-nav:hover {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
+
+    .btn-call-nav svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .hamburger-btn {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      color: var(--primary-navy);
+    }
+
+    .hamburger-btn svg {
+      width: 26px;
+      height: 26px;
+      stroke: currentColor;
+      stroke-width: 2;
+    }
+
+    /* HERO */
+    .hero-container {
+      position: relative;
+      background: radial-gradient(circle at 10% 20%, rgba(37, 99, 235, 0.04) 0%, transparent 60%),
+                  radial-gradient(circle at 90% 80%, rgba(15, 23, 42, 0.02) 0%, transparent 50%),
+                  var(--bg-main);
+      overflow: hidden;
+      border-bottom: 1px solid var(--border-color);
+      width: 100%;
+    }
+
+    .hero-decor-line {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 45%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.45;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      width: 100%;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .badge-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      margin-bottom: 22px;
+      border: 1px solid rgba(37, 99, 235, 0.15);
+    }
+
+    .badge-tag::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 5.5vw, 4.2rem);
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      margin-bottom: 20px;
+      color: var(--primary-navy);
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 34px;
+      max-width: 530px;
+      line-height: 1.65;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      width: 100%;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--primary-navy);
+      color: #FFFFFF;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      font-size: 0.98rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      box-shadow: 0 4px 12px rgba(11, 25, 44, 0.15);
+      border: 1px solid var(--primary-navy);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(37, 99, 235, 0.25);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #FFFFFF;
+      color: var(--primary-navy);
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      font-size: 0.98rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border-color);
+      transition: all 0.25s ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-subtle);
+      border-color: var(--text-dark);
+      transform: translateY(-2px);
+    }
+
+    /* PLACEHOLDER DLA ZDJĘĆ */
+    .image-placeholder {
+      width: 100%;
+      background: linear-gradient(135deg, #F1F5F9 0%, #E2E8F0 100%);
+      border: 2px dashed #CBD5E1;
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: var(--shadow-md);
+    }
+
+    .image-placeholder:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .image-placeholder.hero-image {
+      aspect-ratio: 4 / 4.6;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .placeholder-badge {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(6px);
+      padding: 12px 20px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(226, 232, 240, 0.8);
+      color: var(--text-dark);
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .placeholder-badge svg {
+      width: 22px;
+      height: 22px;
+      color: var(--accent);
+    }
+
+    .placeholder-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.25;
+      background-image: radial-gradient(#2563EB 0.75px, transparent 0.75px);
+      background-size: 16px 16px;
+      pointer-events: none;
+    }
+
+    /* SEKCJE OGÓLNE */
+    section {
+      padding: 88px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .section-wrap-light {
+      background-color: var(--bg-subtle);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+      width: 100%;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 660px;
+      margin: 0 auto 56px auto;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 3.8vw, 2.7rem);
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .section-desc {
+      font-size: 1rem;
+      color: var(--text-muted);
+    }
+
+    /* USŁUGI */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 34px 28px;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(37, 99, 235, 0.4);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .service-icon-box {
+      width: 52px;
+      height: 52px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover .service-icon-box {
+      transform: scale(1.08);
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .service-icon-box svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .service-card h3 {
+      font-size: 1.28rem;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      font-size: 0.94rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .service-list {
+      list-style: none;
+      margin-top: auto;
+      padding-top: 16px;
+      border-top: 1px solid #F1F5F9;
+    }
+
+    .service-list li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--text-dark);
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .service-list li svg {
+      width: 14px;
+      height: 14px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* CENNIK */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .pricing-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 30px 24px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    .pricing-card.featured {
+      border-color: var(--accent);
+      box-shadow: 0 10px 30px -5px rgba(37, 99, 235, 0.15);
+    }
+
+    .featured-badge {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--accent);
+      color: #FFFFFF;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      white-space: nowrap;
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .pricing-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .pricing-card .pricing-desc {
+      font-size: 0.84rem;
+      min-height: 48px;
+      margin-bottom: 20px;
+    }
+
+    .price-wrap {
+      margin-bottom: 22px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .price-from {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 600;
+    }
+
+    .price-value {
+      font-family: var(--font-heading);
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: var(--primary-navy);
+      line-height: 1.1;
+      margin-top: 4px;
+    }
+
+    .price-value span {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .pricing-features {
+      list-style: none;
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+
+    .pricing-features li {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .pricing-features li svg {
+      width: 15px;
+      height: 15px;
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .btn-pricing {
+      width: 100%;
+      text-align: center;
+      padding: 11px 16px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: var(--radius-sm);
+      transition: all 0.2s ease;
+      background: var(--bg-subtle);
+      color: var(--primary-navy);
+      border: 1px solid var(--border-color);
+    }
+
+    .pricing-card.featured .btn-pricing,
+    .btn-pricing:hover {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
+
+    .pricing-note {
+      text-align: center;
+      margin-top: 36px;
+      font-size: 0.9rem;
+      color: var(--text-light);
+      font-style: italic;
+    }
+
+    /* DLACZEGO MY */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 52px;
+      align-items: center;
+    }
+
+    .why-us-items {
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .why-num {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid rgba(37, 99, 235, 0.15);
+    }
+
+    .why-content h4 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    .why-content p {
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .why-visual-placeholder {
+      aspect-ratio: 4 / 3.4;
+      max-width: 100%;
+    }
+
+    /* OPINIE KLIENTÓW */
+    .reviews-demo-badge {
+      display: inline-block;
+      background: #FEF3C7;
+      color: #92400E;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      margin-bottom: 12px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .review-quote-icon {
+      width: 32px;
+      height: 32px;
+      fill: rgba(37, 99, 235, 0.2);
+      margin-bottom: 14px;
+    }
+
+    .review-text {
+      font-size: 0.94rem;
+      line-height: 1.65;
+      color: var(--text-dark);
+      margin-bottom: 22px;
+      font-style: italic;
+    }
+
+    .reviewer-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-top: 1px solid #F1F5F9;
+      padding-top: 16px;
+    }
+
+    .reviewer-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .reviewer-meta strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--primary-navy);
+    }
+
+    .reviewer-meta span {
+      font-size: 0.78rem;
+      color: var(--text-light);
+    }
+
+    /* KONTAKT */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .contact-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      transition: border-color 0.2s ease;
+    }
+
+    .contact-card:hover {
+      border-color: var(--accent);
+    }
+
+    .contact-icon-box {
+      width: 46px;
+      height: 46px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-icon-box svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .contact-content h4 {
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    .contact-content p, .contact-content a {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .contact-content a:hover {
+      color: var(--accent);
+    }
+
+    .map-container {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .map-iframe-wrap {
+      width: 100%;
+      height: 320px;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      margin-bottom: 16px;
+      border: 1px solid var(--border-color);
+    }
+
+    .map-iframe-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .btn-maps {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--primary-navy);
+      color: #FFFFFF;
+      padding: 12px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s ease;
+      width: 100%;
+    }
+
+    .btn-maps:hover {
+      background: var(--accent);
+    }
+
+    .btn-maps svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* STOPKA */
+    footer {
+      background: var(--primary-navy);
+      color: #94A3B8;
+      padding: 56px 24px 30px 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      width: 100%;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand .brand-title {
+      color: #FFFFFF;
+      margin-bottom: 8px;
+    }
+
+    .footer-brand p {
+      color: #94A3B8;
+      font-size: 0.9rem;
+      max-width: 360px;
+      line-height: 1.6;
+    }
+
+    .footer-col h5 {
+      color: #FFFFFF;
+      font-family: var(--font-heading);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+      letter-spacing: 0.04em;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      color: #94A3B8;
+      text-decoration: none;
+      font-size: 0.88rem;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 24px auto 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      color: #64748B;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* STICKY MOBILE CALL */
+    .mobile-sticky-call {
+      display: none;
+      position: fixed;
+      bottom: 18px;
+      left: 20px;
+      right: 20px;
+      z-index: 999;
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 14px 20px;
+      border-radius: 9999px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      box-shadow: 0 10px 25px rgba(37, 99, 235, 0.45);
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .mobile-sticky-call svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 14px 20px;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #FFFFFF;
+        flex-direction: column;
+        padding: 24px;
+        gap: 18px;
+        border-bottom: 1px solid var(--border-color);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger-btn {
+        display: block;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 44px 20px 54px 20px;
+      }
+
+      .hero-left {
+        align-items: flex-start;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .hero-actions .btn-primary,
+      .hero-actions .btn-secondary {
+        width: 100%;
+      }
+
+      .why-us-grid,
+      .contact-grid,
+      .footer-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid,
+      .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 60px 20px;
+      }
+
+      .mobile-sticky-call {
+        display: flex;
+      }
+
+      body {
+        padding-bottom: 74px;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- NAWIGACJA -->
+  <div class="top-nav-wrapper">
+    <header>
+      <a href="#" class="brand-logo" aria-label="Smart Technology Dorota Kołtoniak - Strona główna">
+        <div class="brand-title">Smart Technology <span>Dorota Kołtoniak</span></div>
+        <div class="brand-subtitle">Doradztwo Gospodarcze • Poznań</div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#uslugi" class="nav-item">Usługi</a></li>
+        <li><a href="#cennik" class="nav-item">Cennik</a></li>
+        <li><a href="#dlaczego-my" class="nav-item">Dlaczego my</a></li>
+        <li><a href="#opinie" class="nav-item">Opinie</a></li>
+        <li><a href="#kontakt" class="nav-item">Kontakt</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#kontakt" class="btn-call-nav">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.02l-2.21 2.2z"/>
+          </svg>
+          <span>Kontakt telefoniczny</span>
+        </a>
+
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Przełącz nawigację">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero-container">
+    <svg class="hero-decor-line" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M50 0L450 400M150 0L550 400M-50 100L350 500" stroke="#2563EB" stroke-width="1.2" stroke-dasharray="8 8"/>
+      <circle cx="350" cy="180" r="160" stroke="#E2E8F0" stroke-width="1.5"/>
+    </svg>
+
+    <div class="hero">
+      <div class="hero-left">
+        <span class="badge-tag">Doradztwo gospodarcze • Poznań</span>
+        <h1>Strategiczne wsparcie dla <em>Twojego</em> biznesu</h1>
+        <p class="hero-desc">
+          Specjalistyczne doradztwo gospodarcze, ekonomiczne i marketingowe w Poznaniu. Pomagam podejmować trafne decyzje biznesowe i optymalizować procesy firmowe.
+        </p>
+        <div class="hero-actions">
+          <a href="#kontakt" class="btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.02l-2.21 2.2z"/>
+            </svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn-secondary">Poznaj ofertę</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="image-placeholder hero-image">
+          <div class="placeholder-pattern"></div>
+          <div class="placeholder-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+              <circle cx="12" cy="13" r="4"></circle>
+            </svg>
+            <span>Miejsce na Twoje zdjęcie</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- USŁUGI -->
+  <section id="uslugi">
+    <div class="section-header">
+      <span class="section-tag">Zakres kompetencji</span>
+      <h2 class="section-title">Usługi doradcze dopasowane do rynku</h2>
+      <p class="section-desc">Praktyczne doradztwo łączące analizę ekonomiczną, planowanie strategiczne i marketing.</p>
+    </div>
+
+    <div class="services-grid">
+      <!-- Karta 1 -->
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="12" y1="1" x2="12" y2="23"></line>
+            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+          </svg>
+        </div>
+        <h3>Doradztwo Gospodarcze</h3>
+        <p>Kompleksowe wsparcie w bieżącym prowadzeniu działalności, restrukturyzacji operacyjnej oraz planowaniu kierunków rozwoju firmy.</p>
+        <ul class="service-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            Identyfikacja barier rozwojowych
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            Optymalizacja procesów biznesowych
+          </li>
+        </ul>
+      </div>
+
+      <!-- Karta 2 -->
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+          </svg>
+        </div>
+        <h3>Doradztwo Ekonomiczne</h3>
+        <p>Analiza kondycji finansowej przedsiębiorstwa, weryfikacja rentowności projektów oraz przygotowywanie planów racjonalizacji kosztów.</p>
+        <ul class="service-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            Analizy opłacalności inwestycji
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            Audyt ekonomiczno-finansowy
+          </li>
+        </ul>
+      </div>
+
+      <!-- Karta 3 -->
+      <div class="service-card">
+        <div class="service-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </div>
+        <h3>Doradztwo Marketingowe</h3>
+        <p>Opracowanie spójnych strategii pozycjonowania marki, wdrożenie efektywnej komunikacji z klientem oraz analiza konkurencji rynkowej.</p>
+        <ul class="service-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            Plany promocji i komunikacji
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            Pozycjonowanie oferty produktowej
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENNIK -->
+  <div class="section-wrap-light">
+    <section id="cennik">
+      <div class="section-header">
+        <span class="section-tag">Przejrzyste warunki</span>
+        <h2 class="section-title">Przykładowy cennik usług</h2>
+        <p class="section-desc">Dostosowujemy zakres wsparcia do specyfiki przedsiębiorstwa oraz skali wyzwania.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Pakiet 1 -->
+        <div class="pricing-card">
+          <h3>Konsultacja wstępna</h3>
+          <p class="pricing-desc">Indywidualne spotkanie diagnozujące potrzeby i wyzwania biznesowe.</p>
+          <div class="price-wrap">
+            <div class="price-from">od</div>
+            <div class="price-value">350 <span>zł</span></div>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Sesja stacjonarna lub online
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Wstępna diagnoza problemu
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Podsumowanie z rekomendacjami
+            </li>
+          </ul>
+          <a href="#kontakt" class="btn-pricing">Zapytaj o termin</a>
+        </div>
+
+        <!-- Pakiet 2 (Wyróżniony) -->
+        <div class="pricing-card featured">
+          <div class="featured-badge">Częsty wybór</div>
+          <h3>Analiza ekonomiczna</h3>
+          <p class="pricing-desc">Szczegółowa weryfikacja rentowności procesów lub projektów.</p>
+          <div class="price-wrap">
+            <div class="price-from">od</div>
+            <div class="price-value">1 400 <span>zł</span></div>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Ocena struktury kosztowej
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Weryfikacja marżowości
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Raport analityczny z wnioskami
+            </li>
+          </ul>
+          <a href="#kontakt" class="btn-pricing">Wybierz pakiet</a>
+        </div>
+
+        <!-- Pakiet 3 -->
+        <div class="pricing-card">
+          <h3>Plan marketingowy</h3>
+          <p class="pricing-desc">Koncepcja dotarcia do klienta i pozycjonowania oferty na rynku.</p>
+          <div class="price-wrap">
+            <div class="price-from">od</div>
+            <div class="price-value">1 800 <span>zł</span></div>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Analiza otoczenia rynkowego
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Dobór kanałów dotarcia
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Harmonogram działań promocyjnych
+            </li>
+          </ul>
+          <a href="#kontakt" class="btn-pricing">Zapytaj o szczegóły</a>
+        </div>
+
+        <!-- Pakiet 4 -->
+        <div class="pricing-card">
+          <h3>Doradztwo ciągłe</h3>
+          <p class="pricing-desc">Stałe doradztwo strategiczne i bieżące wsparcie decyzyjne.</p>
+          <div class="price-wrap">
+            <div class="price-from">od</div>
+            <div class="price-value">2 500 <span>zł / mc</span></div>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Regularne konsultacje robocze
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Bieżąca opinia gospodarcza
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Priorytetowy kontakt
+            </li>
+          </ul>
+          <a href="#kontakt" class="btn-pricing">Zamów abonament</a>
+        </div>
+      </div>
+
+      <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+    </section>
+  </div>
+
+  <!-- DLACZEGO MY -->
+  <section id="dlaczego-my">
+    <div class="why-us-grid">
+      <div class="why-us-left">
+        <span class="section-tag">Zasady współpracy</span>
+        <h2 class="section-title">Dlaczego warto z nami współpracować?</h2>
+        <p class="section-desc" style="margin-bottom: 32px;">
+          W firmie Smart Technology Dorota Kołtoniak stawiamy na rzetelność, praktyczne podejście i bezpośrednie dopasowanie wniosków do realiów wielkopolskiego i krajowego rynku.
+        </p>
+
+        <div class="why-us-items">
+          <div class="why-item">
+            <div class="why-num">01</div>
+            <div class="why-content">
+              <h4>Kompleksowe ujęcie biznesu</h4>
+              <p>Łączymy perspektywę ekonomiczną z praktycznymi mechanizmami rynkowymi i marketingiem, dzięki czemu rekomendacje są spójne.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-num">02</div>
+            <div class="why-content">
+              <h4>Lokalna obecność w Poznaniu</h4>
+              <p>Działamy na miejscu przy ul. Jaworowej w Poznaniu. Umożliwia to zarówno bezpośrednie spotkania, jak i stały kontakt roboczy.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-num">03</div>
+            <div class="why-content">
+              <h4>Indywidualne podejście do firmy</h4>
+              <p>Nie stosujemy schematów z góry narzuconych szablonów. Każda diagnoza uwzględnia faktyczne zasoby i cele przedsiębiorcy.</p>
+            </div>
+          </div>
+
+          <div class="why-item">
+            <div class="why-num">04</div>
+            <div class="why-content">
+              <h4>Przejrzysta komunikacja</h4>
+              <p>Przekazujemy analizy i wnioski w sposób zrozumiały, skupiając się na działaniach przynoszących wymierne korzyści operacyjne.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-us-right">
+        <div class="image-placeholder why-visual-placeholder">
+          <div class="placeholder-pattern"></div>
+          <div class="placeholder-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+              <circle cx="12" cy="13" r="4"></circle>
+            </svg>
+            <span>Miejsce na Twoje zdjęcie</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIE KLIENTÓW -->
+  <div class="section-wrap-light">
+    <section id="opinie">
+      <div class="section-header">
+        <span class="reviews-demo-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+        <h2 class="section-title">Co mówią o współpracy nasi klienci?</h2>
+        <p class="section-desc">Poniżej prezentujemy przykładowe opinie obrazujące charakter realizowanych zadań doradczych.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <!-- Opinia 1 -->
+        <div class="review-card">
+          <svg class="review-quote-icon" viewBox="0 0 24 24">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+          </svg>
+          <p class="review-text">
+            „Konsultacje pozwoliły nam uporządkować strukturę kosztów i zweryfikować rentowność poszczególnych linii produktowych. Profesjonalizm i rzeczowe podejście na każdym etapie.”
+          </p>
+          <div class="reviewer-info">
+            <div class="reviewer-avatar">MK</div>
+            <div class="reviewer-meta">
+              <strong>Michał K.</strong>
+              <span>Przedsiębiorca z Poznania</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opinia 2 -->
+        <div class="review-card">
+          <svg class="review-quote-icon" viewBox="0 0 24 24">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+          </svg>
+          <p class="review-text">
+            „Wsparcie przy tworzeniu strategii marketingowej było nieocenione. Otrzymaliśmy gotowy, logiczny plan działania oparty o rzetelną analizę rynku.”
+          </p>
+          <div class="reviewer-info">
+            <div class="reviewer-avatar">AN</div>
+            <div class="reviewer-meta">
+              <strong>Anna N.</strong>
+              <span>Sektor usług biznesowych</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opinia 3 -->
+        <div class="review-card">
+          <svg class="review-quote-icon" viewBox="0 0 24 24">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+          </svg>
+          <p class="review-text">
+            „Cenię sobie konkretną wiedzę i brak pustych haseł. Pani Dorota szczegółowo wyjaśniła nam kwestie ekonomiczne kluczowe dla dalszego rozwoju spółki.”
+          </p>
+          <div class="reviewer-info">
+            <div class="reviewer-avatar">TW</div>
+            <div class="reviewer-meta">
+              <strong>Tomasz W.</strong>
+              <span>Właściciel firmy handlowej</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- KONTAKT -->
+  <section id="kontakt">
+    <div class="section-header">
+      <span class="section-tag">Skontaktuj się</span>
+      <h2 class="section-title">Dane kontaktowe i lokalizacja</h2>
+      <p class="section-desc">Zapraszam do kontaktu w sprawie doradztwa gospodarczego, ekonomicznego i marketingowego.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-details">
+        <!-- Karta Adres -->
+        <div class="contact-card">
+          <div class="contact-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div class="contact-content">
+            <h4>Adres biura</h4>
+            <p>Smart Technology Dorota Kołtoniak</p>
+            <p>ul. Jaworowa 36 lok. 25, Poznań</p>
+          </div>
+        </div>
+
+        <!-- Karta Telefon -->
+        <div class="contact-card">
+          <div class="contact-icon-box">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.02l-2.21 2.2z"/>
+            </svg>
+          </div>
+          <div class="contact-content">
+            <h4>Kontakt telefoniczny</h4>
+            <p>Dostępny kontakt telefoniczny w sprawach doradztwa.</p>
+            <a href="tel:+" style="font-weight: 600; color: var(--accent);">Zadzwoń do nas</a>
+          </div>
+        </div>
+
+        <!-- Karta E-mail -->
+        <div class="contact-card">
+          <div class="contact-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </div>
+          <div class="contact-content">
+            <h4>Adres e-mail</h4>
+            <p>Wiadomości i zapytania ofertowe:</p>
+            <a href="mailto:koltoniakdorota@gmail.com" style="font-weight: 600;">koltoniakdorota@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mapa Google -->
+      <div class="map-container">
+        <div class="map-iframe-wrap">
+          <iframe 
+            src="https://www.google.com/maps?q=ul.%20Jaworowa%2036%20lok.%2025%2C%20Pozna%C5%84%2C%20Pozna%C5%84&output=embed"
+            loading="lazy"
+            allowfullscreen
+            title="Lokalizacja Smart Technology Dorota Kołtoniak w Poznaniu">
+          </iframe>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Jaworowa%2036%20lok.%2025%2C%20Pozna%C5%84%2C%20Pozna%C5%84" 
+           target="_blank" 
+           rel="noopener" 
+           class="btn-maps">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+          Otwórz w Mapach Google
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STOPKA -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="brand-title">Smart Technology <span>Dorota Kołtoniak</span></div>
+        <p>
+          Rzetelne i profesjonalne doradztwo gospodarcze, ekonomiczne oraz marketingowe z siedzibą w Poznaniu.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Nawigacja</h5>
+        <ul class="footer-links">
+          <li><a href="#uslugi">Usługi doradcze</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Lokalizacja</h5>
+        <p style="font-size: 0.88rem; line-height: 1.6; color: #94A3B8;">
+          ul. Jaworowa 36 lok. 25<br>
+          61-447 Poznań<br>
+          E-mail: koltoniakdorota@gmail.com
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; Smart Technology Dorota Kołtoniak. Wszelkie prawa zastrzeżone.</div>
+      <div>Doradztwo gospodarcze • Poznań</div>
+    </div>
+  </footer>
+
+  <!-- PRZYCISK TELEFONU NA MOBILE -->
+  <a href="tel:+" class="mobile-sticky-call" aria-label="Zadzwoń do Smart Technology Dorota Kołtoniak">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.02l-2.21 2.2z"/>
+    </svg>
+    <span>Zadzwoń teraz</span>
+  </a>
+
+  <!-- SKRYPT MOBILNEGO MENU -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const hamburger = document.getElementById('hamburgerBtn');
+      const navLinks = document.getElementById('navLinks');
+      const items = document.querySelectorAll('.nav-item');
+
+      hamburger.addEventListener('click', function() {
+        navLinks.classList.toggle('active');
+      });
+
+      items.forEach(function(item) {
+        item.addEventListener('click', function() {
+          navLinks.classList.remove('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
