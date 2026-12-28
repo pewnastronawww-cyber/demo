@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NDI_hairstylist Anastasiia Didukh | Salon Fryzjerski Kraków</title>
+  <meta name="description" content="Luksusowy salon fryzjerski w Krakowie przy ul. Grodzkiej 42. Profesjonalne koloryzacje, cięcia damskie, tonowanie i pielęgnacja włosów. Zarezerwuj wizytę.">
+  
+  <!-- Google Fonts: Playfair Display + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-body: #faf7f2;
+      --bg-card: #ffffff;
+      --bg-dark: #110e0c;
+      --bg-subtle: #f2ebe1;
+      
+      --text-main: #1c1815;
+      --text-muted: #6e645e;
+      --text-light: #f7f3ed;
+      
+      --accent-copper: #c58940;
+      --accent-copper-hover: #b3742d;
+      --accent-dark-copper: #8c5720;
+      --accent-gradient: linear-gradient(135deg, #d49a56 0%, #c58940 50%, #9e6425 100%);
+      --accent-soft-glow: rgba(197, 137, 64, 0.12);
+      
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+      
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-full: 9999px;
+      
+      --shadow-sm: 0 4px 20px rgba(28, 24, 21, 0.04);
+      --shadow-md: 0 12px 32px rgba(28, 24, 21, 0.08);
+      --shadow-lg: 0 24px 48px rgba(28, 24, 21, 0.12);
+      
+      --transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Typography Utilities */
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text-main);
+    }
+
+    .accent-italic {
+      font-family: var(--font-serif);
+      font-style: italic;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: 700;
+      color: var(--accent-copper);
+      margin-bottom: 12px;
+    }
+
+    .section-tag::before {
+      content: '';
+      display: inline-block;
+      width: 24px;
+      height: 1px;
+      background-color: var(--accent-copper);
+    }
+
+    /* Layout Components */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-padding {
+      padding: 96px 0;
+    }
+
+    @media (max-width: 768px) {
+      .section-padding {
+        padding: 64px 0;
+      }
+    }
+
+    /* Header & Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(197, 137, 64, 0.15);
+      transition: var(--transition);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .logo-main {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      line-height: 1;
+    }
+
+    .logo-main span {
+      color: var(--accent-copper);
+    }
+
+    .logo-sub {
+      font-size: 0.72rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--accent-gradient);
+      transition: var(--transition);
+    }
+
+    .nav-link:hover {
+      color: var(--accent-copper);
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 24px;
+      border-radius: var(--radius-full);
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      cursor: pointer;
+      border: none;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent-gradient);
+      color: #ffffff;
+      box-shadow: 0 6px 20px rgba(197, 137, 64, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(197, 137, 64, 0.45);
+      color: #ffffff;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text-main);
+      border: 1px solid rgba(197, 137, 64, 0.4);
+    }
+
+    .btn-outline:hover {
+      background: rgba(197, 137, 64, 0.08);
+      border-color: var(--accent-copper);
+      color: var(--accent-copper);
+      transform: translateY(-2px);
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+      color: var(--text-main);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      position: relative;
+      padding: 64px 0 96px 0;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-title {
+      font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 520px;
+      font-weight: 400;
+    }
+
+    .hero-buttons {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-media {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Styled Image Placeholders */
+    .img-placeholder {
+      width: 100%;
+      background: linear-gradient(145deg, #f7f1e8 0%, #ebe0d0 100%);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(197, 137, 64, 0.25);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+
+    .img-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(197, 137, 64, 0.5);
+    }
+
+    .img-placeholder-hero {
+      aspect-ratio: 3/4;
+      max-width: 440px;
+    }
+
+    .placeholder-bg-art {
+      position: absolute;
+      inset: 0;
+      opacity: 0.15;
+      pointer-events: none;
+    }
+
+    .placeholder-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .placeholder-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-copper);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .placeholder-text {
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--accent-dark-copper);
+    }
+
+    /* Decor Elements */
+    .bg-curl-svg {
+      position: absolute;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.35;
+    }
+
+    .hero-curl {
+      top: -10%;
+      right: -5%;
+      width: 500px;
+    }
+
+    /* Section Header */
+    .section-header {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 56px auto;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+    }
+
+    /* Services Section */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      padding: 36px 28px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(197, 137, 64, 0.12);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(197, 137, 64, 0.35);
+    }
+
+    .service-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 14px;
+      background: var(--bg-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      color: var(--accent-copper);
+      transition: var(--transition);
+    }
+
+    .service-card:hover .service-icon {
+      background: var(--accent-gradient);
+      color: #ffffff;
+    }
+
+    .service-title {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .service-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* Pricing Section */
+    .pricing-section {
+      background: var(--bg-subtle);
+      position: relative;
+    }
+
+    .pricing-card-wrapper {
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      border: 1px solid rgba(197, 137, 64, 0.15);
+      box-shadow: var(--shadow-md);
+    }
+
+    .pricing-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .pricing-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px dashed rgba(197, 137, 64, 0.25);
+    }
+
+    .pricing-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .pricing-name {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    .pricing-dots {
+      flex-grow: 1;
+      border-bottom: 1px dotted rgba(110, 100, 94, 0.3);
+      margin: 0 12px;
+      display: none; /* Accessible fallback layout used */
+    }
+
+    .pricing-price {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent-copper);
+      white-space: nowrap;
+    }
+
+    .pricing-disclaimer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* Why Us Section */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-us-features {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .feature-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .feature-num {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent-copper);
+      background: var(--bg-subtle);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .feature-content h3 {
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+
+    .feature-content p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .img-placeholder-why {
+      aspect-ratio: 1/1;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    /* Reviews Section */
+    .reviews-section {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      position: relative;
+    }
+
+    .reviews-section .section-tag {
+      color: var(--accent-copper-light);
+    }
+    .reviews-section .section-tag::before {
+      background-color: var(--accent-copper-light);
+    }
+
+    .reviews-section h2 {
+      color: var(--text-light);
+    }
+
+    .demo-notice-badge {
+      display: inline-block;
+      background: rgba(197, 137, 64, 0.15);
+      border: 1px solid rgba(197, 137, 64, 0.3);
+      color: #e5b882;
+      padding: 6px 16px;
+      border-radius: var(--radius-full);
+      font-size: 0.8rem;
+      margin-top: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+      margin-top: 40px;
+    }
+
+    .review-card {
+      background: #1a1613;
+      padding: 32px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(197, 137, 64, 0.2);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .quote-icon {
+      color: var(--accent-copper);
+      margin-bottom: 16px;
+      opacity: 0.8;
+    }
+
+    .review-text {
+      color: #d1c7bd;
+      font-size: 0.98rem;
+      font-style: italic;
+      margin-bottom: 24px;
+      line-height: 1.7;
+    }
+
+    .review-author {
+      font-weight: 600;
+      color: var(--text-light);
+      font-size: 0.95rem;
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      margin-top: 32px;
+    }
+
+    .contact-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--bg-subtle);
+      color: var(--accent-copper);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-details label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .contact-details a, .contact-details span {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text-main);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .contact-details a:hover {
+      color: var(--accent-copper);
+    }
+
+    .map-container {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(197, 137, 64, 0.25);
+      box-shadow: var(--shadow-md);
+      background: var(--bg-subtle);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 340px;
+      border: none;
+    }
+
+    .map-action {
+      padding: 16px;
+      background: var(--bg-card);
+      text-align: center;
+      border-top: 1px solid rgba(197, 137, 64, 0.15);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-dark);
+      color: #9c9085;
+      padding: 48px 0 32px 0;
+      border-top: 1px solid rgba(197, 137, 64, 0.15);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      text-align: center;
+    }
+
+    .footer-logo {
+      color: var(--text-light);
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .footer-links a {
+      color: #d1c7bd;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-copper);
+    }
+
+    .footer-bottom {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      width: 100%;
+      text-align: center;
+      font-size: 0.82rem;
+    }
+
+    /* Mobile Sticky Call Button */
+    .mobile-sticky-call {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 999;
+      background: var(--accent-gradient);
+      color: #ffffff;
+      padding: 14px 22px;
+      border-radius: var(--radius-full);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Responsive Styles */
+    @media (max-width: 992px) {
+      .hero-grid, .why-us-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      
+      .hero-content {
+        text-align: center;
+      }
+      
+      .hero-desc {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .img-placeholder-hero {
+        max-width: 360px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        position: fixed;
+        top: 73px;
+        left: 0;
+        right: 0;
+        background: var(--bg-body);
+        flex-direction: column;
+        padding: 32px 24px;
+        gap: 20px;
+        border-bottom: 1px solid rgba(197, 137, 64, 0.2);
+        box-shadow: var(--shadow-lg);
+        transform: translateY(-150%);
+        transition: transform 0.4s ease;
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .nav-menu.active {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: all;
+      }
+
+      .hamburger {
+        display: block;
+      }
+
+      .header-actions .btn-phone-text {
+        display: none;
+      }
+
+      .header-actions .btn-header-call {
+        padding: 10px;
+        border-radius: 50%;
+      }
+
+      .mobile-sticky-call {
+        display: flex;
+      }
+
+      .pricing-card-wrapper {
+        padding: 24px 18px;
+      }
+
+      .pricing-item {
+        flex-direction: column;
+        gap: 4px;
+        align-items: flex-start;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- Background Decorative Lines -->
+  <svg class="bg-curl-svg hero-curl" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 250C120 100 300 50 400 200C500 350 250 450 150 350C50 250 350 50 450 150" stroke="#c58940" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-main">NDI_<span>hairstylist</span></span>
+        <span class="logo-sub">Anastasiia Didukh</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#uslugi" class="nav-link">Usługi</a></li>
+          <li><a href="#cennik" class="nav-link">Cennik</a></li>
+          <li><a href="#dlaczego-my" class="nav-link">Dlaczego my</a></li>
+          <li><a href="#opinie" class="nav-link">Opinie</a></li>
+          <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:730888196" class="btn btn-primary btn-header-call">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span class="btn-phone-text">730 888 196</span>
+        </a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <span class="section-tag">Salon Fryzjerski • Kraków</span>
+        <h1 class="hero-title">Twój styl, Twoja <span class="accent-italic">piękność</span> w centrum Krakowa</h1>
+        <p class="hero-desc">Odkryj profesjonalne koloryzacje, precyzyjne cięcia damskie oraz spersonalizowaną pielęgnację włosów w salonie NDI_hairstylist przy ul. Grodzkiej 42.</p>
+        <div class="hero-buttons">
+          <a href="tel:730888196" class="btn btn-primary">Zadzwoń teraz</a>
+          <a href="#cennik" class="btn btn-outline">Poznaj ofertę</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="img-placeholder img-placeholder-hero">
+          <svg class="placeholder-bg-art" viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M-50 100C100 50 200 250 350 150" stroke="#c58940" stroke-width="1.5"/>
+            <path d="M0 300C150 200 250 380 400 280" stroke="#c58940" stroke-width="1.5"/>
+          </svg>
+          <div class="placeholder-content">
+            <div class="placeholder-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+            </div>
+            <span class="placeholder-text">Miejsce na Twoje zdjęcie</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="uslugi" class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Oferta Salonu</span>
+        <h2>Usługi Fryzjerskie</h2>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service Item 1 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3 class="service-title">Koloryzacje</h3>
+          <p class="service-desc">Nowoczesne techniki koloryzacji, w tym balayage, sombre, ombre oraz koloryzacje jednolite najwyższej jakości produktami.</p>
+        </div>
+
+        <!-- Service Item 2 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <!-- Line art scissors -->
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+          </div>
+          <h3 class="service-title">Cięcia Damskie</h3>
+          <p class="service-desc">Precyzyjne strzyżenie dopasowane do indywidualnego kształtu twarzy, struktury włosa i osobistego stylu.</p>
+        </div>
+
+        <!-- Service Item 3 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <!-- Line art curl / wave -->
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12c2-4 6-6 10-6s8 2 10 6-6 6-10 6-8-2-10-6z"/><path d="M6 12c1-2 3-3 6-3s5 1 6 3"/></svg>
+          </div>
+          <h3 class="service-title">Tonowanie</h3>
+          <p class="service-desc">Odświeżenie odcienia, zneutralizowanie niechcianych tonów i przywrócenie głębi koloru oraz trójwymiarowego blasku.</p>
+        </div>
+
+        <!-- Service Item 4 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <!-- Sparkles / Hair health -->
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.4 6.6L21 11l-5.4 4.8L17 22l-5-3.8L7 22l1.4-6.2L3 11l6.6-2.4L12 2z"/></svg>
+          </div>
+          <h3 class="service-title">Pielęgnacja Włosów</h3>
+          <p class="service-desc">Rytuały odżywcze i zabiegi regeneracyjne przywracające włosom zdrowie, jedwabistą miękkość i wyjątkowy połysk.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="cennik" class="section-padding pricing-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Cennik</span>
+        <h2>Poznaj Nasze Ceny</h2>
+      </div>
+
+      <div class="pricing-card-wrapper">
+        <div class="pricing-list">
+          <div class="pricing-item">
+            <span class="pricing-name">Cięcie damskie ze stylizacją</span>
+            <span class="pricing-price">od 140 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-name">Koloryzacja jednolita / Tonowanie</span>
+            <span class="pricing-price">od 200 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-name">Koloryzacja zaawansowana (Balayage / Sombre)</span>
+            <span class="pricing-price">od 350 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-name">Zabieg regeneracyjny / Głęboka pielęgnacja</span>
+            <span class="pricing-price">od 160 zł</span>
+          </div>
+          <div class="pricing-item">
+            <span class="pricing-name">Modelowanie i stylizacja okolicznościowa</span>
+            <span class="pricing-price">od 120 zł</span>
+          </div>
+        </div>
+
+        <p class="pricing-disclaimer">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us Section -->
+  <section id="dlaczego-my" class="section-padding">
+    <div class="container">
+      <div class="why-us-grid">
+        <div class="why-us-content">
+          <span class="section-tag">Nasze Wartości</span>
+          <h2 style="margin-bottom: 32px;">Dlaczego Warto Nas Wybrać?</h2>
+
+          <div class="why-us-features">
+            <div class="feature-item">
+              <span class="feature-num">01</span>
+              <div class="feature-content">
+                <h3>Indywidualne Podejście</h3>
+                <p>Każda stylizacja i koloryzacja poparta jest wstępną konsultacją, podczas której dopasowujemy efekt do Twojej urody i potrzeb.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <span class="feature-num">02</span>
+              <div class="feature-content">
+                <h3>Precyzja i Pasja</h3>
+                <p>Praca w salonie NDI_hairstylist to połączenie rzemiosła fryzjerskiego z dbałością o każdy, nawet najmniejszy detal.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <span class="feature-num">03</span>
+              <div class="feature-content">
+                <h3>Prestiżowa Lokalizacja</h3>
+                <p>Salon znajduje się w samym sercu Krakowa przy ulicy Grodzkiej 42, co zapewnia dogodny i komfortowy dojazd.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-us-media">
+          <div class="img-placeholder img-placeholder-why">
+            <svg class="placeholder-bg-art" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="150" cy="150" r="100" stroke="#c58940" stroke-width="1.5" stroke-dasharray="4 4"/>
+            </svg>
+            <div class="placeholder-content">
+              <div class="placeholder-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              </div>
+              <span class="placeholder-text">Miejsce na Twoje zdjęcie</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="opinie" class="section-padding reviews-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Opinie</span>
+        <h2>Co Mówią Klientki</h2>
+        <div>
+          <span class="demo-notice-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div>
+            <svg class="quote-icon" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            <p class="review-text">Przyszłam na koloryzację i efekt przeszedł moje najśmielsze oczekiwania! Kolor wygląda niezwykle naturalnie, a włosy są lśniące i miękkie.</p>
+          </div>
+          <span class="review-author">Marta K.</span>
+        </div>
+
+        <div class="review-card">
+          <div>
+            <svg class="quote-icon" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            <p class="review-text">Świetne podejście i pełen profesjonalizm. Anastasiia dokładnie wiedziała, jakie cięcie będzie pasować do mojego kształtu twarzy.</p>
+          </div>
+          <span class="review-author">Anna P.</span>
+        </div>
+
+        <div class="review-card">
+          <div>
+            <svg class="quote-icon" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            <p class="review-text">Zabieg pielęgnacyjny uratował moje przesuszone włosy. Salon ma wspaniałą, relaksującą atmosferę w doskonałej lokalizacji.</p>
+          </div>
+          <span class="review-author">Karolina W.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="kontakt" class="section-padding">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">Kontakt</span>
+          <h2>Umów się na Wizytę</h2>
+          
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact-details">
+                <label>Telefon</label>
+                <a href="tel:730888196">730 888 196</a>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-details">
+                <label>E-mail</label>
+                <a href="mailto:nastyanastya200068@gmail.com">nastyanastya200068@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="contact-details">
+                <label>Adres</label>
+                <span>ul. Grodzka 42 lok. 4, 31-044 Kraków</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-container">
+          <iframe src="https://www.google.com/maps?q=ul.%20Grodzka%2042%20lok.%204%2C%2031-044%20Krak%C3%B3w%2C%20Krak%C3%B3w&amp;output=embed" loading="lazy" allowfullscreen title="Mapa dojazdu do salonu"></iframe>
+          <div class="map-action">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=ul.%20Grodzka%2042%20lok.%204%2C%2031-044%20Krak%C3%B3w%2C%20Krak%C3%B3w" target="_blank" rel="noopener" class="btn btn-outline" style="width: 100%;">Otwórz w Mapach Google</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        NDI_hairstylist
+      </div>
+      <p style="max-width: 450px;">Anastasiia Didukh • Fryzjerstwo i zabiegi kosmetyczne w Krakowie przy ulicy Grodzkiej 42 lok. 4.</p>
+      
+      <ul class="footer-links">
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+
+      <div class="footer-bottom">
+        &copy; NDI_hairstylist Anastasiia Didukh. Wszelkie prawa zastrzeżone.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Sticky Call Button (Mobile) -->
+  <a href="tel:730888196" class="mobile-sticky-call" aria-label="Zadzwoń do salonu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Zadzwoń
+  </a>
+
+  <!-- JavaScript for Mobile Menu & Scroll Interaction -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const hamburgerBtn = document.getElementById('hamburgerBtn');
+      const navMenu = document.getElementById('navMenu');
+      const navLinks = document.querySelectorAll('.nav-link');
+
+      hamburgerBtn.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+      });
+
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          navMenu.classList.remove('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
