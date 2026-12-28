@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kwiaciateria - Pracownia Florystyczna Ewelina Nowakowska | Piotrków Trybunalski</title>
+    <meta name="description" content="Pracownia florystyczna Kwiaciateria Ewelina Nowakowska w Piotrkowie Trybunalskim. Unikalne kompozycje kwiatowe, bukietiarstwo i florystyka na terenie województwa łódzkiego.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-cream: #faf6f0;
+            --bg-card: #ffffff;
+            --bg-blush: #f7ece9;
+            --bg-sage-light: #eef2ee;
+            --primary-burgundy: #6b2d3e;
+            --primary-burgundy-hover: #52212f;
+            --sage-green: #687f6b;
+            --sage-dark: #3b4e3e;
+            --text-main: #2c2929;
+            --text-muted: #665f5e;
+            --border-light: rgba(107, 45, 62, 0.12);
+            --shadow-soft: 0 12px 32px rgba(107, 45, 62, 0.05);
+            --shadow-hover: 0 20px 40px rgba(107, 45, 62, 0.1);
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Nunito Sans', sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        /* --- Animations --- */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-8px) rotate(2deg); }
+        }
+        @keyframes swaySlow {
+            0%, 100% { transform: rotate(-3deg); }
+            50% { transform: rotate(3deg); }
+        }
+
+        .animate-float {
+            animation: floatSlow 6s ease-in-out infinite;
+        }
+        .animate-sway {
+            animation: swaySlow 7s ease-in-out infinite;
+        }
+
+        .fade-in-element {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-in-element.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Header Navigation --- */
+        .site-header {
+            position: sticky;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(250, 246, 240, 0.94);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 18px 24px;
+            width: 100%;
+        }
+
+        .brand-logo {
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--primary-burgundy);
+            letter-spacing: -0.5px;
+            line-height: 1.1;
+        }
+
+        .brand-subtitle {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--sage-green);
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-burgundy);
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-burgundy);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .header-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--primary-burgundy);
+            color: #ffffff !important;
+            padding: 10px 20px;
+            border-radius: 50px;
+            text-decoration: none !important;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            box-shadow: 0 4px 14px rgba(107, 45, 62, 0.2);
+            white-space: nowrap;
+        }
+
+        .header-cta:hover {
+            background-color: var(--primary-burgundy-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(107, 45, 62, 0.3);
+        }
+
+        .header-cta svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            color: var(--primary-burgundy);
+        }
+
+        /* --- Buttons & UI Elements --- */
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: var(--primary-burgundy);
+            color: #ffffff;
+            padding: 14px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            box-shadow: 0 6px 18px rgba(107, 45, 62, 0.25);
+            border: 2px solid var(--primary-burgundy);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-burgundy-hover);
+            border-color: var(--primary-burgundy-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(107, 45, 62, 0.35);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: transparent;
+            color: var(--primary-burgundy);
+            padding: 14px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            border: 2px solid var(--primary-burgundy);
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(107, 45, 62, 0.06);
+            transform: translateY(-2px);
+        }
+
+        .badge {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            color: var(--sage-dark);
+            background-color: var(--bg-sage-light);
+            padding: 6px 16px;
+            border-radius: 50px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(104, 127, 107, 0.2);
+        }
+
+        /* --- Placeholder Base Style --- */
+        .img-placeholder {
+            width: 100%;
+            background: linear-gradient(135deg, #f5ece9 0%, #ebe0db 100%);
+            border-radius: var(--radius-lg);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+            transition: var(--transition);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .img-placeholder:hover {
+            transform: scale(1.01);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .img-placeholder-inner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            color: var(--primary-burgundy);
+            text-align: center;
+            z-index: 2;
+        }
+
+        .img-placeholder-icon {
+            width: 48px;
+            height: 48px;
+            opacity: 0.75;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 10px;
+            border-radius: 50%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .img-placeholder-text {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            color: var(--primary-burgundy);
+            text-transform: uppercase;
+        }
+
+        /* --- Dividers --- */
+        .section-divider {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px 0;
+            color: var(--sage-green);
+            opacity: 0.6;
+        }
+
+        /* --- Hero Section --- */
+        .hero-section {
+            position: relative;
+            padding: 64px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2.6rem, 5.5vw, 4.5rem);
+            line-height: 1.12;
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+        }
+
+        .hero-content h1 em {
+            font-style: italic;
+            color: var(--primary-burgundy);
+            font-weight: 400;
+        }
+
+        .hero-description {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            max-width: 520px;
+            line-height: 1.7;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .hero-visual {
+            position: relative;
+        }
+
+        .hero-visual .img-placeholder {
+            aspect-ratio: 3/4;
+            max-height: 540px;
+        }
+
+        .hero-svg-bg {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 140px;
+            height: 140px;
+            z-index: 1;
+            pointer-events: none;
+            opacity: 0.4;
+        }
+
+        /* --- Section Header Helper --- */
+        .section-header {
+            text-align: center;
+            max-width: 680px;
+            margin: 0 auto 56px auto;
+        }
+
+        .section-header h2 {
+            font-size: clamp(2rem, 3.5vw, 2.8rem);
+            line-height: 1.2;
+            margin-top: 8px;
+        }
+
+        /* --- Services Section --- */
+        .services-section {
+            padding: 80px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+        }
+
+        .service-card {
+            background-color: var(--bg-card);
+            border-radius: var(--radius-md);
+            padding: 36px 28px;
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(107, 45, 62, 0.25);
+        }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: var(--bg-blush);
+            color: var(--primary-burgundy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .service-icon svg {
+            width: 30px;
+            height: 30px;
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+            line-height: 1.6;
+        }
+
+        /* --- Pricing Section --- */
+        .pricing-section {
+            background-color: var(--bg-blush);
+            padding: 80px 24px;
+            position: relative;
+        }
+
+        .pricing-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .pricing-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-md);
+            padding: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border: 1px solid rgba(107, 45, 62, 0.08);
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .pricing-info h3 {
+            font-size: 1.15rem;
+            margin-bottom: 4px;
+        }
+
+        .pricing-info p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        .pricing-value {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--primary-burgundy);
+            white-space: nowrap;
+            padding-left: 16px;
+        }
+
+        .pricing-footnote {
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        /* --- Why Us Section --- */
+        .why-us-section {
+            padding: 80px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .why-us-features {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .feature-num {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background-color: var(--bg-sage-light);
+            color: var(--sage-dark);
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 1px solid rgba(104, 127, 107, 0.2);
+        }
+
+        .feature-text h3 {
+            font-size: 1.25rem;
+            margin-bottom: 6px;
+        }
+
+        .feature-text p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .why-us-gallery {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .why-us-gallery .img-placeholder:nth-child(1) {
+            aspect-ratio: 1/1;
+        }
+        .why-us-gallery .img-placeholder:nth-child(2) {
+            aspect-ratio: 4/5;
+            margin-top: 24px;
+        }
+        .why-us-gallery .img-placeholder:nth-child(3) {
+            aspect-ratio: 4/5;
+            margin-top: -24px;
+        }
+        .why-us-gallery .img-placeholder:nth-child(4) {
+            aspect-ratio: 1/1;
+        }
+
+        /* --- Reviews Section --- */
+        .reviews-section {
+            background-color: var(--bg-cream);
+            padding: 80px 24px;
+            border-top: 1px solid var(--border-light);
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .reviews-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 28px;
+        }
+
+        .review-card {
+            background: var(--bg-card);
+            border-radius: var(--radius-md);
+            padding: 32px;
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-soft);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .review-quote-icon {
+            color: var(--sage-green);
+            opacity: 0.3;
+            margin-bottom: 16px;
+        }
+
+        .review-text {
+            font-style: italic;
+            color: var(--text-main);
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .review-avatar-placeholder {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background-color: var(--bg-blush);
+            color: var(--primary-burgundy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .review-author-info strong {
+            display: block;
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        .review-author-info span {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        /* --- Contact Section --- */
+        .contact-section {
+            padding: 80px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 48px;
+            align-items: start;
+        }
+
+        .contact-info-card {
+            background-color: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .contact-info-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 24px;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .contact-detail-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .contact-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background-color: var(--bg-blush);
+            color: var(--primary-burgundy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-icon svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .contact-detail-text span {
+            display: block;
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+
+        .contact-detail-text a, .contact-detail-text p {
+            font-size: 1.05rem;
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-detail-text a:hover {
+            color: var(--primary-burgundy);
+        }
+
+        .map-wrapper {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border-light);
+            display: flex;
+            flex-direction: column;
+            background-color: var(--bg-card);
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 380px;
+            border: none;
+        }
+
+        .map-action {
+            padding: 18px 24px;
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-top: 1px solid var(--border-light);
+        }
+
+        /* --- Footer --- */
+        .site-footer {
+            background-color: #231f20;
+            color: #d1c9c7;
+            padding: 60px 24px 30px 24px;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 32px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 40px;
+        }
+
+        .footer-brand .brand-title {
+            color: #ffffff;
+        }
+
+        .footer-brand p {
+            max-width: 360px;
+            margin-top: 12px;
+            font-size: 0.95rem;
+            color: #a39b99;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .footer-nav-col h4 {
+            color: #ffffff;
+            font-size: 1.1rem;
+            margin-bottom: 16px;
+        }
+
+        .footer-nav-col ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .footer-nav-col a {
+            color: #a39b99;
+            text-decoration: none;
+            font-size: 0.92rem;
+            transition: var(--transition);
+        }
+
+        .footer-nav-col a:hover {
+            color: #ffffff;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 0.88rem;
+            color: #827b79;
+        }
+
+        /* --- Mobile Sticky Call Button --- */
+        .mobile-sticky-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #ffffff;
+            padding: 12px 20px;
+            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.12);
+            z-index: 999;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .mobile-sticky-bar a {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: var(--primary-burgundy);
+            color: #ffffff;
+            padding: 12px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        /* --- Responsive Styles --- */
+        @media (max-width: 992px) {
+            .hero-section {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                padding: 40px 24px;
+            }
+
+            .why-us-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 73px;
+                left: 0;
+                width: 100%;
+                background-color: var(--bg-cream);
+                flex-direction: column;
+                padding: 32px 24px;
+                gap: 20px;
+                border-bottom: 1px solid var(--border-light);
+                box-shadow: var(--shadow-hover);
+                transform: translateY(-150%);
+                transition: transform 0.4s ease;
+                z-index: 998;
+            }
+
+            .nav-links.active {
+                transform: translateY(0);
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .header-cta {
+                padding: 8px 14px;
+                font-size: 0.82rem;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .hero-actions .btn-primary, .hero-actions .btn-secondary {
+                width: 100%;
+            }
+
+            .why-us-gallery {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .why-us-gallery .img-placeholder:nth-child(2),
+            .why-us-gallery .img-placeholder:nth-child(3) {
+                margin-top: 0;
+            }
+
+            .mobile-sticky-bar {
+                display: block;
+            }
+
+            body {
+                padding-bottom: 60px;
+            }
+        }
+    </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+    <!-- SITE HEADER -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#" class="brand-logo" aria-label="Kwiaciateria Strona Główna">
+                <span class="brand-title">Kwiaciateria</span>
+                <span class="brand-subtitle">Pracownia Florystyczna</span>
+            </a>
+
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#uslugi">Usługi</a></li>
+                    <li><a href="#cennik">Cennik</a></li>
+                    <li><a href="#dlaczego-my">Dlaczego my</a></li>
+                    <li><a href="#opinie">Opinie</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <a href="tel:605435908" class="header-cta">
+                    <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    <span>605 435 908</span>
+                </a>
+                <button class="mobile-menu-btn" id="menuToggle" aria-label="Otwórz menu">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="hero-content fade-in-element">
+            <span class="badge">Florystyka &bull; Piotrków Trybunalski</span>
+            <h1>Tworzymy bukiety z <em>pasją</em> i duszą</h1>
+            <p class="hero-description">
+                Pracownia Florystyczna Ewelina Nowakowska. Kreujemy unikalne kompozycje kwiatowe na każdą okazję, dostarczając piękno na terenie Piotrkowa Trybunalskiego i całego województwa łódzkiego.
+            </p>
+            <div class="hero-actions">
+                <a href="tel:605435908" class="btn-primary">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    Zadzwoń teraz
+                </a>
+                <a href="#uslugi" class="btn-secondary">Poznaj ofertę</a>
+            </div>
+        </div>
+
+        <div class="hero-visual fade-in-element">
+            <!-- Hand-drawn SVG botanical accent -->
+            <svg class="hero-svg-bg animate-sway" viewBox="0 0 100 100" fill="none" stroke="#687f6b" stroke-width="1.5">
+                <path d="M50 90 Q30 50 50 10 Q70 50 50 90 Z" fill="rgba(104, 127, 107, 0.05)"/>
+                <path d="M50 90 L50 10 M50 30 Q35 20 25 30 M50 50 Q65 40 75 50 M50 70 Q35 60 25 70" />
+            </svg>
+            
+            <div class="img-placeholder">
+                <!-- Floral Line Art SVG inside placeholder -->
+                <svg width="120" height="120" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.2" style="position: absolute; opacity: 0.12; stroke: var(--primary-burgundy);">
+                    <circle cx="50" cy="50" r="35"/>
+                    <path d="M50 15 C40 30, 40 40, 50 50 C60 40, 60 30, 50 15 Z"/>
+                    <path d="M50 85 C40 70, 40 60, 50 50 C60 60, 60 70, 50 85 Z"/>
+                    <path d="M15 50 C30 40, 40 40, 50 50 C40 60, 30 60, 15 50 Z"/>
+                    <path d="M85 50 C70 40, 60 40, 50 50 C60 60, 70 60, 85 50 Z"/>
+                </svg>
+                <div class="img-placeholder-inner">
+                    <div class="img-placeholder-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                    </div>
+                    <span class="img-placeholder-text">Miejsce na Twoje zdjęcie</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION DIVIDER -->
+    <div class="section-divider">
+        <svg width="40" height="20" viewBox="0 0 40 20" fill="currentColor">
+            <path d="M20 0 C25 8, 35 10, 40 10 C35 10, 25 12, 20 20 C15 12, 5 10, 0 10 C5 10, 15 8, 20 0 Z"/>
+        </svg>
+    </div>
+
+    <!-- SERVICES SECTION -->
+    <section class="services-section" id="uslugi">
+        <div class="section-header fade-in-element">
+            <span class="badge">CO TWORZYMY</span>
+            <h2>Aranżacje florystyczne z pasją i sercem</h2>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card fade-in-element">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                </div>
+                <h3>Bukiety Okolicznościowe</h3>
+                <p>Wyjątkowe bukiety na urodziny, imieniny, rocznice oraz podziękowania. Każda kompozycja jest tworzona ze świeżych, wyselekcjonowanych kwiatów.</p>
+            </div>
+
+            <div class="service-card fade-in-element">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                </div>
+                <h3>Florystyka Ślubna</h3>
+                <p>Kompleksowa oprawa kwiatowa ślubu: bukiety ślubne, butonierki, dekoracje stołów weselnych oraz kwiatowe aranżacje samochodów.</p>
+            </div>
+
+            <div class="service-card fade-in-element">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
+                </div>
+                <h3>Florystyka Żałobna</h3>
+                <p>Wieńce i wiązanki pogrzebowe realizowane z najwyższym szacunkiem i dbałością o estetykę. Dopasowane szarfy i eleganckie formy.</p>
+            </div>
+
+            <div class="service-card fade-in-element">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                </div>
+                <h3>Boxy Kwiatowe & Kosze</h3>
+                <p>Nowoczesne kompozycje w eleganckich pudełkach oraz obfite kosze kwiatowe – niezwykle trwałe i efektowne prezenty na każdą okazję.</p>
+            </div>
+
+            <div class="service-card fade-in-element">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <h3>Kompozycje Do Wnętrz</h3>
+                <p>Aranżacje roślinne i dekoracje kwiatowe dopasowane do stylistyki wnętrz prywatnych, biur, recepcji oraz przestrzeni komercyjnych.</p>
+            </div>
+
+            <div class="service-card fade-in-element">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <h3>Zamówienia Indywidualne</h3>
+                <p>Realizacja nietypowych pomysłów florystycznych. Słuchamy Twoich wizji i dobieramy unikalne gatunki kwiatów.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing-section" id="cennik">
+        <div class="pricing-container">
+            <div class="section-header fade-in-element">
+                <span class="badge">TRANSPARENTNE CENY</span>
+                <h2>Orientacyjny cennik usług</h2>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card fade-in-element">
+                    <div class="pricing-info">
+                        <h3>Bukiet okolicznościowy</h3>
+                        <p>Świeże kwiaty sezonowe w autorskiej kompozycji</p>
+                    </div>
+                    <div class="pricing-value">od 80 zł</div>
+                </div>
+
+                <div class="pricing-card fade-in-element">
+                    <div class="pricing-info">
+                        <h3>Box kwiatowy</h3>
+                        <p>Eleganckie pudełko wypełnione kwiatami</p>
+                    </div>
+                    <div class="pricing-value">od 120 zł</div>
+                </div>
+
+                <div class="pricing-card fade-in-element">
+                    <div class="pricing-info">
+                        <h3>Wiązanka pogrzebowa</h3>
+                        <p>Starannie ułożona kompozycja z szarfą</p>
+                    </div>
+                    <div class="pricing-value">od 150 zł</div>
+                </div>
+
+                <div class="pricing-card fade-in-element">
+                    <div class="pricing-info">
+                        <h3>Wieńca funeralny</h3>
+                        <p>Tradycyjny lub modern wieńca na podkładzie z zieleni</p>
+                    </div>
+                    <div class="pricing-value">od 250 zł</div>
+                </div>
+
+                <div class="pricing-card fade-in-element">
+                    <div class="pricing-info">
+                        <h3>Bukiet ślubny</h3>
+                        <p>Dedykowany bukiet dla Panny Młodej + butonierka</p>
+                    </div>
+                    <div class="pricing-value">od 280 zł</div>
+                </div>
+
+                <div class="pricing-card fade-in-element">
+                    <div class="pricing-info">
+                        <h3>Kompozycja stołowa</h3>
+                        <p>Stroiki i dekoracje na stół okolicznościowy</p>
+                    </div>
+                    <div class="pricing-value">od 90 zł</div>
+                </div>
+            </div>
+
+            <p class="pricing-footnote fade-in-element">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+        </div>
+    </section>
+
+    <!-- WHY US SECTION -->
+    <section class="why-us-section" id="dlaczego-my">
+        <div class="why-us-grid">
+            <div class="why-us-features fade-in-element">
+                <div>
+                    <span class="badge">NASZE ATUTY</span>
+                    <h2 class="font-serif" style="font-size: clamp(2rem, 3.5vw, 2.6rem); margin-top: 8px; margin-bottom: 24px;">Dlaczego warto wybrać Kwiaciaterię?</h2>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-num">1</div>
+                    <div class="feature-text">
+                        <h3>Świeże kwiaty najwyższej jakości</h3>
+                        <p>Dbamy o to, aby wszystkie rośliny użyte w naszych kompozycjach były świeże i pączkujące, co gwarantuje ich długą trwałość.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-num">2</div>
+                    <div class="feature-text">
+                        <h3>Autorskie projekty kompozycji</h3>
+                        <p>Każde zamówienie traktujemy jak małe dzieło sztuki. Dobieramy kolory, faktury i gatunki z ogromnym wyczuciem estetyki.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-num">3</div>
+                    <div class="feature-text">
+                        <h3>Zasięg w całym woj. łódzkim</h3>
+                        <p>Dostarczamy kompozycje florystyczne oraz realizujemy oprawę wydarzeń na terenie Piotrkowa Trybunalskiego i województwa łódzkiego.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-num">4</div>
+                    <div class="feature-text">
+                        <h3>Indywidualne podejście</h3>
+                        <p>Słuchamy Twoich potrzeb i pomagamy dobrać odpowiednią oprawę kwiatową, budując wyjątkową atmosferę każdego wydarzenia.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="why-us-gallery fade-in-element">
+                <div class="img-placeholder">
+                    <div class="img-placeholder-inner">
+                        <div class="img-placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                        </div>
+                        <span class="img-placeholder-text">Zdjęcie</span>
+                    </div>
+                </div>
+
+                <div class="img-placeholder">
+                    <div class="img-placeholder-inner">
+                        <div class="img-placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                        </div>
+                        <span class="img-placeholder-text">Zdjęcie</span>
+                    </div>
+                </div>
+
+                <div class="img-placeholder">
+                    <div class="img-placeholder-inner">
+                        <div class="img-placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                        </div>
+                        <span class="img-placeholder-text">Zdjęcie</span>
+                    </div>
+                </div>
+
+                <div class="img-placeholder">
+                    <div class="img-placeholder-inner">
+                        <div class="img-placeholder-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                        </div>
+                        <span class="img-placeholder-text">Zdjęcie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS SECTION -->
+    <section class="reviews-section" id="opinie">
+        <div class="reviews-container">
+            <div class="section-header fade-in-element">
+                <span class="badge">OPINIE KLIENTÓW</span>
+                <h2>Słowa uznania naszych klientów</h2>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 8px; font-style: italic;">Przykładowe opinie (wersja demonstracyjna)</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card fade-in-element">
+                    <div>
+                        <div class="review-quote-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg>
+                        </div>
+                        <p class="review-text">„Piękny bukiet przygotowany dokładnie według moich wskazówek. Kwiaty zachowały świeżość przez wyjątkowo długi czas. Bardzo miła i profesjonalna obsługa!”</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="review-avatar-placeholder">M</div>
+                        <div class="review-author-info">
+                            <strong>Marta K.</strong>
+                            <span>Piotrków Trybunalski</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card fade-in-element">
+                    <div>
+                        <div class="review-quote-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg>
+                        </div>
+                        <p class="review-text">„Zamawiałem oprawę florystyczną na uroczystość rodzinną. Wszyscy goście byli zachwyceni kompozycjami stołowymi. Serdecznie polecam Pracownię!”</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="review-avatar-placeholder">P</div>
+                        <div class="review-author-info">
+                            <strong>Piotr W.</strong>
+                            <span>woj. łódzkie</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card fade-in-element">
+                    <div>
+                        <div class="review-quote-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg>
+                        </div>
+                        <p class="review-text">„Cudowne podejście do klienta i dbałość o każdy detal. Bukiet ślubny przeszedł moje najśmielsze oczekiwania. Pani Ewelina ma ogromny talent!”</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="review-avatar-placeholder">K</div>
+                        <div class="review-author-info">
+                            <strong>Karolina M.</strong>
+                            <span>Piotrków Trybunalski</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="kontakt">
+        <div class="section-header fade-in-element">
+            <span class="badge">SKONTAKTUJ SIĘ Z NAMI</span>
+            <h2>Zapraszamy do kontaktu</h2>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info-card fade-in-element">
+                <h3>Kwiaciateria</h3>
+                <p style="color: var(--text-muted); margin-bottom: 24px;">Pracownia Florystyczna Ewelina Nowakowska</p>
+
+                <div class="contact-details">
+                    <div class="contact-detail-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        </div>
+                        <div class="contact-detail-text">
+                            <span>Telefon</span>
+                            <a href="tel:605435908">605 435 908</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        </div>
+                        <div class="contact-detail-text">
+                            <span>E-mail</span>
+                            <a href="mailto:ewenowa6@wp.pl">ewenowa6@wp.pl</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        </div>
+                        <div class="contact-detail-text">
+                            <span>Adres</span>
+                            <p>ul. Kostromska 27/139<br>97-300 Piotrków Trybunalski</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <div class="contact-detail-text">
+                            <span>Obszar działania</span>
+                            <p>Piotrków Trybunalski oraz całe województwo łódzkie</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="tel:605435908" class="btn-primary" style="width: 100%;">
+                    Zadzwoń do pracowni
+                </a>
+            </div>
+
+            <div class="map-wrapper fade-in-element">
+                <iframe 
+                    src="https://www.google.com/maps?q=ul.%20Kostromska%2027%2F139%2C%2097-300%20Piotrk%C3%B3w%20Trybunalski%2C%20Piotrk%C3%B3w%20Trybunalski&output=embed" 
+                    loading="lazy" 
+                    allowfullscreen="" 
+                    title="Lokalizacja Kwiaciateria Pracownia Florystyczna">
+                </iframe>
+                <div class="map-action">
+                    <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Kostromska%2027%2F139%2C%2097-300%20Piotrk%C3%B3w%20Trybunalski%2C%20Piotrk%C3%B3w%20Trybunalski" 
+                       target="_blank" 
+                       rel="noopener" 
+                       class="btn-secondary" 
+                       style="font-size: 0.9rem; padding: 10px 20px;">
+                        Otwórz w Mapach Google
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="brand-title">Kwiaciateria</span>
+                    <p>Pracownia Florystyczna Ewelina Nowakowska. Tworzymy z sercem wyjątkowe kompozycje kwiatowe w Piotrkowie Trybunalskim i okolicach.</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-nav-col">
+                        <h4>Nawigacja</h4>
+                        <ul>
+                            <li><a href="#uslugi">Usługi</a></li>
+                            <li><a href="#cennik">Cennik</a></li>
+                            <li><a href="#dlaczego-my">Dlaczego my</a></li>
+                            <li><a href="#opinie">Opinie</a></li>
+                            <li><a href="#kontakt">Kontakt</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-nav-col">
+                        <h4>Kontakt</h4>
+                        <ul>
+                            <li><a href="tel:605435908">Tel: 605 435 908</a></li>
+                            <li><a href="mailto:ewenowa6@wp.pl">E-mail: ewenowa6@wp.pl</a></li>
+                            <li><span>ul. Kostromska 27/139</span></li>
+                            <li><span>97-300 Piotrków Trybunalski</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; Kwiaciateria Pracownia Florystyczna Ewelina Nowakowska. Wszelkie prawa zastrzeżone.</p>
+                <p>Województwo łódzkie &bull; Piotrków Trybunalski</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE STICKY CALL BAR -->
+    <div class="mobile-sticky-bar">
+        <a href="tel:605435908">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            Zadzwoń: 605 435 908
+        </a>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Close menu when clicking link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Scroll Intersection Observer for fade-in effect
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-element').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
