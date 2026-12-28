@@ -1,0 +1,1594 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magma Magdalena Telicki – Salon Fryzjerstwa Damskiego | Lublin</title>
+  <meta name="description" content="Profesjonalne fryzjerstwo damskie, autorskie strzyżenie oraz precyzyjna koloryzacja włosów w Lublinie. Zarezerwuj wizytę w salonie Magma Magdalena Telicki.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg-cream: #FAF7F2;
+      --bg-card: #FFFFFF;
+      --bg-dark: #161311;
+      --bg-dark-card: #201B18;
+      --text-main: #231F1D;
+      --text-muted: #6E6762;
+      --text-light: #ECE5DE;
+      --text-light-muted: #A89F97;
+      --copper: #C2764E;
+      --copper-hover: #AA5F37;
+      --copper-soft: rgba(194, 118, 78, 0.12);
+      --copper-gold-grad: linear-gradient(135deg, #CF845C 0%, #E2A784 50%, #B86B44 100%);
+      --border-soft: rgba(35, 31, 29, 0.08);
+      --border-dark: rgba(255, 255, 255, 0.08);
+      --shadow-sm: 0 4px 16px rgba(22, 19, 17, 0.04);
+      --shadow-md: 0 12px 32px rgba(22, 19, 17, 0.08);
+      --shadow-lg: 0 20px 48px rgba(22, 19, 17, 0.12);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-full: 9999px;
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    /* TYPOGRAPHY UTILITIES */
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--copper);
+      margin-bottom: 14px;
+    }
+
+    .section-eyebrow::after {
+      content: "";
+      width: 32px;
+      height: 1.5px;
+      background: var(--copper);
+      display: inline-block;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text-main);
+      margin-bottom: 18px;
+      letter-spacing: -0.01em;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* HEADER & NAVIGATION */
+    .header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 247, 242, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-soft);
+      transition: box-shadow 0.3s ease;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      position: relative;
+    }
+
+    .brand-logo {
+      display: flex;
+      flex-direction: column;
+      z-index: 110;
+    }
+
+    .brand-logo .logo-main {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--text-main);
+      line-height: 1.05;
+      text-transform: uppercase;
+    }
+
+    .brand-logo .logo-sub {
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      color: var(--copper);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-main);
+      position: relative;
+      padding: 6px 0;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--copper);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--copper);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .header-cta-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      z-index: 110;
+    }
+
+    .btn-nav-call {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--copper-gold-grad);
+      color: #FFFFFF;
+      padding: 10px 20px;
+      border-radius: var(--radius-full);
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 4px 14px rgba(194, 118, 78, 0.3);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .btn-nav-call:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(194, 118, 78, 0.4);
+      color: #FFFFFF;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      width: 42px;
+      height: 42px;
+      padding: 8px;
+      cursor: pointer;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      z-index: 120;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background-color: var(--text-main);
+      border-radius: 2px;
+      transition: all 0.3s ease;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 32px;
+      border-radius: var(--radius-full);
+      font-weight: 600;
+      font-size: 0.96rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-align: center;
+      border: 1.5px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--copper-gold-grad);
+      color: #FFFFFF;
+      box-shadow: 0 8px 24px rgba(194, 118, 78, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2.5px);
+      box-shadow: 0 12px 30px rgba(194, 118, 78, 0.48);
+      color: #FFFFFF;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border-color: rgba(35, 31, 29, 0.2);
+      color: var(--text-main);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--copper);
+      color: var(--copper);
+      background: var(--copper-soft);
+      transform: translateY(-2.5px);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      padding-top: 10px;
+      padding-bottom: 40px;
+    }
+
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      background: #FFFFFF;
+      border: 1px solid rgba(194, 118, 78, 0.25);
+      border-radius: var(--radius-full);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--copper);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+      line-height: 1.08;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 22px;
+      letter-spacing: -0.015em;
+    }
+
+    .hero-title .accent-word {
+      font-style: italic;
+      color: var(--copper);
+      background: var(--copper-gold-grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+      padding-right: 6px;
+    }
+
+    .hero-desc {
+      font-size: 1.12rem;
+      line-height: 1.7;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 530px;
+    }
+
+    .hero-cta-buttons {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* PLACEHOLDER CARDS (NO EXTERNAL IMAGES) */
+    .media-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: linear-gradient(145deg, #F3ECE5 0%, #E8DCD1 100%);
+      border: 1px solid rgba(194, 118, 78, 0.22);
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 24px;
+      text-align: center;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .media-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 56px rgba(194, 118, 78, 0.18);
+    }
+
+    .hero-media-wrapper {
+      position: relative;
+      width: 100%;
+    }
+
+    .hero-media-wrapper::before {
+      content: "";
+      position: absolute;
+      top: -16px;
+      right: -16px;
+      width: 100%;
+      height: 100%;
+      border-radius: var(--radius-lg);
+      border: 1.5px dashed rgba(194, 118, 78, 0.35);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .hero-media-card {
+      position: relative;
+      z-index: 2;
+      aspect-ratio: 3 / 4;
+      width: 100%;
+      background: radial-gradient(circle at 75% 25%, #FFF8F2 0%, #EFE5DB 60%, #E3D3C3 100%);
+    }
+
+    .placeholder-badge {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      padding: 24px 30px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(194, 118, 78, 0.25);
+      backdrop-filter: blur(8px);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      max-width: 270px;
+    }
+
+    .placeholder-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--copper-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--copper);
+    }
+
+    .placeholder-text {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+
+    .placeholder-subtext {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--copper);
+      font-weight: 600;
+    }
+
+    .hero-floating-tag {
+      position: absolute;
+      bottom: 24px;
+      left: -20px;
+      z-index: 3;
+      background: var(--bg-dark);
+      color: #FFFFFF;
+      padding: 14px 22px;
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 14px 32px rgba(0,0,0,0.22);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .floating-dot {
+      width: 10px;
+      height: 10px;
+      background: #4ADE80;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #4ADE80;
+    }
+
+    /* SECTION BASE */
+    section {
+      padding: 96px 24px;
+      position: relative;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    /* SERVICES SECTION */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 38px 30px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+      transition: all 0.35s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--copper-gold-grad);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(194, 118, 78, 0.3);
+    }
+
+    .service-card:hover::before {
+      opacity: 1;
+    }
+
+    .service-icon-wrap {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      background: var(--copper-soft);
+      color: var(--copper);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover .service-icon-wrap {
+      transform: scale(1.08) rotate(4deg);
+      background: var(--copper-gold-grad);
+      color: #FFFFFF;
+    }
+
+    .service-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--text-main);
+    }
+
+    .service-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* PRICING SECTION */
+    .pricing-section {
+      background: linear-gradient(180deg, #F5EFEB 0%, #FAF7F2 100%);
+    }
+
+    .pricing-container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 44px 48px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-md);
+    }
+
+    .pricing-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .pricing-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 18px;
+      border-bottom: 1px dashed rgba(35, 31, 29, 0.12);
+      transition: transform 0.2s ease;
+    }
+
+    .pricing-item:hover {
+      transform: translateX(4px);
+    }
+
+    .pricing-info {
+      flex: 1;
+    }
+
+    .pricing-name {
+      font-family: var(--font-display);
+      font-size: 1.22rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .pricing-detail {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .pricing-tag {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--copper);
+      white-space: nowrap;
+    }
+
+    .pricing-note {
+      margin-top: 32px;
+      padding-top: 20px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    /* WHY US SECTION */
+    .why-section {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .why-section .section-title {
+      color: #FFFFFF;
+    }
+
+    .why-section .section-subtitle {
+      color: var(--text-light-muted);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .why-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .why-card {
+      background: var(--bg-dark-card);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      display: flex;
+      gap: 20px;
+      transition: all 0.3s ease;
+    }
+
+    .why-card:hover {
+      border-color: rgba(194, 118, 78, 0.45);
+      transform: translateX(6px);
+      background: rgba(40, 36, 34, 0.8);
+    }
+
+    .why-num {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--copper);
+      line-height: 1;
+    }
+
+    .why-content h4 {
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      margin-bottom: 6px;
+      color: #FFFFFF;
+    }
+
+    .why-content p {
+      font-size: 0.92rem;
+      color: var(--text-light-muted);
+      line-height: 1.55;
+    }
+
+    .why-media-card {
+      aspect-ratio: 4 / 3;
+      width: 100%;
+      background: radial-gradient(circle at 50% 50%, #2A2420 0%, #1A1614 100%);
+      border: 1px solid rgba(194, 118, 78, 0.28);
+    }
+
+    .why-media-card .placeholder-badge {
+      background: rgba(26, 22, 20, 0.9);
+      border: 1px solid rgba(194, 118, 78, 0.3);
+    }
+
+    .why-media-card .placeholder-text {
+      color: #FFFFFF;
+    }
+
+    /* GALLERY PLACEHOLDERS */
+    .gallery-preview {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 50px;
+    }
+
+    .gallery-item {
+      aspect-ratio: 1 / 1;
+      padding: 20px;
+    }
+
+    /* TESTIMONIALS SECTION */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    .testimonial-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 36px 30px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .quote-icon {
+      color: var(--copper);
+      opacity: 0.3;
+      width: 32px;
+      height: 32px;
+      margin-bottom: 16px;
+    }
+
+    .testimonial-text {
+      font-size: 0.98rem;
+      line-height: 1.65;
+      color: var(--text-main);
+      font-style: italic;
+      margin-bottom: 24px;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(35, 31, 29, 0.06);
+    }
+
+    .author-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--copper-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--copper);
+      font-size: 0.95rem;
+    }
+
+    .author-name {
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--text-main);
+    }
+
+    .author-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .demo-badge-wrap {
+      text-align: center;
+      margin-top: 36px;
+    }
+
+    .demo-badge {
+      display: inline-block;
+      padding: 6px 14px;
+      background: rgba(35, 31, 29, 0.05);
+      border-radius: var(--radius-full);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+    }
+
+    /* CONTACT SECTION */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: stretch;
+    }
+
+    .contact-info-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 44px 38px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+      margin: 32px 0;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--copper-soft);
+      color: var(--copper);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-row-content h4 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--copper);
+      margin-bottom: 4px;
+    }
+
+    .contact-row-content p,
+    .contact-row-content a {
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .contact-row-content a:hover {
+      color: var(--copper);
+    }
+
+    .contact-map-wrapper {
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 380px;
+      border: 0;
+      flex-grow: 1;
+    }
+
+    .map-action-bar {
+      padding: 18px 24px;
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      justify-content: center;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--bg-dark);
+      color: var(--text-light-muted);
+      padding: 56px 24px 32px;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border-dark);
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-logo .logo-main {
+      color: #FFFFFF;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--text-light-muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--copper);
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 28px auto 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.84rem;
+    }
+
+    /* MOBILE FLOATING CTA */
+    .mobile-call-bar {
+      display: none;
+      position: fixed;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      z-index: 999;
+      background: var(--copper-gold-grad);
+      color: #FFFFFF;
+      border-radius: var(--radius-full);
+      padding: 14px 22px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 1rem;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 10px 28px rgba(194, 118, 78, 0.45);
+    }
+
+    /* SVG DECORATIVE WAVES */
+    .curve-divider {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+      transform: translateY(98%);
+      z-index: 10;
+      pointer-events: none;
+    }
+
+    .curve-divider svg {
+      position: relative;
+      display: block;
+      width: calc(100% + 1.3px);
+      height: 48px;
+    }
+
+    /* RESPONSIVENESS */
+    @media (max-width: 992px) {
+      .why-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .gallery-preview {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding-bottom: 74px; /* clearance for sticky mobile call bar */
+      }
+
+      .mobile-call-bar {
+        display: flex;
+      }
+
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 40px 20px;
+        text-align: left;
+      }
+
+      .hero-floating-tag {
+        position: static;
+        margin-top: 16px;
+      }
+
+      .hero-media-wrapper::before {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+
+      .btn-nav-call .full-text {
+        display: none;
+      }
+
+      .btn-nav-call {
+        padding: 8px 14px;
+        font-size: 0.8rem;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #FAF7F2;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 24px;
+        gap: 18px;
+        border-bottom: 1px solid var(--border-soft);
+        box-shadow: var(--shadow-md);
+        display: none;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links a {
+        font-size: 1.05rem;
+        width: 100%;
+      }
+
+      .pricing-container {
+        padding: 28px 20px;
+      }
+
+      .pricing-item {
+        flex-direction: column;
+        gap: 6px;
+        align-items: flex-start;
+      }
+
+      section {
+        padding: 64px 18px;
+      }
+
+      .hero-cta-buttons {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-cta-buttons .btn {
+        width: 100%;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header-wrapper">
+    <header>
+      <a href="#" class="brand-logo" aria-label="Magma Magdalena Telicki">
+        <span class="logo-main">Magma</span>
+        <span class="logo-sub">Magdalena Telicki</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="primary-menu">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta-group">
+        <a href="tel:537127971" class="btn-nav-call" aria-label="Zadzwoń do nas">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="full-text">537 127 971</span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle-btn" aria-label="Otwórz menu mobilne">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          Salon Fryzjerstwa • Lublin
+        </div>
+
+        <h1 class="hero-title">
+          Wydobądź naturalne <span class="accent-word">piękno</span> swoich włosów
+        </h1>
+
+        <p class="hero-desc">
+          Kameralne studio fryzjerstwa damskiego Magdaleny Telicki w Lublinie. Specjalizujemy się w nowoczesnych technikach strzyżenia oraz indywidualnie dopasowanej, luksusowej koloryzacji.
+        </p>
+
+        <div class="hero-cta-buttons">
+          <a href="tel:537127971" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-secondary">
+            Poznaj ofertę
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-media-wrapper">
+        <div class="media-card hero-media-card">
+          <!-- Motyw wektorowy: fryzjerski line-art loków i nożyczek -->
+          <svg width="110" height="110" viewBox="0 0 100 100" fill="none" style="opacity: 0.18; position: absolute; top: 18px; right: 18px;" stroke="#C2764E" stroke-width="1.8">
+            <path d="M20 70 C 35 40, 65 90, 80 50 C 90 30, 70 10, 50 25 C 30 40, 60 70, 75 75" />
+            <path d="M10 50 Q 50 10 90 50 T 10 70" stroke-dasharray="3 3"/>
+          </svg>
+
+          <div class="placeholder-badge">
+            <div class="placeholder-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <div class="placeholder-text">Salon Magma</div>
+            <span class="placeholder-subtext">Miejsce na Twoje zdjęcie</span>
+          </div>
+        </div>
+
+        <div class="hero-floating-tag">
+          <span class="floating-dot"></span>
+          <div>
+            <div style="font-size: 0.85rem; font-weight: 600;">Rezerwacje telefoniczne</div>
+            <div style="font-size: 0.72rem; color: #A89F97;">Szybki kontakt w Lublinie</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USŁUGI -->
+  <section id="uslugi">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Nasza specjalizacja</span>
+        <h2 class="section-title">Usługi fryzjerstwa damskiego</h2>
+        <p class="section-subtitle">Każdą usługę rozpoczynamy od uważnej konsultacji kondycji włosów, typu urody i Twoich oczekiwań.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <!-- Nożyczki line-art -->
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="6" cy="6" r="3"></circle>
+              <circle cx="6" cy="18" r="3"></circle>
+              <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+              <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+              <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+            </svg>
+          </div>
+          <h3 class="service-title">Strzyżenie damskie</h3>
+          <p class="service-desc">Precyzyjne cięcia dopasowane do kształtu twarzy, struktury włosa i codziennego stylu życia. Od klasycznych bobów po geometryczne i warstwowe formy.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <!-- Pędzel/kolor line-art -->
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m14 12-8.5 8.5a2.12 2.12 0 1 1-3-3L11 9"></path>
+              <path d="M12 8l4-4a2.83 2.83 0 0 1 4 4l-4 4"></path>
+              <path d="m11 13 4 4"></path>
+            </svg>
+          </div>
+          <h3 class="service-title">Koloryzacja włosów</h3>
+          <p class="service-desc">Zaawansowane techniki koloryzacji jednolitej, ton w ton oraz wielowymiarowej. Głęboki połysk, trwałość odcienia i maksymalne poszanowanie włókna włosa.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <!-- Grzebień line-art -->
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 5h18v6H3z"/>
+              <path d="M6 11v6"/>
+              <path d="M10 11v6"/>
+              <path d="M14 11v6"/>
+              <path d="M18 11v6"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Stylizacja & Modelowanie</h3>
+          <p class="service-desc">Profesjonalna stylizacja na co dzień i na wielkie wyjścia. Nadawanie objętości, gładkości lub miękkich, naturalnie falujących pasm.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <!-- Pielęgnacja / kropelka blasku -->
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Pielęgnacja & Regeneracja</h3>
+          <p class="service-desc">Zabiegi odbudowujące i nawilżające dla włosów zmęczonych zabiegami chemicznymi. Przywracanie elastyczności i jedwabistej miękkości.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CENNIK -->
+  <section id="cennik" class="pricing-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Przejrzyste zasady</span>
+        <h2 class="section-title">Cennik usług</h2>
+        <p class="section-subtitle">Wybierz usługę dostosowaną do Twoich potrzeb.</p>
+      </div>
+
+      <div class="pricing-container">
+        <div class="pricing-list">
+          <div class="pricing-item">
+            <div class="pricing-info">
+              <div class="pricing-name">Strzyżenie damskie z modelowaniem</div>
+              <div class="pricing-detail">Konsultacja, mycie z masażem głowy, precyzyjne cięcie oraz stylizacja</div>
+            </div>
+            <div class="pricing-tag">od 90 zł</div>
+          </div>
+
+          <div class="pricing-item">
+            <div class="pricing-info">
+              <div class="pricing-name">Koloryzacja jednolita</div>
+              <div class="pricing-detail">Farbowanie całościowe z pielęgnacją chroniącą strukturę włosa</div>
+            </div>
+            <div class="pricing-tag">od 180 zł</div>
+          </div>
+
+          <div class="pricing-item">
+            <div class="pricing-info">
+              <div class="pricing-name">Koloryzacja ze strzyżeniem</div>
+              <div class="pricing-detail">Kompletna metamorfoza: dobrany kolor, autorskie cięcie oraz finalna stylizacja</div>
+            </div>
+            <div class="pricing-tag">od 240 zł</div>
+          </div>
+
+          <div class="pricing-item">
+            <div class="pricing-info">
+              <div class="pricing-name">Refleksy / Tonowanie włosów</div>
+              <div class="pricing-detail">Subtelne rozświetlenie pasm lub neutralizacja i odświeżenie odcienia</div>
+            </div>
+            <div class="pricing-tag">od 160 zł</div>
+          </div>
+
+          <div class="pricing-item">
+            <div class="pricing-info">
+              <div class="pricing-name">Zabieg intensywnie regenerujący</div>
+              <div class="pricing-detail">Głęboka rekonstrukcja zniszczonych pasm połączona z modelowaniem</div>
+            </div>
+            <div class="pricing-tag">od 110 zł</div>
+          </div>
+        </div>
+
+        <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DLACZEGO MY -->
+  <section id="dlaczego-my" class="why-section">
+    <div class="container">
+      <div class="why-grid">
+        <div>
+          <span class="section-eyebrow" style="color: #E2A784;">Twój salon w Lublinie</span>
+          <h2 class="section-title">Dlaczego warto wybrać Magmę?</h2>
+          <p class="section-subtitle" style="margin-bottom: 36px; margin-left: 0;">Kameralna atmosfera i rzetelne rzemiosło fryzjerskie, w którym najważniejsza jest kondycja Twoich włosów.</p>
+
+          <div class="why-cards">
+            <div class="why-card">
+              <div class="why-num">01</div>
+              <div class="why-content">
+                <h4>Indywidualne podejście</h4>
+                <p>Nie pracujemy schematycznie. Każde cięcie i odcień dobieramy do Twojej urody oraz codziennych nawyków pielęgnacyjnych.</p>
+              </div>
+            </div>
+
+            <div class="why-card">
+              <div class="why-num">02</div>
+              <div class="why-content">
+                <h4>Skupienie na fryzjerstwie damskim</h4>
+                <p>Koncentrujemy się na kobiecych potrzebach: od odważnych zmian po delikatne, naturalne rozświetlenia i regularne podcinanie.</p>
+              </div>
+            </div>
+
+            <div class="why-card">
+              <div class="why-num">03</div>
+              <div class="why-content">
+                <h4>Spokojna, kameralna przestrzeń</h4>
+                <p>Czas wizyty to chwila wytchnienia. Dbamy o komfort, punktualność i przyjazną relację przy każdej wizycie.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="media-card why-media-card">
+            <!-- Organiczny motyw line-art -->
+            <svg width="90" height="90" viewBox="0 0 100 100" fill="none" style="opacity: 0.15; position: absolute;" stroke="#C2764E" stroke-width="1.8">
+              <circle cx="50" cy="50" r="40" stroke-dasharray="4 4"/>
+              <path d="M30 30 Q 50 70 70 30"/>
+            </svg>
+            <div class="placeholder-badge">
+              <div class="placeholder-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                  <circle cx="12" cy="13" r="4"/>
+                </svg>
+              </div>
+              <div class="placeholder-text">Wnętrze Salonu</div>
+              <span class="placeholder-subtext">Miejsce na Twoje zdjęcie</span>
+            </div>
+          </div>
+
+          <div class="gallery-preview">
+            <div class="media-card gallery-item">
+              <div class="placeholder-badge" style="padding: 12px 16px;">
+                <div class="placeholder-text" style="font-size: 0.85rem;">Strzyżenie</div>
+                <span class="placeholder-subtext" style="font-size: 0.65rem;">Miejsce na zdjęcie</span>
+              </div>
+            </div>
+            <div class="media-card gallery-item">
+              <div class="placeholder-badge" style="padding: 12px 16px;">
+                <div class="placeholder-text" style="font-size: 0.85rem;">Koloryzacja</div>
+                <span class="placeholder-subtext" style="font-size: 0.65rem;">Miejsce na zdjęcie</span>
+              </div>
+            </div>
+            <div class="media-card gallery-item">
+              <div class="placeholder-badge" style="padding: 12px 16px;">
+                <div class="placeholder-text" style="font-size: 0.85rem;">Stylizacja</div>
+                <span class="placeholder-subtext" style="font-size: 0.65rem;">Miejsce na zdjęcie</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIE -->
+  <section id="opinie">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Głos klientek</span>
+        <h2 class="section-title">Co mówią o wizytach</h2>
+        <p class="section-subtitle">Dbamy o to, aby każda klientka opuszczała salon z uśmiechem i piękną fryzurą.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-8.983z"/>
+          </svg>
+          <p class="testimonial-text">Pani Magdalena dokładnie wysłuchała moich oczekiwań. Kolor wyszedł idealnie naturalny, a włosy po strzyżeniu układają się same po umyciu.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AK</div>
+            <div>
+              <div class="author-name">Anna K.</div>
+              <div class="author-sub">Lublin • Koloryzacja i cięcie</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-8.983z"/>
+          </svg>
+          <p class="testimonial-text">Świetne podejście do trudnych włosów. Strzyżenie damskie wykonane bardzo starannie, w spokojnej i miłej atmosferze.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MW</div>
+            <div>
+              <div class="author-name">Monika W.</div>
+              <div class="author-sub">Lublin • Strzyżenie damskie</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-8.983z"/>
+          </svg>
+          <p class="testimonial-text">Profesjonalizm i ciepłe podejście. Włosy po zabiegu odzyskały blask, a kolor wygląda świeżo nawet po wielu tygodniach.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">KP</div>
+            <div>
+              <div class="author-name">Katarzyna P.</div>
+              <div class="author-sub">Lublin • Pielęgnacja & kolor</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-badge-wrap">
+        <span class="demo-badge">Przykładowe opinie (wersja demonstracyjna)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section id="kontakt" style="background: linear-gradient(180deg, #FAF7F2 0%, #F3ECE5 100%);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Zapraszamy</span>
+        <h2 class="section-title">Skontaktuj się i umów wizytę</h2>
+        <p class="section-subtitle">Chętnie odpowiemy na pytania i dobierzemy dogodny termin spotkania.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <div>
+            <span class="section-eyebrow" style="margin-bottom: 8px;">Dane kontaktowe</span>
+            <h3 style="font-family: var(--font-display); font-size: 1.8rem; margin-bottom: 8px;">Magma Magdalena Telicki</h3>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">Salon fryzjerstwa damskiego w Lublinie</p>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div class="contact-row-content">
+                  <h4>Telefon</h4>
+                  <p><a href="tel:537127971">537 127 971</a></p>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </div>
+                <div class="contact-row-content">
+                  <h4>E-mail</h4>
+                  <p><a href="mailto:magdalenatelicki@gmail.com">magdalenatelicki@gmail.com</a></p>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div class="contact-row-content">
+                  <h4>Lokalizacja</h4>
+                  <p>Lublin (wpis CEIDG), Lublin</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="tel:537127971" class="btn btn-primary" style="width: 100%;">
+            Zadzwoń i umów wizytę
+          </a>
+        </div>
+
+        <div class="contact-map-wrapper">
+          <iframe 
+            class="map-frame"
+            src="https://www.google.com/maps?q=Lublin%20(wpis%20CEIDG)%2C%20Lublin&output=embed" 
+            loading="lazy" 
+            allowfullscreen 
+            title="Lokalizacja salonu Magma w Lublinie">
+          </iframe>
+          <div class="map-action-bar">
+            <a 
+              href="https://www.google.com/maps/search/?api=1&query=Lublin%20(wpis%20CEIDG)%2C%20Lublin" 
+              target="_blank" 
+              rel="noopener" 
+              class="btn btn-secondary" 
+              style="font-size: 0.88rem; padding: 10px 22px;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/>
+                <line x1="9" y1="3" x2="9" y2="18"/>
+                <line x1="15" y1="6" x2="15" y2="21"/>
+              </svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STOPKA -->
+  <footer>
+    <div class="footer-top">
+      <div class="brand-logo footer-logo">
+        <span class="logo-main">Magma</span>
+        <span class="logo-sub">Magdalena Telicki</span>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#uslugi">Usługi</a></li>
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+        <li><a href="#opinie">Opinie</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; <span id="current-year"></span> Magma Magdalena Telicki. Wszelkie prawa zastrzeżone.</div>
+      <div>Fryzjerstwo damskie • Lublin</div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY CALL BAR -->
+  <a href="tel:537127971" class="mobile-call-bar" aria-label="Zadzwoń do salonu">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </svg>
+    Zadzwoń: 537 127 971
+  </a>
+
+  <script>
+    // Rok w stopce
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Menu mobilne toggle
+    const toggleBtn = document.getElementById('menu-toggle-btn');
+    const menuLinks = document.getElementById('primary-menu');
+
+    toggleBtn.addEventListener('click', () => {
+      menuLinks.classList.toggle('active');
+    });
+
+    // Zamknięcie menu po kliknięciu linku
+    document.querySelectorAll('#primary-menu a').forEach(link => {
+      link.addEventListener('click', () => {
+        menuLinks.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
