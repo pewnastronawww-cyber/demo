@@ -1,0 +1,1651 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Przewóz Osób i Towarów Andrzej Rypina | Biała Podlaska</title>
+  <meta name="description" content="Niezawodny przewóz osób i transport towarów w Białej Podlaskiej oraz okolicach. Andrzej Rypina – rzetelne usługi transportowe i taksówkowe. Zadzwoń i zamów kurs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    :root {
+      --bg-main: #FAFAF8;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F1F4F7;
+      --text-main: #0F172A;
+      --text-muted: #526071;
+      --primary-navy: #0F2038;
+      --primary-navy-light: #1A3152;
+      --accent: #C27D38;
+      --accent-hover: #A86524;
+      --accent-subtle: #FDF7F0;
+      --border-color: #E2E8F0;
+      --border-accent: rgba(194, 125, 56, 0.25);
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      --shadow-sm: 0 4px 12px rgba(15, 32, 56, 0.05);
+      --shadow-md: 0 12px 32px rgba(15, 32, 56, 0.08);
+      --shadow-lg: 0 20px 45px rgba(15, 32, 56, 0.12);
+      --radius-sm: 10px;
+      --radius-md: 18px;
+      --radius-lg: 28px;
+      --radius-full: 9999px;
+    }
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+    }
+    body {
+      font-family: var(--font-body);
+      line-height: 1.6;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* TYPOGRAPHY */
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      color: var(--primary-navy);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.25s ease, background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    p {
+      color: var(--text-muted);
+    }
+
+    /* HEADER & NAV */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      width: 100%;
+    }
+    .header-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      width: 100%;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-navy-light) 100%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      border: 1px solid rgba(194, 125, 56, 0.4);
+      box-shadow: 0 4px 10px rgba(15, 32, 56, 0.15);
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+    }
+    .brand-subtitle {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      gap: 28px;
+    }
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--primary-navy);
+      position: relative;
+      padding: 6px 0;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background-color: var(--accent);
+      transition: width 0.3s ease;
+    }
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn-phone-header {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--primary-navy);
+      color: #FFFFFF;
+      padding: 10px 20px;
+      border-radius: var(--radius-full);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-phone-header:hover {
+      background-color: var(--accent);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(194, 125, 56, 0.3);
+    }
+    .hamburger {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-color);
+      padding: 9px;
+      border-radius: 8px;
+      cursor: pointer;
+      color: var(--primary-navy);
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: var(--radius-full);
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(194, 125, 56, 0.32);
+      border: 1px solid transparent;
+    }
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(194, 125, 56, 0.4);
+    }
+    .btn-secondary {
+      background-color: #FFFFFF;
+      color: var(--primary-navy);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-secondary:hover {
+      border-color: var(--primary-navy);
+      background-color: #FAFAF8;
+      transform: translateY(-2px);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(circle at 10% 20%, rgba(194, 125, 56, 0.06) 0%, transparent 40%),
+                  radial-gradient(circle at 90% 80%, rgba(15, 32, 56, 0.04) 0%, transparent 45%);
+    }
+    .hero-container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px;
+      width: 100%;
+    }
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--accent-subtle);
+      border: 1px solid var(--border-accent);
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 22px;
+    }
+    .hero-badge span {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--accent);
+    }
+    .hero-title {
+      font-size: clamp(2.6rem, 5.5vw, 4.4rem);
+      font-weight: 700;
+      color: var(--primary-navy);
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+    .hero-title em {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .hero-description {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      max-width: 540px;
+    }
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      width: 100%;
+    }
+    .hero-highlights {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-color);
+      width: 100%;
+    }
+    .hero-highlight-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--primary-navy);
+    }
+    .hero-highlight-item svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* PLACEHOLDER CARD (NO EXTERNAL IMAGES) */
+    .image-placeholder {
+      width: 100%;
+      position: relative;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, #FFFFFF 0%, #F5F7FA 100%);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+      cursor: default;
+    }
+    .image-placeholder:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 24px 50px rgba(15, 32, 56, 0.14);
+      border-color: var(--border-accent);
+    }
+    .image-placeholder.hero-aspect {
+      aspect-ratio: 3 / 3.8;
+      min-height: 440px;
+    }
+    .placeholder-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.45;
+      background-image: radial-gradient(var(--border-color) 1.5px, transparent 1.5px);
+      background-size: 18px 18px;
+    }
+    .placeholder-badge {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: rgba(15, 32, 56, 0.88);
+      color: #FFFFFF;
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      z-index: 2;
+    }
+    .placeholder-body {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .placeholder-icon-wrap {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      background: var(--accent-subtle);
+      border: 1px solid var(--border-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+    .placeholder-title {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+    }
+    .placeholder-sub {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      max-width: 220px;
+      line-height: 1.4;
+    }
+
+    /* SECTION BASICS */
+    section {
+      padding: 90px 24px;
+      position: relative;
+    }
+    .section-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 56px auto;
+    }
+    .section-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 12px;
+      position: relative;
+      padding: 0 10px;
+    }
+    .section-tag::before, .section-tag::after {
+      content: '—';
+      color: var(--accent);
+      opacity: 0.6;
+      margin: 0 6px;
+    }
+    .section-title {
+      font-size: clamp(2rem, 3.8vw, 2.9rem);
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+    }
+
+    /* SERVICES */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .service-card {
+      background: var(--bg-surface);
+      border-radius: var(--radius-md);
+      padding: 36px 30px;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-accent);
+    }
+    .service-icon-box {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      background-color: var(--accent-subtle);
+      border: 1px solid var(--border-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+    .service-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+    .service-card p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    .service-features {
+      list-style: none;
+      border-top: 1px solid var(--border-color);
+      padding-top: 18px;
+      margin-top: auto;
+    }
+    .service-features li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--primary-navy);
+      margin-bottom: 8px;
+    }
+    .service-features li svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* PRICING */
+    .pricing-section {
+      background-color: #FFFFFF;
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-bottom: 30px;
+    }
+    .pricing-card {
+      background: var(--bg-main);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 30px 24px;
+      text-align: center;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .pricing-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow-md);
+      background-color: #FFFFFF;
+    }
+    .pricing-badge {
+      display: inline-block;
+      align-self: center;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+      padding: 4px 10px;
+      background: var(--accent-subtle);
+      border-radius: var(--radius-full);
+    }
+    .pricing-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 12px;
+      min-height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .pricing-cost {
+      margin: 16px 0 12px;
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 4px;
+    }
+    .pricing-cost .prefix {
+      font-size: 1rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .pricing-cost .amount {
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+    }
+    .pricing-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .pricing-note {
+      text-align: center;
+      font-size: 0.95rem;
+      font-style: italic;
+      color: var(--text-muted);
+      margin-top: 10px;
+      background-color: var(--accent-subtle);
+      padding: 12px 24px;
+      border-radius: var(--radius-full);
+      display: inline-block;
+      margin-left: auto;
+      margin-right: auto;
+      border: 1px dashed var(--border-accent);
+    }
+    .pricing-note-wrap {
+      text-align: center;
+    }
+
+    /* WHY US */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .why-us-reasons {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .reason-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      background: #FFFFFF;
+      padding: 22px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      transition: border-color 0.25s, box-shadow 0.25s;
+    }
+    .reason-item:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+    .reason-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--primary-navy);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+    .reason-text h4 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+    .reason-text p {
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+    .gallery-preview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .gallery-preview-grid .image-placeholder {
+      aspect-ratio: 1 / 1;
+    }
+
+    /* TESTIMONIALS */
+    .testimonials-section {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+    .testimonials-demo-notice {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 30px;
+    }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .testimonial-card {
+      background: var(--bg-main);
+      border-radius: var(--radius-md);
+      padding: 32px 26px;
+      border: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .quote-icon {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      line-height: 1;
+      color: var(--accent);
+      opacity: 0.5;
+      margin-bottom: 8px;
+    }
+    .testimonial-card p {
+      font-size: 0.98rem;
+      font-style: italic;
+      line-height: 1.6;
+      color: var(--text-main);
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    .client-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-top: 1px solid var(--border-color);
+      padding-top: 16px;
+    }
+    .client-avatar-placeholder {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--accent-subtle);
+      border: 1px solid var(--border-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--accent);
+    }
+    .client-info h5 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      line-height: 1.2;
+    }
+    .client-info span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* CONTACT SECTION */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 40px;
+      align-items: stretch;
+    }
+    .contact-details {
+      background: #FFFFFF;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-sm);
+    }
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin: 28px 0;
+    }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .contact-item-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--accent-subtle);
+      border: 1px solid var(--border-accent);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .contact-item-text span {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+    .contact-item-text a, .contact-item-text p {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--primary-navy);
+    }
+    .contact-item-text a:hover {
+      color: var(--accent);
+    }
+    .map-wrapper {
+      background: #FFFFFF;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+    }
+    .map-frame-container {
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      position: relative;
+    }
+    .map-frame-container iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      border: 0;
+      display: block;
+    }
+    .map-actions {
+      padding: 16px 20px;
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+    .btn-maps-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--primary-navy);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 8px 16px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-color);
+      background: var(--bg-main);
+    }
+    .btn-maps-link:hover {
+      background: var(--accent-subtle);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background: var(--primary-navy);
+      color: #FFFFFF;
+      padding: 60px 24px 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .footer-brand h4 {
+      color: #FFFFFF;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+    .footer-brand p {
+      color: #94A3B8;
+      font-size: 0.92rem;
+      max-width: 320px;
+      line-height: 1.6;
+    }
+    .footer-nav h5, .footer-contact h5 {
+      color: #FFFFFF;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 18px;
+      font-family: var(--font-body);
+      font-weight: 700;
+    }
+    .footer-nav ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer-nav a {
+      color: #94A3B8;
+      font-size: 0.9rem;
+    }
+    .footer-nav a:hover {
+      color: #FFFFFF;
+      padding-left: 4px;
+    }
+    .footer-contact p, .footer-contact a {
+      color: #94A3B8;
+      font-size: 0.9rem;
+      display: block;
+      margin-bottom: 8px;
+    }
+    .footer-contact a:hover {
+      color: #FFFFFF;
+    }
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 24px auto 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #64748B;
+      font-size: 0.85rem;
+    }
+
+    /* STICKY MOBILE CALL BUTTON */
+    .mobile-sticky-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 12px 16px;
+      border-top: 1px solid var(--border-color);
+      z-index: 999;
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08);
+    }
+    .mobile-sticky-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 14px;
+      border-radius: var(--radius-full);
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(194, 125, 56, 0.35);
+    }
+
+    /* MOBILE NAV DRAWER */
+    .mobile-menu-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 32, 56, 0.6);
+      backdrop-filter: blur(4px);
+      z-index: 1001;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+    }
+    .mobile-menu-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    .mobile-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: 290px;
+      background: #FFFFFF;
+      z-index: 1002;
+      transform: translateX(100%);
+      transition: transform 0.3s ease;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+    }
+    .mobile-drawer.active {
+      transform: translateX(0);
+    }
+    .mobile-drawer-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-color);
+      margin-bottom: 24px;
+    }
+    .drawer-close {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--primary-navy);
+      padding: 4px;
+    }
+    .mobile-nav-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .mobile-nav-list a {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--primary-navy);
+      display: block;
+      padding: 6px 0;
+    }
+
+    /* RESPONSIVE BREAKPOINTS */
+    @media (max-width: 1024px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .footer-container {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding-bottom: 74px; /* for sticky call button */
+      }
+      .nav-links {
+        display: none;
+      }
+      .btn-phone-header span.phone-text {
+        display: none;
+      }
+      .btn-phone-header {
+        padding: 9px 12px;
+      }
+      .hamburger {
+        display: inline-flex;
+      }
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 42px 20px;
+      }
+      .hero-content {
+        align-items: flex-start;
+      }
+      .hero-title {
+        font-size: clamp(2.3rem, 8vw, 3.2rem);
+      }
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+      .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+      .why-us-grid {
+        grid-template-columns: 1fr;
+      }
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-container {
+        grid-template-columns: 1fr;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+      .mobile-sticky-bar {
+        display: block;
+      }
+      section {
+        padding: 60px 20px;
+      }
+    }
+  </style>
+<style id="zabezpieczenie-mobilne">*,*::before,*::after{box-sizing:border-box}html,body{max-width:100%;margin:0}html{overflow-x:hidden}@supports (overflow:clip){html,body{overflow-x:clip}}img,svg,video,iframe,table{max-width:100%;height:auto}header a,nav a{color:inherit;text-decoration:none}header nav{flex-wrap:wrap}</style></head>
+<body>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#" class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <!-- Car / Transport Minimalist Icon -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.5 2.8C2.1 10.7 2 10.9 2 11v5c0 .6.4 1 1 1h2"/>
+            <circle cx="7" cy="17" r="2"/>
+            <path d="M9 17h6"/>
+            <circle cx="17" cy="17" r="2"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Andrzej Rypina</span>
+          <span class="brand-subtitle">Przewóz Osób i Towarów</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#uslugi">Usługi</a></li>
+          <li><a href="#cennik">Cennik</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+48500123456" class="btn-phone-header" aria-label="Zadzwoń do nas">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="phone-text">Zadzwoń teraz</span>
+        </a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Otwórz menu nawigacji">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="12" y2="12"/>
+            <line x1="4" x2="20" y1="6" y2="6"/>
+            <line x1="4" x2="20" y1="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-menu-overlay" id="menuOverlay"></div>
+  <aside class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-header">
+      <span class="brand-title" style="font-size: 1.1rem;">Menu</span>
+      <button class="drawer-close" id="drawerCloseBtn" aria-label="Zamknij menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+        </svg>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#uslugi" class="mobile-link">Usługi</a></li>
+      <li><a href="#cennik" class="mobile-link">Cennik</a></li>
+      <li><a href="#dlaczego-my" class="mobile-link">Dlaczego my</a></li>
+      <li><a href="#opinie" class="mobile-link">Opinie</a></li>
+      <li><a href="#kontakt" class="mobile-link">Kontakt</a></li>
+    </ul>
+    <div style="margin-top: auto; padding-top: 24px; border-top: 1px solid var(--border-color);">
+      <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px;">Biała Podlaska, ul. Sidorska 99 lok. 52</p>
+      <a href="mailto:ryput@wp.pl" style="font-size: 0.9rem; color: var(--accent); font-weight: 600;">ryput@wp.pl</a>
+    </div>
+  </aside>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span></span>
+          Transport i Przewozy • Biała Podlaska
+        </div>
+        <h1 class="hero-title">
+          Pewny i bezpieczny przewóz <em>w Białej Podlaskiej</em> oraz na trasach
+        </h1>
+        <p class="hero-description">
+          Rzetelne usługi taxi, komfortowy przewóz osób i bezpieczny transport towarów. Andrzej Rypina to gwarancja punktualności, bezpośredniego kontaktu i spokojnej podróży.
+        </p>
+        <div class="hero-buttons">
+          <a href="tel:+48500123456" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Zadzwoń teraz
+          </a>
+          <a href="#uslugi" class="btn btn-secondary">
+            Poznaj ofertę
+          </a>
+        </div>
+        <div class="hero-highlights">
+          <div class="hero-highlight-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+            <span>Bezpiecznie do celu</span>
+          </div>
+          <div class="hero-highlight-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            <span>Punktualny odbiór</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- HERO VISUAL PLACEHOLDER -->
+      <div class="image-placeholder hero-aspect" aria-label="Wizytówka firmy - transport">
+        <div class="placeholder-pattern"></div>
+        <div class="placeholder-badge">Transport • Biała Podlaska</div>
+        <div class="placeholder-body">
+          <div class="placeholder-icon-wrap">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0 2-2h-3l-2.5-3z"/>
+              <circle cx="12" cy="13" r="3"/>
+            </svg>
+          </div>
+          <p class="placeholder-title">Miejsce na Twoje zdjęcie</p>
+          <p class="placeholder-sub">Zdjęcie floty pojazdów lub kierowcy podczas realizacji zleceń</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="uslugi">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Nasza Oferta</span>
+        <h2 class="section-title">Usługi transportowe dopasowane do Ciebie</h2>
+        <p class="section-subtitle">Obsługujemy zarówno osoby prywatne potrzebujące sprawnego przejazdu, jak i zlecenia transportu ładunków w regionie.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <article class="service-card">
+          <div class="service-icon-box">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.5 2.8C2.1 10.7 2 10.9 2 11v5c0 .6.4 1 1 1h2"/>
+              <circle cx="7" cy="17" r="2"/>
+              <path d="M9 17h6"/>
+              <circle cx="17" cy="17" r="2"/>
+            </svg>
+          </div>
+          <h3>Przewóz Osób / Taxi</h3>
+          <p>Wygodne przejazdy po mieście Biała Podlaska oraz do okolicznych miejscowości. Dowieziemy Cię do pracy, lekarza, na spotkanie czy dworzec.</p>
+          <ul class="service-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Kursy miejskie i podmiejskie
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Czyste, zadbane wnętrze
+            </li>
+          </ul>
+        </article>
+
+        <!-- Service 2 -->
+        <article class="service-card">
+          <div class="service-icon-box">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="14" x="2" y="5" rx="2"/>
+              <line x1="2" x2="22" y1="10" y2="10"/>
+            </svg>
+          </div>
+          <h3>Transport Towarów</h3>
+          <p>Bezpieczny przewóz paczek, materiałów, sprzętu domowego oraz mniejszych ładunków. Dbamy o właściwe zabezpieczenie mienia w trakcie drogi.</p>
+          <ul class="service-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Odbiór i dostawa pod adres
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Staranny załadunek i rozładunek
+            </li>
+          </ul>
+        </article>
+
+        <!-- Service 3 -->
+        <article class="service-card">
+          <div class="service-icon-box">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </div>
+          <h3>Trasy Międzymiastowe</h3>
+          <p>Indywidualne zlecenia wyjazdowe z Białej Podlaskiej do innych miast województwa lubelskiego, mazowieckiego oraz po całym kraju.</p>
+          <ul class="service-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Do ustalenia bez zbędnych przesiadek
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Bezpośrednia, spokojna trasa
+            </li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <section id="cennik" class="pricing-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Cennik Usług</span>
+        <h2 class="section-title">Przejrzyste i uczciwe stawki</h2>
+        <p class="section-subtitle">Realne ceny dopasowane do specyfiki lokalnego rynku transportowego.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Item 1 -->
+        <div class="pricing-card">
+          <span class="pricing-badge">Taxi Miejskie</span>
+          <h3>Kurs na terenie Białej Podlaskiej</h3>
+          <div class="pricing-cost">
+            <span class="prefix">od</span>
+            <span class="amount">15 zł</span>
+          </div>
+          <p class="pricing-desc">Krótkie przejazdy w granicach administracyjnych miasta.</p>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="pricing-card">
+          <span class="pricing-badge">Stawka za km</span>
+          <h3>Przejazd zamiejscowy</h3>
+          <div class="pricing-cost">
+            <span class="prefix">od</span>
+            <span class="amount">3,50 zł</span>
+          </div>
+          <p class="pricing-desc">Cena za kilometr trasy poza granicami miasta.</p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="pricing-card">
+          <span class="pricing-badge">Ładunki</span>
+          <h3>Przewóz paczek i towarów</h3>
+          <div class="pricing-cost">
+            <span class="prefix">od</span>
+            <span class="amount">50 zł</span>
+          </div>
+          <p class="pricing-desc">Transport mniejszych gabarytów, zakupów lub przesyłek.</p>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="pricing-card">
+          <span class="pricing-badge">Dłuższe trasy</span>
+          <h3>Trasy indywidualne</h3>
+          <div class="pricing-cost">
+            <span class="prefix">od</span>
+            <span class="amount">150 zł</span>
+          </div>
+          <p class="pricing-desc">Wyjazdy dedykowane między miastami według ustaleń.</p>
+        </div>
+      </div>
+
+      <div class="pricing-note-wrap">
+        <p class="pricing-note">Ceny orientacyjne. Dokładną wycenę ustalamy indywidualnie.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US SECTION -->
+  <section id="dlaczego-my">
+    <div class="section-container">
+      <div class="why-us-grid">
+        <div>
+          <span class="section-tag">Atuty Firmy</span>
+          <h2 class="section-title" style="margin-bottom: 24px;">Dlaczego warto podróżować z nami?</h2>
+          <p style="margin-bottom: 32px; font-size: 1.05rem;">
+            Stawiamy na solidne rzemiosło transportowe – bezpośredni kontakt z kierowcą, dbałość o czystość auta i szacunek dla Twojego czasu.
+          </p>
+
+          <div class="why-us-reasons">
+            <div class="reason-item">
+              <div class="reason-num">1</div>
+              <div class="reason-text">
+                <h4>Lokalna znajomość miasta</h4>
+                <p>Doskonała znajomość Białej Podlaskiej, skrótów i specyfiki lokalnego ruchu pozwala dotrzeć na miejsce bez zbędnych opóźnień.</p>
+              </div>
+            </div>
+
+            <div class="reason-item">
+              <div class="reason-num">2</div>
+              <div class="reason-text">
+                <h4>Bezpośredni kontakt</h4>
+                <p>Rozmawiasz bezpośrednio z przewoźnikiem, co ułatwia precyzyjne ustalenie szczegółów zlecenia i godziny odbioru.</p>
+              </div>
+            </div>
+
+            <div class="reason-item">
+              <div class="reason-num">3</div>
+              <div class="reason-text">
+                <h4>Elastyczność i troska o ładunek</h4>
+                <p>Niezależnie czy jedziesz osobiście, czy powierzasz nam cenną paczkę, każdy transport traktujemy z należytą uwagą.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 PLACEHOLDER PHOTO TILES GALLERY -->
+        <div class="gallery-preview-grid">
+          <div class="image-placeholder">
+            <div class="placeholder-pattern"></div>
+            <div class="placeholder-body">
+              <div class="placeholder-icon-wrap" style="width: 50px; height: 50px;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0 2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <p class="placeholder-title" style="font-size: 0.95rem;">Miejsce na Twoje zdjęcie</p>
+            </div>
+          </div>
+
+          <div class="image-placeholder">
+            <div class="placeholder-pattern"></div>
+            <div class="placeholder-body">
+              <div class="placeholder-icon-wrap" style="width: 50px; height: 50px;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0 2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <p class="placeholder-title" style="font-size: 0.95rem;">Miejsce na Twoje zdjęcie</p>
+            </div>
+          </div>
+
+          <div class="image-placeholder">
+            <div class="placeholder-pattern"></div>
+            <div class="placeholder-body">
+              <div class="placeholder-icon-wrap" style="width: 50px; height: 50px;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0 2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <p class="placeholder-title" style="font-size: 0.95rem;">Miejsce na Twoje zdjęcie</p>
+            </div>
+          </div>
+
+          <div class="image-placeholder">
+            <div class="placeholder-pattern"></div>
+            <div class="placeholder-body">
+              <div class="placeholder-icon-wrap" style="width: 50px; height: 50px;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0 2-2h-3l-2.5-3z"/>
+                  <circle cx="12" cy="13" r="3"/>
+                </svg>
+              </div>
+              <p class="placeholder-title" style="font-size: 0.95rem;">Miejsce na Twoje zdjęcie</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section id="opinie" class="testimonials-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Głos Pasażerów</span>
+        <h2 class="section-title">Co mówią o nas klienci</h2>
+        <p class="testimonials-demo-notice">Przykładowe opinie (wersja demonstracyjna)</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="quote-icon" aria-hidden="true">“</div>
+          <p>Potrzebowałem pilnego transportu większych paczek z Białej Podlaskiej do sąsiedniej miejscowości. Wszystko odbyło się punktualnie i bez żadnych uszkodzeń.</p>
+          <div class="client-author">
+            <div class="client-avatar-placeholder">MK</div>
+            <div class="client-info">
+              <h5>Marek K.</h5>
+              <span>Klient z Białej Podlaskiej</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote-icon" aria-hidden="true">“</div>
+          <p>Bardzo spokojny, kulturalny przejazd i czysty samochód. Pan Andrzej przyjechał dokładnie o umówionej godzinie. Szczerze polecam każdemu.</p>
+          <div class="client-author">
+            <div class="client-avatar-placeholder">EW</div>
+            <div class="client-info">
+              <h5>Ewa W.</h5>
+              <span>Pasażerka</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote-icon" aria-hidden="true">“</div>
+          <p>Świetny kontakt telefoniczny i uczciwe podejście do ceny. Korzystam regularnie i zawsze mogę polegać na sprawnym dojeździe na miejsce.</p>
+          <div class="client-author">
+            <div class="client-avatar-placeholder">TN</div>
+            <div class="client-info">
+              <h5>Tomasz N.</h5>
+              <span>Klient indywidualny</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="kontakt">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Dane Kontaktowe</span>
+        <h2 class="section-title">Skontaktuj się i zamów transport</h2>
+        <p class="section-subtitle">Zadzwoń lub napisz, aby sprawdzić dostępność terminu i ustalić warunki kursu.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-details">
+          <div>
+            <h3 style="font-size: 1.6rem; margin-bottom: 8px;">Przewóz Osób i Towarów Andrzej Rypina</h3>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">Transport i usługi taksówkarskie w województwie lubelskim</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div class="contact-item-text">
+                  <span>Telefon</span>
+                  <a href="tel:+48500123456">+48 500 123 456</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </div>
+                <div class="contact-item-text">
+                  <span>E-mail</span>
+                  <a href="mailto:ryput@wp.pl">ryput@wp.pl</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div class="contact-item-text">
+                  <span>Adres</span>
+                  <p>ul. Sidorska 99 lok. 52<br>Biała Podlaska, woj. lubelskie</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="padding-top: 18px; border-top: 1px solid var(--border-color);">
+            <a href="tel:+48500123456" class="btn btn-primary" style="width: 100%;">
+              Zadzwoń i zamów kurs
+            </a>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <div class="map-frame-container">
+            <iframe 
+              src="https://www.google.com/maps?q=ul.%20Sidorska%2099%20lok.%2052%2C%20Bia%C5%82a%20Podlaska%2C%20Bia%C5%82a%20Podlaska&output=embed" 
+              loading="lazy" 
+              allowfullscreen 
+              title="Lokalizacja firmy Andrzej Rypina Biała Podlaska">
+            </iframe>
+          </div>
+          <div class="map-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=ul.%20Sidorska%2099%20lok.%2052%2C%20Bia%C5%82a%20Podlaska%2C%20Bia%C5%82a%20Podlaska" target="_blank" rel="noopener" class="btn-maps-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/>
+                <line x1="10" x2="21" y1="14" y2="3"/>
+              </svg>
+              Otwórz w Mapach Google
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h4>Przewóz Osób i Towarów Andrzej Rypina</h4>
+        <p>Lokalne usługi przewozu osób i transportu towarów na terenie Białej Podlaskiej oraz trasach zamiejscowych. Punktualnie, bezpiecznie i na czas.</p>
+      </div>
+
+      <div class="footer-nav">
+        <h5>Nawigacja</h5>
+        <ul>
+          <li><a href="#uslugi">Usługi transportowe</a></li>
+          <li><a href="#cennik">Cennik przejazdów</a></li>
+          <li><a href="#dlaczego-my">Dlaczego my</a></li>
+          <li><a href="#opinie">Opinie pasażerów</a></li>
+          <li><a href="#kontakt">Kontakt i lokalizacja</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h5>Dane kontaktowe</h5>
+        <p>ul. Sidorska 99 lok. 52</p>
+        <p>Biała Podlaska, Polska</p>
+        <a href="tel:+48500123456">Tel: +48 500 123 456</a>
+        <a href="mailto:ryput@wp.pl">E-mail: ryput@wp.pl</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="currentYear"></span> Przewóz Osób i Towarów Andrzej Rypina. Wszelkie prawa zastrzeżone.</p>
+      <p>Biała Podlaska • Województwo Lubelskie</p>
+    </div>
+  </footer>
+
+  <!-- STICKY CALL BUTTON FOR MOBILE -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+48500123456" class="mobile-sticky-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Zadzwoń: +48 500 123 456
+    </a>
+  </div>
+
+  <script>
+    // Set dynamic current year in footer
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Mobile Hamburger Menu Handling
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const drawerCloseBtn = document.getElementById('drawerCloseBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const menuOverlay = document.getElementById('menuOverlay');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    function openMenu() {
+      mobileDrawer.classList.add('active');
+      menuOverlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      mobileDrawer.classList.remove('active');
+      menuOverlay.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    if (hamburgerBtn) hamburgerBtn.addEventListener('click', openMenu);
+    if (drawerCloseBtn) drawerCloseBtn.addEventListener('click', closeMenu);
+    if (menuOverlay) menuOverlay.addEventListener('click', closeMenu);
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', closeMenu);
+    });
+  </script>
+</body>
+</html>
